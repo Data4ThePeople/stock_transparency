@@ -1,0 +1,386 @@
+/* Data 4 The People chart theme for self-contained HTML vizzes (new site design).
+   Paste this block into the viz's <style> and use only these variables and classes.
+   Rules: CHARTS.md, "Interactive vizzes". Change this file, d4tp_chart_style.py
+   and CHARTS.md together.
+   Light only: the site has no dark mode. Values come from the site's
+   assets/design/_tokens.scss and _interactive.scss. */
+
+.d4-viz {
+	/* Site tokens */
+	--d4-bg: #ffffff;              /* --ds-color-bg */
+	--d4-bg-subtle: #f5f6f7;       /* --ds-color-bg-subtle */
+	--d4-text: #15181c;            /* --ds-color-text */
+	--d4-text-muted: #555d67;      /* --ds-color-text-muted */
+	--d4-grid: #dde1e5;            /* --ds-color-border */
+	--d4-border-strong: #8a929b;   /* --ds-color-border-strong: control outlines */
+	--d4-accent: #0b5cab;          /* --ds-color-accent */
+	--d4-accent-hover: #084a8b;    /* --ds-color-accent-hover */
+	--d4-accent-press: #06365f;    /* --ds-color-accent-press */
+	--d4-accent-subtle: #e9f1fa;   /* --ds-color-accent-subtle: selected control */
+	--d4-context: #8a939d;         /* comparison line, "all others" */
+	--d4-radius: 2px;              /* --ds-radius */
+
+	--d4-on-accent: #ffffff;       /* text on top of D4TP blue */
+
+	/* Series marks, fixed order (never cycled). Eric, December 15, 2026:
+	   D4TP blue, then the Okabe-Ito set. Slots 2, 4 and 6 are under 3:1 on
+	   white: lines 2.5px or more, slot 6 as fill only (see CHARTS.md). */
+	--d4-s1: #0b5cab;              /* D4TP blue */
+	--d4-s2: #e69f00;              /* light orange (low contrast) */
+	--d4-s3: #000000;              /* black */
+	--d4-s4: #56b4e9;              /* light blue (low contrast) */
+	--d4-s5: #009e73;              /* green */
+	--d4-s6: #f0e442;              /* yellow (low contrast, fill only) */
+	--d4-s7: #d55e00;              /* dark orange */
+	--d4-s8: #cc79a7;              /* pink */
+	/* Same hues at 4.5:1 or more on white, for legend words and labels */
+	--d4-s1-text: #0b5cab;
+	--d4-s2-text: #9c6c00;
+	--d4-s3-text: #000000;
+	--d4-s4-text: #187cb5;
+	--d4-s5-text: #008762;
+	--d4-s6-text: #80770a;
+	--d4-s7-text: #c35600;
+	--d4-s8-text: #bc4f8b;
+	--d4-line-low-contrast: 2.5px;
+
+	/* Type: the site's fonts, with system fallbacks (no font files, no CDN) */
+	--d4-font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	--d4-font-headline: "Schibsted Grotesk", var(--d4-font-body);
+
+	/* Marks */
+	--d4-line: 2px;
+	--d4-grid-line: 1px;
+	--d4-bar-gap: 2px;
+
+	color-scheme: light;
+	background: var(--d4-bg);
+	color: var(--d4-text);
+	font-family: var(--d4-font-body);
+	font-size: 16px;
+	line-height: 1.5;
+	letter-spacing: normal;
+	font-variant-numeric: tabular-nums lining-nums;
+	-webkit-font-smoothing: antialiased;
+	container-type: inline-size;
+}
+
+/* ---- Text inside the plot ------------------------------------------------ */
+
+.d4-viz .d4-axis,
+.d4-viz .d4-note {
+	color: var(--d4-text-muted);
+	fill: var(--d4-text-muted);
+	font-size: 14px;
+}
+
+.d4-viz .d4-label {
+	font-size: 15px;
+	font-weight: 600;
+}
+
+/* Small capital labels: the chart title on the standalone page, a group of controls */
+.d4-viz .d4-kicker {
+	margin: 0;
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--d4-text-muted);
+}
+
+/* ---- Legend: colored words, no swatches ---------------------------------- */
+
+.d4-viz .d4-legend {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 2px 20px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	font-size: 15px;
+	font-weight: 600;
+}
+.d4-viz .d4-legend small {
+	font-size: 13px;
+	font-weight: 400;
+	color: var(--d4-text-muted);
+}
+
+/* ---- Controls ------------------------------------------------------------ */
+/* One row above the plot that wraps. Every target is at least 44px tall on
+   touch screens and 32px with a mouse. */
+
+.d4-viz .d4-controls {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 20px;
+	font-size: 15px;
+}
+
+/* Turn a layer on or off: a native checkbox and its label */
+.d4-viz .d4-check {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	min-height: 32px;
+	cursor: pointer;
+}
+.d4-viz .d4-check input {
+	width: 18px;
+	height: 18px;
+	margin: 0;
+	accent-color: var(--d4-accent);
+	cursor: pointer;
+}
+@media (hover: hover) {
+	.d4-viz .d4-check:hover { color: var(--d4-accent-hover); }
+}
+
+/* Pick one of two to five views: radio inputs styled as a row of buttons.
+   <div class="d4-seg" role="radiogroup"><label><input type="radio" name="v">Label</label>...</div> */
+.d4-viz .d4-seg {
+	display: inline-flex;
+	flex-wrap: wrap;
+}
+.d4-viz .d4-seg label {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	min-height: 32px;
+	padding: 0 12px;
+	border: 1px solid var(--d4-border-strong);
+	margin-left: -1px;
+	background: var(--d4-bg);
+	color: var(--d4-text);
+	cursor: pointer;
+	white-space: nowrap;
+}
+.d4-viz .d4-seg label:first-child { margin-left: 0; border-radius: var(--d4-radius) 0 0 var(--d4-radius); }
+.d4-viz .d4-seg label:last-child { border-radius: 0 var(--d4-radius) var(--d4-radius) 0; }
+.d4-viz .d4-seg input { position: absolute; opacity: 0; pointer-events: none; }
+.d4-viz .d4-seg label:has(input:checked) {
+	z-index: 1;
+	border-color: var(--d4-accent);
+	background: var(--d4-accent-subtle);
+	color: var(--d4-accent);
+	font-weight: 600;
+}
+.d4-viz .d4-seg label:has(input:focus-visible) {
+	z-index: 2;
+	outline: 2px solid var(--d4-accent);
+	outline-offset: 2px;
+}
+@media (hover: hover) {
+	.d4-viz .d4-seg label:hover { z-index: 1; border-color: var(--d4-accent-hover); color: var(--d4-accent-hover); }
+}
+.d4-viz .d4-seg label:active { color: var(--d4-accent-press); }
+
+/* More than five choices: a native select (the site's menu button) */
+.d4-viz select.d4-menu {
+	min-height: 32px;
+	padding: 0 28px 0 10px;
+	border: 1px solid var(--d4-border-strong);
+	border-radius: var(--d4-radius);
+	background: var(--d4-bg);
+	color: var(--d4-text);
+	font: inherit;
+	cursor: pointer;
+}
+@media (hover: hover) {
+	.d4-viz select.d4-menu:hover {
+		border-color: var(--d4-accent-hover);
+		background-color: var(--d4-accent-subtle);
+		color: var(--d4-accent-hover);
+	}
+}
+
+/* An action ("Reset", "Show all"): a text button in the accent color */
+.d4-viz .d4-button {
+	min-height: 32px;
+	padding: 0 4px;
+	border: 0;
+	background: none;
+	color: var(--d4-accent);
+	font: inherit;
+	font-weight: 600;
+	cursor: pointer;
+}
+@media (hover: hover) {
+	.d4-viz .d4-button:hover { color: var(--d4-accent-hover); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+}
+
+@media (pointer: coarse) {
+	.d4-viz .d4-check,
+	.d4-viz .d4-seg label,
+	.d4-viz select.d4-menu,
+	.d4-viz .d4-button { min-height: 44px; }
+}
+
+/* ---- Hover readout ------------------------------------------------------- */
+
+.d4-viz .d4-tooltip {
+	position: absolute;
+	z-index: 5;
+	pointer-events: none;
+	min-width: 200px;
+	max-width: 300px;
+	background: var(--d4-bg);
+	color: var(--d4-text);
+	border: 1px solid var(--d4-border-strong);
+	border-radius: var(--d4-radius);
+	padding: 8px 10px;
+	font-size: 14px;
+	line-height: 1.4;
+	opacity: 0;
+}
+.d4-viz .d4-tooltip.on { opacity: 1; }
+.d4-viz .d4-tooltip b:first-child { display: block; margin-bottom: 4px; }
+.d4-viz .d4-tooltip .d4-note { font-size: 13px; margin-top: 4px; }
+
+/* ---- Footer line: always shown, inside the frame too --------------------- */
+
+.d4-viz .d4-footer {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 2px 16px;
+	margin: 0;
+	font-size: 13px;
+	color: var(--d4-text-muted);
+}
+.d4-viz .d4-footer b { font-weight: 600; }
+
+/* ---- Notes and disclaimers: clickable text with an arrow, never open text ----
+   <button class="d4-disclose" aria-expanded="false" aria-controls="notes">Notes and disclaimers</button>
+   <div class="d4-notes" id="notes" hidden>...</div>
+   The button sits in the footer line. On the viz's own page the notes open in
+   place below the chart. Inside the article frame they open as a panel over
+   the chart (html.embed), so the frame never grows or scrolls. */
+
+.d4-viz .d4-disclose {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-height: 32px;
+	padding: 0;
+	border: 0;
+	background: none;
+	color: var(--d4-accent);
+	font: inherit;
+	font-weight: 600;
+	cursor: pointer;
+}
+.d4-viz .d4-disclose::after {
+	content: "";
+	width: 14px;
+	height: 14px;
+	background: currentColor;
+	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.d4-viz .d4-disclose[aria-expanded="true"]::after { transform: rotate(180deg); }
+@media (hover: hover) {
+	.d4-viz .d4-disclose:hover { color: var(--d4-accent-hover); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+}
+.d4-viz .d4-disclose:active { color: var(--d4-accent-press); }
+@media (pointer: coarse) {
+	.d4-viz .d4-disclose { min-height: 44px; }
+}
+
+.d4-viz .d4-notes { font-size: 15px; color: var(--d4-text); }
+.d4-viz .d4-notes[hidden] { display: none; }
+.d4-viz .d4-notes p { max-width: 72ch; margin: 0 0 10px; }
+.d4-viz .d4-notes p:last-child { margin-bottom: 0; }
+
+/* Inside the article frame: room on every side (Eric, Dec 15, 2026). The frame
+   is the viewport, so vw here is the frame's width: 12px on phones, 24px at
+   article width. */
+html.embed .d4-viz {
+	--d4-pad-x: clamp(12px, 2.5vw, 24px);
+	position: relative;
+	padding: 16px var(--d4-pad-x) 12px;
+}
+html.embed .d4-viz .d4-notes {
+	position: absolute;
+	z-index: 10;
+	left: var(--d4-pad-x);
+	right: var(--d4-pad-x);
+	top: 16px;
+	bottom: var(--d4-notes-bottom, 40px);   /* set by the viz to the footer's height */
+	overflow: auto;
+	padding: 12px 14px;
+	background: var(--d4-bg);
+	border: 1px solid var(--d4-border-strong);
+	border-radius: var(--d4-radius);
+}
+
+/* ---- Table, links ---------------------------------------------------------- */
+
+.d4-viz details > summary {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	min-height: 44px;
+	cursor: pointer;
+	list-style: none;
+	font-weight: 600;
+	color: var(--d4-accent);
+}
+.d4-viz details > summary::-webkit-details-marker { display: none; }
+.d4-viz details > summary::after {
+	content: "";
+	width: 16px;
+	height: 16px;
+	background: currentColor;
+	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.d4-viz details[open] > summary::after { transform: rotate(180deg); }
+@media (hover: hover) {
+	.d4-viz details > summary:hover { color: var(--d4-accent-hover); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+}
+
+.d4-viz table {
+	border-collapse: collapse;
+	width: 100%;
+	font-size: 14px;
+	font-variant-numeric: tabular-nums;
+}
+.d4-viz th,
+.d4-viz td {
+	padding: 4px 10px;
+	border-bottom: 1px solid var(--d4-grid);
+	text-align: right;
+	white-space: nowrap;
+}
+.d4-viz th:first-child,
+.d4-viz td:first-child { text-align: left; }
+.d4-viz th { position: sticky; top: 0; background: var(--d4-bg); font-weight: 700; }
+
+.d4-viz a {
+	color: var(--d4-accent);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.15em;
+}
+@media (hover: hover) {
+	.d4-viz a:hover { color: var(--d4-accent-hover); text-decoration-thickness: 2px; }
+}
+
+.d4-viz :focus-visible {
+	outline: 2px solid var(--d4-accent);
+	outline-offset: 2px;
+}
+
+/* ---- Narrow frames (container width, not the screen) ---------------------- */
+
+@container (max-width: 599px) {
+	.d4-viz :is(input, select, textarea) { font-size: 16px; } /* iPhone Safari does not zoom in */
+	.d4-viz .d4-axis, .d4-viz .d4-note { font-size: 13px; }
+	.d4-viz .d4-legend, .d4-viz .d4-controls { font-size: 14px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.d4-viz .d4-tooltip { transition: opacity 120ms cubic-bezier(0.2, 0, 0, 1); }
+}

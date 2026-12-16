@@ -1,2 +1,8 @@
 __pycache__/
 .DS_Store
+# Download caches, rebuilt by scripts/fetch_sectors.py and scripts/fetch_committees.py
+data/sectors/cik-lookup-data.txt
+data/sectors/submissions/
+data/sectors/company_tickers.json
+data/committees/raw/
+data/committees/legislators-current.yaml

@@ -65,6 +65,45 @@ office) or the day the member was sworn in, through December 16, 2026.
 
   The filings don't say why these were late.
 
+## Trades in industries their committees oversee
+
+A trade is flagged when it is a stock, or a fund named for one industry, in an
+industry overseen by a committee or subcommittee the member sat on that day.
+The rules matching committees to industries are in
+`data/committees/committee_sector_rules.csv`. A flag shows an overlap of
+subject matter. It is not a finding that the member broke a rule or traded on
+information the public did not have.
+
+169 trades by five members are flagged (`output/ohio_house_overlaps.csv`):
+
+| Member | Flagged trades | Main industries | Main overlapping seats | Dates |
+|---|---|---|---|---|
+| Dave Joyce | 95 | Energy and utilities (35), real estate and homebuilding (18), health care and drugs (16) | Appropriations subcommittees: Interior and Environment, Transportation and HUD, Military Construction and VA, Labor and HHS | July 2013 to June 2023 |
+| Greg Landsman | 37 | Health care and drugs (20), technology (16) | Veterans' Affairs (118th Congress), Energy and Commerce (119th) | January 2023 to July 2025 |
+| Michael Rulli | 30 | Technology (26), health care and drugs (4) | Energy and Commerce | January 2025 to November 2026 |
+| Mike Turner | 4 | Defense and aerospace (all aerospace and defense ETFs) | Armed Services; Intelligence, which he chaired | January 2023 to March 2025 |
+| David Taylor | 3 | Food and agriculture (J.M. Smucker) | Agriculture | February 2025 |
+
+- **Four flagged trades came while the member led the overlapping seat.**
+  Turner bought or sold aerospace and defense ETFs three times while chair of
+  the Intelligence Committee. Joyce sold Boeing stock in June 2023 while chair
+  of the Homeland Security spending subcommittee.
+- **Ten members have no flagged trades.** Broad mutual funds and ETFs, which
+  make up much of their trading, are never flagged.
+- Beatty, who sits on Financial Services, has no flagged trades. Her two
+  stock purchases (Attis Industries and Uber, 2019) are not in banking,
+  finance or real estate.
+
+What the flags leave out:
+
+- Only committee seats are checked. Bills a member wrote or co-sponsored,
+  caucuses, and votes are not; adding sponsored bills needs a Congress.gov
+  API key.
+- Industries come from SEC codes, which can be broad. For example, 3M is coded
+  as medical instruments.
+- Trades early in a new Congress use that Congress's first full committee
+  roster, which may list a seat or title a few weeks before it was official.
+
 ## Limits
 
 - Amounts are the dollar ranges filers check, not exact values.

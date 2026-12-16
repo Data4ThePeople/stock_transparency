@@ -1,0 +1,2341 @@
+date,value,series,type,flagged
+2023-01-03,1,Greg Landsman,Purchase,0
+2023-01-12,1,Greg Landsman,Purchase,0
+2023-01-12,1,Greg Landsman,Purchase,0
+2023-01-12,1,Greg Landsman,Purchase,0
+2023-01-12,1,Greg Landsman,Purchase,0
+2023-01-12,1,Greg Landsman,Purchase,0
+2023-01-12,1,Greg Landsman,Purchase,0
+2023-01-12,1,Greg Landsman,Purchase,0
+2023-01-17,1,Greg Landsman,Sale,0
+2023-01-17,1,Greg Landsman,Sale,0
+2023-01-17,1,Greg Landsman,Sale,0
+2023-01-18,1,Greg Landsman,Purchase,0
+2023-01-18,1,Greg Landsman,Sale,0
+2023-01-18,1,Greg Landsman,Sale,0
+2023-01-18,1,Greg Landsman,Purchase,1
+2023-01-18,1,Greg Landsman,Sale (partial),0
+2023-01-18,1,Greg Landsman,Sale,0
+2023-01-18,1,Greg Landsman,Purchase,0
+2023-01-18,1,Greg Landsman,Sale (partial),0
+2023-01-18,1,Greg Landsman,Sale,0
+2023-01-18,1,Greg Landsman,Purchase,0
+2023-01-18,1,Greg Landsman,Sale (partial),0
+2023-01-18,1,Greg Landsman,Sale (partial),0
+2023-02-01,1,Greg Landsman,Sale,0
+2023-02-01,1,Greg Landsman,Purchase,0
+2023-02-01,1,Greg Landsman,Purchase,1
+2023-02-02,1,Greg Landsman,Purchase,0
+2023-02-02,1,Greg Landsman,Sale,1
+2023-02-03,1,Greg Landsman,Sale,0
+2023-03-09,1,Greg Landsman,Sale,0
+2023-03-09,1,Greg Landsman,Purchase,0
+2023-03-27,1,Greg Landsman,Sale (partial),0
+2023-04-03,1,Greg Landsman,Purchase,0
+2023-04-24,1,Greg Landsman,Sale,0
+2023-04-24,1,Greg Landsman,Purchase,0
+2023-04-24,1,Greg Landsman,Purchase,0
+2023-04-24,1,Greg Landsman,Sale,0
+2023-04-27,1,Greg Landsman,Sale (partial),0
+2023-05-04,1,Greg Landsman,Purchase,1
+2023-05-04,1,Greg Landsman,Sale,0
+2023-05-11,1,Greg Landsman,Purchase,1
+2023-05-11,1,Greg Landsman,Sale,0
+2023-05-23,1,Greg Landsman,Purchase,0
+2023-05-23,1,Greg Landsman,Purchase,0
+2023-05-25,1,Greg Landsman,Sale (partial),0
+2023-05-30,1,Greg Landsman,Sale,0
+2023-05-30,1,Greg Landsman,Purchase,1
+2023-05-30,1,Greg Landsman,Purchase,0
+2023-05-30,1,Greg Landsman,Sale (partial),0
+2023-06-06,1,Greg Landsman,Purchase,0
+2023-06-22,1,Greg Landsman,Sale,0
+2023-06-23,1,Greg Landsman,Purchase,0
+2023-07-03,1,Greg Landsman,Purchase,0
+2023-08-02,1,Greg Landsman,Sale (partial),1
+2023-08-02,1,Greg Landsman,Sale (partial),0
+2023-08-02,1,Greg Landsman,Sale (partial),0
+2023-08-02,1,Greg Landsman,Sale (partial),0
+2023-08-11,1,Greg Landsman,Purchase,1
+2023-08-15,1,Greg Landsman,Sale,0
+2023-09-19,1,Greg Landsman,Purchase,0
+2023-09-21,1,Greg Landsman,Sale,0
+2023-10-02,1,Greg Landsman,Purchase,0
+2023-10-12,1,Greg Landsman,Purchase,0
+2023-10-12,1,Greg Landsman,Sale,1
+2023-10-18,1,Greg Landsman,Purchase,0
+2023-10-18,1,Greg Landsman,Sale,0
+2023-11-15,1,Greg Landsman,Purchase,0
+2023-11-16,1,Greg Landsman,Purchase,0
+2023-11-16,1,Greg Landsman,Sale,0
+2023-11-17,1,Greg Landsman,Sale,0
+2023-12-14,1,Greg Landsman,Sale,0
+2023-12-18,1,Greg Landsman,Purchase,0
+2024-01-03,1,Greg Landsman,Purchase,0
+2024-01-04,1,Greg Landsman,Sale,0
+2024-01-04,1,Greg Landsman,Purchase,0
+2024-04-03,1,Greg Landsman,Purchase,0
+2024-04-12,1,Greg Landsman,Purchase,0
+2024-04-12,1,Greg Landsman,Sale,0
+2024-05-02,1,Greg Landsman,Sale,0
+2024-05-02,1,Greg Landsman,Purchase,0
+2024-05-06,1,Greg Landsman,Exchange,0
+2024-05-15,1,Greg Landsman,Purchase,0
+2024-05-15,1,Greg Landsman,Sale,0
+2024-05-29,1,Greg Landsman,Sale (partial),0
+2024-05-29,1,Greg Landsman,Sale (partial),0
+2024-05-29,1,Greg Landsman,Purchase,1
+2024-05-29,1,Greg Landsman,Sale,0
+2024-05-29,1,Greg Landsman,Sale (partial),0
+2024-05-29,1,Greg Landsman,Sale (partial),0
+2024-05-29,1,Greg Landsman,Purchase,0
+2024-05-29,1,Greg Landsman,Purchase,0
+2024-05-29,1,Greg Landsman,Sale,0
+2024-06-03,1,Greg Landsman,Purchase,0
+2024-06-03,1,Greg Landsman,Sale (partial),1
+2024-06-03,1,Greg Landsman,Sale (partial),0
+2024-06-03,1,Greg Landsman,Purchase,0
+2024-06-03,1,Greg Landsman,Purchase,0
+2024-06-20,1,Greg Landsman,Purchase,1
+2024-06-20,1,Greg Landsman,Sale,0
+2024-07-03,1,Greg Landsman,Purchase,0
+2024-07-17,1,Greg Landsman,Purchase,0
+2024-07-17,1,Greg Landsman,Sale,1
+2024-07-17,1,Greg Landsman,Sale,1
+2024-07-17,1,Greg Landsman,Purchase,0
+2024-08-14,1,Greg Landsman,Sale,0
+2024-08-14,1,Greg Landsman,Purchase,0
+2024-08-14,1,Greg Landsman,Sale,0
+2024-08-21,1,Greg Landsman,Sale,0
+2024-08-21,1,Greg Landsman,Purchase,0
+2024-09-10,1,Greg Landsman,Sale,0
+2024-09-10,1,Greg Landsman,Purchase,0
+2024-10-02,1,Greg Landsman,Purchase,0
+2024-10-15,1,Greg Landsman,Sale,0
+2024-10-15,1,Greg Landsman,Sale,0
+2024-10-15,1,Greg Landsman,Sale,0
+2024-10-15,1,Greg Landsman,Sale,0
+2024-10-15,1,Greg Landsman,Sale,0
+2024-10-15,1,Greg Landsman,Sale,0
+2024-10-15,1,Greg Landsman,Sale,0
+2024-10-15,1,Greg Landsman,Sale,0
+2024-10-15,1,Greg Landsman,Sale,0
+2024-10-15,1,Greg Landsman,Sale,1
+2024-10-15,1,Greg Landsman,Sale,0
+2024-10-15,1,Greg Landsman,Sale,1
+2024-11-08,1,Greg Landsman,Purchase,0
+2024-11-08,1,Greg Landsman,Sale,1
+2024-11-08,1,Greg Landsman,Purchase,0
+2024-12-19,1,Greg Landsman,Purchase,0
+2024-12-19,1,Greg Landsman,Sale,0
+2025-01-03,1,Greg Landsman,Purchase,0
+2025-01-17,1,Greg Landsman,Purchase,0
+2025-01-31,1,Greg Landsman,Purchase,0
+2025-02-14,1,Greg Landsman,Purchase,0
+2025-02-18,1,Greg Landsman,Sale,0
+2025-02-18,1,Greg Landsman,Purchase,1
+2025-02-20,1,Greg Landsman,Purchase,0
+2025-02-20,1,Greg Landsman,Sale,0
+2025-02-26,1,Greg Landsman,Sale (partial),0
+2025-02-26,1,Greg Landsman,Purchase,0
+2025-02-26,1,Greg Landsman,Sale (partial),0
+2025-02-26,1,Greg Landsman,Purchase,1
+2025-02-26,1,Greg Landsman,Sale (partial),1
+2025-02-26,1,Greg Landsman,Sale (partial),0
+2025-02-28,1,Greg Landsman,Purchase,0
+2025-03-14,1,Greg Landsman,Purchase,0
+2025-03-21,1,Greg Landsman,Purchase,0
+2025-03-25,1,Greg Landsman,Sale,0
+2025-03-26,1,Greg Landsman,Sale,0
+2025-03-26,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,1
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,1
+2025-03-27,1,Greg Landsman,Sale,1
+2025-03-27,1,Greg Landsman,Sale,1
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,1
+2025-03-27,1,Greg Landsman,Sale,1
+2025-03-27,1,Greg Landsman,Sale,1
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,1
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,1
+2025-03-27,1,Greg Landsman,Sale,1
+2025-03-27,1,Greg Landsman,Sale,1
+2025-03-27,1,Greg Landsman,Sale,1
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,1
+2025-03-27,1,Greg Landsman,Sale,1
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,0
+2025-03-27,1,Greg Landsman,Sale,1
+2025-03-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Purchase,0
+2025-04-28,1,Greg Landsman,Sale,0
+2025-05-02,1,Greg Landsman,Purchase,0
+2025-05-02,1,Greg Landsman,Purchase,0
+2025-05-02,1,Greg Landsman,Purchase,0
+2025-05-02,1,Greg Landsman,Purchase,0
+2025-05-02,1,Greg Landsman,Purchase,0
+2025-05-02,1,Greg Landsman,Purchase,0
+2025-05-02,1,Greg Landsman,Purchase,0
+2025-05-02,1,Greg Landsman,Purchase,0
+2025-05-02,1,Greg Landsman,Purchase,0
+2025-05-02,1,Greg Landsman,Purchase,0
+2025-05-02,1,Greg Landsman,Purchase,0
+2025-05-02,1,Greg Landsman,Purchase,0
+2025-05-02,1,Greg Landsman,Purchase,0
+2025-05-02,1,Greg Landsman,Purchase,0
+2025-05-02,1,Greg Landsman,Purchase,0
+2025-05-02,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Sale,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-05-09,1,Greg Landsman,Purchase,0
+2025-06-02,1,Greg Landsman,Purchase,0
+2025-06-02,1,Greg Landsman,Sale (partial),0
+2025-07-15,1,Greg Landsman,Sale (partial),0
+2025-07-15,1,Greg Landsman,Sale (partial),0
+2025-07-15,1,Greg Landsman,Purchase,1
+2025-07-15,1,Greg Landsman,Sale (partial),0
+2025-07-15,1,Greg Landsman,Sale (partial),0
+2025-07-15,1,Greg Landsman,Purchase,1
+2025-09-05,1,Greg Landsman,Sale (partial),0
+2025-09-05,1,Greg Landsman,Sale (partial),0
+2025-09-05,1,Greg Landsman,Purchase,0
+2025-10-15,1,Greg Landsman,Purchase,0
+2025-10-15,1,Greg Landsman,Sale (partial),0
+2025-11-11,1,Greg Landsman,Sale,0
+2025-11-11,1,Greg Landsman,Sale (partial),0
+2025-11-11,1,Greg Landsman,Sale (partial),0
+2025-11-11,1,Greg Landsman,Purchase,0
+2025-11-11,1,Greg Landsman,Sale,0
+2025-11-11,1,Greg Landsman,Sale (partial),0
+2025-11-11,1,Greg Landsman,Sale (partial),0
+2025-11-11,1,Greg Landsman,Purchase,0
+2025-11-11,1,Greg Landsman,Purchase,0
+2025-11-11,1,Greg Landsman,Purchase,0
+2025-11-11,1,Greg Landsman,Purchase,0
+2025-11-11,1,Greg Landsman,Purchase,0
+2025-12-09,1,Greg Landsman,Sale (partial),0
+2025-12-16,1,Greg Landsman,Purchase,0
+2025-12-16,1,Greg Landsman,Sale,0
+2025-12-17,1,Greg Landsman,Sale (partial),0
+2025-01-30,1,David Taylor,Sale,0
+2025-01-30,1,David Taylor,Sale,0
+2025-02-05,1,David Taylor,Purchase,0
+2025-02-10,1,David Taylor,Purchase,0
+2025-02-10,1,David Taylor,Purchase,1
+2025-02-10,1,David Taylor,Sale,0
+2025-02-10,1,David Taylor,Sale,0
+2025-02-10,1,David Taylor,Sale,0
+2025-02-10,1,David Taylor,Sale,0
+2025-02-10,1,David Taylor,Sale,0
+2025-02-10,1,David Taylor,Sale,0
+2025-02-10,1,David Taylor,Sale,0
+2025-02-10,1,David Taylor,Sale,0
+2025-02-10,1,David Taylor,Sale,0
+2025-02-10,1,David Taylor,Sale,0
+2025-02-10,1,David Taylor,Sale,0
+2025-02-11,1,David Taylor,Purchase,1
+2025-02-20,1,David Taylor,Purchase,0
+2025-02-20,1,David Taylor,Sale,1
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-02-25,1,David Taylor,Purchase,0
+2025-03-04,1,David Taylor,Purchase,0
+2025-03-04,1,David Taylor,Purchase,0
+2025-03-04,1,David Taylor,Purchase,0
+2025-03-04,1,David Taylor,Purchase,0
+2025-03-04,1,David Taylor,Purchase,0
+2025-03-04,1,David Taylor,Purchase,0
+2025-03-04,1,David Taylor,Purchase,0
+2025-03-04,1,David Taylor,Purchase,0
+2025-03-04,1,David Taylor,Purchase,0
+2025-03-04,1,David Taylor,Purchase,0
+2025-03-04,1,David Taylor,Purchase,0
+2025-03-04,1,David Taylor,Purchase,0
+2025-03-04,1,David Taylor,Purchase,0
+2025-03-04,1,David Taylor,Purchase,0
+2025-03-04,1,David Taylor,Purchase,0
+2025-03-10,1,David Taylor,Sale,0
+2025-03-10,1,David Taylor,Sale,0
+2025-03-10,1,David Taylor,Purchase,0
+2025-03-10,1,David Taylor,Purchase,0
+2025-03-10,1,David Taylor,Purchase,0
+2025-03-18,1,David Taylor,Purchase,0
+2025-03-27,1,David Taylor,Purchase,0
+2025-03-27,1,David Taylor,Sale,0
+2025-03-27,1,David Taylor,Sale,0
+2025-04-14,1,David Taylor,Sale,0
+2025-05-12,1,David Taylor,Sale,0
+2025-05-12,1,David Taylor,Purchase,0
+2025-05-13,1,David Taylor,Sale,0
+2025-05-14,1,David Taylor,Purchase,0
+2025-05-14,1,David Taylor,Purchase,0
+2025-05-14,1,David Taylor,Sale,0
+2025-05-14,1,David Taylor,Sale,0
+2025-05-14,1,David Taylor,Purchase,0
+2025-05-14,1,David Taylor,Purchase,0
+2025-05-15,1,David Taylor,Purchase,0
+2025-06-11,1,David Taylor,Sale,0
+2025-06-11,1,David Taylor,Purchase,0
+2025-06-18,1,David Taylor,Sale,0
+2025-06-24,1,David Taylor,Purchase,0
+2025-06-24,1,David Taylor,Sale,0
+2025-06-24,1,David Taylor,Purchase,0
+2025-06-24,1,David Taylor,Purchase,0
+2025-06-24,1,David Taylor,Purchase,0
+2025-06-24,1,David Taylor,Purchase,0
+2025-06-24,1,David Taylor,Purchase,0
+2025-06-24,1,David Taylor,Purchase,0
+2025-06-24,1,David Taylor,Purchase,0
+2025-06-24,1,David Taylor,Purchase,0
+2025-06-24,1,David Taylor,Purchase,0
+2025-06-24,1,David Taylor,Purchase,0
+2025-06-24,1,David Taylor,Purchase,0
+2025-06-24,1,David Taylor,Purchase,0
+2025-06-24,1,David Taylor,Sale,0
+2025-06-24,1,David Taylor,Sale,0
+2025-06-24,1,David Taylor,Sale,0
+2025-06-24,1,David Taylor,Sale,0
+2025-06-24,1,David Taylor,Sale,0
+2025-06-24,1,David Taylor,Sale,0
+2025-06-24,1,David Taylor,Sale,0
+2025-06-24,1,David Taylor,Sale,0
+2025-06-24,1,David Taylor,Sale,0
+2025-06-24,1,David Taylor,Sale,0
+2025-06-24,1,David Taylor,Purchase,0
+2025-06-25,1,David Taylor,Purchase,0
+2025-06-25,1,David Taylor,Purchase,0
+2025-07-18,1,David Taylor,Purchase,0
+2025-07-18,1,David Taylor,Purchase,0
+2025-07-18,1,David Taylor,Sale,0
+2025-07-18,1,David Taylor,Sale,0
+2025-07-18,1,David Taylor,Sale,0
+2025-07-18,1,David Taylor,Sale,0
+2025-07-18,1,David Taylor,Purchase,0
+2025-07-23,1,David Taylor,Sale,0
+2025-08-07,1,David Taylor,Sale,0
+2025-08-07,1,David Taylor,Purchase,0
+2025-08-07,1,David Taylor,Purchase,0
+2025-08-07,1,David Taylor,Purchase,0
+2025-08-07,1,David Taylor,Purchase,0
+2025-08-13,1,David Taylor,Sale,0
+2025-08-13,1,David Taylor,Purchase,0
+2025-08-13,1,David Taylor,Purchase,0
+2025-08-13,1,David Taylor,Purchase,0
+2025-08-14,1,David Taylor,Purchase,0
+2025-08-14,1,David Taylor,Purchase,0
+2025-08-14,1,David Taylor,Purchase,0
+2025-08-14,1,David Taylor,Purchase,0
+2025-08-14,1,David Taylor,Sale,0
+2025-08-14,1,David Taylor,Sale,0
+2025-09-03,1,David Taylor,Sale,0
+2025-09-03,1,David Taylor,Sale,0
+2025-09-03,1,David Taylor,Purchase,0
+2025-09-09,1,David Taylor,Purchase,0
+2025-09-09,1,David Taylor,Purchase,0
+2025-09-09,1,David Taylor,Purchase,0
+2025-09-09,1,David Taylor,Sale,0
+2025-09-09,1,David Taylor,Purchase,0
+2025-09-09,1,David Taylor,Purchase,0
+2025-09-09,1,David Taylor,Sale,0
+2025-09-16,1,David Taylor,Purchase,0
+2025-09-22,1,David Taylor,Purchase,0
+2025-09-22,1,David Taylor,Purchase,0
+2025-09-22,1,David Taylor,Purchase,0
+2025-09-22,1,David Taylor,Sale,0
+2025-09-22,1,David Taylor,Sale,0
+2025-09-22,1,David Taylor,Purchase,0
+2025-09-22,1,David Taylor,Purchase,0
+2025-10-03,1,David Taylor,Purchase,0
+2025-10-03,1,David Taylor,Purchase,0
+2025-10-03,1,David Taylor,Sale,0
+2025-10-03,1,David Taylor,Sale,0
+2025-10-03,1,David Taylor,Sale,0
+2025-10-03,1,David Taylor,Sale,0
+2025-10-03,1,David Taylor,Purchase,0
+2025-10-03,1,David Taylor,Purchase,0
+2025-10-03,1,David Taylor,Purchase,0
+2025-10-30,1,David Taylor,Sale,0
+2025-10-30,1,David Taylor,Sale,0
+2025-10-30,1,David Taylor,Purchase,0
+2025-10-30,1,David Taylor,Purchase,0
+2025-11-03,1,David Taylor,Sale,0
+2025-11-03,1,David Taylor,Sale,0
+2025-11-03,1,David Taylor,Sale,0
+2025-11-03,1,David Taylor,Sale,0
+2025-11-03,1,David Taylor,Purchase,0
+2025-11-03,1,David Taylor,Purchase,0
+2025-11-03,1,David Taylor,Purchase,0
+2025-11-03,1,David Taylor,Purchase,0
+2025-11-11,1,David Taylor,Purchase,0
+2025-11-11,1,David Taylor,Purchase,0
+2025-11-12,1,David Taylor,Purchase,0
+2025-12-03,1,David Taylor,Sale,0
+2025-12-03,1,David Taylor,Sale,0
+2025-12-03,1,David Taylor,Purchase,0
+2025-12-10,1,David Taylor,Purchase,0
+2025-12-10,1,David Taylor,Sale,0
+2025-12-10,1,David Taylor,Purchase,0
+2025-12-30,1,David Taylor,Purchase,0
+2026-01-08,1,David Taylor,Sale,0
+2026-01-08,1,David Taylor,Sale,0
+2026-01-08,1,David Taylor,Purchase,0
+2026-01-08,1,David Taylor,Purchase,0
+2026-01-08,1,David Taylor,Sale,0
+2026-01-08,1,David Taylor,Sale,0
+2026-01-08,1,David Taylor,Purchase,0
+2026-01-08,1,David Taylor,Purchase,0
+2026-01-09,1,David Taylor,Purchase,0
+2026-01-16,1,David Taylor,Sale,0
+2026-01-16,1,David Taylor,Purchase,0
+2026-01-16,1,David Taylor,Purchase,0
+2026-01-16,1,David Taylor,Purchase,0
+2026-01-16,1,David Taylor,Sale,0
+2026-01-16,1,David Taylor,Purchase,0
+2026-01-16,1,David Taylor,Sale,0
+2026-01-16,1,David Taylor,Sale,0
+2026-01-16,1,David Taylor,Sale,0
+2026-01-16,1,David Taylor,Purchase,0
+2026-01-16,1,David Taylor,Purchase,0
+2026-01-16,1,David Taylor,Sale,0
+2026-01-16,1,David Taylor,Sale,0
+2026-01-16,1,David Taylor,Purchase,0
+2026-01-16,1,David Taylor,Sale,0
+2026-01-16,1,David Taylor,Purchase,0
+2026-01-16,1,David Taylor,Sale,0
+2026-01-16,1,David Taylor,Purchase,0
+2026-01-16,1,David Taylor,Purchase,0
+2026-01-29,1,David Taylor,Purchase,0
+2026-01-29,1,David Taylor,Sale,0
+2026-01-29,1,David Taylor,Purchase,0
+2026-01-29,1,David Taylor,Purchase,0
+2026-01-29,1,David Taylor,Purchase,0
+2026-01-29,1,David Taylor,Purchase,0
+2026-01-29,1,David Taylor,Purchase,0
+2026-01-29,1,David Taylor,Purchase,0
+2026-01-29,1,David Taylor,Sale,0
+2026-01-29,1,David Taylor,Purchase,0
+2026-01-29,1,David Taylor,Purchase,0
+2026-01-29,1,David Taylor,Purchase,0
+2026-01-29,1,David Taylor,Sale,0
+2026-02-09,1,David Taylor,Purchase,0
+2026-02-09,1,David Taylor,Sale,0
+2026-02-09,1,David Taylor,Purchase,0
+2026-02-09,1,David Taylor,Sale,0
+2026-02-09,1,David Taylor,Purchase,0
+2026-02-09,1,David Taylor,Purchase,0
+2026-02-09,1,David Taylor,Purchase,0
+2026-02-10,1,David Taylor,Purchase,0
+2026-02-26,1,David Taylor,Purchase,0
+2026-02-26,1,David Taylor,Purchase,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Purchase,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Purchase,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Purchase,0
+2026-02-26,1,David Taylor,Purchase,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Sale,0
+2026-02-26,1,David Taylor,Purchase,0
+2026-03-11,1,David Taylor,Sale,0
+2026-03-11,1,David Taylor,Purchase,0
+2026-03-11,1,David Taylor,Sale,0
+2026-03-11,1,David Taylor,Sale,0
+2026-03-11,1,David Taylor,Purchase,0
+2026-03-12,1,David Taylor,Sale,0
+2026-03-12,1,David Taylor,Purchase,0
+2026-03-12,1,David Taylor,Purchase,0
+2026-03-12,1,David Taylor,Purchase,0
+2026-03-12,1,David Taylor,Purchase,0
+2026-03-12,1,David Taylor,Purchase,0
+2026-03-24,1,David Taylor,Purchase,0
+2026-03-24,1,David Taylor,Sale,0
+2026-04-27,1,David Taylor,Sale,0
+2026-04-27,1,David Taylor,Sale,0
+2026-04-27,1,David Taylor,Sale,0
+2026-04-27,1,David Taylor,Purchase,0
+2026-04-27,1,David Taylor,Sale,0
+2026-04-27,1,David Taylor,Sale,0
+2026-04-27,1,David Taylor,Purchase,0
+2026-04-27,1,David Taylor,Purchase,0
+2026-04-27,1,David Taylor,Purchase,0
+2026-04-27,1,David Taylor,Purchase,0
+2026-05-15,1,David Taylor,Sale,0
+2026-05-15,1,David Taylor,Sale,0
+2026-05-15,1,David Taylor,Sale,0
+2026-05-15,1,David Taylor,Sale,0
+2026-05-15,1,David Taylor,Purchase,0
+2026-05-15,1,David Taylor,Purchase,0
+2026-05-15,1,David Taylor,Purchase,0
+2026-05-15,1,David Taylor,Purchase,0
+2026-05-15,1,David Taylor,Purchase,0
+2026-05-15,1,David Taylor,Purchase,0
+2026-05-15,1,David Taylor,Purchase,0
+2026-05-15,1,David Taylor,Purchase,0
+2026-06-05,1,David Taylor,Purchase,0
+2026-06-05,1,David Taylor,Sale,0
+2026-06-05,1,David Taylor,Purchase,0
+2026-06-05,1,David Taylor,Purchase,0
+2026-06-05,1,David Taylor,Purchase,0
+2026-06-05,1,David Taylor,Purchase,0
+2026-06-05,1,David Taylor,Sale,0
+2026-06-15,1,David Taylor,Purchase,0
+2026-06-15,1,David Taylor,Purchase,0
+2026-07-17,1,David Taylor,Purchase,0
+2026-07-24,1,David Taylor,Purchase,0
+2026-07-24,1,David Taylor,Sale,0
+2026-07-24,1,David Taylor,Sale,0
+2026-07-24,1,David Taylor,Purchase,0
+2026-07-24,1,David Taylor,Purchase,0
+2026-07-24,1,David Taylor,Sale,0
+2026-07-24,1,David Taylor,Sale,0
+2026-07-24,1,David Taylor,Purchase,0
+2026-07-24,1,David Taylor,Purchase,0
+2026-08-11,1,David Taylor,Purchase,0
+2026-08-11,1,David Taylor,Purchase,0
+2026-08-11,1,David Taylor,Sale,0
+2026-08-11,1,David Taylor,Purchase,0
+2026-08-14,1,David Taylor,Purchase,0
+2026-08-26,1,David Taylor,Purchase,0
+2026-08-26,1,David Taylor,Purchase,0
+2026-08-26,1,David Taylor,Sale,0
+2026-08-26,1,David Taylor,Sale,0
+2026-08-26,1,David Taylor,Purchase,0
+2026-08-26,1,David Taylor,Purchase,0
+2026-08-26,1,David Taylor,Purchase,0
+2026-08-26,1,David Taylor,Sale,0
+2026-08-26,1,David Taylor,Sale,0
+2026-09-08,1,David Taylor,Purchase,0
+2026-09-08,1,David Taylor,Purchase,0
+2026-09-22,1,David Taylor,Purchase,0
+2026-09-22,1,David Taylor,Purchase,0
+2026-09-22,1,David Taylor,Purchase,0
+2026-09-22,1,David Taylor,Sale,0
+2026-09-22,1,David Taylor,Sale,0
+2026-10-03,1,David Taylor,Sale,0
+2026-10-09,1,David Taylor,Purchase,0
+2026-10-09,1,David Taylor,Purchase,0
+2026-10-09,1,David Taylor,Purchase,0
+2026-10-12,1,David Taylor,Sale,0
+2026-10-15,1,David Taylor,Purchase,0
+2026-10-15,1,David Taylor,Purchase,0
+2026-10-15,1,David Taylor,Sale,0
+2026-10-15,1,David Taylor,Sale,0
+2026-10-15,1,David Taylor,Purchase,0
+2026-10-15,1,David Taylor,Purchase,0
+2026-10-15,1,David Taylor,Purchase,0
+2026-10-15,1,David Taylor,Sale,0
+2026-11-03,1,David Taylor,Purchase,0
+2026-11-03,1,David Taylor,Purchase,0
+2026-11-03,1,David Taylor,Sale,0
+2026-11-03,1,David Taylor,Sale,0
+2026-11-03,1,David Taylor,Purchase,0
+2026-11-03,1,David Taylor,Purchase,0
+2026-11-03,1,David Taylor,Purchase,0
+2026-11-03,1,David Taylor,Purchase,0
+2026-11-03,1,David Taylor,Sale,0
+2026-11-03,1,David Taylor,Sale,0
+2026-11-03,1,David Taylor,Purchase,0
+2026-11-03,1,David Taylor,Sale,0
+2026-11-03,1,David Taylor,Sale,0
+2026-11-03,1,David Taylor,Sale,0
+2026-11-03,1,David Taylor,Sale,0
+2026-11-05,1,David Taylor,Purchase,0
+2026-11-05,1,David Taylor,Sale,0
+2026-11-05,1,David Taylor,Purchase,0
+2026-11-05,1,David Taylor,Sale,0
+2026-11-24,1,David Taylor,Sale,0
+2026-11-24,1,David Taylor,Purchase,0
+2026-11-24,1,David Taylor,Sale,0
+2026-12-09,1,David Taylor,Sale,0
+2026-12-09,1,David Taylor,Sale,0
+2026-12-09,1,David Taylor,Purchase,0
+2026-12-09,1,David Taylor,Purchase,0
+2013-06-28,1,Joyce Beatty,Sale,0
+2013-12-13,1,Joyce Beatty,Sale,0
+2013-12-30,1,Joyce Beatty,Sale,0
+2014-01-02,1,Joyce Beatty,Purchase,0
+2014-01-02,1,Joyce Beatty,Purchase,0
+2014-02-28,1,Joyce Beatty,Sale,0
+2014-09-30,1,Joyce Beatty,Purchase,0
+2015-12-01,1,Joyce Beatty,Sale,0
+2016-12-22,1,Joyce Beatty,Exchange,0
+2019-01-18,1,Joyce Beatty,Purchase,0
+2019-05-10,1,Joyce Beatty,Purchase,0
+2022-01-07,1,Joyce Beatty,Sale,0
+2026-01-22,1,Joyce Beatty,Purchase,0
+2013-07-01,1,Jim Jordan,Sale,0
+2013-07-01,1,Jim Jordan,Sale,0
+2013-07-01,1,Jim Jordan,Exchange,0
+2013-07-01,1,Jim Jordan,Exchange,0
+2022-03-31,1,Jim Jordan,Sale,0
+2025-10-27,1,Jim Jordan,Sale,0
+2013-10-15,1,Bob Latta,Sale,0
+2013-11-15,1,Bob Latta,Sale (partial),0
+2014-12-02,1,Bob Latta,Sale,0
+2015-11-15,1,Bob Latta,Sale,0
+2017-01-20,1,Bob Latta,Sale,0
+2017-01-20,1,Bob Latta,Sale,0
+2017-01-20,1,Bob Latta,Sale,0
+2017-01-20,1,Bob Latta,Sale,0
+2017-01-20,1,Bob Latta,Sale,0
+2017-03-14,1,Bob Latta,Sale,0
+2017-03-14,1,Bob Latta,Sale,0
+2018-11-23,1,Bob Latta,Sale,0
+2019-08-30,1,Bob Latta,Purchase,0
+2019-12-24,1,Bob Latta,Sale,0
+2020-03-10,1,Bob Latta,Purchase,0
+2022-07-12,1,Bob Latta,Purchase,0
+2022-10-20,1,Bob Latta,Purchase,0
+2023-01-20,1,Bob Latta,Purchase,0
+2023-04-20,1,Bob Latta,Purchase,0
+2023-06-01,1,Bob Latta,Purchase,0
+2023-07-20,1,Bob Latta,Purchase,0
+2023-10-20,1,Bob Latta,Purchase,0
+2023-12-12,1,Bob Latta,Purchase,0
+2023-12-12,1,Bob Latta,Purchase,0
+2023-12-12,1,Bob Latta,Purchase,0
+2023-12-12,1,Bob Latta,Purchase,0
+2023-12-12,1,Bob Latta,Purchase,0
+2023-12-12,1,Bob Latta,Sale,0
+2023-12-12,1,Bob Latta,Sale,0
+2023-12-12,1,Bob Latta,Purchase,0
+2023-12-12,1,Bob Latta,Purchase,0
+2023-12-12,1,Bob Latta,Purchase,0
+2024-01-22,1,Bob Latta,Purchase,0
+2024-04-20,1,Bob Latta,Purchase,0
+2024-06-06,1,Bob Latta,Purchase,0
+2024-06-09,1,Bob Latta,Purchase,0
+2024-07-12,1,Bob Latta,Sale,0
+2024-07-12,1,Bob Latta,Sale,0
+2024-07-12,1,Bob Latta,Purchase,0
+2024-07-12,1,Bob Latta,Purchase,0
+2024-07-12,1,Bob Latta,Sale,0
+2024-07-12,1,Bob Latta,Sale,0
+2024-07-12,1,Bob Latta,Sale,0
+2024-07-12,1,Bob Latta,Sale,0
+2024-07-12,1,Bob Latta,Sale,0
+2024-07-12,1,Bob Latta,Sale,0
+2024-07-12,1,Bob Latta,Sale,0
+2024-07-20,1,Bob Latta,Purchase,0
+2024-10-20,1,Bob Latta,Purchase,0
+2025-01-20,1,Bob Latta,Purchase,0
+2025-04-20,1,Bob Latta,Purchase,0
+2025-06-05,1,Bob Latta,Purchase,0
+2025-07-20,1,Bob Latta,Purchase,0
+2025-10-20,1,Bob Latta,Purchase,0
+2026-01-20,1,Bob Latta,Purchase,0
+2026-04-20,1,Bob Latta,Purchase,0
+2026-06-04,1,Bob Latta,Purchase,0
+2026-07-20,1,Bob Latta,Purchase,0
+2026-10-20,1,Bob Latta,Purchase,0
+2024-11-26,1,Michael Rulli,Sale,0
+2024-12-12,1,Michael Rulli,Sale,0
+2024-12-16,1,Michael Rulli,Sale,0
+2025-01-14,1,Michael Rulli,Purchase,1
+2025-05-07,1,Michael Rulli,Sale,0
+2025-07-03,1,Michael Rulli,Sale,1
+2025-07-03,1,Michael Rulli,Sale,0
+2025-07-31,1,Michael Rulli,Sale,1
+2025-08-01,1,Michael Rulli,Purchase,1
+2025-08-01,1,Michael Rulli,Purchase,1
+2025-09-18,1,Michael Rulli,Purchase,1
+2025-10-06,1,Michael Rulli,Sale,0
+2025-10-27,1,Michael Rulli,Sale,1
+2025-12-02,1,Michael Rulli,Sale,1
+2025-12-03,1,Michael Rulli,Purchase,0
+2026-01-02,1,Michael Rulli,Purchase,1
+2026-01-09,1,Michael Rulli,Sale,1
+2026-01-09,1,Michael Rulli,Purchase,1
+2026-02-05,1,Michael Rulli,Purchase,1
+2026-02-20,1,Michael Rulli,Sale,1
+2026-05-06,1,Michael Rulli,Purchase,1
+2026-05-06,1,Michael Rulli,Sale,1
+2026-06-25,1,Michael Rulli,Purchase,1
+2026-06-25,1,Michael Rulli,Sale,0
+2026-06-25,1,Michael Rulli,Sale,1
+2026-06-25,1,Michael Rulli,Purchase,1
+2026-06-25,1,Michael Rulli,Sale,1
+2026-06-25,1,Michael Rulli,Purchase,1
+2026-06-29,1,Michael Rulli,Purchase,1
+2026-07-01,1,Michael Rulli,Sale,1
+2026-07-01,1,Michael Rulli,Purchase,0
+2026-08-06,1,Michael Rulli,Sale,0
+2026-08-07,1,Michael Rulli,Purchase,0
+2026-08-12,1,Michael Rulli,Sale,0
+2026-08-24,1,Michael Rulli,Sale (partial),1
+2026-09-03,1,Michael Rulli,Purchase,0
+2026-09-03,1,Michael Rulli,Sale (partial),0
+2026-09-28,1,Michael Rulli,Sale (partial),1
+2026-10-16,1,Michael Rulli,Sale,1
+2026-10-16,1,Michael Rulli,Sale,0
+2026-10-28,1,Michael Rulli,Sale (partial),1
+2026-11-04,1,Michael Rulli,Sale (partial),1
+2026-11-04,1,Michael Rulli,Sale (partial),1
+2026-11-04,1,Michael Rulli,Sale (partial),1
+2026-11-04,1,Michael Rulli,Purchase,1
+2026-11-12,1,Michael Rulli,Sale (partial),0
+2023-01-06,1,Max Miller,Purchase,0
+2023-01-17,1,Max Miller,Sale,0
+2023-01-17,1,Max Miller,Sale,0
+2023-02-15,1,Max Miller,Purchase,0
+2023-02-17,1,Max Miller,Purchase,0
+2023-04-14,1,Max Miller,Purchase,0
+2023-04-18,1,Max Miller,Sale (partial),0
+2023-05-09,1,Max Miller,Sale,0
+2023-05-09,1,Max Miller,Sale,0
+2023-05-09,1,Max Miller,Purchase,0
+2023-05-09,1,Max Miller,Sale,0
+2023-05-09,1,Max Miller,Purchase,0
+2023-05-09,1,Max Miller,Sale (partial),0
+2023-05-09,1,Max Miller,Purchase,0
+2023-05-09,1,Max Miller,Sale (partial),0
+2023-05-09,1,Max Miller,Purchase,0
+2023-05-09,1,Max Miller,Sale,0
+2023-05-09,1,Max Miller,Purchase,0
+2023-05-09,1,Max Miller,Sale,0
+2023-05-09,1,Max Miller,Purchase,0
+2023-05-11,1,Max Miller,Sale,0
+2023-05-11,1,Max Miller,Sale,0
+2023-05-11,1,Max Miller,Sale,0
+2023-05-11,1,Max Miller,Sale,0
+2023-05-11,1,Max Miller,Sale,0
+2023-05-11,1,Max Miller,Sale,0
+2023-05-11,1,Max Miller,Sale,0
+2023-05-11,1,Max Miller,Sale,0
+2023-05-11,1,Max Miller,Sale,0
+2023-05-23,1,Max Miller,Purchase,0
+2023-05-26,1,Max Miller,Sale (partial),0
+2023-06-29,1,Max Miller,Purchase,0
+2023-08-07,1,Max Miller,Sale (partial),0
+2023-08-22,1,Max Miller,Sale,0
+2023-08-31,1,Max Miller,Purchase,0
+2023-09-06,1,Max Miller,Sale (partial),0
+2023-09-20,1,Max Miller,Purchase,0
+2023-09-22,1,Max Miller,Sale (partial),0
+2023-10-06,1,Max Miller,Sale (partial),0
+2023-10-06,1,Max Miller,Sale (partial),0
+2023-10-06,1,Max Miller,Sale (partial),0
+2023-10-06,1,Max Miller,Purchase,0
+2023-10-06,1,Max Miller,Purchase,0
+2023-10-07,1,Max Miller,Purchase,0
+2023-10-10,1,Max Miller,Sale (partial),0
+2023-10-12,1,Max Miller,Purchase,0
+2023-10-30,1,Max Miller,Purchase,0
+2023-12-12,1,Max Miller,Purchase,0
+2023-12-15,1,Max Miller,Purchase,0
+2023-12-19,1,Max Miller,Purchase,0
+2023-12-20,1,Max Miller,Purchase,0
+2023-12-20,1,Max Miller,Purchase,0
+2024-01-25,1,Max Miller,Purchase,0
+2024-02-07,1,Max Miller,Purchase,0
+2024-02-16,1,Max Miller,Purchase,0
+2024-03-18,1,Max Miller,Purchase,0
+2024-03-22,1,Max Miller,Sale,0
+2024-04-01,1,Max Miller,Purchase,0
+2024-04-05,1,Max Miller,Purchase,0
+2024-05-02,1,Max Miller,Sale,0
+2024-05-23,1,Max Miller,Sale,0
+2024-05-23,1,Max Miller,Sale (partial),0
+2024-05-23,1,Max Miller,Sale (partial),0
+2024-05-23,1,Max Miller,Sale,0
+2024-05-23,1,Max Miller,Sale (partial),0
+2024-06-14,1,Max Miller,Purchase,0
+2024-06-14,1,Max Miller,Sale,0
+2024-06-14,1,Max Miller,Sale (partial),0
+2024-06-14,1,Max Miller,Sale,0
+2024-06-14,1,Max Miller,Sale (partial),0
+2024-07-02,1,Max Miller,Sale,0
+2024-07-02,1,Max Miller,Sale,0
+2024-07-02,1,Max Miller,Sale (partial),0
+2024-07-02,1,Max Miller,Sale (partial),0
+2024-07-02,1,Max Miller,Sale (partial),0
+2024-07-05,1,Max Miller,Purchase,0
+2024-08-22,1,Max Miller,Purchase,0
+2024-09-10,1,Max Miller,Purchase,0
+2024-09-29,1,Max Miller,Sale (partial),0
+2024-10-02,1,Max Miller,Purchase,0
+2024-10-04,1,Max Miller,Purchase,0
+2024-10-09,1,Max Miller,Purchase,0
+2024-10-23,1,Max Miller,Sale,0
+2024-10-23,1,Max Miller,Sale,0
+2024-10-23,1,Max Miller,Sale (partial),0
+2024-11-01,1,Max Miller,Purchase,0
+2024-11-04,1,Max Miller,Sale,0
+2024-11-04,1,Max Miller,Sale,0
+2024-11-04,1,Max Miller,Sale (partial),0
+2024-11-07,1,Max Miller,Sale (partial),0
+2024-11-07,1,Max Miller,Sale (partial),0
+2024-11-07,1,Max Miller,Sale (partial),0
+2024-11-26,1,Max Miller,Purchase,0
+2024-12-13,1,Max Miller,Purchase,0
+2024-12-13,1,Max Miller,Purchase,0
+2024-12-18,1,Max Miller,Purchase,0
+2024-12-19,1,Max Miller,Sale (partial),0
+2024-12-19,1,Max Miller,Purchase,0
+2024-12-20,1,Max Miller,Purchase,0
+2024-12-23,1,Max Miller,Purchase,0
+2024-12-27,1,Max Miller,Purchase,0
+2024-12-30,1,Max Miller,Purchase,0
+2025-01-17,1,Max Miller,Purchase,0
+2025-01-27,1,Max Miller,Purchase,0
+2025-01-27,1,Max Miller,Purchase,0
+2025-01-27,1,Max Miller,Sale,0
+2025-01-27,1,Max Miller,Sale,0
+2025-01-27,1,Max Miller,Sale (partial),0
+2025-01-27,1,Max Miller,Sale,0
+2025-01-28,1,Max Miller,Sale,0
+2025-01-28,1,Max Miller,Sale (partial),0
+2025-01-29,1,Max Miller,Purchase,0
+2025-02-05,1,Max Miller,Purchase,0
+2025-02-05,1,Max Miller,Purchase,0
+2025-02-06,1,Max Miller,Purchase,0
+2025-02-06,1,Max Miller,Purchase,0
+2025-02-06,1,Max Miller,Sale,0
+2025-02-06,1,Max Miller,Sale,0
+2025-02-06,1,Max Miller,Purchase,0
+2025-02-06,1,Max Miller,Purchase,0
+2025-02-06,1,Max Miller,Sale,0
+2025-02-06,1,Max Miller,Purchase,0
+2025-02-06,1,Max Miller,Sale (partial),0
+2025-03-10,1,Max Miller,Sale (partial),0
+2025-03-26,1,Max Miller,Purchase,0
+2025-04-02,1,Max Miller,Purchase,0
+2025-04-03,1,Max Miller,Purchase,0
+2025-04-03,1,Max Miller,Purchase,0
+2025-04-03,1,Max Miller,Purchase,0
+2025-04-03,1,Max Miller,Purchase,0
+2025-04-03,1,Max Miller,Purchase,0
+2025-04-03,1,Max Miller,Purchase,0
+2025-04-04,1,Max Miller,Purchase,0
+2025-05-08,1,Max Miller,Purchase,0
+2025-06-12,1,Max Miller,Purchase,0
+2025-06-16,1,Max Miller,Purchase,0
+2025-06-30,1,Max Miller,Purchase,0
+2025-06-30,1,Max Miller,Purchase,0
+2025-07-02,1,Max Miller,Purchase,0
+2025-07-11,1,Max Miller,Purchase,0
+2025-07-15,1,Max Miller,Purchase,0
+2025-07-15,1,Max Miller,Purchase,0
+2025-08-04,1,Max Miller,Purchase,0
+2025-08-25,1,Max Miller,Purchase,0
+2025-09-17,1,Max Miller,Purchase,0
+2025-09-23,1,Max Miller,Purchase,0
+2025-10-02,1,Max Miller,Purchase,0
+2025-10-03,1,Max Miller,Purchase,0
+2025-10-15,1,Max Miller,Purchase,0
+2025-10-15,1,Max Miller,Purchase,0
+2025-10-22,1,Max Miller,Purchase,0
+2025-10-27,1,Max Miller,Purchase,0
+2025-12-12,1,Max Miller,Purchase,0
+2025-12-18,1,Max Miller,Purchase,0
+2025-12-18,1,Max Miller,Purchase,0
+2025-12-19,1,Max Miller,Purchase,0
+2025-12-19,1,Max Miller,Purchase,0
+2025-12-19,1,Max Miller,Purchase,0
+2025-12-22,1,Max Miller,Purchase,0
+2025-12-22,1,Max Miller,Purchase,0
+2025-12-23,1,Max Miller,Purchase,0
+2025-12-29,1,Max Miller,Purchase,0
+2025-12-30,1,Max Miller,Purchase,0
+2025-12-30,1,Max Miller,Purchase,0
+2026-01-07,1,Max Miller,Purchase,0
+2026-01-07,1,Max Miller,Purchase,0
+2026-02-27,1,Max Miller,Purchase,0
+2026-02-27,1,Max Miller,Sale (partial),0
+2026-03-03,1,Max Miller,Purchase,0
+2026-03-03,1,Max Miller,Purchase,0
+2026-03-13,1,Max Miller,Purchase,0
+2026-03-13,1,Max Miller,Purchase,0
+2026-04-02,1,Max Miller,Purchase,0
+2026-04-06,1,Max Miller,Purchase,0
+2026-04-10,1,Max Miller,Purchase,0
+2026-05-11,1,Max Miller,Sale (partial),0
+2026-05-15,1,Max Miller,Purchase,0
+2026-05-29,1,Max Miller,Sale (partial),0
+2026-05-29,1,Max Miller,Sale (partial),0
+2026-07-22,1,Max Miller,Purchase,0
+2026-09-04,1,Max Miller,Purchase,0
+2026-09-30,1,Max Miller,Sale (partial),0
+2026-10-01,1,Max Miller,Sale (partial),0
+2026-11-05,1,Max Miller,Sale (partial),0
+2016-10-10,1,Warren Davidson,Purchase,0
+2018-02-06,1,Warren Davidson,Purchase,0
+2018-02-06,1,Warren Davidson,Purchase,0
+2018-05-17,1,Warren Davidson,Sale,0
+2019-04-26,1,Warren Davidson,Sale,0
+2019-12-23,1,Warren Davidson,Purchase,0
+2020-03-16,1,Warren Davidson,Exchange,0
+2020-03-26,1,Warren Davidson,Purchase,0
+2020-03-26,1,Warren Davidson,Purchase,0
+2020-03-26,1,Warren Davidson,Purchase,0
+2020-03-26,1,Warren Davidson,Purchase,0
+2020-07-23,1,Warren Davidson,Sale,0
+2020-07-31,1,Warren Davidson,Sale,0
+2020-08-28,1,Warren Davidson,Sale,0
+2020-09-21,1,Warren Davidson,Sale,0
+2020-09-21,1,Warren Davidson,Purchase,0
+2021-08-06,1,Warren Davidson,Exchange,0
+2021-09-08,1,Warren Davidson,Sale,0
+2021-10-30,1,Warren Davidson,Sale,0
+2021-11-19,1,Warren Davidson,Purchase,0
+2021-11-23,1,Warren Davidson,Sale,0
+2021-12-10,1,Warren Davidson,Exchange,0
+2026-03-23,1,Warren Davidson,Sale,0
+2013-04-02,1,Marcy Kaptur,Sale (partial),0
+2013-07-19,1,Marcy Kaptur,Sale (partial),0
+2013-12-30,1,Marcy Kaptur,Sale (partial),0
+2014-02-06,1,Marcy Kaptur,Purchase,0
+2014-02-13,1,Marcy Kaptur,Sale,0
+2014-03-27,1,Marcy Kaptur,Exchange,0
+2014-11-10,1,Marcy Kaptur,Sale,0
+2014-11-10,1,Marcy Kaptur,Purchase,0
+2015-04-06,1,Marcy Kaptur,Purchase,0
+2015-04-06,1,Marcy Kaptur,Sale,0
+2015-06-16,1,Marcy Kaptur,Sale,0
+2015-06-16,1,Marcy Kaptur,Purchase,0
+2015-09-14,1,Marcy Kaptur,Sale (partial),0
+2016-01-19,1,Marcy Kaptur,Purchase,0
+2016-01-19,1,Marcy Kaptur,Sale,0
+2016-10-25,1,Marcy Kaptur,Sale (partial),0
+2018-12-03,1,Marcy Kaptur,Purchase,0
+2018-12-03,1,Marcy Kaptur,Sale,0
+2019-07-03,1,Marcy Kaptur,Sale (partial),0
+2020-10-13,1,Marcy Kaptur,Sale,0
+2020-10-13,1,Marcy Kaptur,Sale (partial),0
+2021-01-25,1,Marcy Kaptur,Purchase,0
+2021-01-25,1,Marcy Kaptur,Purchase,0
+2021-01-25,1,Marcy Kaptur,Purchase,0
+2021-01-25,1,Marcy Kaptur,Purchase,0
+2021-01-25,1,Marcy Kaptur,Purchase,0
+2021-06-14,1,Marcy Kaptur,Purchase,0
+2021-06-14,1,Marcy Kaptur,Purchase,0
+2021-06-14,1,Marcy Kaptur,Purchase,0
+2021-06-14,1,Marcy Kaptur,Sale,0
+2021-06-14,1,Marcy Kaptur,Sale,0
+2021-12-20,1,Marcy Kaptur,Sale (partial),0
+2021-12-20,1,Marcy Kaptur,Sale (partial),0
+2021-12-20,1,Marcy Kaptur,Purchase,0
+2021-12-20,1,Marcy Kaptur,Sale (partial),0
+2022-01-25,1,Marcy Kaptur,Sale,0
+2022-03-04,1,Marcy Kaptur,Sale (partial),0
+2022-03-04,1,Marcy Kaptur,Purchase,0
+2022-04-13,1,Marcy Kaptur,Sale (partial),0
+2022-04-13,1,Marcy Kaptur,Purchase,0
+2022-04-13,1,Marcy Kaptur,Purchase,0
+2022-04-13,1,Marcy Kaptur,Sale (partial),0
+2022-09-16,1,Marcy Kaptur,Sale,0
+2022-09-16,1,Marcy Kaptur,Purchase,0
+2022-10-10,1,Marcy Kaptur,Purchase,0
+2022-10-10,1,Marcy Kaptur,Purchase,0
+2022-10-10,1,Marcy Kaptur,Sale,0
+2022-10-21,1,Marcy Kaptur,Sale,0
+2022-10-21,1,Marcy Kaptur,Sale,0
+2022-10-21,1,Marcy Kaptur,Sale (partial),0
+2022-10-21,1,Marcy Kaptur,Purchase,0
+2022-10-21,1,Marcy Kaptur,Purchase,0
+2022-10-21,1,Marcy Kaptur,Sale,0
+2022-10-21,1,Marcy Kaptur,Sale,0
+2022-10-21,1,Marcy Kaptur,Sale (partial),0
+2023-08-03,1,Marcy Kaptur,Sale,0
+2023-08-03,1,Marcy Kaptur,Sale,0
+2023-08-04,1,Marcy Kaptur,Purchase,0
+2023-08-04,1,Marcy Kaptur,Purchase,0
+2023-12-21,1,Marcy Kaptur,Purchase,0
+2024-05-17,1,Marcy Kaptur,Sale,0
+2024-05-17,1,Marcy Kaptur,Sale,0
+2024-05-29,1,Marcy Kaptur,Purchase,0
+2024-05-29,1,Marcy Kaptur,Purchase,0
+2024-05-29,1,Marcy Kaptur,Sale,0
+2024-07-03,1,Marcy Kaptur,Sale,0
+2024-07-05,1,Marcy Kaptur,Purchase,0
+2024-12-04,1,Marcy Kaptur,Sale (partial),0
+2024-12-12,1,Marcy Kaptur,Sale,0
+2024-12-12,1,Marcy Kaptur,Sale,0
+2024-12-12,1,Marcy Kaptur,Purchase,0
+2024-12-12,1,Marcy Kaptur,Purchase,0
+2025-06-18,1,Marcy Kaptur,Sale,0
+2025-06-20,1,Marcy Kaptur,Purchase,0
+2025-09-09,1,Marcy Kaptur,Sale,0
+2025-09-19,1,Marcy Kaptur,Purchase,0
+2025-12-26,1,Marcy Kaptur,Sale,0
+2025-12-30,1,Marcy Kaptur,Sale,0
+2025-12-31,1,Marcy Kaptur,Purchase,0
+2013-02-28,1,Mike Turner,Sale,0
+2013-02-28,1,Mike Turner,Purchase,0
+2013-02-28,1,Mike Turner,Purchase,0
+2013-02-28,1,Mike Turner,Purchase,0
+2013-02-28,1,Mike Turner,Sale (partial),0
+2013-10-14,1,Mike Turner,Purchase,0
+2013-10-14,1,Mike Turner,Sale (partial),0
+2013-10-14,1,Mike Turner,Sale (partial),0
+2014-04-17,1,Mike Turner,Sale (partial),0
+2014-04-17,1,Mike Turner,Purchase,0
+2014-10-17,1,Mike Turner,Sale,0
+2014-10-17,1,Mike Turner,Purchase,0
+2014-10-17,1,Mike Turner,Sale (partial),0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Sale,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Sale,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-01,1,Mike Turner,Purchase,0
+2015-05-06,1,Mike Turner,Sale (partial),0
+2015-05-18,1,Mike Turner,Purchase,0
+2015-05-18,1,Mike Turner,Purchase,0
+2015-05-18,1,Mike Turner,Purchase,0
+2015-05-18,1,Mike Turner,Purchase,0
+2015-05-18,1,Mike Turner,Purchase,0
+2015-05-18,1,Mike Turner,Purchase,0
+2015-05-18,1,Mike Turner,Purchase,0
+2015-06-17,1,Mike Turner,Sale (partial),0
+2015-06-17,1,Mike Turner,Purchase,0
+2015-06-23,1,Mike Turner,Purchase,0
+2015-07-01,1,Mike Turner,Sale,0
+2015-07-01,1,Mike Turner,Purchase,0
+2015-07-01,1,Mike Turner,Purchase,0
+2015-07-01,1,Mike Turner,Sale (partial),0
+2015-07-01,1,Mike Turner,Purchase,0
+2015-07-01,1,Mike Turner,Purchase,0
+2015-07-01,1,Mike Turner,Purchase,0
+2015-07-01,1,Mike Turner,Sale (partial),0
+2015-07-01,1,Mike Turner,Purchase,0
+2015-07-01,1,Mike Turner,Purchase,0
+2015-08-03,1,Mike Turner,Sale (partial),0
+2015-08-03,1,Mike Turner,Purchase,0
+2015-08-03,1,Mike Turner,Purchase,0
+2015-08-03,1,Mike Turner,Sale (partial),0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Sale,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Sale,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Sale,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Sale,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-12,1,Mike Turner,Purchase,0
+2015-08-24,1,Mike Turner,Sale (partial),0
+2015-08-25,1,Mike Turner,Purchase,0
+2015-08-25,1,Mike Turner,Purchase,0
+2015-08-25,1,Mike Turner,Sale (partial),0
+2015-08-25,1,Mike Turner,Sale (partial),0
+2015-08-25,1,Mike Turner,Purchase,0
+2015-08-26,1,Mike Turner,Sale,0
+2015-09-02,1,Mike Turner,Purchase,0
+2015-09-02,1,Mike Turner,Purchase,0
+2015-09-02,1,Mike Turner,Purchase,0
+2015-09-02,1,Mike Turner,Sale,0
+2015-09-02,1,Mike Turner,Sale (partial),0
+2015-09-02,1,Mike Turner,Sale (partial),0
+2015-09-02,1,Mike Turner,Purchase,0
+2015-09-02,1,Mike Turner,Sale (partial),0
+2015-09-02,1,Mike Turner,Sale,0
+2015-09-09,1,Mike Turner,Sale (partial),0
+2015-09-09,1,Mike Turner,Purchase,0
+2015-09-09,1,Mike Turner,Purchase,0
+2015-09-09,1,Mike Turner,Purchase,0
+2015-09-09,1,Mike Turner,Purchase,0
+2015-09-09,1,Mike Turner,Purchase,0
+2015-09-09,1,Mike Turner,Purchase,0
+2015-09-09,1,Mike Turner,Purchase,0
+2015-09-09,1,Mike Turner,Purchase,0
+2015-10-15,1,Mike Turner,Sale,0
+2015-10-15,1,Mike Turner,Purchase,0
+2015-10-15,1,Mike Turner,Sale,0
+2015-10-15,1,Mike Turner,Sale (partial),0
+2015-10-15,1,Mike Turner,Purchase,0
+2015-10-15,1,Mike Turner,Sale,0
+2015-10-15,1,Mike Turner,Purchase,0
+2015-10-28,1,Mike Turner,Purchase,0
+2015-10-30,1,Mike Turner,Purchase,0
+2015-10-30,1,Mike Turner,Purchase,0
+2015-10-30,1,Mike Turner,Purchase,0
+2015-10-30,1,Mike Turner,Purchase,0
+2015-10-30,1,Mike Turner,Sale (partial),0
+2015-10-30,1,Mike Turner,Purchase,0
+2015-10-30,1,Mike Turner,Purchase,0
+2015-10-30,1,Mike Turner,Purchase,0
+2015-10-30,1,Mike Turner,Purchase,0
+2015-10-30,1,Mike Turner,Purchase,0
+2015-10-30,1,Mike Turner,Purchase,0
+2015-10-30,1,Mike Turner,Purchase,0
+2015-11-03,1,Mike Turner,Sale (partial),0
+2015-12-01,1,Mike Turner,Purchase,0
+2015-12-01,1,Mike Turner,Sale (partial),0
+2015-12-01,1,Mike Turner,Purchase,0
+2015-12-01,1,Mike Turner,Sale (partial),0
+2016-01-08,1,Mike Turner,Purchase,0
+2016-01-08,1,Mike Turner,Purchase,0
+2016-01-25,1,Mike Turner,Purchase,0
+2016-01-25,1,Mike Turner,Purchase,0
+2016-01-29,1,Mike Turner,Sale (partial),0
+2016-02-01,1,Mike Turner,Sale,0
+2016-02-01,1,Mike Turner,Purchase,0
+2016-02-01,1,Mike Turner,Sale (partial),0
+2016-02-16,1,Mike Turner,Purchase,0
+2016-02-16,1,Mike Turner,Purchase,0
+2016-02-16,1,Mike Turner,Purchase,0
+2016-02-16,1,Mike Turner,Sale,0
+2016-02-16,1,Mike Turner,Purchase,0
+2016-02-16,1,Mike Turner,Purchase,0
+2016-02-16,1,Mike Turner,Purchase,0
+2016-02-16,1,Mike Turner,Sale,0
+2016-02-16,1,Mike Turner,Sale (partial),0
+2016-02-16,1,Mike Turner,Purchase,0
+2016-02-16,1,Mike Turner,Sale (partial),0
+2016-03-11,1,Mike Turner,Sale (partial),0
+2016-03-11,1,Mike Turner,Sale (partial),0
+2016-03-11,1,Mike Turner,Sale (partial),0
+2016-03-11,1,Mike Turner,Sale (partial),0
+2016-03-11,1,Mike Turner,Sale (partial),0
+2016-03-11,1,Mike Turner,Sale (partial),0
+2016-03-11,1,Mike Turner,Sale (partial),0
+2016-03-11,1,Mike Turner,Purchase,0
+2016-03-11,1,Mike Turner,Purchase,0
+2016-03-22,1,Mike Turner,Purchase,0
+2016-03-23,1,Mike Turner,Purchase,0
+2016-03-23,1,Mike Turner,Purchase,0
+2016-03-28,1,Mike Turner,Purchase,0
+2016-03-30,1,Mike Turner,Purchase,0
+2016-03-30,1,Mike Turner,Purchase,0
+2016-03-31,1,Mike Turner,Sale (partial),0
+2016-03-31,1,Mike Turner,Purchase,0
+2016-03-31,1,Mike Turner,Purchase,0
+2016-04-01,1,Mike Turner,Purchase,0
+2016-04-01,1,Mike Turner,Purchase,0
+2016-04-14,1,Mike Turner,Purchase,0
+2016-04-15,1,Mike Turner,Purchase,0
+2016-04-15,1,Mike Turner,Purchase,0
+2016-04-18,1,Mike Turner,Sale (partial),0
+2016-04-18,1,Mike Turner,Sale (partial),0
+2016-04-18,1,Mike Turner,Sale (partial),0
+2016-04-18,1,Mike Turner,Sale (partial),0
+2016-04-18,1,Mike Turner,Sale (partial),0
+2016-04-18,1,Mike Turner,Sale (partial),0
+2016-04-18,1,Mike Turner,Sale (partial),0
+2016-04-18,1,Mike Turner,Sale (partial),0
+2016-04-18,1,Mike Turner,Sale (partial),0
+2016-05-02,1,Mike Turner,Sale (partial),0
+2016-05-02,1,Mike Turner,Purchase,0
+2016-05-02,1,Mike Turner,Sale (partial),0
+2016-05-03,1,Mike Turner,Sale (partial),0
+2016-05-03,1,Mike Turner,Sale (partial),0
+2016-05-03,1,Mike Turner,Sale (partial),0
+2016-05-11,1,Mike Turner,Purchase,0
+2016-05-12,1,Mike Turner,Purchase,0
+2016-05-12,1,Mike Turner,Purchase,0
+2016-05-13,1,Mike Turner,Purchase,0
+2016-05-13,1,Mike Turner,Purchase,0
+2016-05-17,1,Mike Turner,Purchase,0
+2016-05-17,1,Mike Turner,Purchase,0
+2016-05-18,1,Mike Turner,Sale,0
+2016-05-18,1,Mike Turner,Sale,0
+2016-05-18,1,Mike Turner,Purchase,0
+2016-05-18,1,Mike Turner,Sale,0
+2016-05-19,1,Mike Turner,Purchase,0
+2016-05-19,1,Mike Turner,Purchase,0
+2016-06-06,1,Mike Turner,Purchase,0
+2016-06-08,1,Mike Turner,Purchase,0
+2016-06-14,1,Mike Turner,Purchase,0
+2016-06-22,1,Mike Turner,Sale (partial),0
+2016-06-22,1,Mike Turner,Sale (partial),0
+2016-06-22,1,Mike Turner,Sale (partial),0
+2016-06-22,1,Mike Turner,Sale (partial),0
+2016-06-22,1,Mike Turner,Purchase,0
+2016-06-22,1,Mike Turner,Sale,0
+2016-06-22,1,Mike Turner,Sale (partial),0
+2016-06-22,1,Mike Turner,Sale (partial),0
+2016-06-30,1,Mike Turner,Purchase,0
+2016-07-25,1,Mike Turner,Purchase,0
+2016-07-25,1,Mike Turner,Sale (partial),0
+2016-07-25,1,Mike Turner,Sale (partial),0
+2016-07-25,1,Mike Turner,Sale (partial),0
+2016-07-25,1,Mike Turner,Purchase,0
+2016-07-25,1,Mike Turner,Sale (partial),0
+2016-07-25,1,Mike Turner,Sale (partial),0
+2016-07-25,1,Mike Turner,Sale (partial),0
+2016-08-11,1,Mike Turner,Purchase,0
+2016-08-12,1,Mike Turner,Sale,0
+2016-09-22,1,Mike Turner,Purchase,0
+2016-09-22,1,Mike Turner,Purchase,0
+2016-09-23,1,Mike Turner,Sale (partial),0
+2016-09-23,1,Mike Turner,Sale (partial),0
+2016-09-23,1,Mike Turner,Purchase,0
+2016-09-23,1,Mike Turner,Sale (partial),0
+2016-09-23,1,Mike Turner,Sale (partial),0
+2016-09-23,1,Mike Turner,Sale (partial),0
+2016-11-02,1,Mike Turner,Sale (partial),0
+2016-11-03,1,Mike Turner,Sale (partial),0
+2016-11-03,1,Mike Turner,Sale (partial),0
+2016-11-09,1,Mike Turner,Purchase,0
+2016-11-09,1,Mike Turner,Sale (partial),0
+2016-11-09,1,Mike Turner,Purchase,0
+2016-11-09,1,Mike Turner,Purchase,0
+2016-11-15,1,Mike Turner,Purchase,0
+2016-12-21,1,Mike Turner,Purchase,0
+2017-01-23,1,Mike Turner,Purchase,0
+2017-01-23,1,Mike Turner,Purchase,0
+2017-01-23,1,Mike Turner,Purchase,0
+2017-01-23,1,Mike Turner,Purchase,0
+2017-01-23,1,Mike Turner,Purchase,0
+2017-01-23,1,Mike Turner,Purchase,0
+2017-01-23,1,Mike Turner,Sale (partial),0
+2017-01-23,1,Mike Turner,Sale (partial),0
+2017-01-23,1,Mike Turner,Sale (partial),0
+2017-01-23,1,Mike Turner,Sale (partial),0
+2017-01-23,1,Mike Turner,Purchase,0
+2017-01-24,1,Mike Turner,Purchase,0
+2017-01-26,1,Mike Turner,Purchase,0
+2017-02-21,1,Mike Turner,Purchase,0
+2017-05-17,1,Mike Turner,Sale (partial),0
+2017-07-18,1,Mike Turner,Sale (partial),0
+2017-07-25,1,Mike Turner,Sale (partial),0
+2017-08-11,1,Mike Turner,Sale,0
+2017-08-11,1,Mike Turner,Purchase,0
+2017-09-25,1,Mike Turner,Purchase,0
+2017-09-25,1,Mike Turner,Purchase,0
+2017-09-25,1,Mike Turner,Purchase,0
+2017-09-25,1,Mike Turner,Sale (partial),0
+2017-09-25,1,Mike Turner,Sale (partial),0
+2017-10-24,1,Mike Turner,Purchase,0
+2017-10-24,1,Mike Turner,Sale (partial),0
+2017-12-05,1,Mike Turner,Purchase,0
+2017-12-05,1,Mike Turner,Sale (partial),0
+2017-12-05,1,Mike Turner,Purchase,0
+2017-12-05,1,Mike Turner,Sale,0
+2018-03-06,1,Mike Turner,Sale,0
+2018-03-06,1,Mike Turner,Sale (partial),0
+2018-03-06,1,Mike Turner,Purchase,0
+2018-03-06,1,Mike Turner,Sale,0
+2018-03-06,1,Mike Turner,Sale,0
+2018-03-06,1,Mike Turner,Sale,0
+2018-03-06,1,Mike Turner,Sale,0
+2018-03-06,1,Mike Turner,Sale,0
+2018-03-06,1,Mike Turner,Sale,0
+2018-03-06,1,Mike Turner,Purchase,0
+2018-03-06,1,Mike Turner,Purchase,0
+2018-03-06,1,Mike Turner,Sale (partial),0
+2018-03-06,1,Mike Turner,Purchase,0
+2018-03-06,1,Mike Turner,Purchase,0
+2018-03-06,1,Mike Turner,Purchase,0
+2018-03-06,1,Mike Turner,Sale (partial),0
+2018-03-06,1,Mike Turner,Sale (partial),0
+2018-03-06,1,Mike Turner,Purchase,0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-08,1,Mike Turner,Sale (partial),0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-26,1,Mike Turner,Purchase,0
+2018-03-28,1,Mike Turner,Purchase,0
+2018-03-28,1,Mike Turner,Sale (partial),0
+2018-03-28,1,Mike Turner,Purchase,0
+2018-03-28,1,Mike Turner,Sale (partial),0
+2018-06-20,1,Mike Turner,Sale (partial),0
+2018-06-21,1,Mike Turner,Purchase,0
+2018-06-21,1,Mike Turner,Purchase,0
+2018-06-21,1,Mike Turner,Sale (partial),0
+2018-06-21,1,Mike Turner,Purchase,0
+2018-06-25,1,Mike Turner,Purchase,0
+2018-08-29,1,Mike Turner,Sale (partial),0
+2018-10-18,1,Mike Turner,Sale (partial),0
+2018-10-18,1,Mike Turner,Purchase,0
+2019-01-16,1,Mike Turner,Sale,0
+2019-01-16,1,Mike Turner,Sale,0
+2019-01-16,1,Mike Turner,Sale (partial),0
+2019-01-16,1,Mike Turner,Purchase,0
+2019-01-16,1,Mike Turner,Purchase,0
+2019-01-16,1,Mike Turner,Purchase,0
+2019-01-16,1,Mike Turner,Sale (partial),0
+2019-01-16,1,Mike Turner,Sale (partial),0
+2019-01-16,1,Mike Turner,Sale (partial),0
+2019-01-16,1,Mike Turner,Purchase,0
+2019-01-16,1,Mike Turner,Sale,0
+2019-01-16,1,Mike Turner,Purchase,0
+2019-03-20,1,Mike Turner,Sale (partial),0
+2019-04-23,1,Mike Turner,Sale (partial),0
+2019-06-13,1,Mike Turner,Sale (partial),0
+2019-06-13,1,Mike Turner,Sale (partial),0
+2019-07-16,1,Mike Turner,Purchase,0
+2019-07-16,1,Mike Turner,Sale (partial),0
+2019-08-15,1,Mike Turner,Purchase,0
+2019-09-12,1,Mike Turner,Sale (partial),0
+2019-09-12,1,Mike Turner,Purchase,0
+2020-01-14,1,Mike Turner,Purchase,0
+2020-01-14,1,Mike Turner,Purchase,0
+2020-01-14,1,Mike Turner,Sale (partial),0
+2020-01-14,1,Mike Turner,Sale,0
+2020-01-14,1,Mike Turner,Sale,0
+2020-01-14,1,Mike Turner,Sale,0
+2020-01-14,1,Mike Turner,Purchase,0
+2020-01-14,1,Mike Turner,Sale,0
+2020-01-14,1,Mike Turner,Sale (partial),0
+2020-01-14,1,Mike Turner,Purchase,0
+2020-01-15,1,Mike Turner,Purchase,0
+2020-03-12,1,Mike Turner,Sale (partial),0
+2020-03-12,1,Mike Turner,Sale,0
+2020-03-20,1,Mike Turner,Purchase,0
+2020-03-20,1,Mike Turner,Purchase,0
+2020-03-20,1,Mike Turner,Purchase,0
+2020-03-20,1,Mike Turner,Purchase,0
+2020-04-14,1,Mike Turner,Purchase,0
+2020-04-14,1,Mike Turner,Purchase,0
+2020-04-14,1,Mike Turner,Purchase,0
+2020-05-12,1,Mike Turner,Purchase,0
+2020-05-12,1,Mike Turner,Sale (partial),0
+2020-05-12,1,Mike Turner,Sale (partial),0
+2020-05-12,1,Mike Turner,Sale,0
+2020-05-12,1,Mike Turner,Purchase,0
+2020-05-12,1,Mike Turner,Purchase,0
+2020-05-12,1,Mike Turner,Sale (partial),0
+2020-05-12,1,Mike Turner,Sale (partial),0
+2020-05-12,1,Mike Turner,Purchase,0
+2020-08-12,1,Mike Turner,Purchase,0
+2020-08-12,1,Mike Turner,Purchase,0
+2020-08-12,1,Mike Turner,Sale (partial),0
+2020-08-12,1,Mike Turner,Sale (partial),0
+2020-10-14,1,Mike Turner,Purchase,0
+2020-10-14,1,Mike Turner,Sale,0
+2020-10-14,1,Mike Turner,Sale (partial),0
+2020-10-14,1,Mike Turner,Purchase,0
+2020-10-14,1,Mike Turner,Sale,0
+2021-01-12,1,Mike Turner,Sale,0
+2021-01-12,1,Mike Turner,Sale (partial),0
+2021-01-12,1,Mike Turner,Sale (partial),0
+2021-01-12,1,Mike Turner,Sale (partial),0
+2021-01-12,1,Mike Turner,Sale (partial),0
+2021-01-12,1,Mike Turner,Sale (partial),0
+2021-01-12,1,Mike Turner,Purchase,0
+2021-01-12,1,Mike Turner,Sale (partial),0
+2021-01-12,1,Mike Turner,Purchase,0
+2021-01-14,1,Mike Turner,Purchase,0
+2021-03-09,1,Mike Turner,Purchase,0
+2021-03-09,1,Mike Turner,Sale (partial),0
+2021-07-12,1,Mike Turner,Purchase,0
+2021-07-12,1,Mike Turner,Sale (partial),0
+2021-07-12,1,Mike Turner,Sale (partial),0
+2021-07-12,1,Mike Turner,Purchase,0
+2021-07-12,1,Mike Turner,Purchase,0
+2021-07-12,1,Mike Turner,Sale (partial),0
+2021-07-12,1,Mike Turner,Sale (partial),0
+2021-07-12,1,Mike Turner,Sale (partial),0
+2021-07-12,1,Mike Turner,Purchase,0
+2021-10-20,1,Mike Turner,Sale (partial),0
+2021-10-20,1,Mike Turner,Sale (partial),0
+2021-10-20,1,Mike Turner,Purchase,0
+2021-11-17,1,Mike Turner,Purchase,0
+2021-11-17,1,Mike Turner,Sale (partial),0
+2021-11-17,1,Mike Turner,Sale (partial),0
+2021-11-17,1,Mike Turner,Purchase,0
+2022-02-02,1,Mike Turner,Sale (partial),0
+2022-02-09,1,Mike Turner,Purchase,0
+2022-02-09,1,Mike Turner,Sale (partial),0
+2022-02-09,1,Mike Turner,Sale,0
+2022-02-09,1,Mike Turner,Purchase,0
+2022-02-09,1,Mike Turner,Purchase,0
+2022-02-09,1,Mike Turner,Purchase,0
+2022-04-12,1,Mike Turner,Sale,0
+2022-04-12,1,Mike Turner,Purchase,0
+2022-05-11,1,Mike Turner,Purchase,0
+2022-05-11,1,Mike Turner,Purchase,0
+2022-05-11,1,Mike Turner,Purchase,0
+2022-05-11,1,Mike Turner,Purchase,0
+2022-05-11,1,Mike Turner,Purchase,0
+2022-05-11,1,Mike Turner,Purchase,0
+2022-05-11,1,Mike Turner,Purchase,0
+2022-05-11,1,Mike Turner,Sale (partial),0
+2022-07-12,1,Mike Turner,Purchase,0
+2022-07-12,1,Mike Turner,Purchase,0
+2022-07-12,1,Mike Turner,Sale (partial),0
+2022-07-12,1,Mike Turner,Sale,0
+2022-07-12,1,Mike Turner,Purchase,0
+2022-07-12,1,Mike Turner,Purchase,0
+2022-07-12,1,Mike Turner,Sale (partial),0
+2022-07-12,1,Mike Turner,Sale (partial),0
+2022-07-12,1,Mike Turner,Sale (partial),0
+2022-09-27,1,Mike Turner,Sale (partial),0
+2022-09-27,1,Mike Turner,Sale (partial),0
+2022-09-27,1,Mike Turner,Purchase,0
+2022-09-27,1,Mike Turner,Purchase,0
+2022-10-11,1,Mike Turner,Sale,0
+2022-10-11,1,Mike Turner,Purchase,0
+2022-10-11,1,Mike Turner,Sale,0
+2022-10-11,1,Mike Turner,Purchase,0
+2022-10-11,1,Mike Turner,Purchase,0
+2022-10-11,1,Mike Turner,Purchase,0
+2022-10-11,1,Mike Turner,Purchase,0
+2023-01-20,1,Mike Turner,Purchase,0
+2023-01-20,1,Mike Turner,Purchase,0
+2023-01-20,1,Mike Turner,Sale (partial),0
+2023-01-20,1,Mike Turner,Sale (partial),0
+2023-01-20,1,Mike Turner,Sale (partial),0
+2023-01-20,1,Mike Turner,Sale (partial),0
+2023-01-20,1,Mike Turner,Purchase,1
+2023-01-20,1,Mike Turner,Sale (partial),0
+2023-01-20,1,Mike Turner,Sale (partial),0
+2023-01-20,1,Mike Turner,Purchase,0
+2023-01-20,1,Mike Turner,Purchase,0
+2023-01-20,1,Mike Turner,Purchase,0
+2023-01-20,1,Mike Turner,Purchase,0
+2023-04-13,1,Mike Turner,Purchase,0
+2023-04-13,1,Mike Turner,Purchase,0
+2023-04-13,1,Mike Turner,Purchase,0
+2023-04-13,1,Mike Turner,Sale (partial),0
+2023-07-24,1,Mike Turner,Purchase,0
+2023-07-24,1,Mike Turner,Purchase,0
+2023-07-24,1,Mike Turner,Sale (partial),0
+2023-07-24,1,Mike Turner,Purchase,0
+2023-07-24,1,Mike Turner,Sale (partial),0
+2023-07-24,1,Mike Turner,Purchase,0
+2023-07-24,1,Mike Turner,Purchase,0
+2023-10-20,1,Mike Turner,Purchase,0
+2023-10-20,1,Mike Turner,Sale (partial),0
+2023-10-20,1,Mike Turner,Purchase,0
+2023-10-20,1,Mike Turner,Sale,0
+2024-02-14,1,Mike Turner,Purchase,0
+2024-02-14,1,Mike Turner,Sale (partial),0
+2024-02-14,1,Mike Turner,Sale (partial),0
+2024-02-14,1,Mike Turner,Purchase,0
+2024-02-14,1,Mike Turner,Sale (partial),0
+2024-02-14,1,Mike Turner,Purchase,0
+2024-02-14,1,Mike Turner,Sale (partial),0
+2024-02-14,1,Mike Turner,Purchase,0
+2024-02-14,1,Mike Turner,Sale (partial),0
+2024-02-14,1,Mike Turner,Purchase,0
+2024-09-10,1,Mike Turner,Sale,1
+2024-09-10,1,Mike Turner,Sale (partial),0
+2024-09-10,1,Mike Turner,Purchase,1
+2024-09-10,1,Mike Turner,Sale (partial),0
+2024-09-10,1,Mike Turner,Sale (partial),0
+2024-09-10,1,Mike Turner,Purchase,0
+2024-09-10,1,Mike Turner,Purchase,0
+2024-09-10,1,Mike Turner,Purchase,0
+2024-10-10,1,Mike Turner,Purchase,0
+2024-10-10,1,Mike Turner,Purchase,0
+2024-10-10,1,Mike Turner,Sale (partial),0
+2024-10-10,1,Mike Turner,Sale (partial),0
+2024-10-10,1,Mike Turner,Purchase,0
+2024-11-19,1,Mike Turner,Sale (partial),0
+2025-01-16,1,Mike Turner,Purchase,0
+2025-01-16,1,Mike Turner,Sale (partial),0
+2025-01-16,1,Mike Turner,Purchase,0
+2025-01-16,1,Mike Turner,Sale (partial),0
+2025-03-14,1,Mike Turner,Sale,1
+2025-03-14,1,Mike Turner,Purchase,0
+2025-03-14,1,Mike Turner,Sale,0
+2025-03-14,1,Mike Turner,Purchase,0
+2025-03-14,1,Mike Turner,Sale (partial),0
+2025-03-14,1,Mike Turner,Sale (partial),0
+2025-03-14,1,Mike Turner,Sale,0
+2025-03-14,1,Mike Turner,Purchase,0
+2025-03-14,1,Mike Turner,Purchase,0
+2025-03-14,1,Mike Turner,Sale (partial),0
+2025-03-14,1,Mike Turner,Purchase,0
+2025-08-13,1,Mike Turner,Purchase,0
+2025-08-13,1,Mike Turner,Sale (partial),0
+2025-08-13,1,Mike Turner,Sale (partial),0
+2025-08-13,1,Mike Turner,Purchase,0
+2025-08-13,1,Mike Turner,Sale,0
+2024-02-23,1,Troy Balderson,Purchase,0
+2023-06-30,1,Emilia Sykes,Purchase,0
+2023-09-29,1,Emilia Sykes,Purchase,0
+2023-12-29,1,Emilia Sykes,Purchase,0
+2024-06-03,1,Emilia Sykes,Sale,0
+2024-06-03,1,Emilia Sykes,Purchase,0
+2024-06-03,1,Emilia Sykes,Purchase,0
+2024-06-03,1,Emilia Sykes,Purchase,0
+2024-06-03,1,Emilia Sykes,Purchase,0
+2024-06-03,1,Emilia Sykes,Purchase,0
+2024-09-03,1,Emilia Sykes,Sale,0
+2024-09-03,1,Emilia Sykes,Purchase,0
+2024-12-03,1,Emilia Sykes,Sale (partial),0
+2024-12-03,1,Emilia Sykes,Sale (partial),0
+2024-12-03,1,Emilia Sykes,Sale (partial),0
+2024-12-03,1,Emilia Sykes,Sale (partial),0
+2024-12-03,1,Emilia Sykes,Sale (partial),0
+2025-02-04,1,Emilia Sykes,Sale,0
+2025-02-04,1,Emilia Sykes,Purchase,0
+2013-04-01,1,Dave Joyce,Sale,0
+2013-04-25,1,Dave Joyce,Purchase,0
+2013-05-31,1,Dave Joyce,Sale,0
+2013-05-31,1,Dave Joyce,Purchase,0
+2013-07-09,1,Dave Joyce,Purchase,0
+2013-07-09,1,Dave Joyce,Purchase,0
+2013-07-09,1,Dave Joyce,Sale,0
+2013-07-09,1,Dave Joyce,Purchase,0
+2013-07-09,1,Dave Joyce,Sale,0
+2013-07-17,1,Dave Joyce,Sale (partial),0
+2013-07-24,1,Dave Joyce,Purchase,1
+2013-08-01,1,Dave Joyce,Sale,1
+2013-08-02,1,Dave Joyce,Sale,0
+2013-08-09,1,Dave Joyce,Purchase,0
+2013-08-12,1,Dave Joyce,Purchase,1
+2013-08-14,1,Dave Joyce,Purchase,1
+2013-08-14,1,Dave Joyce,Purchase,0
+2013-08-19,1,Dave Joyce,Sale,0
+2013-08-20,1,Dave Joyce,Purchase,1
+2013-09-13,1,Dave Joyce,Purchase,0
+2013-09-17,1,Dave Joyce,Sale,0
+2013-09-18,1,Dave Joyce,Sale,0
+2013-09-24,1,Dave Joyce,Purchase,0
+2013-10-09,1,Dave Joyce,Purchase,0
+2013-10-21,1,Dave Joyce,Purchase,0
+2013-10-23,1,Dave Joyce,Sale,0
+2013-10-24,1,Dave Joyce,Purchase,0
+2013-10-25,1,Dave Joyce,Purchase,1
+2013-10-25,1,Dave Joyce,Purchase,0
+2013-10-29,1,Dave Joyce,Sale,0
+2013-11-04,1,Dave Joyce,Purchase,0
+2013-11-07,1,Dave Joyce,Purchase,0
+2013-11-14,1,Dave Joyce,Sale,0
+2013-11-15,1,Dave Joyce,Sale,0
+2013-11-18,1,Dave Joyce,Purchase,1
+2013-11-18,1,Dave Joyce,Sale,1
+2013-11-21,1,Dave Joyce,Sale,0
+2013-11-21,1,Dave Joyce,Sale,0
+2013-11-21,1,Dave Joyce,Purchase,1
+2013-11-21,1,Dave Joyce,Purchase,0
+2013-11-21,1,Dave Joyce,Purchase,0
+2013-11-27,1,Dave Joyce,Sale,0
+2013-12-03,1,Dave Joyce,Sale,0
+2013-12-03,1,Dave Joyce,Sale,0
+2013-12-03,1,Dave Joyce,Sale,0
+2013-12-03,1,Dave Joyce,Sale (partial),0
+2013-12-03,1,Dave Joyce,Purchase,0
+2013-12-04,1,Dave Joyce,Sale,1
+2013-12-10,1,Dave Joyce,Purchase,0
+2013-12-17,1,Dave Joyce,Purchase,0
+2013-12-23,1,Dave Joyce,Sale,0
+2013-12-23,1,Dave Joyce,Sale,0
+2014-01-15,1,Dave Joyce,Sale,0
+2014-01-15,1,Dave Joyce,Sale,0
+2014-01-15,1,Dave Joyce,Sale,0
+2014-01-15,1,Dave Joyce,Purchase,0
+2014-01-15,1,Dave Joyce,Sale,0
+2014-01-15,1,Dave Joyce,Sale,0
+2014-01-15,1,Dave Joyce,Sale,0
+2014-01-22,1,Dave Joyce,Purchase,0
+2014-01-22,1,Dave Joyce,Sale,0
+2014-01-22,1,Dave Joyce,Sale,0
+2014-01-22,1,Dave Joyce,Sale,0
+2014-01-22,1,Dave Joyce,Purchase,0
+2014-01-22,1,Dave Joyce,Purchase,0
+2014-01-22,1,Dave Joyce,Sale,0
+2014-01-22,1,Dave Joyce,Sale,0
+2014-01-22,1,Dave Joyce,Sale,0
+2014-01-23,1,Dave Joyce,Purchase,1
+2014-01-23,1,Dave Joyce,Sale,1
+2014-01-30,1,Dave Joyce,Sale,0
+2014-01-30,1,Dave Joyce,Sale,0
+2014-01-31,1,Dave Joyce,Sale,0
+2014-01-31,1,Dave Joyce,Sale,0
+2014-02-03,1,Dave Joyce,Purchase,0
+2014-02-03,1,Dave Joyce,Purchase,0
+2014-02-03,1,Dave Joyce,Purchase,1
+2014-02-03,1,Dave Joyce,Purchase,0
+2014-02-03,1,Dave Joyce,Purchase,0
+2014-02-03,1,Dave Joyce,Sale,1
+2014-02-05,1,Dave Joyce,Sale,1
+2014-02-05,1,Dave Joyce,Sale,1
+2014-02-14,1,Dave Joyce,Purchase,0
+2014-02-14,1,Dave Joyce,Sale,0
+2014-02-25,1,Dave Joyce,Sale,0
+2014-02-25,1,Dave Joyce,Purchase,0
+2014-02-25,1,Dave Joyce,Sale,0
+2014-02-28,1,Dave Joyce,Purchase,0
+2014-02-28,1,Dave Joyce,Purchase,0
+2014-02-28,1,Dave Joyce,Sale,0
+2014-03-03,1,Dave Joyce,Purchase,0
+2014-03-12,1,Dave Joyce,Purchase,0
+2014-03-13,1,Dave Joyce,Purchase,0
+2014-03-13,1,Dave Joyce,Purchase,0
+2014-03-27,1,Dave Joyce,Purchase,0
+2014-03-27,1,Dave Joyce,Purchase,0
+2014-03-27,1,Dave Joyce,Sale,0
+2014-04-04,1,Dave Joyce,Purchase,0
+2014-04-04,1,Dave Joyce,Purchase,0
+2014-04-04,1,Dave Joyce,Purchase,0
+2014-04-04,1,Dave Joyce,Sale,1
+2014-04-08,1,Dave Joyce,Purchase,0
+2014-04-08,1,Dave Joyce,Sale,0
+2014-04-10,1,Dave Joyce,Purchase,0
+2014-04-11,1,Dave Joyce,Purchase,1
+2014-04-11,1,Dave Joyce,Purchase,1
+2014-04-11,1,Dave Joyce,Sale,0
+2014-04-18,1,Dave Joyce,Sale,0
+2014-05-06,1,Dave Joyce,Purchase,1
+2014-05-06,1,Dave Joyce,Purchase,1
+2014-05-06,1,Dave Joyce,Sale,0
+2014-05-14,1,Dave Joyce,Purchase,0
+2014-05-14,1,Dave Joyce,Sale,0
+2014-05-21,1,Dave Joyce,Purchase,0
+2014-05-21,1,Dave Joyce,Sale,0
+2014-05-22,1,Dave Joyce,Purchase,0
+2014-05-23,1,Dave Joyce,Sale,1
+2014-06-10,1,Dave Joyce,Purchase,0
+2014-06-10,1,Dave Joyce,Sale,0
+2014-06-10,1,Dave Joyce,Sale,0
+2014-06-20,1,Dave Joyce,Purchase,0
+2014-06-25,1,Dave Joyce,Purchase,0
+2014-06-25,1,Dave Joyce,Purchase,0
+2014-07-02,1,Dave Joyce,Purchase,0
+2014-07-02,1,Dave Joyce,Sale,0
+2014-07-23,1,Dave Joyce,Purchase,0
+2014-07-23,1,Dave Joyce,Sale,0
+2014-07-28,1,Dave Joyce,Purchase,1
+2014-07-28,1,Dave Joyce,Purchase,0
+2014-07-28,1,Dave Joyce,Sale,0
+2014-07-30,1,Dave Joyce,Purchase,1
+2014-07-30,1,Dave Joyce,Sale,1
+2014-07-31,1,Dave Joyce,Purchase,1
+2014-08-06,1,Dave Joyce,Purchase,0
+2014-08-06,1,Dave Joyce,Sale,1
+2014-08-06,1,Dave Joyce,Sale,1
+2014-08-08,1,Dave Joyce,Purchase,1
+2014-08-08,1,Dave Joyce,Sale,1
+2014-08-13,1,Dave Joyce,Purchase,1
+2014-08-13,1,Dave Joyce,Sale,1
+2014-08-14,1,Dave Joyce,Sale,0
+2014-08-15,1,Dave Joyce,Sale,0
+2014-08-18,1,Dave Joyce,Purchase,0
+2014-08-18,1,Dave Joyce,Sale,1
+2014-08-18,1,Dave Joyce,Sale,1
+2014-08-18,1,Dave Joyce,Sale,1
+2014-08-21,1,Dave Joyce,Purchase,0
+2014-08-26,1,Dave Joyce,Purchase,0
+2014-08-26,1,Dave Joyce,Sale,0
+2014-09-16,1,Dave Joyce,Purchase,0
+2014-09-16,1,Dave Joyce,Sale,0
+2014-10-02,1,Dave Joyce,Purchase,1
+2014-10-03,1,Dave Joyce,Purchase,0
+2014-10-15,1,Dave Joyce,Purchase,1
+2014-10-20,1,Dave Joyce,Purchase,1
+2014-10-20,1,Dave Joyce,Sale,0
+2014-10-23,1,Dave Joyce,Purchase,0
+2014-10-23,1,Dave Joyce,Purchase,0
+2014-10-23,1,Dave Joyce,Purchase,0
+2014-10-23,1,Dave Joyce,Sale,1
+2014-10-23,1,Dave Joyce,Sale,1
+2014-10-29,1,Dave Joyce,Purchase,0
+2014-10-29,1,Dave Joyce,Sale,1
+2014-11-05,1,Dave Joyce,Sale,0
+2014-11-06,1,Dave Joyce,Sale,1
+2014-11-06,1,Dave Joyce,Sale,0
+2014-11-06,1,Dave Joyce,Sale,0
+2014-11-07,1,Dave Joyce,Purchase,1
+2014-11-07,1,Dave Joyce,Purchase,1
+2014-11-07,1,Dave Joyce,Sale,0
+2014-11-10,1,Dave Joyce,Purchase,0
+2014-11-10,1,Dave Joyce,Purchase,0
+2014-11-10,1,Dave Joyce,Sale,0
+2014-11-11,1,Dave Joyce,Sale,0
+2014-11-12,1,Dave Joyce,Purchase,0
+2014-11-12,1,Dave Joyce,Purchase,0
+2014-11-12,1,Dave Joyce,Sale,0
+2014-11-12,1,Dave Joyce,Sale,0
+2014-11-14,1,Dave Joyce,Purchase,0
+2014-12-03,1,Dave Joyce,Purchase,1
+2014-12-03,1,Dave Joyce,Sale,0
+2014-12-03,1,Dave Joyce,Sale,0
+2014-12-03,1,Dave Joyce,Sale,1
+2014-12-03,1,Dave Joyce,Purchase,0
+2014-12-05,1,Dave Joyce,Purchase,0
+2014-12-08,1,Dave Joyce,Purchase,1
+2014-12-10,1,Dave Joyce,Purchase,1
+2014-12-10,1,Dave Joyce,Sale,0
+2014-12-10,1,Dave Joyce,Sale,1
+2014-12-10,1,Dave Joyce,Sale,1
+2014-12-11,1,Dave Joyce,Purchase,0
+2014-12-11,1,Dave Joyce,Purchase,0
+2014-12-12,1,Dave Joyce,Purchase,0
+2014-12-16,1,Dave Joyce,Purchase,1
+2014-12-16,1,Dave Joyce,Sale,1
+2014-12-17,1,Dave Joyce,Purchase,0
+2014-12-17,1,Dave Joyce,Sale,0
+2014-12-17,1,Dave Joyce,Sale,0
+2014-12-17,1,Dave Joyce,Sale,0
+2014-12-17,1,Dave Joyce,Purchase,0
+2014-12-17,1,Dave Joyce,Purchase,0
+2014-12-17,1,Dave Joyce,Purchase,0
+2014-12-18,1,Dave Joyce,Purchase,0
+2014-12-30,1,Dave Joyce,Purchase,0
+2014-12-30,1,Dave Joyce,Purchase,0
+2014-12-30,1,Dave Joyce,Purchase,0
+2014-12-30,1,Dave Joyce,Purchase,0
+2015-01-14,1,Dave Joyce,Purchase,0
+2015-01-14,1,Dave Joyce,Sale,1
+2015-01-23,1,Dave Joyce,Purchase,0
+2015-01-23,1,Dave Joyce,Sale,1
+2015-01-30,1,Dave Joyce,Purchase,1
+2015-01-30,1,Dave Joyce,Sale,1
+2015-01-30,1,Dave Joyce,Sale,1
+2015-02-05,1,Dave Joyce,Sale,1
+2015-02-11,1,Dave Joyce,Sale,0
+2015-02-12,1,Dave Joyce,Purchase,0
+2015-02-12,1,Dave Joyce,Purchase,1
+2015-02-12,1,Dave Joyce,Purchase,1
+2015-02-12,1,Dave Joyce,Sale,0
+2015-02-20,1,Dave Joyce,Purchase,0
+2015-02-20,1,Dave Joyce,Purchase,0
+2015-02-23,1,Dave Joyce,Purchase,1
+2015-02-23,1,Dave Joyce,Sale,1
+2015-03-03,1,Dave Joyce,Purchase,1
+2015-03-05,1,Dave Joyce,Purchase,1
+2015-03-05,1,Dave Joyce,Sale,0
+2015-03-06,1,Dave Joyce,Purchase,0
+2015-03-06,1,Dave Joyce,Purchase,0
+2015-03-06,1,Dave Joyce,Purchase,0
+2015-03-06,1,Dave Joyce,Purchase,0
+2015-03-06,1,Dave Joyce,Sale,0
+2015-03-10,1,Dave Joyce,Purchase,1
+2015-03-24,1,Dave Joyce,Sale,0
+2015-03-24,1,Dave Joyce,Sale,0
+2015-03-25,1,Dave Joyce,Purchase,1
+2015-03-27,1,Dave Joyce,Purchase,1
+2015-03-27,1,Dave Joyce,Sale,0
+2015-04-28,1,Dave Joyce,Sale,0
+2015-05-21,1,Dave Joyce,Purchase,1
+2015-05-27,1,Dave Joyce,Purchase,0
+2015-05-27,1,Dave Joyce,Sale,0
+2015-06-08,1,Dave Joyce,Purchase,0
+2015-06-08,1,Dave Joyce,Sale,0
+2015-06-15,1,Dave Joyce,Purchase,0
+2015-06-15,1,Dave Joyce,Purchase,0
+2015-06-15,1,Dave Joyce,Sale,0
+2015-06-15,1,Dave Joyce,Sale,1
+2015-06-19,1,Dave Joyce,Purchase,0
+2015-07-08,1,Dave Joyce,Purchase,0
+2015-07-08,1,Dave Joyce,Sale,0
+2015-07-27,1,Dave Joyce,Purchase,1
+2015-07-27,1,Dave Joyce,Sale,1
+2015-08-13,1,Dave Joyce,Purchase,1
+2015-08-13,1,Dave Joyce,Purchase,0
+2015-08-13,1,Dave Joyce,Purchase,0
+2015-08-13,1,Dave Joyce,Purchase,1
+2015-08-13,1,Dave Joyce,Purchase,1
+2015-08-13,1,Dave Joyce,Sale,1
+2015-08-13,1,Dave Joyce,Sale,1
+2015-08-13,1,Dave Joyce,Sale,0
+2015-08-13,1,Dave Joyce,Sale,1
+2015-08-13,1,Dave Joyce,Sale,0
+2015-08-13,1,Dave Joyce,Sale,0
+2015-08-13,1,Dave Joyce,Sale,1
+2015-08-13,1,Dave Joyce,Sale,1
+2015-08-13,1,Dave Joyce,Sale,0
+2015-08-15,1,Dave Joyce,Purchase,1
+2015-10-07,1,Dave Joyce,Purchase,0
+2015-10-07,1,Dave Joyce,Purchase,0
+2015-10-07,1,Dave Joyce,Sale,1
+2015-10-07,1,Dave Joyce,Sale,1
+2015-10-07,1,Dave Joyce,Sale,0
+2015-11-02,1,Dave Joyce,Purchase,1
+2015-12-10,1,Dave Joyce,Purchase,0
+2015-12-10,1,Dave Joyce,Purchase,0
+2015-12-10,1,Dave Joyce,Purchase,0
+2015-12-10,1,Dave Joyce,Sale,0
+2015-12-10,1,Dave Joyce,Sale,0
+2015-12-10,1,Dave Joyce,Sale,0
+2015-12-10,1,Dave Joyce,Sale,0
+2015-12-11,1,Dave Joyce,Purchase,0
+2015-12-11,1,Dave Joyce,Purchase,0
+2015-12-15,1,Dave Joyce,Purchase,0
+2015-12-16,1,Dave Joyce,Purchase,0
+2015-12-16,1,Dave Joyce,Purchase,0
+2015-12-17,1,Dave Joyce,Sale,0
+2015-12-17,1,Dave Joyce,Purchase,0
+2015-12-17,1,Dave Joyce,Purchase,0
+2015-12-30,1,Dave Joyce,Purchase,0
+2015-12-30,1,Dave Joyce,Purchase,0
+2015-12-30,1,Dave Joyce,Purchase,0
+2015-12-31,1,Dave Joyce,Purchase,0
+2016-01-13,1,Dave Joyce,Purchase,0
+2016-05-23,1,Dave Joyce,Sale,1
+2016-05-23,1,Dave Joyce,Sale,1
+2016-05-23,1,Dave Joyce,Purchase,0
+2016-07-18,1,Dave Joyce,Exchange,0
+2016-08-10,1,Dave Joyce,Sale,0
+2016-08-10,1,Dave Joyce,Sale (partial),0
+2016-09-07,1,Dave Joyce,Exchange,0
+2016-10-19,1,Dave Joyce,Sale,0
+2016-10-24,1,Dave Joyce,Sale,0
+2016-10-24,1,Dave Joyce,Purchase,0
+2016-12-21,1,Dave Joyce,Sale,0
+2016-12-21,1,Dave Joyce,Sale,0
+2016-12-21,1,Dave Joyce,Purchase,0
+2016-12-21,1,Dave Joyce,Purchase,0
+2016-12-21,1,Dave Joyce,Sale (partial),0
+2016-12-21,1,Dave Joyce,Purchase,0
+2017-01-05,1,Dave Joyce,Sale,0
+2017-01-05,1,Dave Joyce,Purchase,0
+2017-01-10,1,Dave Joyce,Purchase,0
+2017-01-10,1,Dave Joyce,Sale,0
+2017-01-26,1,Dave Joyce,Sale,0
+2017-01-26,1,Dave Joyce,Purchase,0
+2017-01-26,1,Dave Joyce,Sale,0
+2017-01-26,1,Dave Joyce,Purchase,0
+2017-01-26,1,Dave Joyce,Purchase,0
+2017-01-30,1,Dave Joyce,Sale,0
+2017-01-30,1,Dave Joyce,Purchase,0
+2017-01-30,1,Dave Joyce,Purchase,0
+2017-02-17,1,Dave Joyce,Sale,0
+2017-02-17,1,Dave Joyce,Purchase,0
+2017-02-23,1,Dave Joyce,Sale,0
+2017-02-23,1,Dave Joyce,Purchase,0
+2017-03-13,1,Dave Joyce,Sale,0
+2017-03-13,1,Dave Joyce,Purchase,0
+2017-03-17,1,Dave Joyce,Sale,0
+2017-03-17,1,Dave Joyce,Purchase,0
+2017-03-17,1,Dave Joyce,Purchase,0
+2017-03-17,1,Dave Joyce,Sale,0
+2017-03-17,1,Dave Joyce,Purchase,0
+2017-03-20,1,Dave Joyce,Purchase,0
+2017-03-20,1,Dave Joyce,Purchase,0
+2017-03-22,1,Dave Joyce,Sale,0
+2017-03-22,1,Dave Joyce,Purchase,0
+2017-03-22,1,Dave Joyce,Purchase,0
+2017-05-18,1,Dave Joyce,Purchase,0
+2017-05-18,1,Dave Joyce,Sale,0
+2017-05-23,1,Dave Joyce,Sale,0
+2017-06-28,1,Dave Joyce,Purchase,0
+2017-06-28,1,Dave Joyce,Purchase,0
+2017-06-28,1,Dave Joyce,Purchase,0
+2017-06-28,1,Dave Joyce,Purchase,0
+2017-06-28,1,Dave Joyce,Purchase,0
+2017-06-28,1,Dave Joyce,Sale,0
+2017-06-28,1,Dave Joyce,Sale,0
+2017-06-28,1,Dave Joyce,Purchase,1
+2017-06-28,1,Dave Joyce,Sale,0
+2017-06-28,1,Dave Joyce,Purchase,0
+2017-06-28,1,Dave Joyce,Sale,1
+2017-06-28,1,Dave Joyce,Purchase,1
+2017-06-28,1,Dave Joyce,Sale,0
+2017-07-03,1,Dave Joyce,Purchase,0
+2017-07-03,1,Dave Joyce,Sale,0
+2017-07-03,1,Dave Joyce,Sale,0
+2017-07-03,1,Dave Joyce,Purchase,1
+2017-07-03,1,Dave Joyce,Sale,0
+2017-07-03,1,Dave Joyce,Purchase,0
+2017-07-03,1,Dave Joyce,Sale,1
+2017-07-03,1,Dave Joyce,Purchase,1
+2017-07-03,1,Dave Joyce,Sale,0
+2017-07-07,1,Dave Joyce,Sale,0
+2017-07-07,1,Dave Joyce,Purchase,0
+2017-07-12,1,Dave Joyce,Sale,0
+2017-07-12,1,Dave Joyce,Purchase,0
+2017-07-14,1,Dave Joyce,Sale (partial),0
+2018-01-16,1,Dave Joyce,Purchase,0
+2018-03-23,1,Dave Joyce,Sale,0
+2018-03-29,1,Dave Joyce,Purchase,0
+2018-03-29,1,Dave Joyce,Sale,0
+2018-03-29,1,Dave Joyce,Purchase,0
+2018-03-29,1,Dave Joyce,Purchase,0
+2018-03-29,1,Dave Joyce,Purchase,0
+2018-03-29,1,Dave Joyce,Purchase,0
+2018-03-29,1,Dave Joyce,Purchase,0
+2018-03-29,1,Dave Joyce,Purchase,0
+2018-03-29,1,Dave Joyce,Purchase,0
+2018-03-29,1,Dave Joyce,Purchase,0
+2018-03-29,1,Dave Joyce,Sale,0
+2018-03-29,1,Dave Joyce,Sale,0
+2018-03-29,1,Dave Joyce,Sale,0
+2018-03-29,1,Dave Joyce,Purchase,0
+2018-03-29,1,Dave Joyce,Purchase,0
+2018-03-29,1,Dave Joyce,Purchase,0
+2018-03-29,1,Dave Joyce,Purchase,0
+2018-06-06,1,Dave Joyce,Sale,0
+2018-06-15,1,Dave Joyce,Purchase,0
+2018-08-17,1,Dave Joyce,Sale,0
+2018-09-05,1,Dave Joyce,Sale,0
+2018-10-26,1,Dave Joyce,Purchase,0
+2018-12-11,1,Dave Joyce,Sale,0
+2018-12-11,1,Dave Joyce,Purchase,0
+2018-12-11,1,Dave Joyce,Purchase,0
+2018-12-11,1,Dave Joyce,Purchase,0
+2018-12-11,1,Dave Joyce,Sale,0
+2018-12-11,1,Dave Joyce,Sale,0
+2018-12-11,1,Dave Joyce,Sale,0
+2018-12-11,1,Dave Joyce,Sale,0
+2018-12-11,1,Dave Joyce,Sale,0
+2018-12-11,1,Dave Joyce,Purchase,0
+2018-12-11,1,Dave Joyce,Purchase,0
+2018-12-11,1,Dave Joyce,Sale,0
+2018-12-11,1,Dave Joyce,Sale,0
+2018-12-11,1,Dave Joyce,Purchase,0
+2018-12-11,1,Dave Joyce,Purchase,0
+2018-12-14,1,Dave Joyce,Purchase,0
+2018-12-18,1,Dave Joyce,Purchase,0
+2018-12-21,1,Dave Joyce,Sale,0
+2018-12-21,1,Dave Joyce,Purchase,0
+2018-12-21,1,Dave Joyce,Sale,0
+2019-01-10,1,Dave Joyce,Sale,0
+2019-01-10,1,Dave Joyce,Sale,0
+2019-01-10,1,Dave Joyce,Purchase,0
+2019-03-04,1,Dave Joyce,Purchase,0
+2019-03-04,1,Dave Joyce,Purchase,0
+2019-03-04,1,Dave Joyce,Purchase,0
+2019-03-04,1,Dave Joyce,Purchase,0
+2019-03-22,1,Dave Joyce,Sale,0
+2019-03-22,1,Dave Joyce,Purchase,0
+2019-03-22,1,Dave Joyce,Purchase,0
+2019-03-25,1,Dave Joyce,Purchase,0
+2019-03-27,1,Dave Joyce,Purchase,0
+2019-03-28,1,Dave Joyce,Purchase,0
+2019-04-02,1,Dave Joyce,Purchase,0
+2019-04-03,1,Dave Joyce,Purchase,0
+2019-05-30,1,Dave Joyce,Sale,0
+2019-05-30,1,Dave Joyce,Purchase,0
+2019-06-21,1,Dave Joyce,Purchase,0
+2019-06-21,1,Dave Joyce,Purchase,0
+2019-07-08,1,Dave Joyce,Sale,0
+2019-07-24,1,Dave Joyce,Purchase,0
+2019-07-24,1,Dave Joyce,Purchase,0
+2019-07-24,1,Dave Joyce,Purchase,0
+2019-09-20,1,Dave Joyce,Purchase,0
+2019-09-30,1,Dave Joyce,Purchase,0
+2019-09-30,1,Dave Joyce,Purchase,0
+2019-12-31,1,Dave Joyce,Purchase,0
+2019-12-31,1,Dave Joyce,Purchase,0
+2019-12-31,1,Dave Joyce,Purchase,0
+2020-01-15,1,Dave Joyce,Sale,0
+2020-01-15,1,Dave Joyce,Sale,0
+2020-02-25,1,Dave Joyce,Purchase,0
+2020-03-11,1,Dave Joyce,Purchase,0
+2020-03-26,1,Dave Joyce,Purchase,0
+2020-06-08,1,Dave Joyce,Purchase,0
+2020-06-08,1,Dave Joyce,Purchase,1
+2020-06-26,1,Dave Joyce,Sale,0
+2020-06-26,1,Dave Joyce,Sale,0
+2020-06-26,1,Dave Joyce,Sale,0
+2020-07-02,1,Dave Joyce,Sale,0
+2020-09-04,1,Dave Joyce,Sale,0
+2020-12-02,1,Dave Joyce,Sale,0
+2020-12-09,1,Dave Joyce,Purchase,0
+2020-12-09,1,Dave Joyce,Sale,0
+2020-12-11,1,Dave Joyce,Purchase,0
+2021-09-14,1,Dave Joyce,Sale,0
+2021-09-14,1,Dave Joyce,Purchase,0
+2022-05-17,1,Dave Joyce,Sale,0
+2022-05-19,1,Dave Joyce,Sale,0
+2022-05-19,1,Dave Joyce,Purchase,0
+2022-07-12,1,Dave Joyce,Sale,0
+2022-07-14,1,Dave Joyce,Sale,0
+2022-07-14,1,Dave Joyce,Purchase,0
+2023-06-19,1,Dave Joyce,Sale,1
+2023-06-19,1,Dave Joyce,Sale (partial),0
+2023-06-19,1,Dave Joyce,Sale (partial),0
+2023-06-19,1,Dave Joyce,Sale (partial),0
+2023-06-22,1,Dave Joyce,Sale,1
+2023-06-23,1,Dave Joyce,Sale,0
+2023-06-30,1,Dave Joyce,Sale,1
+2023-06-30,1,Dave Joyce,Sale (partial),0
+2023-06-30,1,Dave Joyce,Sale,0
+2024-11-19,1,Dave Joyce,Sale (partial),0
+2025-01-10,1,Dave Joyce,Sale (partial),0
+2023-01-04,1,Mike Carey,Purchase,0
+2023-01-04,1,Mike Carey,Purchase,0
+2023-01-04,1,Mike Carey,Purchase,0
+2023-01-04,1,Mike Carey,Purchase,0
+2023-01-05,1,Mike Carey,Sale,0
+2023-01-05,1,Mike Carey,Purchase,0
+2023-01-05,1,Mike Carey,Sale,0
+2023-01-24,1,Mike Carey,Sale,0
+2023-01-24,1,Mike Carey,Purchase,0
+2023-01-24,1,Mike Carey,Purchase,0
+2023-01-24,1,Mike Carey,Purchase,0
+2023-01-24,1,Mike Carey,Sale,0
+2023-01-24,1,Mike Carey,Sale,0
+2023-01-24,1,Mike Carey,Sale,0
+2023-01-24,1,Mike Carey,Purchase,0
+2023-02-14,1,Mike Carey,Sale,0
+2023-02-14,1,Mike Carey,Purchase,0
+2023-02-14,1,Mike Carey,Sale,0
+2023-02-14,1,Mike Carey,Sale,0
+2023-02-14,1,Mike Carey,Purchase,0
+2023-02-14,1,Mike Carey,Purchase,0
+2023-02-14,1,Mike Carey,Sale,0
+2023-02-15,1,Mike Carey,Sale,0
+2023-02-15,1,Mike Carey,Sale,0
+2023-02-15,1,Mike Carey,Sale,0
+2023-02-15,1,Mike Carey,Sale,0
+2023-02-15,1,Mike Carey,Sale,0
+2023-02-15,1,Mike Carey,Purchase,0
+2023-02-15,1,Mike Carey,Sale,0
+2023-02-15,1,Mike Carey,Purchase,0
+2023-02-15,1,Mike Carey,Sale,0
+2023-02-15,1,Mike Carey,Purchase,0
+2023-02-15,1,Mike Carey,Purchase,0
+2023-03-15,1,Mike Carey,Purchase,0
+2023-04-21,1,Mike Carey,Sale,0
+2023-04-24,1,Mike Carey,Sale,0
+2023-04-24,1,Mike Carey,Sale,0
+2023-04-24,1,Mike Carey,Sale,0
+2023-04-24,1,Mike Carey,Sale,0
+2023-04-24,1,Mike Carey,Sale,0
+2023-05-01,1,Mike Carey,Sale,0
+2023-05-24,1,Mike Carey,Purchase,0
+2023-07-08,1,Mike Carey,Purchase,0
+2023-07-25,1,Mike Carey,Purchase,0
+2023-07-25,1,Mike Carey,Sale,0
+2023-07-25,1,Mike Carey,Purchase,0
+2023-07-31,1,Mike Carey,Sale,0
+2023-08-01,1,Mike Carey,Purchase,0
+2023-08-01,1,Mike Carey,Purchase,0
+2023-08-01,1,Mike Carey,Sale,0
+2023-08-01,1,Mike Carey,Sale,0
+2023-08-01,1,Mike Carey,Purchase,0
+2023-08-01,1,Mike Carey,Sale,0
+2023-08-01,1,Mike Carey,Sale,0
+2023-08-01,1,Mike Carey,Sale,0
+2023-08-01,1,Mike Carey,Sale,0
+2023-08-01,1,Mike Carey,Sale,0
+2023-08-01,1,Mike Carey,Purchase,0
+2023-08-01,1,Mike Carey,Purchase,0
+2023-08-01,1,Mike Carey,Purchase,0
+2023-08-01,1,Mike Carey,Purchase,0
+2023-08-01,1,Mike Carey,Purchase,0
+2023-08-01,1,Mike Carey,Sale,0
+2023-08-01,1,Mike Carey,Sale,0
+2023-08-01,1,Mike Carey,Sale,0
+2023-08-01,1,Mike Carey,Sale,0
+2023-08-01,1,Mike Carey,Purchase,0
+2023-08-01,1,Mike Carey,Purchase,0
+2023-08-01,1,Mike Carey,Sale,0
+2023-08-01,1,Mike Carey,Sale,0
+2023-08-01,1,Mike Carey,Purchase,0
+2023-08-01,1,Mike Carey,Purchase,0
+2023-08-01,1,Mike Carey,Sale,0
+2023-08-01,1,Mike Carey,Sale,0
+2023-10-23,1,Mike Carey,Sale,0
+2023-10-23,1,Mike Carey,Purchase,0
+2023-10-23,1,Mike Carey,Purchase,0
+2023-11-20,1,Mike Carey,Purchase,0
+2023-11-20,1,Mike Carey,Sale,0
+2023-11-21,1,Mike Carey,Sale,0
+2023-11-21,1,Mike Carey,Sale,0
+2023-11-21,1,Mike Carey,Sale,0
+2023-11-22,1,Mike Carey,Purchase,0
+2023-11-22,1,Mike Carey,Purchase,0
+2023-11-22,1,Mike Carey,Purchase,0
+2023-11-22,1,Mike Carey,Purchase,0
+2023-11-23,1,Mike Carey,Purchase,0
+2023-12-26,1,Mike Carey,Purchase,0
+2023-12-26,1,Mike Carey,Purchase,0
+2023-12-26,1,Mike Carey,Purchase,0
+2023-12-26,1,Mike Carey,Sale,0
+2023-12-26,1,Mike Carey,Sale,0
+2023-12-26,1,Mike Carey,Sale,0
+2023-12-26,1,Mike Carey,Sale,0
+2023-12-26,1,Mike Carey,Sale,0
+2023-12-26,1,Mike Carey,Purchase,0
+2023-12-26,1,Mike Carey,Purchase,0
+2023-12-26,1,Mike Carey,Purchase,0
+2024-03-07,1,Mike Carey,Sale (partial),0
+2024-03-07,1,Mike Carey,Sale,0
+2024-03-22,1,Mike Carey,Sale,0
+2024-04-24,1,Mike Carey,Sale,0
+2024-04-24,1,Mike Carey,Sale,0
+2024-04-24,1,Mike Carey,Sale,0
+2024-04-24,1,Mike Carey,Sale,0
+2024-04-24,1,Mike Carey,Sale,0
+2024-04-24,1,Mike Carey,Sale,0
+2024-04-24,1,Mike Carey,Sale,0
+2024-04-24,1,Mike Carey,Purchase,0
+2024-04-24,1,Mike Carey,Purchase,0
+2024-04-24,1,Mike Carey,Purchase,0
+2024-06-26,1,Mike Carey,Sale,0
+2024-06-26,1,Mike Carey,Purchase,0
+2024-11-21,1,Mike Carey,Sale (partial),0
+2024-11-21,1,Mike Carey,Sale (partial),0
+2024-11-21,1,Mike Carey,Sale (partial),0
+2024-11-21,1,Mike Carey,Sale,0
+2024-11-21,1,Mike Carey,Sale (partial),0
+2024-12-13,1,Mike Carey,Sale (partial),0
+2024-12-13,1,Mike Carey,Sale (partial),0
+2024-12-13,1,Mike Carey,Purchase,0
+2025-01-15,1,Mike Carey,Sale,0
+2025-01-15,1,Mike Carey,Sale,0
+2025-01-15,1,Mike Carey,Sale,0
+2025-01-15,1,Mike Carey,Sale,0
+2025-01-15,1,Mike Carey,Purchase,0
+2025-01-15,1,Mike Carey,Purchase,0
+2025-01-15,1,Mike Carey,Purchase,0
+2025-01-15,1,Mike Carey,Purchase,0
+2025-03-12,1,Mike Carey,Sale (partial),0
+2025-03-12,1,Mike Carey,Sale (partial),0
+2025-03-12,1,Mike Carey,Purchase,0
+2025-03-12,1,Mike Carey,Purchase,0
+2025-03-12,1,Mike Carey,Purchase,0
+2025-03-12,1,Mike Carey,Purchase,0
+2025-03-12,1,Mike Carey,Sale (partial),0
+2025-03-12,1,Mike Carey,Sale (partial),0
+2025-03-13,1,Mike Carey,Purchase,0
+2025-03-13,1,Mike Carey,Purchase,0
+2025-03-13,1,Mike Carey,Sale,0
+2025-03-13,1,Mike Carey,Sale (partial),0
+2025-03-13,1,Mike Carey,Sale (partial),0
+2025-03-13,1,Mike Carey,Sale (partial),0
+2025-03-13,1,Mike Carey,Purchase,0
+2025-03-13,1,Mike Carey,Sale,0
+2025-03-13,1,Mike Carey,Sale (partial),0
+2025-03-13,1,Mike Carey,Purchase,0
+2025-03-13,1,Mike Carey,Purchase,0
+2025-03-14,1,Mike Carey,Sale,0
+2025-03-14,1,Mike Carey,Purchase,0
+2025-03-14,1,Mike Carey,Purchase,0
+2025-03-14,1,Mike Carey,Purchase,0
+2025-03-14,1,Mike Carey,Purchase,0
+2025-03-14,1,Mike Carey,Purchase,0
+2025-03-14,1,Mike Carey,Sale (partial),0
+2025-03-14,1,Mike Carey,Sale (partial),0
+2025-03-14,1,Mike Carey,Sale (partial),0
+2025-05-15,1,Mike Carey,Purchase,0
+2025-05-16,1,Mike Carey,Sale (partial),0
+2025-05-16,1,Mike Carey,Purchase,0
+2025-05-16,1,Mike Carey,Purchase,0
+2025-05-16,1,Mike Carey,Sale (partial),0
+2025-08-07,1,Mike Carey,Sale (partial),0
+2025-08-07,1,Mike Carey,Purchase,0
+2025-08-07,1,Mike Carey,Purchase,0
+2025-08-07,1,Mike Carey,Purchase,0
+2025-08-07,1,Mike Carey,Sale,0
+2025-08-08,1,Mike Carey,Purchase,0
+2025-08-08,1,Mike Carey,Purchase,0
+2025-08-08,1,Mike Carey,Sale,0
+2025-08-08,1,Mike Carey,Purchase,0
+2025-08-08,1,Mike Carey,Sale (partial),0
+2025-08-08,1,Mike Carey,Sale (partial),0
+2025-09-30,1,Mike Carey,Purchase,0
+2025-09-30,1,Mike Carey,Purchase,0
+2025-09-30,1,Mike Carey,Purchase,0
+2025-09-30,1,Mike Carey,Sale (partial),0
+2025-09-30,1,Mike Carey,Sale (partial),0
+2025-11-16,1,Mike Carey,Sale (partial),0
+2025-11-18,1,Mike Carey,Sale (partial),0
+2025-11-18,1,Mike Carey,Purchase,0
+2025-11-18,1,Mike Carey,Sale (partial),0
+2025-11-25,1,Mike Carey,Purchase,0
+2025-11-26,1,Mike Carey,Purchase,0
+2025-11-26,1,Mike Carey,Purchase,0
+2025-12-19,1,Mike Carey,Sale,0
+2025-12-19,1,Mike Carey,Purchase,0
+2026-05-16,1,Mike Carey,Purchase,0
+2026-11-26,1,Mike Carey,Sale (partial),0

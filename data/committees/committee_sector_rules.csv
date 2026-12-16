@@ -1,0 +1,31 @@
+committee,subcommittee,sectors,jurisdiction
+Agriculture,(full committee),Food and agriculture,"Farm programs, food and nutrition, agricultural chemicals"
+Armed Services,(full committee),Defense and aerospace,Defense Department programs and weapons buying
+Financial Services,(full committee),"Banking, finance and insurance; Real estate and homebuilding","Banks, securities, insurance, housing finance"
+Energy and Commerce,(full committee),Energy and utilities; Health care and drugs; Telecom and media; Technology; Chemicals,"Energy, health care and drugs, telecom, internet commerce, chemicals and consumer protection"
+Energy and Commerce,Consumer Protection|Digital Commerce,Technology; Transportation,"Online commerce, consumer products, motor vehicle safety"
+Ways and Means,(full committee),Health care and drugs,Medicare and health tax policy
+Transportation and Infrastructure,(full committee),Transportation; Construction and engineering,"Highways, aviation, rail, shipping and public works"
+Transportation and Infrastructure,Pipelines,Pipelines,Pipeline safety
+Natural Resources,(full committee),Energy and utilities; Mining and metals,"Oil, gas, coal and mining on public lands"
+"Science, Space",(full committee),Defense and aerospace; Technology; Energy and utilities,"Space programs, federal research, energy research"
+Homeland Security,(full committee),Defense and aerospace; Cybersecurity,"Border and transportation security, cybersecurity"
+Intelligence,(full committee),Defense and aerospace; Cybersecurity,"Intelligence programs, defense technology, cybersecurity"
+Education,(full committee),Education,"Schools, colleges and student loans"
+Education,"Health, Employment",Health care and drugs,Employer health plans
+Veterans,(full committee),Health care and drugs,Veterans' health care
+Judiciary,Intellectual Property|Competition|Internet,Technology; Health care and drugs,"Antitrust, patents and the internet"
+Oversight,Health ?Care|Healthcare,Health care and drugs,Oversight of federal health programs
+Oversight,Energy Policy,Energy and utilities,Oversight of energy policy
+Oversight,"Cybersecurity, Information Technology",Technology,Federal technology and cybersecurity
+Oversight,Transportation and Public Assets,Transportation,Oversight of transportation agencies
+Appropriations,Agriculture,Food and agriculture; Health care and drugs,Spending for USDA and the FDA
+Appropriations,"Commerce, Justice, Science",Defense and aerospace,Spending for NASA and the Commerce Department
+Appropriations,Defense,Defense and aerospace,Defense spending
+Appropriations,Energy and Water,Energy and utilities,Spending for the Energy Department and Army Corps
+Appropriations,Financial Services,"Banking, finance and insurance; Telecom and media","Spending for Treasury, the SEC and the FCC"
+Appropriations,Homeland Security,Defense and aerospace; Cybersecurity,Homeland Security spending
+Appropriations,Interior,Energy and utilities; Mining and metals; Chemicals,Spending for Interior and the EPA
+Appropriations,"Labor, Health",Health care and drugs; Education,Spending for health and education agencies
+Appropriations,Military Construction,Construction and engineering; Health care and drugs,Military construction and veterans' health spending
+Appropriations,Transportation,Transportation; Construction and engineering; Real estate and homebuilding,Spending for transportation and HUD
