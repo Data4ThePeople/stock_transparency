@@ -1,0 +1,385 @@
+member,district,party,doc_id,filing_type,filing_type_name,year,filing_date,url,text_readable,trades_parsed
+Greg Landsman,OH01,D,10044804,A,Amendment,2022,2022-04-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10044804.pdf,True,0
+Greg Landsman,OH01,D,30018569,X,Extension request,2022,2023-05-11,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/30018569.pdf,True,0
+Greg Landsman,OH01,D,10053001,H,New filer report,2022,2023-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10053001.pdf,True,0
+Greg Landsman,OH01,D,30021262,X,Extension request,2023,2024-05-07,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/30021262.pdf,True,0
+Greg Landsman,OH01,D,10060077,O,Annual Report,2023,2024-08-14,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10060077.pdf,True,67
+Greg Landsman,OH01,D,20025622,P,Periodic Transaction Report,2024,2024-08-14,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20025622.pdf,True,91
+Greg Landsman,OH01,D,20025834,P,Periodic Transaction Report,2024,2024-09-23,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20025834.pdf,True,5
+Greg Landsman,OH01,D,20025946,P,Periodic Transaction Report,2024,2024-10-14,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20025946.pdf,True,2
+Greg Landsman,OH01,D,20026101,P,Periodic Transaction Report,2024,2024-11-14,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20026101.pdf,True,12
+Greg Landsman,OH01,D,20026361,P,Periodic Transaction Report,2024,2024-12-12,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20026361.pdf,True,3
+Greg Landsman,OH01,D,20026551,P,Periodic Transaction Report,2025,2025-01-15,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026551.pdf,True,2
+Greg Landsman,OH01,D,10056111,A,Amendment,2022,2025-01-24,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10056111.pdf,True,0
+Greg Landsman,OH01,D,10063045,A,Amendment,2022,2025-01-24,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10063045.pdf,True,0
+Greg Landsman,OH01,D,10063063,A,Amendment,2023,2025-01-24,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10063063.pdf,True,71
+Greg Landsman,OH01,D,20027885,P,Periodic Transaction Report,2025,2025-03-05,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027885.pdf,True,10
+Greg Landsman,OH01,D,20029084,P,Periodic Transaction Report,2025,2025-04-08,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029084.pdf,True,43
+Greg Landsman,OH01,D,10066018,O,Annual Report,2024,2025-05-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10066018.pdf,True,57
+Greg Landsman,OH01,D,20030207,P,Periodic Transaction Report,2025,2025-05-13,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030207.pdf,True,2
+Greg Landsman,OH01,D,10074384,O,Annual Report,2025,2026-04-20,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074384.pdf,True,179
+David Taylor,OH02,R,30019557,X,Extension request,2023,2024-01-09,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/30019557.pdf,True,0
+David Taylor,OH02,R,10056924,A,Amendment,2023,2024-03-23,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10056924.pdf,True,0
+David Taylor,OH02,R,30020843,X,Extension request,2024,2024-04-23,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/30020843.pdf,True,0
+David Taylor,OH02,R,20029060,P,Periodic Transaction Report,2025,2025-04-03,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029060.pdf,True,6
+David Taylor,OH02,R,20029069,P,Periodic Transaction Report,2025,2025-04-03,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029069.pdf,True,7
+David Taylor,OH02,R,10068099,H,New filer report,2024,2025-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10068099.pdf,True,0
+David Taylor,OH02,R,20030402,P,Periodic Transaction Report,2025,2025-06-02,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030402.pdf,True,8
+David Taylor,OH02,R,20030567,P,Periodic Transaction Report,2025,2025-06-26,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030567.pdf,True,2
+David Taylor,OH02,R,20030782,P,Periodic Transaction Report,2025,2025-09-02,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030782.pdf,True,21
+David Taylor,OH02,R,20032094,P,Periodic Transaction Report,2025,2025-09-16,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032094.pdf,True,3
+David Taylor,OH02,R,20032236,P,Periodic Transaction Report,2025,2025-10-07,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032236.pdf,True,7
+David Taylor,OH02,R,20033395,P,Periodic Transaction Report,2025,2025-11-03,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033395.pdf,True,4
+David Taylor,OH02,R,20033495,P,Periodic Transaction Report,2025,2025-11-18,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033495.pdf,True,11
+David Taylor,OH02,R,20033590,P,Periodic Transaction Report,2025,2025-12-05,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033590.pdf,True,3
+David Taylor,OH02,R,20033666,P,Periodic Transaction Report,2025,2025-12-19,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033666.pdf,True,3
+David Taylor,OH02,R,20033845,P,Periodic Transaction Report,2026,2026-01-21,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033845.pdf,True,9
+David Taylor,OH02,R,20033916,P,Periodic Transaction Report,2026,2026-02-02,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033916.pdf,True,32
+David Taylor,OH02,R,20033918,P,Periodic Transaction Report,2026,2026-02-02,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033918.pdf,True,4
+David Taylor,OH02,R,20034036,P,Periodic Transaction Report,2026,2026-02-20,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034036.pdf,True,8
+David Taylor,OH02,R,20034138,P,Periodic Transaction Report,2026,2026-03-06,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034138.pdf,True,28
+David Taylor,OH02,R,20034207,P,Periodic Transaction Report,2026,2026-03-20,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034207.pdf,True,11
+David Taylor,OH02,R,20034280,P,Periodic Transaction Report,2026,2026-04-02,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034280.pdf,True,2
+David Taylor,OH02,R,20034489,P,Periodic Transaction Report,2026,2026-05-07,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034489.pdf,True,10
+David Taylor,OH02,R,10075596,O,Annual Report,2025,2026-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075596.pdf,True,179
+David Taylor,OH02,R,20034650,P,Periodic Transaction Report,2026,2026-05-28,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034650.pdf,True,12
+David Taylor,OH02,R,20034780,P,Periodic Transaction Report,2026,2026-06-12,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034780.pdf,True,7
+David Taylor,OH02,R,20034897,P,Periodic Transaction Report,2026,2026-07-01,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034897.pdf,True,2
+David Taylor,OH02,R,20035146,P,Periodic Transaction Report,2026,2026-08-06,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035146.pdf,True,10
+David Taylor,OH02,R,20035289,P,Periodic Transaction Report,2026,2026-08-20,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035289.pdf,True,5
+David Taylor,OH02,R,20035392,P,Periodic Transaction Report,2026,2026-09-05,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035392.pdf,True,9
+David Taylor,OH02,R,20035471,P,Periodic Transaction Report,2026,2026-09-17,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035471.pdf,True,2
+David Taylor,OH02,R,20035549,P,Periodic Transaction Report,2026,2026-10-01,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035549.pdf,True,5
+David Taylor,OH02,R,20035660,P,Periodic Transaction Report,2026,2026-10-15,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035660.pdf,True,4
+David Taylor,OH02,R,10083090,A,Amendment,2025,2026-10-27,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10083090.pdf,True,191
+David Taylor,OH02,R,20035727,P,Periodic Transaction Report,2026,2026-10-29,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035727.pdf,True,8
+David Taylor,OH02,R,20035831,P,Periodic Transaction Report,2026,2026-11-12,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf,True,19
+David Taylor,OH02,R,20037919,P,Periodic Transaction Report,2026,2026-11-29,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf,True,3
+David Taylor,OH02,R,20038015,P,Periodic Transaction Report,2026,2026-12-10,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf,True,4
+Joyce Beatty,OH03,D,8211967,O,Annual Report,2013,2013-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/8211967.pdf,False,0
+Joyce Beatty,OH03,D,10002621,A,Amendment,2013,2014-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/10002621.pdf,True,3
+Joyce Beatty,OH03,D,10002481,O,Annual Report,2013,2014-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/10002481.pdf,True,3
+Joyce Beatty,OH03,D,10004070,A,Amendment,2013,2014-08-11,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/10004070.pdf,True,3
+Joyce Beatty,OH03,D,9105668,A,Amendment,2013,2014-11-20,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/9105668.pdf,False,0
+Joyce Beatty,OH03,D,10007036,O,Annual Report,2014,2015-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2014/10007036.pdf,True,4
+Joyce Beatty,OH03,D,10008724,A,Amendment,2013,2015-10-09,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/10008724.pdf,True,3
+Joyce Beatty,OH03,D,10008697,A,Amendment,2014,2015-10-09,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2014/10008697.pdf,True,2
+Joyce Beatty,OH03,D,10008974,A,Amendment,2014,2015-10-27,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2014/10008974.pdf,True,2
+Joyce Beatty,OH03,D,10012473,A,Amendment,2015,2016-05-17,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2015/10012473.pdf,True,1
+Joyce Beatty,OH03,D,10011959,O,Annual Report,2015,2016-05-17,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2015/10011959.pdf,True,1
+Joyce Beatty,OH03,D,10012480,A,Amendment,2015,2016-07-07,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2015/10012480.pdf,True,1
+Joyce Beatty,OH03,D,10015762,O,Annual Report,2016,2017-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2016/10015762.pdf,True,1
+Joyce Beatty,OH03,D,9111525,A,Amendment,2016,2017-08-03,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2016/9111525.pdf,False,0
+Joyce Beatty,OH03,D,10021319,O,Annual Report,2017,2018-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2017/10021319.pdf,True,0
+Joyce Beatty,OH03,D,10024115,A,Amendment,2017,2018-07-06,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2017/10024115.pdf,True,0
+Joyce Beatty,OH03,D,9114410,P,Periodic Transaction Report,2019,2019-02-21,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2019/9114410.pdf,False,0
+Joyce Beatty,OH03,D,10027806,O,Annual Report,2018,2019-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2018/10027806.pdf,True,0
+Joyce Beatty,OH03,D,9115041,P,Periodic Transaction Report,2019,2019-06-12,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2019/9115041.pdf,False,0
+Joyce Beatty,OH03,D,10028853,A,Amendment,2018,2019-07-26,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2018/10028853.pdf,True,0
+Joyce Beatty,OH03,D,30008542,X,Extension request,2019,2020-04-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/30008542.pdf,True,0
+Joyce Beatty,OH03,D,10037845,O,Annual Report,2019,2020-08-09,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/10037845.pdf,True,0
+Joyce Beatty,OH03,D,30011915,X,Extension request,2020,2021-04-26,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2020/30011915.pdf,True,0
+Joyce Beatty,OH03,D,10043705,O,Annual Report,2020,2021-09-09,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2020/10043705.pdf,True,0
+Joyce Beatty,OH03,D,10048353,O,Annual Report,2021,2022-05-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/10048353.pdf,True,0
+Joyce Beatty,OH03,D,10053853,O,Annual Report,2022,2023-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10053853.pdf,True,1
+Joyce Beatty,OH03,D,10060258,O,Annual Report,2023,2024-05-14,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10060258.pdf,True,0
+Joyce Beatty,OH03,D,10068996,O,Annual Report,2024,2025-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10068996.pdf,True,0
+Joyce Beatty,OH03,D,10076774,O,Annual Report,2025,2026-05-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076774.pdf,True,1
+Jim Jordan,OH04,R,10001529,O,Annual Report,2013,2014-05-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/10001529.pdf,True,0
+Jim Jordan,OH04,R,10003590,A,Amendment,2013,2014-07-11,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/10003590.pdf,True,4
+Jim Jordan,OH04,R,10004056,A,Amendment,2013,2014-08-11,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/10004056.pdf,True,4
+Jim Jordan,OH04,R,10005526,O,Annual Report,2014,2015-05-07,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2014/10005526.pdf,True,0
+Jim Jordan,OH04,R,10012585,O,Annual Report,2015,2016-05-26,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2015/10012585.pdf,True,0
+Jim Jordan,OH04,R,10016364,O,Annual Report,2016,2017-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2016/10016364.pdf,True,0
+Jim Jordan,OH04,R,10021342,O,Annual Report,2017,2018-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2017/10021342.pdf,True,0
+Jim Jordan,OH04,R,10027028,O,Annual Report,2018,2019-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2018/10027028.pdf,True,0
+Jim Jordan,OH04,R,30009727,X,Extension request,2019,2020-04-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/30009727.pdf,True,0
+Jim Jordan,OH04,R,10037132,O,Annual Report,2019,2020-08-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/10037132.pdf,True,0
+Jim Jordan,OH04,R,30013139,X,Extension request,2020,2021-04-26,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2020/30013139.pdf,True,0
+Jim Jordan,OH04,R,10040512,O,Annual Report,2020,2021-06-23,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2020/10040512.pdf,True,0
+Jim Jordan,OH04,R,10046901,O,Annual Report,2021,2022-05-16,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/10046901.pdf,True,0
+Jim Jordan,OH04,R,30018518,X,Extension request,2022,2023-05-11,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/30018518.pdf,True,0
+Jim Jordan,OH04,R,10053666,O,Annual Report,2022,2023-06-14,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10053666.pdf,True,1
+Jim Jordan,OH04,R,10058918,O,Annual Report,2023,2024-05-07,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10058918.pdf,True,0
+Jim Jordan,OH04,R,10067361,O,Annual Report,2024,2025-05-07,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10067361.pdf,True,0
+Jim Jordan,OH04,R,20033803,P,Periodic Transaction Report,2026,2026-01-14,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033803.pdf,True,1
+Jim Jordan,OH04,R,10076961,O,Annual Report,2025,2026-05-11,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076961.pdf,True,1
+Bob Latta,OH05,R,8205548,O,Annual Report,2012,2012-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2012/8205548.pdf,False,0
+Bob Latta,OH05,R,9102904,O,Annual Report,2013,2013-05-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/9102904.pdf,False,0
+Bob Latta,OH05,R,10001236,O,Annual Report,2013,2014-05-08,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/10001236.pdf,True,12
+Bob Latta,OH05,R,10005461,O,Annual Report,2014,2015-05-09,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2014/10005461.pdf,True,21
+Bob Latta,OH05,R,10010162,O,Annual Report,2015,2016-04-27,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2015/10010162.pdf,True,22
+Bob Latta,OH05,R,10015288,O,Annual Report,2016,2017-04-25,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2016/10015288.pdf,True,16
+Bob Latta,OH05,R,10020792,O,Annual Report,2017,2018-05-09,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2017/10020792.pdf,True,21
+Bob Latta,OH05,R,10025805,O,Annual Report,2018,2019-05-01,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2018/10025805.pdf,True,22
+Bob Latta,OH05,R,20012269,P,Periodic Transaction Report,2019,2019-09-05,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2019/20012269.pdf,True,1
+Bob Latta,OH05,R,20016256,P,Periodic Transaction Report,2020,2020-03-17,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/20016256.pdf,True,1
+Bob Latta,OH05,R,30009898,X,Extension request,2019,2020-04-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/30009898.pdf,True,0
+Bob Latta,OH05,R,10035204,O,Annual Report,2019,2020-05-04,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/10035204.pdf,True,19
+Bob Latta,OH05,R,30013323,X,Extension request,2020,2021-04-26,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2020/30013323.pdf,True,0
+Bob Latta,OH05,R,10041391,O,Annual Report,2020,2021-07-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2020/10041391.pdf,True,17
+Bob Latta,OH05,R,10046271,O,Annual Report,2021,2022-05-02,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/10046271.pdf,True,17
+Bob Latta,OH05,R,20021415,P,Periodic Transaction Report,2022,2022-07-21,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021415.pdf,True,1
+Bob Latta,OH05,R,20021968,P,Periodic Transaction Report,2022,2022-11-10,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021968.pdf,True,1
+Bob Latta,OH05,R,20022370,P,Periodic Transaction Report,2023,2023-02-05,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022370.pdf,True,1
+Bob Latta,OH05,R,10051686,O,Annual Report,2022,2023-04-24,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10051686.pdf,True,20
+Bob Latta,OH05,R,20022811,P,Periodic Transaction Report,2023,2023-04-30,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022811.pdf,True,1
+Bob Latta,OH05,R,20023057,P,Periodic Transaction Report,2023,2023-06-02,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023057.pdf,True,1
+Bob Latta,OH05,R,20023449,P,Periodic Transaction Report,2023,2023-08-05,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023449.pdf,True,1
+Bob Latta,OH05,R,20023887,P,Periodic Transaction Report,2023,2023-10-21,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023887.pdf,True,1
+Bob Latta,OH05,R,20024505,P,Periodic Transaction Report,2024,2024-02-14,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20024505.pdf,True,1
+Bob Latta,OH05,R,20024901,P,Periodic Transaction Report,2024,2024-04-20,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20024901.pdf,True,1
+Bob Latta,OH05,R,10058884,O,Annual Report,2023,2024-05-02,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10058884.pdf,True,34
+Bob Latta,OH05,R,20025238,P,Periodic Transaction Report,2024,2024-06-09,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20025238.pdf,True,1
+Bob Latta,OH05,R,20025507,P,Periodic Transaction Report,2024,2024-07-21,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20025507.pdf,True,1
+Bob Latta,OH05,R,20026165,P,Periodic Transaction Report,2024,2024-11-07,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20026165.pdf,True,1
+Bob Latta,OH05,R,20026650,P,Periodic Transaction Report,2025,2025-01-24,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026650.pdf,True,1
+Bob Latta,OH05,R,20030234,P,Periodic Transaction Report,2025,2025-04-27,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030234.pdf,True,1
+Bob Latta,OH05,R,10066043,O,Annual Report,2024,2025-05-03,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10066043.pdf,True,29
+Bob Latta,OH05,R,20030480,P,Periodic Transaction Report,2025,2025-06-08,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030480.pdf,True,1
+Bob Latta,OH05,R,20030730,P,Periodic Transaction Report,2025,2025-07-25,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030730.pdf,True,1
+Bob Latta,OH05,R,20033346,P,Periodic Transaction Report,2025,2025-10-27,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033346.pdf,True,1
+Bob Latta,OH05,R,20033857,P,Periodic Transaction Report,2026,2026-01-23,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033857.pdf,True,1
+Bob Latta,OH05,R,20034401,P,Periodic Transaction Report,2026,2026-04-24,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034401.pdf,True,1
+Bob Latta,OH05,R,10075087,O,Annual Report,2025,2026-05-04,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075087.pdf,True,26
+Bob Latta,OH05,R,20034726,P,Periodic Transaction Report,2026,2026-06-05,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034726.pdf,True,1
+Bob Latta,OH05,R,20035065,P,Periodic Transaction Report,2026,2026-07-24,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035065.pdf,True,1
+Bob Latta,OH05,R,20035763,P,Periodic Transaction Report,2026,2026-11-03,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035763.pdf,True,1
+Michael Rulli,OH06,R,10068716,O,Annual Report,2024,2025-05-14,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10068716.pdf,True,0
+Michael Rulli,OH06,R,9116076,X,Extension request,2025,2026-06-08,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116076.pdf,False,0
+Michael Rulli,OH06,R,20035147,P,Periodic Transaction Report,2026,2026-08-07,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035147.pdf,True,32
+Michael Rulli,OH06,R,10076252,A,Amendment,2024,2026-08-10,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10076252.pdf,True,3
+Michael Rulli,OH06,R,10081567,O,Annual Report,2025,2026-08-11,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081567.pdf,True,12
+Michael Rulli,OH06,R,20035309,P,Periodic Transaction Report,2026,2026-08-25,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035309.pdf,True,1
+Michael Rulli,OH06,R,20035365,P,Periodic Transaction Report,2026,2026-09-02,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035365.pdf,True,2
+Michael Rulli,OH06,R,20035558,P,Periodic Transaction Report,2026,2026-10-02,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035558.pdf,True,3
+Michael Rulli,OH06,R,20035671,P,Periodic Transaction Report,2026,2026-10-19,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035671.pdf,True,2
+Michael Rulli,OH06,R,20036855,P,Periodic Transaction Report,2026,2026-11-18,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf,True,6
+Max Miller,OH07,R,8219356,P,Periodic Transaction Report,2023,2023-02-03,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219356.pdf,False,0
+Max Miller,OH07,R,8219442,P,Periodic Transaction Report,2023,2023-03-30,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219442.pdf,False,0
+Max Miller,OH07,R,10053109,H,New filer report,2022,2023-05-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10053109.pdf,True,0
+Max Miller,OH07,R,8219743,P,Periodic Transaction Report,2023,2023-05-31,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/8219743.pdf,False,0
+Max Miller,OH07,R,8219818,G,Gift/travel report,2023,2023-06-29,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/8219818.pdf,False,0
+Max Miller,OH07,R,20023296,P,Periodic Transaction Report,2023,2023-07-12,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023296.pdf,True,1
+Max Miller,OH07,R,20023822,P,Periodic Transaction Report,2023,2023-10-08,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023822.pdf,True,4
+Max Miller,OH07,R,20023851,P,Periodic Transaction Report,2023,2023-10-13,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023851.pdf,True,1
+Max Miller,OH07,R,20023911,P,Periodic Transaction Report,2023,2023-10-30,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023911.pdf,True,1
+Max Miller,OH07,R,20024175,P,Periodic Transaction Report,2023,2023-12-19,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20024175.pdf,True,2
+Max Miller,OH07,R,20024189,P,Periodic Transaction Report,2023,2023-12-21,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20024189.pdf,True,1
+Max Miller,OH07,R,20024380,P,Periodic Transaction Report,2024,2024-01-26,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20024380.pdf,True,1
+Max Miller,OH07,R,20024472,P,Periodic Transaction Report,2024,2024-02-09,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20024472.pdf,True,1
+Max Miller,OH07,R,20024519,P,Periodic Transaction Report,2024,2024-02-16,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20024519.pdf,True,1
+Max Miller,OH07,R,20024705,P,Periodic Transaction Report,2024,2024-03-18,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20024705.pdf,True,1
+Max Miller,OH07,R,20024772,P,Periodic Transaction Report,2024,2024-04-01,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20024772.pdf,True,1
+Max Miller,OH07,R,30021257,X,Extension request,2023,2024-05-07,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/30021257.pdf,True,0
+Max Miller,OH07,R,20025328,P,Periodic Transaction Report,2024,2024-06-24,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20025328.pdf,True,1
+Max Miller,OH07,R,20025345,P,Periodic Transaction Report,2024,2024-06-28,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20025345.pdf,True,3
+Max Miller,OH07,R,10059565,O,Annual Report,2023,2024-08-05,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10059565.pdf,True,50
+Max Miller,OH07,R,20025740,P,Periodic Transaction Report,2024,2024-08-28,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20025740.pdf,True,1
+Max Miller,OH07,R,20025831,P,Periodic Transaction Report,2024,2024-09-10,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20025831.pdf,True,1
+Max Miller,OH07,R,20026090,P,Periodic Transaction Report,2024,2024-10-28,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20026090.pdf,True,1
+Max Miller,OH07,R,20026097,P,Periodic Transaction Report,2024,2024-10-28,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20026097.pdf,True,1
+Max Miller,OH07,R,20026231,P,Periodic Transaction Report,2024,2024-11-15,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20026231.pdf,True,1
+Max Miller,OH07,R,20026340,P,Periodic Transaction Report,2024,2024-12-05,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20026340.pdf,True,1
+Max Miller,OH07,R,20026480,P,Periodic Transaction Report,2024,2024-12-29,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20026480.pdf,True,1
+Max Miller,OH07,R,20026684,P,Periodic Transaction Report,2025,2025-01-31,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026684.pdf,True,3
+Max Miller,OH07,R,20027838,P,Periodic Transaction Report,2025,2025-02-24,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027838.pdf,True,2
+Max Miller,OH07,R,20029035,P,Periodic Transaction Report,2025,2025-03-27,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029035.pdf,True,1
+Max Miller,OH07,R,30022864,X,Extension request,2024,2025-04-28,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/30022864.pdf,True,0
+Max Miller,OH07,R,20030236,P,Periodic Transaction Report,2025,2025-04-28,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030236.pdf,True,1
+Max Miller,OH07,R,20030401,P,Periodic Transaction Report,2025,2025-05-22,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030401.pdf,True,1
+Max Miller,OH07,R,20030585,P,Periodic Transaction Report,2025,2025-07-01,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030585.pdf,True,4
+Max Miller,OH07,R,20030742,P,Periodic Transaction Report,2025,2025-07-27,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030742.pdf,True,2
+Max Miller,OH07,R,10066804,O,Annual Report,2024,2025-08-08,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10066804.pdf,True,50
+Max Miller,OH07,R,20030989,P,Periodic Transaction Report,2025,2025-08-28,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030989.pdf,True,1
+Max Miller,OH07,R,20032187,P,Periodic Transaction Report,2025,2025-10-28,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032187.pdf,True,5
+Max Miller,OH07,R,20033881,P,Periodic Transaction Report,2026,2026-01-29,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033881.pdf,True,2
+Max Miller,OH07,R,20034247,P,Periodic Transaction Report,2026,2026-03-30,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034247.pdf,True,6
+Max Miller,OH07,R,30027126,X,Extension request,2025,2026-04-24,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/30027126.pdf,True,0
+Max Miller,OH07,R,20034419,P,Periodic Transaction Report,2026,2026-04-28,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034419.pdf,True,3
+Max Miller,OH07,R,20034651,P,Periodic Transaction Report,2026,2026-05-29,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034651.pdf,True,2
+Max Miller,OH07,R,20034869,P,Periodic Transaction Report,2026,2026-07-01,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034869.pdf,True,2
+Max Miller,OH07,R,20035075,P,Periodic Transaction Report,2026,2026-07-26,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035075.pdf,True,1
+Max Miller,OH07,R,10076162,O,Annual Report,2025,2026-08-10,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076162.pdf,True,62
+Max Miller,OH07,R,20035528,P,Periodic Transaction Report,2026,2026-09-27,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035528.pdf,True,1
+Max Miller,OH07,R,20035715,P,Periodic Transaction Report,2026,2026-10-27,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035715.pdf,True,2
+Max Miller,OH07,R,20037954,P,Periodic Transaction Report,2026,2026-12-03,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037954.pdf,True,1
+Warren Davidson,OH08,R,9111243,X,Extension request,2016,2017-06-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2016/9111243.pdf,False,0
+Warren Davidson,OH08,R,10010847,A,Amendment,2016,2017-08-04,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2016/10010847.pdf,True,0
+Warren Davidson,OH08,R,10018431,A,Amendment,2016,2017-08-05,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2016/10018431.pdf,True,0
+Warren Davidson,OH08,R,10016684,O,Annual Report,2016,2017-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2016/10016684.pdf,True,1
+Warren Davidson,OH08,R,30004686,X,Extension request,2017,2018-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2017/30004686.pdf,True,0
+Warren Davidson,OH08,R,10023308,O,Annual Report,2017,2018-08-14,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2017/10023308.pdf,True,0
+Warren Davidson,OH08,R,10024503,A,Amendment,2017,2018-08-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2017/10024503.pdf,True,0
+Warren Davidson,OH08,R,20010466,P,Periodic Transaction Report,2018,2018-10-10,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2018/20010466.pdf,True,2
+Warren Davidson,OH08,R,10027240,O,Annual Report,2018,2019-05-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2018/10027240.pdf,True,2
+Warren Davidson,OH08,R,30008996,X,Extension request,2019,2020-04-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/30008996.pdf,True,0
+Warren Davidson,OH08,R,10038714,O,Annual Report,2019,2020-08-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/10038714.pdf,True,0
+Warren Davidson,OH08,R,10038765,A,Amendment,2019,2020-08-20,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/10038765.pdf,True,1
+Warren Davidson,OH08,R,10039607,A,Amendment,2019,2021-03-25,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/10039607.pdf,True,1
+Warren Davidson,OH08,R,20017743,P,Periodic Transaction Report,2021,2021-03-25,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20017743.pdf,True,5
+Warren Davidson,OH08,R,10039725,A,Amendment,2019,2021-04-19,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/10039725.pdf,True,1
+Warren Davidson,OH08,R,30012391,X,Extension request,2020,2021-04-26,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2020/30012391.pdf,True,0
+Warren Davidson,OH08,R,10040160,O,Annual Report,2020,2021-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2020/10040160.pdf,True,10
+Warren Davidson,OH08,R,30017138,X,Extension request,2021,2022-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/30017138.pdf,True,0
+Warren Davidson,OH08,R,10047429,O,Annual Report,2021,2022-07-14,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/10047429.pdf,True,2
+Warren Davidson,OH08,R,30018588,X,Extension request,2022,2023-05-11,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/30018588.pdf,True,0
+Warren Davidson,OH08,R,10050486,A,Amendment,2021,2023-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/10050486.pdf,True,6
+Warren Davidson,OH08,R,10053983,O,Annual Report,2022,2023-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10053983.pdf,True,0
+Warren Davidson,OH08,R,30021835,X,Extension request,2023,2024-05-14,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/30021835.pdf,True,0
+Warren Davidson,OH08,R,10062394,A,Amendment,2022,2024-08-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10062394.pdf,True,0
+Warren Davidson,OH08,R,10061293,O,Annual Report,2023,2024-08-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10061293.pdf,True,0
+Warren Davidson,OH08,R,10067467,O,Annual Report,2024,2025-05-14,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10067467.pdf,True,0
+Warren Davidson,OH08,R,20034223,P,Periodic Transaction Report,2026,2026-03-25,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034223.pdf,True,1
+Warren Davidson,OH08,R,30027538,X,Extension request,2025,2026-05-11,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/30027538.pdf,True,0
+Warren Davidson,OH08,R,10077347,O,Annual Report,2025,2026-08-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077347.pdf,True,0
+Marcy Kaptur,OH09,D,8205531,O,Annual Report,2012,2012-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2012/8205531.pdf,False,0
+Marcy Kaptur,OH09,D,8210410,A,Amendment,2012,2013-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2012/8210410.pdf,False,0
+Marcy Kaptur,OH09,D,8212120,O,Annual Report,2013,2013-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/8212120.pdf,False,0
+Marcy Kaptur,OH09,D,10002136,O,Annual Report,2013,2014-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/10002136.pdf,True,3
+Marcy Kaptur,OH09,D,10007278,O,Annual Report,2014,2015-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2014/10007278.pdf,True,5
+Marcy Kaptur,OH09,D,10010825,O,Annual Report,2015,2016-05-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2015/10010825.pdf,True,5
+Marcy Kaptur,OH09,D,10016764,O,Annual Report,2016,2017-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2016/10016764.pdf,True,3
+Marcy Kaptur,OH09,D,10021603,O,Annual Report,2017,2018-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2017/10021603.pdf,True,0
+Marcy Kaptur,OH09,D,10026872,O,Annual Report,2018,2019-05-11,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2018/10026872.pdf,True,2
+Marcy Kaptur,OH09,D,30009748,X,Extension request,2019,2020-04-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/30009748.pdf,True,0
+Marcy Kaptur,OH09,D,10037850,O,Annual Report,2019,2020-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/10037850.pdf,True,1
+Marcy Kaptur,OH09,D,30013162,X,Extension request,2020,2021-04-26,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2020/30013162.pdf,True,0
+Marcy Kaptur,OH09,D,10042389,O,Annual Report,2020,2021-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2020/10042389.pdf,True,2
+Marcy Kaptur,OH09,D,10047851,O,Annual Report,2021,2022-05-16,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/10047851.pdf,True,15
+Marcy Kaptur,OH09,D,10053332,O,Annual Report,2022,2023-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10053332.pdf,True,19
+Marcy Kaptur,OH09,D,20022886,P,Periodic Transaction Report,2023,2023-05-15,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022886.pdf,True,1
+Marcy Kaptur,OH09,D,10060371,O,Annual Report,2023,2024-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10060371.pdf,True,5
+Marcy Kaptur,OH09,D,10067506,O,Annual Report,2024,2025-05-14,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10067506.pdf,True,12
+Marcy Kaptur,OH09,D,10077103,O,Annual Report,2025,2026-05-14,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077103.pdf,True,7
+Mike Turner,OH10,R,8205707,O,Annual Report,2012,2012-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2012/8205707.pdf,False,0
+Mike Turner,OH10,R,9103039,O,Annual Report,2013,2013-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/9103039.pdf,False,0
+Mike Turner,OH10,R,10000928,O,Annual Report,2013,2014-05-09,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/10000928.pdf,True,8
+Mike Turner,OH10,R,10006300,O,Annual Report,2014,2015-05-14,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2014/10006300.pdf,True,5
+Mike Turner,OH10,R,10008601,A,Amendment,2014,2015-09-09,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2014/10008601.pdf,True,5
+Mike Turner,OH10,R,10010050,O,Annual Report,2015,2016-05-16,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2015/10010050.pdf,True,148
+Mike Turner,OH10,R,20005757,P,Periodic Transaction Report,2016,2016-08-30,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2016/20005757.pdf,True,0
+Mike Turner,OH10,R,20006851,P,Periodic Transaction Report,2017,2017-03-08,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2017/20006851.pdf,True,0
+Mike Turner,OH10,R,20006903,P,Periodic Transaction Report,2017,2017-03-16,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2017/20006903.pdf,True,0
+Mike Turner,OH10,R,10015207,O,Annual Report,2016,2017-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2016/10015207.pdf,True,106
+Mike Turner,OH10,R,20007546,P,Periodic Transaction Report,2017,2017-07-05,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2017/20007546.pdf,True,0
+Mike Turner,OH10,R,9112517,G,Gift/travel report,2018,2018-02-21,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2018/9112517.pdf,False,0
+Mike Turner,OH10,R,10020757,O,Annual Report,2017,2018-05-10,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2017/10020757.pdf,True,30
+Mike Turner,OH10,R,10025792,O,Annual Report,2018,2019-05-10,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2018/10025792.pdf,True,71
+Mike Turner,OH10,R,30011172,X,Extension request,2019,2020-04-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/30011172.pdf,True,0
+Mike Turner,OH10,R,10035476,O,Annual Report,2019,2020-07-21,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/10035476.pdf,True,21
+Mike Turner,OH10,R,30014610,X,Extension request,2020,2021-04-26,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2020/30014610.pdf,True,0
+Mike Turner,OH10,R,10040183,O,Annual Report,2020,2021-08-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2020/10040183.pdf,True,38
+Mike Turner,OH10,R,30017309,X,Extension request,2021,2022-05-16,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/30017309.pdf,True,0
+Mike Turner,OH10,R,10047026,O,Annual Report,2021,2022-07-05,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/10047026.pdf,True,28
+Mike Turner,OH10,R,8219645,X,Extension request,2022,2023-05-24,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/8219645.pdf,False,0
+Mike Turner,OH10,R,10051852,O,Annual Report,2022,2023-06-20,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10051852.pdf,True,37
+Mike Turner,OH10,R,10057584,O,Annual Report,2023,2024-05-14,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10057584.pdf,True,28
+Mike Turner,OH10,R,10066268,O,Annual Report,2024,2025-05-11,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10066268.pdf,True,24
+Mike Turner,OH10,R,10075610,O,Annual Report,2025,2026-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075610.pdf,True,20
+Shontel Brown,OH11,D,30017334,X,Extension request,2022,2022-05-16,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/30017334.pdf,True,0
+Shontel Brown,OH11,D,8219168,O,Annual Report,2022,2022-08-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/8219168.pdf,False,0
+Shontel Brown,OH11,D,30018475,X,Extension request,2022,2023-05-10,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/30018475.pdf,True,0
+Shontel Brown,OH11,D,10053753,O,Annual Report,2022,2023-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10053753.pdf,True,0
+Shontel Brown,OH11,D,30021496,X,Extension request,2023,2024-05-10,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/30021496.pdf,True,0
+Shontel Brown,OH11,D,10060560,O,Annual Report,2023,2024-08-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10060560.pdf,True,0
+Shontel Brown,OH11,D,30023816,X,Extension request,2024,2025-05-14,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/30023816.pdf,True,0
+Shontel Brown,OH11,D,10068844,O,Annual Report,2024,2025-05-16,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10068844.pdf,True,0
+Shontel Brown,OH11,D,30028007,X,Extension request,2025,2026-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/30028007.pdf,True,0
+Shontel Brown,OH11,D,10078356,O,Annual Report,2025,2026-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078356.pdf,True,0
+Troy Balderson,OH12,R,10027826,O,Annual Report,2018,2019-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2018/10027826.pdf,True,0
+Troy Balderson,OH12,R,30008491,X,Extension request,2019,2020-04-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/30008491.pdf,True,0
+Troy Balderson,OH12,R,10036857,O,Annual Report,2019,2020-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/10036857.pdf,True,0
+Troy Balderson,OH12,R,30011868,X,Extension request,2020,2021-04-26,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2020/30011868.pdf,True,0
+Troy Balderson,OH12,R,10042269,O,Annual Report,2020,2021-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2020/10042269.pdf,True,0
+Troy Balderson,OH12,R,10043807,A,Amendment,2020,2021-10-01,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2020/10043807.pdf,True,0
+Troy Balderson,OH12,R,10046351,O,Annual Report,2021,2022-05-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/10046351.pdf,True,0
+Troy Balderson,OH12,R,10052617,O,Annual Report,2022,2023-05-10,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10052617.pdf,True,0
+Troy Balderson,OH12,R,10057373,O,Annual Report,2023,2024-05-02,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10057373.pdf,True,0
+Troy Balderson,OH12,R,10068064,O,Annual Report,2024,2025-05-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10068064.pdf,True,0
+Troy Balderson,OH12,R,10072753,A,Amendment,2024,2025-12-10,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10072753.pdf,True,1
+Troy Balderson,OH12,R,10075720,O,Annual Report,2025,2026-04-17,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075720.pdf,True,0
+Emilia Sykes,OH13,D,30018241,X,Extension request,2022,2023-05-04,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/30018241.pdf,True,0
+Emilia Sykes,OH13,D,10053085,H,New filer report,2022,2023-08-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10053085.pdf,True,0
+Emilia Sykes,OH13,D,30020996,X,Extension request,2023,2024-04-29,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/30020996.pdf,True,0
+Emilia Sykes,OH13,D,10059346,O,Annual Report,2023,2024-08-10,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10059346.pdf,True,3
+Emilia Sykes,OH13,D,30023227,X,Extension request,2024,2025-05-08,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/30023227.pdf,True,0
+Emilia Sykes,OH13,D,10067735,O,Annual Report,2024,2025-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10067735.pdf,True,13
+Emilia Sykes,OH13,D,30027558,X,Extension request,2025,2026-05-11,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/30027558.pdf,True,0
+Emilia Sykes,OH13,D,10076112,O,Annual Report,2025,2026-08-11,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076112.pdf,True,0
+Emilia Sykes,OH13,D,10081639,A,Amendment,2024,2026-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10081639.pdf,True,13
+Emilia Sykes,OH13,D,10081595,A,Amendment,2025,2026-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081595.pdf,True,2
+Dave Joyce,OH14,R,8209218,O,Annual Report,2012,2012-10-17,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2012/8209218.pdf,False,0
+Dave Joyce,OH14,R,8209636,A,Amendment,2012,2013-01-08,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2012/8209636.pdf,False,0
+Dave Joyce,OH14,R,8212118,O,Annual Report,2013,2013-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/8212118.pdf,False,0
+Dave Joyce,OH14,R,8212701,A,Amendment,2013,2013-07-29,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/8212701.pdf,False,0
+Dave Joyce,OH14,R,8214953,X,Extension request,2013,2014-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/8214953.pdf,False,0
+Dave Joyce,OH14,R,8215720,O,Annual Report,2013,2014-06-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/8215720.pdf,False,0
+Dave Joyce,OH14,R,9105628,A,Amendment,2013,2014-11-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2013/9105628.pdf,False,0
+Dave Joyce,OH14,R,9105615,P,Periodic Transaction Report,2014,2014-11-13,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2014/9105615.pdf,False,0
+Dave Joyce,OH14,R,9105691,P,Periodic Transaction Report,2014,2014-12-02,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2014/9105691.pdf,False,0
+Dave Joyce,OH14,R,9106005,P,Periodic Transaction Report,2014,2015-02-11,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2014/9106005.pdf,False,0
+Dave Joyce,OH14,R,9105979,P,Periodic Transaction Report,2015,2015-02-11,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2015/9105979.pdf,False,0
+Dave Joyce,OH14,R,9106123,P,Periodic Transaction Report,2015,2015-03-06,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2015/9106123.pdf,False,0
+Dave Joyce,OH14,R,9106278,P,Periodic Transaction Report,2015,2015-04-14,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2015/9106278.pdf,False,0
+Dave Joyce,OH14,R,9106907,X,Extension request,2014,2015-05-29,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2014/9106907.pdf,False,0
+Dave Joyce,OH14,R,9107282,O,Annual Report,2014,2015-07-14,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2014/9107282.pdf,False,0
+Dave Joyce,OH14,R,9107804,A,Amendment,2014,2015-10-28,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2014/9107804.pdf,False,0
+Dave Joyce,OH14,R,9108261,P,Periodic Transaction Report,2015,2016-02-01,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2015/9108261.pdf,False,0
+Dave Joyce,OH14,R,9108295,P,Periodic Transaction Report,2015,2016-02-05,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2015/9108295.pdf,False,0
+Dave Joyce,OH14,R,9108420,P,Periodic Transaction Report,2016,2016-03-07,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2016/9108420.pdf,False,0
+Dave Joyce,OH14,R,9109031,X,Extension request,2015,2016-05-25,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2015/9109031.pdf,False,0
+Dave Joyce,OH14,R,9109402,O,Annual Report,2015,2016-06-02,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2015/9109402.pdf,False,0
+Dave Joyce,OH14,R,9109554,P,Periodic Transaction Report,2016,2016-06-24,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2016/9109554.pdf,False,0
+Dave Joyce,OH14,R,9109834,A,Amendment,2015,2016-08-10,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2015/9109834.pdf,False,0
+Dave Joyce,OH14,R,30003177,X,Extension request,2016,2017-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2016/30003177.pdf,True,0
+Dave Joyce,OH14,R,10015835,O,Annual Report,2016,2017-06-21,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2016/10015835.pdf,True,25
+Dave Joyce,OH14,R,30003516,X,Extension request,2016,2017-07-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2016/30003516.pdf,True,0
+Dave Joyce,OH14,R,20005383,P,Periodic Transaction Report,2017,2017-07-26,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2017/20005383.pdf,True,0
+Dave Joyce,OH14,R,9112012,X,Extension request,2016,2017-11-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2016/9112012.pdf,False,0
+Dave Joyce,OH14,R,10018847,A,Amendment,2016,2017-12-06,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2016/10018847.pdf,True,12
+Dave Joyce,OH14,R,10019556,A,Amendment,2016,2017-12-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2016/10019556.pdf,True,12
+Dave Joyce,OH14,R,30004684,X,Extension request,2017,2018-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2017/30004684.pdf,True,0
+Dave Joyce,OH14,R,10021991,O,Annual Report,2017,2018-06-14,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2017/10021991.pdf,True,33
+Dave Joyce,OH14,R,10024044,A,Amendment,2017,2018-10-09,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2017/10024044.pdf,True,33
+Dave Joyce,OH14,R,20008517,P,Periodic Transaction Report,2019,2019-05-08,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2019/20008517.pdf,True,64
+Dave Joyce,OH14,R,30005425,X,Extension request,2018,2019-05-09,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2018/30005425.pdf,True,0
+Dave Joyce,OH14,R,10026968,O,Annual Report,2018,2019-06-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2018/10026968.pdf,True,44
+Dave Joyce,OH14,R,10029416,A,Amendment,2018,2019-10-17,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2018/10029416.pdf,True,44
+Dave Joyce,OH14,R,30009729,X,Extension request,2019,2020-04-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/30009729.pdf,True,0
+Dave Joyce,OH14,R,20014973,P,Periodic Transaction Report,2020,2020-07-30,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/20014973.pdf,True,29
+Dave Joyce,OH14,R,10037372,O,Annual Report,2019,2020-08-26,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2019/10037372.pdf,True,29
+Dave Joyce,OH14,R,30013141,X,Extension request,2020,2021-04-26,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2020/30013141.pdf,True,0
+Dave Joyce,OH14,R,20018692,P,Periodic Transaction Report,2021,2021-07-27,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20018692.pdf,True,15
+Dave Joyce,OH14,R,10041841,O,Annual Report,2020,2021-07-30,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2020/10041841.pdf,True,16
+Dave Joyce,OH14,R,20019546,P,Periodic Transaction Report,2021,2021-09-30,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20019546.pdf,True,2
+Dave Joyce,OH14,R,30017131,X,Extension request,2021,2022-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/30017131.pdf,True,0
+Dave Joyce,OH14,R,20021183,P,Periodic Transaction Report,2022,2022-06-09,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021183.pdf,True,2
+Dave Joyce,OH14,R,20021184,P,Periodic Transaction Report,2022,2022-06-09,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021184.pdf,True,1
+Dave Joyce,OH14,R,30017552,X,Extension request,2021,2022-06-23,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/30017552.pdf,True,0
+Dave Joyce,OH14,R,30017625,X,Extension request,2021,2022-07-18,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/30017625.pdf,True,0
+Dave Joyce,OH14,R,10048847,O,Annual Report,2021,2022-08-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/10048847.pdf,True,2
+Dave Joyce,OH14,R,30018488,X,Extension request,2022,2023-05-10,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/30018488.pdf,True,0
+Dave Joyce,OH14,R,10053790,O,Annual Report,2022,2023-08-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10053790.pdf,True,3
+Dave Joyce,OH14,R,30021821,X,Extension request,2023,2024-05-14,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/30021821.pdf,True,0
+Dave Joyce,OH14,R,20021523,P,Periodic Transaction Report,2024,2024-08-06,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20021523.pdf,True,12
+Dave Joyce,OH14,R,10061272,O,Annual Report,2023,2024-08-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10061272.pdf,True,9
+Dave Joyce,OH14,R,20026440,P,Periodic Transaction Report,2024,2024-12-18,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20026440.pdf,True,1
+Dave Joyce,OH14,R,20026736,P,Periodic Transaction Report,2025,2025-02-07,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026736.pdf,True,1
+Dave Joyce,OH14,R,30023760,X,Extension request,2024,2025-05-14,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/30023760.pdf,True,0
+Dave Joyce,OH14,R,10068786,O,Annual Report,2024,2025-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10068786.pdf,True,2
+Dave Joyce,OH14,R,30028151,X,Extension request,2025,2026-05-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/30028151.pdf,True,0
+Dave Joyce,OH14,R,10078592,O,Annual Report,2025,2026-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078592.pdf,True,1
+Mike Carey,OH15,R,30014953,X,Extension request,2021,2021-06-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/30014953.pdf,True,0
+Mike Carey,OH15,R,10041252,A,Amendment,2021,2021-08-03,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2021/10041252.pdf,True,0
+Mike Carey,OH15,R,8218823,X,Extension request,2022,2022-05-17,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/8218823.pdf,False,0
+Mike Carey,OH15,R,10050139,H,New filer report,2022,2022-08-12,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10050139.pdf,True,0
+Mike Carey,OH15,R,8219677,X,Extension request,2022,2023-05-24,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/8219677.pdf,False,0
+Mike Carey,OH15,R,10053836,O,Annual Report,2022,2023-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2022/10053836.pdf,True,0
+Mike Carey,OH15,R,30021353,X,Extension request,2023,2024-05-09,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/30021353.pdf,True,0
+Mike Carey,OH15,R,10060281,O,Annual Report,2023,2024-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10060281.pdf,True,98
+Mike Carey,OH15,R,8220885,X,Extension request,2024,2025-05-09,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/8220885.pdf,False,0
+Mike Carey,OH15,R,10072075,O,Annual Report,2024,2025-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10072075.pdf,True,23
+Mike Carey,OH15,R,9115739,X,Extension request,2025,2026-04-15,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9115739.pdf,False,0
+Mike Carey,OH15,R,10081577,O,Annual Report,2025,2026-08-13,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081577.pdf,True,16
+Mike Carey,OH15,R,10081686,A,Amendment,2025,2026-08-18,https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081686.pdf,True,69

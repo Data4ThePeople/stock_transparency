@@ -1,9 +1,20 @@
 # stock_transparency
 
 Trades disclosed by members of Congress, pulled from the House Clerk's
-financial disclosure filings. First member: Rep. Joyce Beatty (OH-03).
+financial disclosure filings. Covers the 15 current members of Ohio's U.S.
+House delegation, with a deeper look at Rep. Joyce Beatty (OH-03).
 
 ## What's here
+
+- `scripts/build_delegation.py`: builds the Ohio House delegation files. It
+  parses electronic periodic transaction reports and Schedule B of electronic
+  annual reports, adds hand-typed trades from scanned forms in `data/manual/`,
+  keeps each trade once across filings, and writes:
+  - `output/ohio_house_trades.csv`: one row per trade, with source link.
+  - `output/ohio_house_summary.csv` and `output/ohio_house_summary.md`: counts
+    per member.
+  - `data/ohio_house_filings_index.csv`: every filing found, and whether it
+    has a text layer.
 
 - `scripts/build_trades.py`: downloads the Clerk's yearly filing indexes and a
   member's filings, parses the transactions schedule of each electronic annual
@@ -25,7 +36,8 @@ House Clerk financial disclosures, https://disclosures-clerk.house.gov
 ## Rebuild
 
 ```bash
-python3 scripts/build_trades.py --last Beatty --first Joyce
+python3 scripts/build_delegation.py              # Ohio House delegation
+python3 scripts/build_trades.py --last Beatty --first Joyce   # one member
 ```
 
 Needs `pdfplumber`. Scanned filings have no text layer; their trades must be
