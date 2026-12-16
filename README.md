@@ -4,6 +4,8 @@ Trades disclosed by members of Congress, pulled from the House Clerk's
 financial disclosure filings. Covers the 15 current members of Ohio's U.S.
 House delegation, with a deeper look at Rep. Joyce Beatty (OH-03).
 
+Interactive viz: https://data4thepeople.github.io/stock_transparency/dist/index.html
+
 ## What's here
 
 - `scripts/build_delegation.py`: builds the Ohio House delegation files. It
