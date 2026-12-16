@@ -1,0 +1,110 @@
+Filing ID #10002621
+f D r
+inancial iScloSure ePort
+Clerk of the House of Representatives • Legislative Resource Center • B-106 Cannon Building • Washington, DC 20515
+filer information
+name: Mrs. Joyce Beatty
+Status: Member
+State/District: OH03
+filing information
+filing type: Amendment Report
+filing year: 2013
+filing Date: 05/15/2014
+ScHeDule a: aSSetS anD "unearneD" income
+asset owner value of asset income income tx. >
+type(s) $1,000?
+American Express Company (AXP) $1,001 - $15,000 Dividends $201 - gfedc
+$1,000
+Cardinal Health, Inc. (CAH) $1,001 - $15,000 Dividends $1,001 - gfedc
+$2,500
+CareFusion Corporation (CFN) $1,001 - $15,000 Dividends $1 - $200 gfedc
+Columbus Municipal Credit Union $1,001 - $15,000 Interest $201 - gfedc
+$1,000
+Corinthian Baptist Church Credit Union $1,001 - $15,000 Interest $1 - $200 gfedc
+Facebook, Inc. - Class A (FB) $1,001 - $15,000 Dividends None gfedc
+Federal Home Loan Mortgage Corporation (FMCC) $1,001 - $15,000 Dividends None gfedc
+Fifth Third Bank $100,001 - Interest $2,501 - gfedc
+$250,000 $5,000
+asset owner value of asset income income tx. >
+type(s) $1,000?
+Fifth Third Saving Accounts $1,000,001 - Interest $2,501 - gfedc
+$5,000,000 $5,000
+Huntington Bancshares Incorporated (HBAN) $1,001 - $15,000 Dividends $1 - $200 gfedc
+IRA cash $50,001 - None gfedc
+$100,000
+iShares MSCI Singapore Index Fund (EWS) $1,001 - $15,000 Dividends $1 - $200 gfedc
+Joyce & Otto Beatty Scholarship Fund $15,001 - $50,000 Interest None gfedc
+Joyce Beatty & Assoc. DPA Pieces $100,001 - None gfedc
+$250,000
+DESCRIPTION: This is my asset value in store
+JP Morgan Chase $1,001 - $15,000 Dividends $1 - $200 gfedc
+JP Morgan Chase & Co. (JPM) $1,001 - $15,000 Dividends $1 - $200 gfedc
+Key $50,001 - Interest $201 - gfedc
+$100,000 $1,000
+Microsoft Corporation (MSFT) $1,001 - $15,000 Dividends $1 - $200 gfedc
+Mortgage Carried for Eric Carmicheal None None gfedc
+LOCATION: Columbus/Franklin, OH, US
+NASDAQ Premium Income and Growth Fund Inc. $1,001 - $15,000 Dividends $201 - gfedc
+(QQQX) $1,000
+Nuveen Quality Preferred Income Fund 2 Shares of $1,001 - $15,000 Dividends $1 - $200 gfedc
+Beneficial Interest (JPS)
+Ohio Credit Union $1,001 - $15,000 Interest $1 - $200 gfedc
+PNC $100,001 - Interest $2,501 - gfedc
+$250,000 $5,000
+Source Capital, Inc. (SOR) $1,001 - $15,000 Dividends $201 - gfedc
+$1,000
+asset owner value of asset income income tx. >
+type(s) $1,000?
+Southern Company (SO) $1,001 - $15,000 Dividends $1 - $200 gfedc
+Touchstone Flexible Income Fund $1,001 - $15,000 Dividends $1 - $200 gfedc
+US Saving Bonds $15,001 - $50,000 None gfedc
+DESCRIPTION: This is my EE US Saving Bonds
+ScHeDule b: tranSactionS
+asset owner Date tx. amount cap.
+type gains >
+$200?
+1620 E. Broad St. 06/28/2013 S $15,001 - $50,000 gfedc
+LOCATION: Columbus/Franklin, OH, US
+229-241 S. High St 12/13/2013 S $1,000,001 - gfedcb
+$5,000,000
+LOCATION: Columbus/Franklin, OH, US
+4226 Edison Street 12/30/2013 S $1,001 - $15,000 gfedc
+LOCATION: Dayton/Montgomery, OH, US
+ScHeDule c: earneD income
+Source type amount
+Joyce Beatty & Associates, Inc Employment $12,000
+Ohio Public Employees Retirment System Retiremebnt $253,323.12
+Otto Beatty Law Office Spouse's employment N/A
+State of Ohio Public Employees Retirement Spouse retirement N/A
+Beatty Real Estate Spouse salary N/A
+Key Bank Spouse Stipend meeting $1,500
+ScHeDule D: liabilitieS
+None disclosed.
+ScHeDule e: PoSitionS
+None disclosed.
+ScHeDule f: agreementS
+None disclosed.
+ScHeDule g: giftS
+None disclosed.
+ScHeDule H: travel PaymentS anD reimburSementS
+trip Details inclusions
+Source Start end Date itinerary lodging? food? family?
+Date
+American Heart Association 02/20/2013 02/21/2013 Columbus - Dallas - Columbus gfedcb gfedc gfedc
+National Board Meeting
+ScHeDule i: PaymentS maDe to cHarity in lieu of Honoraria
+None disclosed.
+excluSionS of SPouSe, DePenDent, or truSt information
+iPo: Did you purchase any shares that were allocated as a part of an Initial Public Offering?
+nmlkj Yes nmlkji No
+trusts: Details regarding "Qualified Blind Trusts" approved by the Committee on Ethics and certain other "excepted trusts" need not
+be disclosed. Have you excluded from this report details of such a trust benefiting you, your spouse, or dependent child?
+nmlkj Yes nmlkji No
+exemption: Have you excluded from this report any other assets, "unearned" income, transactions, or liabilities of a spouse or
+dependent child because they meet all three tests for exemption?
+nmlkj Yes nmlkji No
+commentS
+certification anD Signature
+gfedcb I CERTIFY that the statements I have made on the attached Financial Disclosure Report are true, complete, and correct to the
+best of my knowledge and belief.
+Digitally Signed: Mrs. Joyce Beatty , 05/15/2014

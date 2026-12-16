@@ -1,0 +1,3 @@
+member,filing_type,doc_id,filing_date,asset,asset_type,owner,transaction_type,transaction_date,notification_date,amount_range,source_url,note
+Joyce Beatty,Periodic Transaction Report,9114410,2019-02-21,Attis Industries Inc. common stock (ATIS),Stock,Not marked,Purchase,2019-01-18,2019-01-23,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2019/9114410.pdf,Scanned paper form; transcribed by hand
+Joyce Beatty,Periodic Transaction Report,9115041,2019-06-12,Uber Technologies Inc. common stock (UBER),Stock,Not marked,Purchase,2019-05-10,2019-05-14,"$15,001 - $50,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2019/9115041.pdf,Scanned paper form; transcribed by hand. IPO allocation box marked No
