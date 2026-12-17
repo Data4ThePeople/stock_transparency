@@ -1,12 +1,43 @@
 # stock_transparency
 
-Trades disclosed by members of Congress, pulled from the House Clerk's
-financial disclosure filings. Covers the 15 current members of Ohio's U.S.
-House delegation, with a deeper look at Rep. Joyce Beatty (OH-03).
+Trades disclosed by members of Congress, pulled from House and Senate
+financial disclosure filings, with each member's committee seats and a flag
+for trades in industries their committees oversee. Covers every senator and
+representative from the 50 states who served in the 119th Congress, with a
+closer look at Ohio's delegation and Rep. Joyce Beatty (OH-03).
 
-Interactive viz: https://data4thepeople.github.io/stock_transparency/dist/index.html
+Interactive viz, all of Congress: https://data4thepeople.github.io/stock_transparency/dist/congress/index.html
 
-## What's here
+Interactive viz, Ohio House delegation: https://data4thepeople.github.io/stock_transparency/dist/index.html
+
+## All of Congress (`scripts/national/`)
+
+Run in this order:
+
+- `roster.py`: every member of the 119th Congress from the 50 states, from
+  congress-legislators, matched to their House Clerk filings by state and
+  name (`data/national/members.csv`, `data/national/house_filings.csv`).
+- `house_fetch.py`: downloads and parses each House filing, with the same
+  parser as the Ohio build. PDFs and parsed results are cached and not kept in
+  git; every trade links to its PDF on the Clerk's site.
+- `senate_fetch.py`: searches the Senate's Electronic Financial Disclosure
+  site for each senator and reads the transaction tables of electronic
+  periodic transaction reports and annual reports. The site asks each visitor
+  to agree to its terms of use (no commercial use other than news media, no
+  credit ratings, no soliciting money); this project is news media
+  publishing to the public.
+- `committees.py`: each member's House and Senate committee seats, once a
+  quarter since 2013 (`data/national/assignments.csv`).
+- `build.py`: keeps each trade once across filings and writes
+  `output/national/trades.csv.gz`, `members.csv` (counts per member) and
+  `filings.csv`.
+- `../fetch_sectors.py output/national/trades.csv.gz data/sectors/stock_sic_national.csv`:
+  SEC industry codes for every traded company.
+- `flags.py`: committee overlap flags (`output/national/overlaps.csv`).
+- `build_viz.py` and `build_still.py`: `dist/congress/index.html` and its still
+  picture `dist/congress/congress-trades.png`.
+
+## Ohio House delegation
 
 - `scripts/build_delegation.py`: builds the Ohio House delegation files. It
   parses electronic periodic transaction reports and Schedule B of electronic
@@ -46,6 +77,8 @@ Interactive viz: https://data4thepeople.github.io/stock_transparency/dist/index.
 
 - House Clerk financial disclosures, https://disclosures-clerk.house.gov
   (yearly index files and filing PDFs).
+- Senate financial disclosures, https://efdsearch.senate.gov (Senate Office
+  of Public Records).
 - Committee rosters: the unitedstates/congress-legislators project
   (https://github.com/unitedstates/congress-legislators), read from its git
   history once a quarter.
@@ -55,6 +88,9 @@ Interactive viz: https://data4thepeople.github.io/stock_transparency/dist/index.
 ## Rebuild
 
 ```bash
+for s in roster house_fetch senate_fetch committees build; do python3 scripts/national/$s.py; done
+python3 scripts/fetch_sectors.py output/national/trades.csv.gz data/sectors/stock_sic_national.csv
+python3 scripts/national/flags.py && python3 scripts/national/build_viz.py && python3 scripts/national/build_still.py
 python3 scripts/build_delegation.py              # Ohio House delegation
 python3 scripts/fetch_committees.py              # committee seats
 python3 scripts/fetch_sectors.py                 # company industries (SEC)
@@ -78,3 +114,11 @@ added to `data/manual_scanned_trades.csv` by hand.
   the trade date. It is not a finding that the member broke a rule or traded
   on information the public did not have. Only stocks, and funds whose names
   name one industry, can be flagged.
+- In the national build, a quarterly roster snapshot is used for a member only
+  if it lists at least 70% of the most seats that member has in any snapshot
+  of the same Congress, because some snapshots leave out subcommittee seats.
+- Scanned paper filings have no text layer and are not read in the national
+  build, except Ohio's House members' scans, which were typed in by hand. Each
+  member's count of unread scanned filings is in `output/national/members.csv`.
+- Bank-issued structured notes (autocallable or market-linked notes) are
+  counted as "Other," not as stock in the issuing bank.

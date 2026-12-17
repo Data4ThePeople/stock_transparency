@@ -6,3 +6,11 @@ data/sectors/submissions/
 data/sectors/company_tickers.json
 data/committees/raw/
 data/committees/legislators-current.yaml
+
+# National build caches (the Clerk and Senate URLs are kept for every trade)
+data/national/pdfs/
+data/national/parsed/
+data/national/senate_html/
+data/national/.senate_cookies
+data/national/pdfs/
+data/committees/legislators-historical.yaml

@@ -15,7 +15,7 @@ The SEC's full name list (cik-lookup-data.txt) covers companies no longer listed
 
 Usage: python3 scripts/fetch_sectors.py
 """
-import csv, json, os, re, subprocess, sys, time
+import csv, json, os, re, subprocess, sys, time, gzip
 
 sys.path.insert(0, os.path.expanduser("~/.claude/d4tp-process"))
 from d4tp_env import load_env, get_key
@@ -76,7 +76,10 @@ def main():
         parts = line.rstrip("\n").rsplit(":", 2)
         if len(parts) == 3 and parts[0]:
             all_names.setdefault(clean(parts[0]), []).append(parts[1])
-    trades = list(csv.DictReader(open(f"{ROOT}/output/ohio_house_trades.csv")))
+    src = sys.argv[1] if len(sys.argv) > 1 else f"{ROOT}/output/ohio_house_trades.csv"
+    dest = sys.argv[2] if len(sys.argv) > 2 else f"{OUT}/stock_sic.csv"
+    opener = gzip.open if src.endswith(".gz") else open
+    trades = list(csv.DictReader(opener(src, "rt")))
     assets = sorted({r["asset"] for r in trades if r["asset_class"] == "Stock"})
     rows, missing = [], 0
     for a in assets:
@@ -108,7 +111,7 @@ def main():
         sub = json.load(open(p)) if p else {}
         rows.append({"asset": a, "ticker": t or hit["ticker"], "cik": cik, "sec_name": hit["title"],
                      "sic": sub.get("sic", ""), "sic_description": sub.get("sicDescription", ""), "matched_by": how})
-    with open(f"{OUT}/stock_sic.csv", "w", newline="") as fh:
+    with open(dest, "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
     print(len(assets), "stock assets;", len(assets) - missing, "matched;", missing, "without an SEC match")
 

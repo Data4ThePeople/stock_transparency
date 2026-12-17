@@ -13,7 +13,7 @@ Method:
      date: the latest complete snapshot on or before it in the same Congress, or the first complete
      one after it when the Congress has just begun.
   3. COMMITTEE_SECTORS below lists the sectors each committee or subcommittee oversees, from the
-     House rules on committee jurisdiction. A full-committee seat counts for the whole
+     House and Senate rules on committee jurisdiction. A full-committee seat counts for the whole
      committee's list. Appropriations counts only by subcommittee, because its subcommittees
      each write one spending bill.
   4. A trade is flagged when its sector is on the list for one of the member's seats.
@@ -102,11 +102,21 @@ COMMITTEE_SECTORS = [
     (r"Oversight", r"Energy Policy", [ENERGY], "Oversight of energy policy"),
     (r"Oversight", r"Cybersecurity, Information Technology", [TECH], "Federal technology and cybersecurity"),
     (r"Oversight", r"Transportation and Public Assets", [TRANSPORT], "Oversight of transportation agencies"),
+    # Senate committees
+    (r"Agriculture, Nutrition", "", [FOOD], "Farm programs, food and nutrition, agricultural chemicals"),
+    (r"Banking, Housing", "", [FIN, RE_], "Banks, securities, insurance, housing finance"),
+    (r"Commerce, Science, and Transportation", "", [TELECOM, TECH, TRANSPORT],
+     "Telecom, internet commerce, aviation, rail, shipping and consumer products"),
+    (r"Environment and Public Works", "", [CONSTR, TRANSPORT, CHEM], "Highways, public works and the EPA"),
+    (r"Committee on Finance$", "", [HEALTH], "Medicare, Medicaid and health tax policy"),
+    (r"Health, Education, Labor", "", [HEALTH], "Health care, drugs and medical devices"),
+    (r"Homeland Security and Governmental", "", [DEFENSE, CYBER], "Border and transportation security, cybersecurity"),
+    (r"Judiciary", r"Privacy, Technology", [TECH], "Technology and privacy law"),
     (r"Appropriations", r"^Agriculture", [FOOD, HEALTH], "Spending for USDA and the FDA"),
     (r"Appropriations", r"^Commerce, Justice, Science", [DEFENSE], "Spending for NASA and the Commerce Department"),
     (r"Appropriations", r"^Defense", [DEFENSE], "Defense spending"),
     (r"Appropriations", r"^Energy and Water", [ENERGY], "Spending for the Energy Department and Army Corps"),
-    (r"Appropriations", r"^Financial Services", [FIN, TELECOM], "Spending for Treasury, the SEC and the FCC"),
+    (r"Appropriations", r"^Financial Service", [FIN, TELECOM], "Spending for Treasury, the SEC and the FCC"),
     (r"Appropriations", r"^Homeland Security", [DEFENSE, CYBER], "Homeland Security spending"),
     (r"Appropriations", r"^Interior", [ENERGY, MINING, CHEM], "Spending for Interior and the EPA"),
     (r"Appropriations", r"^Labor, Health", [HEALTH, EDU], "Spending for health and education agencies"),
@@ -138,6 +148,7 @@ def congress(day):
 
 
 def seat_sectors(committee, sub):
+    sub = re.sub(r"^Departments? of (the )?", "", sub or "")  # Senate subcommittee names
     out = []
     for cpat, spat, secs, why in COMMITTEE_SECTORS:
         if not re.search(cpat, committee):

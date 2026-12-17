@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Congress members' disclosed trades and committee seats</title>
+<meta name="description" content="Stock, fund and other trades disclosed by every member of the 119th Congress since 2013, with their committee seats and trades in industries their committees oversee.">
+<style>
+/* ==== d4tp_chart.css (pasted from ~/.claude/d4tp-process; do not edit here) ==== */
+/*__D4CSS__*/
+/* ==== this viz ==== */
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #fff; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px; }
+.legend .buy { color: var(--d4-s1-text); }
+.legend .sell { color: var(--d4-s2-text); }
+.legend .flag { color: var(--d4-s7-text); }
+.caption { margin: 2px 0 0; font-size: 14px; font-style: italic; color: var(--d4-text-muted); }
+.page-only { display: none; }
+html:not(.embed) .page-only { display: block; }
+.d4-controls { flex-wrap: wrap; }
+input.search {
+  font: inherit; font-size: 15px; color: var(--d4-text); min-height: 32px; width: 200px; padding: 4px 8px;
+  border: 1px solid var(--d4-grid-strong, #c9ced4); border-radius: var(--d4-radius); background: var(--d4-bg);
+}
+
+/* State tile map: picks a state */
+.overview { display: grid; grid-template-columns: minmax(0, 400px) 1fr; gap: 12px 28px; align-items: start; }
+.tiles { display: grid; grid-template-columns: repeat(11, 1fr); gap: 3px; }
+.tile {
+  aspect-ratio: 1; display: flex; align-items: center; justify-content: center; padding: 0;
+  border: 1px solid transparent; border-radius: 2px; font: inherit; font-size: 12px; font-weight: 600;
+  cursor: pointer; min-height: 32px;
+}
+.tile:hover { outline: 2px solid var(--d4-text); outline-offset: -1px; }
+.tile[aria-pressed="true"] { outline: 3px solid var(--d4-s7); outline-offset: -2px; }
+.maplegend { margin: 6px 0 0; font-size: 13px; color: var(--d4-text-muted); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.maplegend i { display: inline-block; width: 16px; height: 12px; }
+.totals { display: flex; flex-direction: column; gap: 8px; }
+.totals p { margin: 0; }
+.big { font-size: 15px; }
+.big b { font-size: 22px; font-weight: 700; display: block; line-height: 1.15; }
+.big .fl { color: var(--d4-s7-text); }
+.where { font-size: 15px; font-weight: 600; }
+.where .d4-button { margin-left: 8px; }
+
+.list { display: flex; flex-direction: column; border-top: 1px solid var(--d4-grid); }
+.mem { border-bottom: 1px solid var(--d4-grid); }
+.mem-head {
+  display: grid; grid-template-columns: 240px 230px 1fr 20px; align-items: center; gap: 4px 16px;
+  width: 100%; min-height: 48px; padding: 6px 4px; border: 0; background: none; color: inherit;
+  font: inherit; text-align: left; cursor: pointer;
+}
+.mem-head:hover { background: var(--d4-bg-subtle); }
+.mem-head[aria-expanded="true"] { background: var(--d4-accent-subtle); }
+.mem-name { font-weight: 600; }
+.mem-name small { font-weight: 400; color: var(--d4-text-muted); font-size: 14px; margin-left: 4px; }
+.mem-stats { font-size: 14px; color: var(--d4-text-muted); }
+.mem-stats b { color: var(--d4-text); font-weight: 600; }
+.mem-stats .fl { color: var(--d4-s7-text); font-weight: 600; }
+.mem-stats .unread { font-style: italic; }
+svg.strip { display: block; width: 100%; height: 40px; overflow: visible; }
+.chev { width: 16px; height: 16px; background: var(--d4-accent);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat; }
+.mem-head[aria-expanded="true"] .chev { transform: rotate(180deg); }
+.mem-body { padding: 8px 4px 18px; display: flex; flex-direction: column; gap: 10px; }
+.mem-body[hidden] { display: none; }
+.wrap > *, .list > *, .mem-body > * { min-width: 0; max-width: 100%; }
+.mem-head > * { min-width: 0; }
+.more { padding: 10px 4px; }
+.facts { margin: 0; padding-left: 18px; font-size: 15px; }
+.facts li { margin: 2px 0; }
+.chartbox { position: relative; }
+svg.detail { display: block; width: 100%; overflow: visible; }
+svg text { font-family: var(--d4-font-body); }
+.detail .clab { fill: var(--d4-text); font-size: 13px; }
+.detail .lead { fill: var(--d4-s3-text); font-size: 13px; font-weight: 600; }
+.detail .ptitle { fill: var(--d4-text); font-size: 14px; font-weight: 600; }
+.tblwrap { max-height: 380px; overflow: auto; border: 1px solid var(--d4-grid); }
+.tblwrap td, .tblwrap th { text-align: left; white-space: normal; vertical-align: top; }
+.tblwrap td.num { white-space: nowrap; }
+.tblwrap tr.flagged td { background: #fdf3ea; }
+.tblwrap .why { color: var(--d4-s7-text); font-weight: 600; }
+.tblwrap .muted { color: var(--d4-text-muted); font-size: 13px; }
+.empty { color: var(--d4-text-muted); font-size: 14px; margin: 0; padding: 12px 4px; }
+.d4-tooltip .row { margin: 1px 0; }
+.d4-tooltip .buy { color: var(--d4-s1-text); font-weight: 600; }
+.d4-tooltip .sell { color: var(--d4-s2-text); font-weight: 600; }
+.d4-tooltip .why { color: var(--d4-s7-text); font-weight: 600; }
+.d4-footer { border-top: 1px solid var(--d4-grid); padding-top: 6px; }
+.d4-footer .links { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0 16px; }
+
+/* Inside the article frame: the frame never scrolls; the member list does */
+html.embed, html.embed body { height: 100%; overflow: hidden; }
+html.embed .wrap { height: 100%; max-width: none; gap: 6px; }
+html.embed .list { flex: 1 1 auto; min-height: 0; overflow: auto; }
+@container (max-width: 899px) {
+  .mem-head { grid-template-columns: 220px 1fr 20px; }
+  svg.strip { grid-column: 1 / span 2; grid-row: 2; }
+  .chev { grid-row: 1; grid-column: 3; }
+}
+@container (max-width: 699px) {
+  .wrap { padding: 16px; }
+  .overview { grid-template-columns: 1fr; }
+  .mem-head { grid-template-columns: 1fr 20px; }
+  .mem-name, .mem-stats { grid-column: 1; }
+  svg.strip { grid-column: 1 / span 2; grid-row: auto; }
+  .chev { grid-row: 1; grid-column: 2; }
+  .tblwrap table { min-width: 640px; }
+  input.search, select.d4-menu { font-size: 16px; }
+  .tile { font-size: 12px; min-height: 32px; }
+}
+/* Phones: the state menu picks the state; tiles would be too small to tap */
+@container (max-width: 479px) { .tiles, .maplegend { display: none !important; } }
+/* Short frames: the map gives its room to the list; the state menu still picks a state */
+html.embed .short .tiles, html.embed .short .maplegend { display: none; }
+html.embed .short .overview { grid-template-columns: 1fr; }
+</style>
+</head>
+<body>
+<div class="wrap d4-viz" id="wrap">
+  <header class="page-only">
+    <p class="d4-kicker">Members of Congress: disclosed trades and committee seats</p>
+    <p class="caption">Trades reported by every member of the 119th Congress while in office, January 2013 to <span id="cap-through"></span>. Pick a state or search a name, then click a member for details.</p>
+  </header>
+
+  <div class="top">
+    <div class="d4-controls">
+      <input class="search" id="q" type="search" placeholder="Search a name" aria-label="Search members by name">
+      <select class="d4-menu" id="state" aria-label="State"><option value="">All states</option></select>
+      <div class="d4-seg" role="radiogroup" aria-label="Chamber">
+        <label><input type="radio" name="ch" value="" checked>Both</label>
+        <label><input type="radio" name="ch" value="H">House</label>
+        <label><input type="radio" name="ch" value="S">Senate</label>
+      </div>
+      <div class="d4-seg" role="radiogroup" aria-label="Which trades">
+        <label><input type="radio" name="view" value="all" checked>All trades</label>
+        <label><input type="radio" name="view" value="stock">Stocks</label>
+        <label><input type="radio" name="view" value="flag">Flagged</label>
+      </div>
+      <select class="d4-menu" id="sort" aria-label="Sort members">
+        <option value="trades">Most trades</option>
+        <option value="flag">Most flagged</option>
+        <option value="late">Most reported late</option>
+        <option value="name">By state and name</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="overview" id="overview">
+    <div>
+      <div class="tiles" id="tiles" role="group" aria-label="Pick a state"></div>
+      <p class="maplegend" id="maplegend"></p>
+    </div>
+    <div class="totals">
+      <p class="where" id="where"></p>
+      <p class="big" id="totals"></p>
+      <ul class="d4-legend legend" aria-label="Key">
+        <li class="buy">Purchases</li>
+        <li class="sell">Sales</li>
+        <li class="flag">Circled or orange: industry their committee oversees</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="list" id="list"></div>
+
+  <p class="d4-footer" id="footer">
+    <span>Built by <b>Data 4 The People</b>. Sources: House Clerk, Senate Office of Public Records, SEC, congress-legislators. <span id="through"></span></span>
+    <span class="links">
+      <button class="d4-disclose" id="notes-btn" aria-expanded="false" aria-controls="notes">Notes and disclaimers</button>
+      <a href="https://github.com/Data4ThePeople/stock_transparency#readme" target="_blank" rel="noopener">How we built this</a>
+    </span>
+  </p>
+
+  <div class="d4-notes" id="notes" hidden>
+    <p><strong>Who is included.</strong> Every senator and representative from
+    the 50 states who served in the 119th Congress, which began January 3, 2025,
+    including members who have since left. Trades are counted while the person
+    was in Congress, from January 2013 on.</p>
+    <p><strong>What a flag means.</strong> A flagged trade is a stock, or a
+    fund that invests in one industry, in an industry overseen by a committee or
+    subcommittee the member sat on that day. It shows an overlap of subject
+    matter. It is not a finding that the member broke a rule, knew anything the
+    public did not, or traded because of committee work.</p>
+    <p><strong>How industries are assigned.</strong> Stocks get an industry from
+    the company's SEC industry code. Funds get one only when the fund's name
+    names a single industry, such as a health care ETF. Broad funds, bonds, real
+    estate and private businesses are not flagged.</p>
+    <p><strong>How committees are matched.</strong> Each committee's subject
+    areas come from the House and Senate rules on committee jurisdiction,
+    simplified into industry groups. A full-committee seat counts for the whole
+    committee. Appropriations counts only by subcommittee. Committee seats come
+    from quarterly snapshots of the congress-legislators project, using the
+    roster in effect on the trade date. The full rule list is in the project's
+    files.</p>
+    <p><strong>What the filings show.</strong> Members report trades in dollar
+    ranges, not exact amounts, on periodic transaction reports and on yearly
+    reports. A trade on more than one filing is counted once. House filings are
+    read from the Clerk's PDFs; Senate filings from the Senate's electronic
+    reports. Scanned paper filings are counted but not read, except for Ohio's
+    House members, whose scans were typed in by hand. A member's details list
+    how many scanned filings were not read. Text read from PDFs can contain
+    errors; each trade links to its filing.</p>
+    <p><strong>"Reported more than 45 days after the trade"</strong> compares
+    the trade date with the date the periodic report was filed. The STOCK Act
+    sets 45 days as the outer limit. The filings do not say why a report came
+    late.</p>
+    <p><strong>The small bar charts</strong> count trades per quarter on a
+    compressed scale: a full-height bar is 50 or more trades. Senate filing
+    links open the Senate's site, which asks readers to accept its terms of use
+    first.</p>
+    <p>On the detail chart, arrow keys move from trade to trade when it has focus.</p>
+  </div>
+</div>
+
+<script>
+/*__DATA__*/
+
+(function () {
+  'use strict';
+  const framed = (function () { try { return window.self !== window.top; } catch (e) { return true; } })();
+  if (framed) document.documentElement.classList.add('embed');
+
+  const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const DAY = 86400000, T0 = Date.UTC(2013, 0, 1), T1 = Date.UTC(2027, 0, 1);
+  const parse = s => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10));
+  const iso = ms => new Date(ms).toISOString().slice(0, 10);
+  const fmtDate = s => `${MON[+s.slice(5,7)-1]} ${+s.slice(8,10)}, ${s.slice(0,4)}`;
+  const congressStart = c => Date.UTC(1789 + (c - 1) * 2, 0, 3);
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = (n, a, parent) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); if (parent) parent.appendChild(e); return e; };
+  const h = (tag, attrs, text) => { const e = document.createElement(tag); if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; };
+  const css = getComputedStyle(document.getElementById('wrap'));
+  const C = k => css.getPropertyValue(k).trim();
+  const N = n => Number(n).toLocaleString('en-US');
+  const pl = (n, one, many) => +n === 1 ? one : many;
+  const fold = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+  const STATES = {AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'};
+  const GRID = {AK:[0,0],ME:[10,0],WI:[5,1],VT:[9,1],NH:[10,1],WA:[0,2],ID:[1,2],MT:[2,2],ND:[3,2],MN:[4,2],IL:[5,2],MI:[6,2],NY:[8,2],MA:[9,2],
+    OR:[0,3],NV:[1,3],WY:[2,3],SD:[3,3],IA:[4,3],IN:[5,3],OH:[6,3],PA:[7,3],NJ:[8,3],CT:[9,3],RI:[10,3],
+    CA:[0,4],UT:[1,4],CO:[2,4],NE:[3,4],MO:[4,4],KY:[5,4],WV:[6,4],VA:[7,4],MD:[8,4],DE:[9,4],
+    AZ:[1,5],NM:[2,5],KS:[3,5],AR:[4,5],TN:[5,5],NC:[6,5],SC:[7,5],OK:[3,6],LA:[4,6],MS:[5,6],AL:[6,6],GA:[7,6],HI:[0,7],TX:[3,7],FL:[8,7]};
+  // One hue, light to dark, from D4TP blue
+  const RAMP = ['#e3ecf6', '#b7cde8', '#7fa7d6', '#3f7cc0', '#0b5cab'];
+
+  // ---- Data: each trade is [day, type, asset, class, amount, industry, basis, owner, filing, late, seats, onPTR]
+  const TYPES = ['Purchase', 'Sale', 'Sale (partial)', 'Exchange'];
+  const CLASSES = ['Stock', 'Fund', 'Bond', 'Real estate', 'Other'];
+  const lowOf = a => { const m = /\$([\d,]+)/.exec(a); return m ? +m[1].replace(/,/g, '') : 0; };
+  const AMT_LO = DATA.amts.map(lowOf);
+  const docURL = d => d[0] === 'HP' ? `https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/${d[1]}/${d[2]}.pdf`
+    : d[0] === 'HF' ? `https://disclosures-clerk.house.gov/public_disc/financial-pdfs/${d[1]}/${d[2]}.pdf`
+    : d[0] === 'S' ? `https://efdsearch.senate.gov/search/view/${d[1]}/${d[2]}/` : d[1];
+  for (const m of DATA.members) {
+    m.nAll = m.tr.length;
+    m.nStock = m.tr.filter(t => t[3] === 0).length;
+    m.nFlag = m.tr.filter(t => t[10] !== 0).length;
+    m.key = fold(m.n);
+    m.label = m.ch === 'S' ? `${m.p}, ${m.st} senator` : `${m.p}, ${m.st}-${m.d === '0' ? 'AL' : m.d}`;
+  }
+  const decode = m => m.dec || (m.dec = m.tr.map(r => ({
+    d: iso(T0 + r[0] * DAY), t: TYPES[r[1]], a: DATA.assets[r[2]], c: CLASSES[r[3]], amt: DATA.amts[r[4]], lo: AMT_LO[r[4]],
+    sec: DATA.secs[r[5]], basis: DATA.bases[r[6]], own: ['', 'SP', 'JT', 'DC'][r[7]], doc: DATA.docs[r[8]], late: r[9],
+    f: DATA.wl[r[10]].map(i => DATA.whys[i]), ptr: r[11] === 1 })));
+
+  const through = fmtDate(DATA.asof);
+  document.getElementById('through').textContent = `Data through ${through}.`;
+  document.getElementById('cap-through').textContent = through;
+
+  const BANDS = [[0, '$1K to $15K'], [15001, '$15K to $50K'], [50001, '$50K to $100K'], [100001, '$100K to $250K'], [250001, '$250K to $500K'], [500001, '$500K to $1M'], [1000001, 'Over $1M']];
+  const band = lo => { let b = 0; BANDS.forEach((x, i) => { if (lo >= x[0]) b = i; }); return b; };
+  const isBuy = t => t.t === 'Purchase', isSell = t => t.t.startsWith('Sale');
+  const color = t => isBuy(t) ? C('--d4-s1') : isSell(t) ? C('--d4-s2') : C('--d4-context');
+  const hash = (s) => { let x = 0; for (let i = 0; i < s.length; i++) x = (x * 31 + s.charCodeAt(i)) >>> 0; return (x % 1000) / 1000; };
+
+  // ---- State of the controls
+  const ui = { q: '', state: '', ch: '', view: 'all', sort: 'trades', shown: 40 };
+  const keep = r => ui.view === 'all' || (ui.view === 'stock' ? r[3] === 0 : r[10] !== 0);
+  const count = m => ui.view === 'all' ? m.nAll : ui.view === 'stock' ? m.nStock : m.nFlag;
+  const visible = m => decode(m).filter((t, i) => keep(m.tr[i]));
+  const matches = (m, ignoreState) => (!ui.ch || m.ch === ui.ch) && (ignoreState || !ui.state || m.st === ui.state) && (!ui.q || m.key.includes(fold(ui.q)));
+
+  const list = document.getElementById('list');
+  const rows = new Map();
+
+  // ---- State tiles
+  const tilesBox = document.getElementById('tiles');
+  const tiles = {};
+  for (const [st, [cx, cy]] of Object.entries(GRID)) {
+    const b = h('button', { class: 'tile', 'aria-pressed': 'false', style: `grid-column:${cx + 1};grid-row:${cy + 1}` }, st);
+    b.addEventListener('click', () => { ui.state = ui.state === st ? '' : st; ui.shown = 40; sync(); });
+    tilesBox.appendChild(b); tiles[st] = b;
+  }
+  const stSel = document.getElementById('state');
+  for (const st of Object.keys(STATES).sort((a, b) => STATES[a] < STATES[b] ? -1 : 1)) stSel.appendChild(h('option', { value: st }, STATES[st]));
+
+  function drawTiles() {
+    const tot = {}, mems = {};
+    for (const m of DATA.members) if (matches(m, true)) { tot[m.st] = (tot[m.st] || 0) + count(m); mems[m.st] = (mems[m.st] || 0) + 1; }
+    // Five classes by rank among states with any trades
+    const vals = Object.values(tot).filter(v => v > 0).sort((a, b) => a - b);
+    const cut = [0.2, 0.4, 0.6, 0.8].map(p => vals[Math.floor(p * (vals.length - 1))] || 0);
+    const cls = v => v <= 0 ? -1 : cut.filter(c => v > c).length;
+    const what = ui.view === 'flag' ? 'flagged trades' : ui.view === 'stock' ? 'stock trades' : 'trades';
+    for (const st in tiles) {
+      const v = tot[st] || 0, k = cls(v), b = tiles[st];
+      b.style.background = k < 0 ? C('--d4-bg-subtle') : RAMP[k];
+      b.style.color = k >= 3 ? '#fff' : C('--d4-text');
+      b.setAttribute('aria-pressed', String(ui.state === st));
+      b.setAttribute('aria-label', `${STATES[st]}: ${N(v)} ${what}${mems[st] ? '' : ', no members match'}`);
+      b.title = `${STATES[st]}: ${N(v)} ${what}`;
+    }
+    const lg = document.getElementById('maplegend');
+    lg.textContent = '';
+    lg.appendChild(document.createTextNode(`Fewer ${what}`));
+    for (const c of RAMP) lg.appendChild(h('i', { style: `background:${c}` }));
+    lg.appendChild(document.createTextNode(`More, by state`));
+  }
+
+  function drawTotals(ms) {
+    const where = document.getElementById('where');
+    where.textContent = (ui.state ? STATES[ui.state] : 'All states') + (ui.ch === 'H' ? ', House' : ui.ch === 'S' ? ', Senate' : '') + (ui.q ? `, names matching "${ui.q}"` : '');
+    if (ui.state || ui.q || ui.ch) {
+      const b = h('button', { class: 'd4-button' }, 'Show everyone');
+      b.addEventListener('click', () => { ui.state = ''; ui.q = ''; ui.ch = ''; ui.shown = 40; document.getElementById('q').value = ''; sync(); });
+      where.appendChild(b);
+    }
+    const t = ms.reduce((a, m) => a + m.nAll, 0), s = ms.reduce((a, m) => a + m.nStock, 0), f = ms.reduce((a, m) => a + m.nFlag, 0);
+    const withF = ms.filter(m => m.nFlag).length;
+    const box = document.getElementById('totals'); box.textContent = '';
+    box.appendChild(h('b', null, `${N(ms.length)} ${pl(ms.length, 'member', 'members')}`));
+    box.appendChild(document.createTextNode(`${N(t)} trades since 2013, ${N(s)} of them stocks. `));
+    const sp = h('span', { class: 'fl' }, `${N(f)} flagged`); box.appendChild(sp);
+    box.appendChild(document.createTextNode(`, by ${N(withF)} ${pl(withF, 'member', 'members')}.`));
+  }
+
+  // ---- Member rows
+  function row(m) {
+    if (rows.has(m.id)) return rows.get(m.id);
+    const sec = h('section', { class: 'mem' });
+    const id = 'm-' + m.id;
+    const head = h('button', { class: 'mem-head', 'aria-expanded': 'false', 'aria-controls': id });
+    const nm = h('span', { class: 'mem-name' }, m.n);
+    nm.appendChild(h('small', null, m.label + (m.cur ? '' : ', former')));
+    const st = h('span', { class: 'mem-stats' });
+    st.appendChild(h('b', null, N(m.nAll))); st.appendChild(document.createTextNode(pl(m.nAll, ' trade, ', ' trades, ')));
+    st.appendChild(h('b', null, N(m.nStock))); st.appendChild(document.createTextNode(pl(m.nStock, ' stock, ', ' stocks, ')));
+    st.appendChild(h('span', { class: m.nFlag ? 'fl' : '' }, `${N(m.nFlag)} flagged`));
+    if (+m.s.scanned_filings_unread) st.appendChild(h('span', { class: 'unread' }, ` · ${N(m.s.scanned_filings_unread)} scanned ${pl(m.s.scanned_filings_unread, 'filing', 'filings')} not read`));
+    const strip = el('svg', { class: 'strip', 'aria-hidden': 'true' });
+    head.append(nm, st, strip, h('span', { class: 'chev' }));
+    const body = h('div', { class: 'mem-body', id, hidden: '' });
+    sec.append(head, body);
+    const s = { m, sec, head, body, strip, open: false, detail: null, drawn: '' };
+    head.addEventListener('click', () => toggle(s));
+    rows.set(m.id, s);
+    return s;
+  }
+
+  function drawStrip(s) {
+    const svg = s.strip, W = svg.clientWidth || 300, H = 40, key = W + ui.view;
+    if (s.drawn === key) return; s.drawn = key;
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    const x = t => 4 + (t - T0) / (T1 - T0) * (W - 8);
+    for (const yr of [2015, 2020, 2025]) {
+      const xx = x(Date.UTC(yr, 0, 1));
+      const t = el('text', { x: xx, y: 38, 'text-anchor': 'middle', 'font-size': 13, fill: C('--d4-text-muted') }, svg);
+      t.textContent = yr;
+    }
+    // Baseline where the member was in office
+    for (const [a, b] of s.m.spans) el('line', { x1: x(Math.max(T0, parse(a))), x2: x(Math.min(T1, parse(b))), y1: 24.5, y2: 24.5, stroke: C('--d4-grid'), 'stroke-width': 1 }, svg);
+    const all = new Array(56).fill(0), fl = new Array(56).fill(0);
+    for (const r of s.m.tr) {
+      if (!keep(r)) continue;
+      const d = new Date(T0 + r[0] * DAY), q = (d.getUTCFullYear() - 2013) * 4 + Math.floor(d.getUTCMonth() / 3);
+      if (q < 0 || q > 55) continue;
+      all[q]++; if (r[10] !== 0) fl[q]++;
+    }
+    const hgt = n => n <= 0 ? 0 : Math.max(2, Math.min(1, Math.log(1 + n) / Math.log(51)) * 22);
+    const bw = (W - 8) / 56;
+    for (let q = 0; q < 56; q++) {
+      if (!all[q]) continue;
+      const x0 = 4 + q * bw + 0.5, w = Math.max(1, bw - 1), ha = hgt(all[q]), hf = ha * fl[q] / all[q];
+      el('rect', { x: x0, y: 24 - ha, width: w, height: ha - hf, fill: C('--d4-s1') }, svg);
+      if (hf > 0) el('rect', { x: x0, y: 24 - hf, width: w, height: Math.max(1, hf), fill: C('--d4-s7') }, svg);
+    }
+  }
+
+  function toggle(s, force) {
+    s.open = force != null ? force : !s.open;
+    s.head.setAttribute('aria-expanded', String(s.open));
+    s.body.hidden = !s.open;
+    if (s.open) { if (!s.detail) buildBody(s); renderDetail(s); renderTable(s); }
+    writeURL();
+  }
+
+  function buildBody(s) {
+    const m = s.m, sm = m.s;
+    const facts = h('ul', { class: 'facts' });
+    const sworn = m.sworn < '2013-01-01' ? 'In Congress since before 2013; trades counted from January 2013.' : `Sworn in to Congress ${fmtDate(m.sworn)}.`;
+    facts.appendChild(h('li', null, `${sworn}${m.cur ? '' : ` Left office ${fmtDate(m.left)}.`} ${N(m.nAll)} ${pl(m.nAll, 'trade', 'trades')} reported while in office, over ${sm.years_counted} years.`));
+    facts.appendChild(h('li', null, `${N(sm.ptr_filings)} periodic transaction reports filed. ${N(m.nStock)} stock trades and ${N(sm.fund_trades)} fund trades.`));
+    if (+sm.stock_trades_annual_only) facts.appendChild(h('li', null, `${N(sm.stock_trades_annual_only)} stock trades appear only on a yearly report, with no matching periodic report.`));
+    if (+sm.ptr_trades_over_45_days) facts.appendChild(h('li', null, `${N(sm.ptr_trades_over_45_days)} trades were on periodic reports filed more than 45 days after the trade.`));
+    if (+sm.scanned_filings_unread) facts.appendChild(h('li', null, `${N(sm.scanned_filings_unread)} scanned paper ${pl(sm.scanned_filings_unread, 'filing was', 'filings were')} not read, so any trades on ${pl(sm.scanned_filings_unread, 'it', 'them')} are missing here.`));
+    facts.appendChild(h('li', null, m.nFlag ? `${N(m.nFlag)} trades are in an industry overseen by one of their committees at the time (circled).` : 'No trades in an industry overseen by one of their committees at the time.'));
+    const box = h('div', { class: 'chartbox' });
+    const svg = el('svg', { class: 'detail', role: 'img', tabindex: '0' });
+    const desc = h('p', { hidden: '' }); desc.id = 'desc-' + m.id; svg.setAttribute('aria-labelledby', desc.id);
+    const tip = h('div', { class: 'd4-tooltip', role: 'status', 'aria-live': 'polite' });
+    box.append(svg, desc, tip);
+    const tableBox = h('div', { class: 'tblwrap' });
+    s.body.append(facts, box, tableBox);
+    s.detail = { svg, tip, box, desc, tableBox, focus: -1, pts: [], all: false };
+    svg.addEventListener('pointermove', e => pointAt(s, e));
+    svg.addEventListener('pointerdown', e => pointAt(s, e));
+    svg.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') hideTip(s); });
+    svg.addEventListener('blur', () => hideTip(s));
+    svg.addEventListener('keydown', e => {
+      const P = s.detail.pts; if (!P.length) return;
+      let i = s.detail.focus < 0 ? P.length - 1 : s.detail.focus;
+      if (e.key === 'ArrowLeft') i = Math.max(0, i - 1);
+      else if (e.key === 'ArrowRight') i = Math.min(P.length - 1, i + 1);
+      else if (e.key === 'Home') i = 0;
+      else if (e.key === 'End') i = P.length - 1;
+      else if (e.key === 'Escape') { hideTip(s); return; }
+      else return;
+      e.preventDefault(); showTip(s, i);
+    });
+  }
+
+  function renderDetail(s) {
+    const d = s.detail, m = s.m, svg = d.svg;
+    const W = d.box.clientWidth || 600, narrow = W < 600;
+    const coms = m.com;
+    const rowH = 34, mL = narrow ? 8 : 118, mR = 10;
+    const comTop = 28, comH = Math.max(1, coms.length) * rowH;
+    const plotTop = comTop + comH + 44, plotH = Math.max(150, BANDS.length * 26), H = plotTop + plotH + 30;
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('width', W); svg.setAttribute('height', H);
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    const x = t => mL + (t - T0) / (T1 - T0) * (W - mL - mR);
+    const g = el('g', {}, svg);
+
+    const t1 = el('text', { x: 0, y: 16, class: 'ptitle' }, g); t1.textContent = 'Committee seats';
+    const lk = el('text', { x: t1.getComputedTextLength() + 14, y: 16, class: 'lead' }, g); lk.textContent = 'black: chair or ranking member';
+    if (!coms.length) { const e = el('text', { x: mL, y: comTop + 16, class: 'clab' }, g); e.textContent = 'No committee seats on record'; }
+    coms.forEach((c, i) => {
+      const [name, sub, terms] = c;
+      const y0 = comTop + i * rowH;
+      const lab = el('text', { x: sub ? mL + 14 : mL, y: y0 + 13, class: 'clab' }, g);
+      lab.textContent = sub ? 'Subcommittee: ' + name : name;
+      if (!sub) lab.setAttribute('font-weight', 600);
+      while (lab.getComputedTextLength() > W - mR - Number(lab.getAttribute('x')) && lab.textContent.length > 4) lab.textContent = lab.textContent.slice(0, -2) + '…';
+      for (const [cg, title] of terms) {
+        const a = Math.max(T0, congressStart(cg)), b = Math.min(T1, congressStart(cg + 1));
+        if (b <= T0) continue;
+        const lead = /chair|ranking/i.test(title) && !/vice/i.test(title);
+        el('rect', { x: x(a) + 1, y: y0 + 18, width: Math.max(2, x(b) - x(a) - 2), height: 9, fill: lead ? C('--d4-s3') : C('--d4-context'), 'fill-opacity': lead ? 0.9 : 0.55 }, g);
+      }
+    });
+
+    const t2 = el('text', { x: 0, y: plotTop - 18, class: 'ptitle' }, g);
+    t2.textContent = narrow ? 'Trades by dollar range' : 'Trades by date and reported dollar range';
+    const bh = plotH / BANDS.length;
+    const yOf = b => plotTop + plotH - (b + 0.5) * bh;
+    // Shade time out of office
+    let prev = T0;
+    for (const [a, b] of m.spans.concat([[iso(T1), iso(T1)]])) {
+      const pa = parse(a);
+      if (pa > prev) el('rect', { x: x(prev), y: plotTop, width: x(Math.min(pa, T1)) - x(prev), height: plotH, fill: C('--d4-bg-subtle') }, g);
+      prev = Math.max(prev, parse(b));
+    }
+    BANDS.forEach((bd, i) => {
+      const yy = plotTop + plotH - i * bh;
+      el('line', { x1: mL, x2: W - mR, y1: yy, y2: yy, stroke: C('--d4-grid'), 'stroke-width': 1, 'shape-rendering': 'crispEdges' }, g);
+      if (!narrow || i % 2 === 0) {
+        const t = el('text', { x: narrow ? mL : mL - 8, y: yOf(i) + 4, 'text-anchor': narrow ? 'start' : 'end', 'font-size': narrow ? 13 : 14, fill: C('--d4-text-muted') }, g);
+        t.textContent = narrow ? bd[1].replace(' to ', '-') : bd[1];
+        if (narrow) t.setAttribute('fill-opacity', 0.8);
+      }
+    });
+    for (let yr = 2013; yr <= 2026; yr++) {
+      const xx = x(Date.UTC(yr, 0, 1));
+      if (narrow && yr % 3 !== 1) continue;
+      el('line', { x1: xx, x2: xx, y1: plotTop + plotH, y2: plotTop + plotH + 5, stroke: C('--d4-grid'), 'stroke-width': 1 }, g);
+      const t = el('text', { x: xx + 3, y: plotTop + plotH + 19, 'font-size': narrow ? 13 : 14, fill: C('--d4-text-muted') }, g);
+      t.textContent = narrow ? "'" + String(yr).slice(2) : yr;
+      if (xx + 3 + t.getComputedTextLength() > W) t.remove();
+    }
+
+    const tr = visible(m).slice().sort((a, b) => a.d < b.d ? -1 : 1);
+    const r = tr.length > 1500 ? 2.6 : 3.6;
+    d.pts = tr.map(t => ({ t, cx: x(parse(t.d)), cy: yOf(band(t.lo)) + (hash(t.a + t.d + t.amt) - 0.5) * bh * 0.7 }));
+    for (const p of d.pts) el('circle', { cx: p.cx, cy: p.cy, r, fill: color(p.t), 'fill-opacity': 0.8 }, g);
+    for (const p of d.pts.filter(p => p.t.f.length)) el('circle', { cx: p.cx, cy: p.cy, r: r + 3, fill: 'none', stroke: C('--d4-s7'), 'stroke-width': 1.8 }, g);
+    if (!tr.length) { const e = el('text', { x: mL + 8, y: plotTop + plotH / 2, class: 'clab' }, g); e.textContent = 'No trades in this view'; }
+    d.hl = el('circle', { r: 8, fill: 'none', stroke: C('--d4-text'), 'stroke-width': 1.5, style: 'display:none' }, g);
+    d.geom = { W, H };
+    const nf = tr.filter(t => t.f.length).length;
+    d.desc.textContent = tr.length
+      ? `Dot chart of ${N(tr.length)} trades by ${m.n} from ${fmtDate(tr[0].d)} to ${fmtDate(tr[tr.length - 1].d)}, by reported dollar range, with ${N(nf)} in an industry overseen by one of their committees. Committee seats are shown as bars above. Arrow keys move from trade to trade.`
+      : `${m.n} has no trades in this view.`;
+    if (d.focus >= d.pts.length) d.focus = -1;
+  }
+
+  function nearest(s, px, py) {
+    let best = -1, bd = 22 * 22;
+    s.detail.pts.forEach((p, i) => { const dd = (p.cx - px) ** 2 + (p.cy - py) ** 2; if (dd < bd) { bd = dd; best = i; } });
+    return best;
+  }
+  function pointAt(s, e) {
+    const r = s.detail.svg.getBoundingClientRect();
+    const i = nearest(s, e.clientX - r.left, e.clientY - r.top);
+    if (i < 0) hideTip(s); else showTip(s, i);
+  }
+  function showTip(s, i) {
+    const d = s.detail, p = d.pts[i], t = p.t, tip = d.tip;
+    d.focus = i;
+    d.hl.style.display = ''; d.hl.setAttribute('cx', p.cx); d.hl.setAttribute('cy', p.cy);
+    while (tip.firstChild) tip.removeChild(tip.firstChild);
+    tip.appendChild(h('b', null, fmtDate(t.d)));
+    tip.appendChild(h('div', { class: 'row ' + (isBuy(t) ? 'buy' : isSell(t) ? 'sell' : '') }, t.t));
+    tip.appendChild(h('div', { class: 'row' }, t.a));
+    tip.appendChild(h('div', { class: 'row' }, t.amt + (t.sec ? ` · ${t.sec}` : '')));
+    for (const f of t.f.slice(0, 3)) tip.appendChild(h('div', { class: 'row why' }, `${f[0]}${f[1] ? ': ' + f[1] : ''}${f[2] ? ' (' + f[2] + ')' : ''}`));
+    if (t.f.length > 3) tip.appendChild(h('div', { class: 'd4-note' }, `and ${t.f.length - 3} more seats`));
+    if (t.late) tip.appendChild(h('div', { class: 'd4-note' }, `Reported ${N(t.late)} days after the trade`));
+    tip.classList.add('on');
+    const bw = d.box.clientWidth, tw = tip.offsetWidth, th = tip.offsetHeight;
+    let left = p.cx + 14; if (left + tw > bw - 4) left = p.cx - tw - 14;
+    left = Math.max(4, Math.min(left, bw - tw - 4));
+    let top = p.cy - th - 12; if (top < 4) top = p.cy + 16;
+    top = Math.max(4, Math.min(top, d.geom.H - th - 4));
+    tip.style.left = left + 'px'; tip.style.top = top + 'px';
+  }
+  function hideTip(s) { if (!s.detail) return; s.detail.tip.classList.remove('on'); s.detail.hl.style.display = 'none'; s.detail.focus = -1; }
+
+  const LIMIT = 300;
+  function renderTable(s) {
+    const box = s.detail.tableBox;
+    while (box.firstChild) box.removeChild(box.firstChild);
+    const tr = visible(s.m).slice().sort((a, b) => a.d < b.d ? 1 : -1);
+    if (!tr.length) { box.appendChild(h('p', { class: 'empty' }, 'No trades in this view.')); return; }
+    const table = h('table'); const thead = h('thead'); const hr = h('tr');
+    for (const c of ['Date', 'Type', 'Asset', 'Amount', 'Industry', 'Committee overlap', 'Filing']) hr.appendChild(h('th', null, c));
+    thead.appendChild(hr); table.appendChild(thead);
+    const tb = h('tbody');
+    for (const t of (s.detail.all ? tr : tr.slice(0, LIMIT))) {
+      const row = h('tr', t.f.length ? { class: 'flagged' } : null);
+      row.appendChild(h('td', { class: 'num' }, t.d));
+      row.appendChild(h('td', null, t.t));
+      const a = h('td', null, t.a); if (t.own) a.appendChild(h('div', { class: 'muted' }, { SP: 'Spouse', JT: 'Joint', DC: 'Dependent child' }[t.own]));
+      row.appendChild(a);
+      row.appendChild(h('td', { class: 'num' }, t.amt));
+      const sc = h('td', null, t.sec || ''); if (t.basis && t.sec) sc.appendChild(h('div', { class: 'muted' }, t.basis)); row.appendChild(sc);
+      const w = h('td');
+      for (const f of t.f) { const dv = h('div'); dv.appendChild(h('span', { class: 'why' }, `${f[0]}${f[1] ? ': ' + f[1] : ''}`)); if (f[2]) dv.appendChild(document.createTextNode(` (${f[2]})`)); dv.appendChild(h('div', { class: 'muted' }, f[3])); w.appendChild(dv); }
+      row.appendChild(w);
+      const doc = t.doc, fc = h('td');
+      fc.appendChild(h('a', { href: docURL(doc), target: '_blank', rel: 'noopener' }, doc[3] === 'Periodic Transaction Report' ? 'Periodic report' : doc[3]));
+      fc.appendChild(h('div', { class: 'muted' }, 'Filed ' + doc[4] + (t.late ? `, ${N(t.late)} days after` : '')));
+      row.appendChild(fc);
+      tb.appendChild(row);
+    }
+    table.appendChild(tb); box.appendChild(table);
+    if (!s.detail.all && tr.length > LIMIT) {
+      const b = h('button', { class: 'd4-button more' }, `Show all ${N(tr.length)} trades`);
+      b.addEventListener('click', () => { s.detail.all = true; renderTable(s); });
+      box.appendChild(b);
+    }
+  }
+
+  // ---- The list
+  function ordered() {
+    const ms = DATA.members.filter(m => matches(m));
+    const byName = (a, b) => a.st < b.st ? -1 : a.st > b.st ? 1 : a.ch !== b.ch ? (a.ch === 'S' ? -1 : 1) : (+a.d || 0) - (+b.d || 0) || (a.n < b.n ? -1 : 1);
+    if (ui.sort === 'name') ms.sort(byName);
+    else if (ui.sort === 'flag') ms.sort((a, b) => b.nFlag - a.nFlag || count(b) - count(a) || byName(a, b));
+    else if (ui.sort === 'late') ms.sort((a, b) => b.s.ptr_trades_over_45_days - a.s.ptr_trades_over_45_days || count(b) - count(a) || byName(a, b));
+    else ms.sort((a, b) => count(b) - count(a) || byName(a, b));
+    return ms;
+  }
+
+  function renderList() {
+    const ms = ordered();
+    drawTotals(ms);
+    list.textContent = '';
+    if (!ms.length) { list.appendChild(h('p', { class: 'empty' }, 'No members match.')); return; }
+    const show = ms.slice(0, Math.max(ui.shown, ...ms.map((m, i) => rows.has(m.id) && rows.get(m.id).open ? i + 1 : 0)));
+    for (const m of show) list.appendChild(row(m).sec);
+    if (ms.length > show.length) {
+      const b = h('button', { class: 'd4-button more' }, `Show ${N(Math.min(40, ms.length - show.length))} more of ${N(ms.length - show.length)}`);
+      b.addEventListener('click', () => { ui.shown += 40; renderList(); });
+      list.appendChild(b);
+    }
+    requestAnimationFrame(() => { for (const m of show) { const s = rows.get(m.id); drawStrip(s); } });
+  }
+
+  function sync() {
+    stSel.value = ui.state;
+    document.querySelector(`input[name=ch][value="${ui.ch}"]`).checked = true;
+    document.querySelector(`input[name=view][value="${ui.view}"]`).checked = true;
+    document.getElementById('sort').value = ui.sort;
+    drawTiles(); renderList();
+    for (const s of rows.values()) if (s.open && s.detail) { hideTip(s); renderDetail(s); renderTable(s); }
+    writeURL();
+  }
+
+  function writeURL() {
+    if (framed) return;
+    try {
+      const u = new URL(location.href);
+      const set = (k, v, def) => { if (v && v !== def) u.searchParams.set(k, v); else u.searchParams.delete(k); };
+      set('q', ui.q); set('state', ui.state); set('ch', ui.ch); set('view', ui.view, 'all'); set('sort', ui.sort, 'trades');
+      set('open', [...rows.values()].filter(s => s.open).map(s => s.m.id).join(','));
+      history.replaceState(null, '', u);
+    } catch (e) {}
+  }
+
+  // ---- Start
+  let toOpen = [];
+  try {
+    const q = new URLSearchParams(location.search);
+    if (q.get('q')) { ui.q = q.get('q'); document.getElementById('q').value = ui.q; }
+    if (STATES[q.get('state')]) ui.state = q.get('state');
+    if (['H', 'S'].includes(q.get('ch'))) ui.ch = q.get('ch');
+    if (['all', 'stock', 'flag'].includes(q.get('view'))) ui.view = q.get('view');
+    if (['trades', 'flag', 'late', 'name'].includes(q.get('sort'))) ui.sort = q.get('sort');
+    toOpen = (q.get('open') || '').split(',').filter(Boolean);
+  } catch (e) {}
+  for (const id of toOpen) { const m = DATA.members.find(m => m.id === id); if (m) row(m).open = true; }
+  sync();
+  for (const id of toOpen) { const s = rows.get(id); if (s) { s.open = false; toggle(s, true); } }
+  if (toOpen.length && rows.get(toOpen[0])) requestAnimationFrame(() => { const s = rows.get(toOpen[0]); if (framed) list.scrollTop = s.sec.offsetTop - list.offsetTop; else s.sec.scrollIntoView(); });
+
+  let qt = 0;
+  document.getElementById('q').addEventListener('input', e => { clearTimeout(qt); qt = setTimeout(() => { ui.q = e.target.value.trim(); ui.shown = 40; sync(); }, 150); });
+  stSel.addEventListener('change', () => { ui.state = stSel.value; ui.shown = 40; sync(); });
+  for (const r of document.querySelectorAll('input[name=ch]')) r.addEventListener('change', () => { ui.ch = r.value; ui.shown = 40; sync(); });
+  for (const r of document.querySelectorAll('input[name=view]')) r.addEventListener('change', () => { ui.view = r.value; sync(); });
+  document.getElementById('sort').addEventListener('change', e => { ui.sort = e.target.value; sync(); });
+
+  // Notes and disclaimers: closed by default; in the frame they open over the list.
+  const notesBtn = document.getElementById('notes-btn'), notes = document.getElementById('notes');
+  const footer = document.getElementById('footer');
+  const setNotes = open => {
+    notesBtn.setAttribute('aria-expanded', String(open));
+    notes.hidden = !open;
+    if (open && framed) {
+      const wrapR = document.getElementById('wrap').getBoundingClientRect(), fR = footer.getBoundingClientRect();
+      notes.style.setProperty('--d4-notes-bottom', Math.ceil(wrapR.bottom - fR.top + 4) + 'px');
+      notes.scrollTop = 0;
+    }
+  };
+  notesBtn.addEventListener('click', () => setNotes(notes.hidden));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !notes.hidden) { setNotes(false); notesBtn.focus(); } });
+  document.addEventListener('pointerdown', e => { for (const s of rows.values()) if (s.detail && !s.detail.svg.contains(e.target)) hideTip(s); });
+
+  // Short frames hide the tile map so the list has room
+  const wrap = document.getElementById('wrap');
+  let raf = 0;
+  new ResizeObserver(() => {
+    cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(() => {
+      document.getElementById('overview').classList.toggle('short', framed && wrap.clientHeight < 720);
+      for (const s of rows.values()) { if (s.sec.isConnected) drawStrip(s); if (s.open) renderDetail(s); }
+    });
+  }).observe(wrap);
+})();
+</script>
+</body>
+</html>
