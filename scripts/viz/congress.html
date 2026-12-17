@@ -72,6 +72,12 @@ svg.strip { display: block; width: 100%; height: 40px; overflow: visible; }
 .more { padding: 10px 4px; }
 .facts { margin: 0; padding-left: 18px; font-size: 15px; }
 .facts li { margin: 2px 0; }
+.stats-h { margin: 14px 0 6px; font-size: 15px; font-weight: 600; }
+.stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px 20px; margin: 0; }
+.stats div { min-width: 0; }
+.stats dt { font-size: 13px; color: var(--d4-text-muted); }
+.stats dd { margin: 0; font-size: 15px; overflow-wrap: anywhere; }
+.stats dd small { display: block; font-size: 13px; color: var(--d4-text-muted); }
 .chartbox { position: relative; }
 svg.detail { display: block; width: 100%; overflow: visible; }
 svg text { font-family: var(--d4-font-body); }
@@ -211,6 +217,11 @@ html.embed .short .overview { grid-template-columns: 1fr; }
     A lines had an error, mostly in the asset name. Scans that could not be
     read are counted but not shown. Text read from PDFs or scans can contain
     errors; each trade links to its filing.</p>
+    <p><strong>Trade stats</strong> use every trade a member reported while
+    in office. Filings give dollar ranges, so the average size and total value
+    are ranges: the low ends of the ranges added up, and the high ends. A
+    range with no top, such as "Over $50,000,000," makes the total "or more."
+    Trades by a spouse or child count only where the filing says so.</p>
     <p><strong>"Reported more than 45 days after the trade"</strong> compares
     the trade date with the date the periodic report was filed. The STOCK Act
     sets 45 days as the outer limit. The filings do not say why a report came
@@ -258,7 +269,54 @@ html.embed .short .overview { grid-template-columns: 1fr; }
   const TYPES = ['Purchase', 'Sale', 'Sale (partial)', 'Exchange'];
   const CLASSES = ['Stock', 'Fund', 'Bond', 'Real estate', 'Other'];
   const lowOf = a => { const m = /\$([\d,]+)/.exec(a); return m ? +m[1].replace(/,/g, '') : 0; };
+  // High end of a range; null for an open range ("Over $50,000,000")
+  const highOf = a => { const m = /\$[\d,.]+\s*-\s*\$([\d,]+)/.exec(a); return m ? +m[1].replace(/,/g, '') : /^over/i.test(a) ? null : lowOf(a); };
   const AMT_LO = DATA.amts.map(lowOf);
+  const AMT_HI = DATA.amts.map(highOf);
+  const money = v => v >= 1e9 ? `$${+(v / 1e9).toFixed(1)}B` : v >= 1e6 ? `$${+(v / 1e6).toFixed(1)}M`
+    : v >= 1e4 ? `$${Math.round(v / 1e3)}K` : v >= 1e3 ? `$${+(v / 1e3).toFixed(1)}K` : `$${Math.round(v)}`;
+  const span = (lo, hi) => hi == null ? `${money(lo)} or more` : lo === hi ? money(lo) : `${money(lo)} to ${money(hi)}`;
+  const pct = (a, b) => b ? `${Math.round(100 * a / b)}%` : '';
+
+  // Trade stats for one member, from every trade they reported while in office
+  function tradeStats(m) {
+    const T = decode(m).map((t, i) => ({ ...t, ai: m.tr[i][4] })), n = T.length;
+    if (!n) return null;
+    const out = [];
+    const add = (k, v, note) => out.push([k, v, note]);
+    const months = Math.max(1, +m.s.years_counted * 12);
+    const days = new Set(T.map(t => t.d));
+    add('Trades per month', (n / months).toFixed(n / months < 10 ? 1 : 0), `on ${N(days.size)} different ${pl(days.size, 'day', 'days')}`);
+    const sized = T.filter(t => DATA.amts[t.ai] && AMT_LO[t.ai] > 0);
+    if (sized.length) {
+      const lo = sized.reduce((a, t) => a + AMT_LO[t.ai], 0);
+      const open = sized.some(t => AMT_HI[t.ai] == null);
+      const hi = open ? null : sized.reduce((a, t) => a + AMT_HI[t.ai], 0);
+      add('Average trade size', span(lo / sized.length, hi == null ? null : hi / sized.length), 'reported as a range');
+      add('Total reported value', span(lo, hi), `${N(sized.length)} trades with a dollar range`);
+      const cnt = new Map(); sized.forEach(t => cnt.set(t.ai, (cnt.get(t.ai) || 0) + 1));
+      const mode = [...cnt].sort((a, b) => b[1] - a[1])[0];
+      add('Most common size', span(AMT_LO[mode[0]], AMT_HI[mode[0]]), `${pct(mode[1], sized.length)} of trades`);
+      const big = sized.reduce((a, t) => AMT_LO[t.ai] > AMT_LO[a.ai] ? t : a);
+      const nBig = sized.filter(t => t.ai === big.ai).length;
+      add('Largest trade', span(AMT_LO[big.ai], AMT_HI[big.ai]),
+        nBig > 1 ? `${N(nBig)} trades in this range` : `${big.t.toLowerCase()}, ${big.a}, ${fmtDate(big.d)}`);
+      const small = sized.reduce((a, t) => AMT_LO[t.ai] < AMT_LO[a.ai] ? t : a);
+      const nSmall = sized.filter(t => t.ai === small.ai).length;
+      add('Smallest trade', span(AMT_LO[small.ai], AMT_HI[small.ai]), `${N(nSmall)} ${pl(nSmall, 'trade', 'trades')} in this range`);
+    }
+    const buys = T.filter(t => t.t === 'Purchase').length, sells = T.filter(t => t.t.startsWith('Sale')).length;
+    add('Purchases and sales', `${N(buys)} and ${N(sells)}`, `${pct(buys, n)} purchases`);
+    const mon = new Map(); T.forEach(t => { const k = t.d.slice(0, 7); mon.set(k, (mon.get(k) || 0) + 1); });
+    const top = [...mon].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1))[0];
+    add('Busiest month', `${MON[+top[0].slice(5) - 1]} ${top[0].slice(0, 4)}`, `${N(top[1])} ${pl(top[1], 'trade', 'trades')}`);
+    const as = new Map(); T.forEach(t => as.set(t.a, (as.get(t.a) || 0) + 1));
+    const ta = [...as].sort((a, b) => b[1] - a[1])[0];
+    add('Most traded asset', ta[0], `${N(ta[1])} ${pl(ta[1], 'trade', 'trades')}`);
+    const fam = T.filter(t => t.own === 'SP' || t.own === 'DC').length;
+    add('Spouse or child accounts', pct(fam, n), 'of trades, as reported');
+    return out;
+  }
   const docURL = d => d[0] === 'HP' ? `https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/${d[1]}/${d[2]}.pdf`
     : d[0] === 'HF' ? `https://disclosures-clerk.house.gov/public_disc/financial-pdfs/${d[1]}/${d[2]}.pdf`
     : d[0] === 'S' ? `https://efdsearch.senate.gov/search/view/${d[1]}/${d[2]}/` : d[1];
@@ -417,13 +475,24 @@ html.embed .short .overview { grid-template-columns: 1fr; }
     if (+sm.scanned_filings_ocr) facts.appendChild(h('li', null, `${N(sm.scanned_filings_ocr)} scanned paper ${pl(sm.scanned_filings_ocr, 'filing was', 'filings were')} read by computer (OCR). Names, dates or amounts may be misread; each trade links to its filing.${+sm.scanned_rows_skipped ? ` ${N(sm.scanned_rows_skipped)} ${pl(sm.scanned_rows_skipped, 'line', 'lines')} below medium confidence ${pl(sm.scanned_rows_skipped, 'is', 'are')} left out.` : ''}`));
     if (+sm.scanned_filings_unread) facts.appendChild(h('li', null, `${N(sm.scanned_filings_unread)} scanned paper ${pl(sm.scanned_filings_unread, 'filing was', 'filings were')} not read, so any trades on ${pl(sm.scanned_filings_unread, 'it', 'them')} are missing here.`));
     facts.appendChild(h('li', null, m.nFlag ? `${N(m.nFlag)} trades are in an industry overseen by one of their committees at the time (circled).` : 'No trades in an industry overseen by one of their committees at the time.'));
+    const st = tradeStats(m);
+    const stats = h('div');
+    if (st) {
+      const dl = h('dl', { class: 'stats' });
+      for (const [k, v, note] of st) {
+        const d = h('div'); d.append(h('dt', null, k));
+        const dd = h('dd', null, v); if (note) dd.appendChild(h('small', null, note));
+        d.appendChild(dd); dl.appendChild(d);
+      }
+      stats.append(h('p', { class: 'stats-h' }, 'Trade stats'), dl);
+    }
     const box = h('div', { class: 'chartbox' });
     const svg = el('svg', { class: 'detail', role: 'img', tabindex: '0' });
     const desc = h('p', { hidden: '' }); desc.id = 'desc-' + m.id; svg.setAttribute('aria-labelledby', desc.id);
     const tip = h('div', { class: 'd4-tooltip', role: 'status', 'aria-live': 'polite' });
     box.append(svg, desc, tip);
     const tableBox = h('div', { class: 'tblwrap' });
-    s.body.append(facts, box, tableBox);
+    s.body.append(facts, stats, box, tableBox);
     s.detail = { svg, tip, box, desc, tableBox, focus: -1, pts: [], all: false };
     svg.addEventListener('pointermove', e => pointAt(s, e));
     svg.addEventListener('pointerdown', e => pointAt(s, e));

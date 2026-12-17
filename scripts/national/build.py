@@ -200,7 +200,11 @@ def scan_grade(r, chamber):
         return "B"          # Senate form and letter lines: no per-line OCR score
     if conf == 0:
         return None         # House pages read by column headings: 8 of 14 checked lines wrong
-    if conf < 0.8:
+    a = r["amt_ink"]
+    stray = sum(1 for i, x in enumerate(a) if i != a.index(max(a)) and x >= 0.005)
+    if stray >= 2:
+        return None         # ink in several amount cells, as where a ruled line runs through the row
+    if conf < 0.8 or stray:
         return "C"
     if conf < 0.9 or r["owner"] not in OWNER_OCR and r["owner"].strip():
         return "B"

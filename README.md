@@ -140,8 +140,9 @@ Needs `pdfplumber`; the scan reader also needs `rapidocr_onnxruntime`,
 - Each trade from a scan has a confidence grade in `scan_grade`. A: a House
   form line with OCR confidence of 0.9 or more and a readable owner code. B:
   OCR confidence from 0.8 to 0.9, an unreadable owner code, a Senate scan
-  line, or an AI transcription. C: OCR confidence under 0.8. Lines below C
-  are left out: no readable asset name, a missing or doubled X, an impossible
+  line, or an AI transcription. C: OCR confidence under 0.8, or stray ink in
+  one other amount cell. Lines below C are left out: no readable asset name,
+  a missing or doubled X, stray ink in two or more other amount cells, an impossible
   date, the form's printed example line, or a House page read by its column
   headings (8 of 14 such lines checked had an error, mostly dates). A hand
   check of 449 computer-read lines on 40 random pages found an error in about
