@@ -52,8 +52,9 @@ Run in this order:
 - `scripts/build_trades.py`: downloads the Clerk's yearly filing indexes and a
   member's filings, parses the transactions schedule of each electronic annual
   report, adds hand-transcribed trades from scanned forms, and writes the CSV.
-- `data/manual_scanned_trades.csv`: trades from scanned paper forms, typed in
-  by hand with links to the source PDFs.
+- `data/manual_scanned_trades.csv`: trades from scanned paper forms,
+  transcribed from the page images by an AI model, with links to the source
+  PDFs.
 - `data/<name>_filings_index.csv`: every filing found for the member.
 - `data/raw/`, `data/ptr_pdfs/`, `data/text/`: downloaded indexes, PDFs and
   extracted text.
@@ -99,8 +100,19 @@ python3 scripts/build_viz.py && python3 scripts/build_still.py
 python3 scripts/build_trades.py --last Beatty --first Joyce   # one member
 ```
 
-Needs `pdfplumber`. Scanned filings have no text layer; their trades must be
-added to `data/manual_scanned_trades.csv` by hand.
+To read the scanned filings again (slow; the results are already in
+`data/national/scanned/` and `data/national/senate_scanned/`), run these before
+`build.py`:
+
+```bash
+python3 scripts/national/scan_read.py batch data/national/scan_list.csv data/national/scanned 5
+python3 scripts/national/scan_read.py repair data/national/scan_list.csv data/national/scanned 5
+python3 scripts/national/senate_paper.py
+python3 scripts/national/scan_read.py batch data/national/senate_paper_list.csv data/national/senate_scanned 5
+```
+
+Needs `pdfplumber`; the scan reader also needs `rapidocr_onnxruntime`,
+`opencv-python`, `pypdfium2` and `rapidfuzz`.
 
 ## Method notes
 
@@ -112,13 +124,29 @@ added to `data/manual_scanned_trades.csv` by hand.
 - A committee overlap flag means a trade is in an industry that one of the
   member's committees or subcommittees oversees, using the roster in effect on
   the trade date. It is not a finding that the member broke a rule or traded
-  on information the public did not have. Only stocks, and funds whose names
-  name one industry, can be flagged.
+  on information the public did not have. Only single-company stocks can be
+  flagged. Funds, even ones that invest in one industry, are not, because a
+  fund holds many companies.
 - In the national build, a quarterly roster snapshot is used for a member only
   if it lists at least 70% of the most seats that member has in any snapshot
   of the same Congress, because some snapshots leave out subcommittee seats.
-- Scanned paper filings have no text layer and are not read in the national
-  build, except Ohio's House members' scans, which were typed in by hand. Each
-  member's count of unread scanned filings is in `output/national/members.csv`.
+- Scanned paper filings have no text layer. `scripts/national/scan_read.py`
+  reads them by computer (OCR): it finds the form's grid, reads the text
+  columns, and finds the X in the trade-type and amount columns. Names are
+  matched against SEC company names where close. Scanned Senate filings it
+  could not read, and Ohio's House members' scans, were transcribed from the
+  page images by an AI model (`data/national/senate_transcribed.csv`,
+  `data/manual_scanned_trades.csv`).
+- Each trade from a scan has a confidence grade in `scan_grade`. A: a House
+  form line with OCR confidence of 0.9 or more and a readable owner code. B:
+  OCR confidence from 0.8 to 0.9, an unreadable owner code, a Senate scan
+  line, or an AI transcription. C: OCR confidence under 0.8. Lines below C
+  are left out: no readable asset name, a missing or doubled X, an impossible
+  date, the form's printed example line, or a House page read by its column
+  headings (8 of 14 such lines checked had an error, mostly dates). A hand
+  check of 449 computer-read lines on 40 random pages found an error in about
+  3% of A lines, mostly in the asset name. Each member's counts of lines left
+  out (`scanned_rows_skipped`) and of scanned filings not read are in
+  `output/national/members.csv`.
 - Bank-issued structured notes (autocallable or market-linked notes) are
   counted as "Other," not as stock in the issuing bank.

@@ -1,0 +1,352 @@
+doc_id,page,row,owner,asset,account,transaction_type,transaction_date,amount_range,note
+c4e01a61-abfd-47aa-8539-e3662889107e,2,1,,Baker Hughes Inc,John Boozman IRA,Purchase,2016-12-28,"$1,001 - $15,000",Listed on attached broker statement page (form row 1 says 'John Boozman IRA - See Attachment')
+c4e01a61-abfd-47aa-8539-e3662889107e,2,2,,iShares Tr Barclys 10-20 Yr,John Boozman IRA,Purchase,2016-12-02,"$15,001 - $50,000",Listed on attached broker statement page (form row 1 says 'John Boozman IRA - See Attachment')
+c4e01a61-abfd-47aa-8539-e3662889107e,2,3,,iShares Tr Index Barclys 7-10 Yr,John Boozman IRA,Purchase,2016-12-02,"$1,001 - $15,000",Listed on attached broker statement page (form row 1 says 'John Boozman IRA - See Attachment')
+c4e01a61-abfd-47aa-8539-e3662889107e,3,1,,iShares Barclays 20 Plus Year Treasury Bond Fund,John Boozman IRA,Sale,2016-12-02,"$1,001 - $15,000",Listed on attached broker statement page (form row 1 says 'John Boozman IRA - See Attachment'); attachment heading 'Assets Sold/Matured'
+c4e01a61-abfd-47aa-8539-e3662889107e,3,2,,iShares Tr Gs Corp Bd Fd,John Boozman IRA,Sale,2016-12-02,"$1,001 - $15,000",Listed on attached broker statement page (form row 1 says 'John Boozman IRA - See Attachment'); attachment heading 'Assets Sold/Matured'
+c4e01a61-abfd-47aa-8539-e3662889107e,3,3,,iShares Tr Index Barclays 1-3 Yr,John Boozman IRA,Sale,2016-12-02,"$1,001 - $15,000",Listed on attached broker statement page (form row 1 says 'John Boozman IRA - See Attachment'); attachment heading 'Assets Sold/Matured'
+c4e01a61-abfd-47aa-8539-e3662889107e,3,4,,National Oilwell Varco Com,John Boozman IRA,Sale,2016-12-28,"$1,001 - $15,000",Listed on attached broker statement page (form row 1 says 'John Boozman IRA - See Attachment'); attachment heading 'Assets Sold/Matured'
+df687d9b-c276-491b-9df6-dc650c327f93,2,1,,Chevrontexaco Corp Com,John Boozman IRA,Purchase,2017-01-25,"$1,001 - $15,000",Listed on attached broker statement page (form row 1 says 'John Boozman IRA - See Attachment')
+df687d9b-c276-491b-9df6-dc650c327f93,2,2,,iShares Tr Index Barclays 1-3 Yr,John Boozman IRA,Purchase,2017-01-13,"$1,001 - $15,000",Listed on attached broker statement page (form row 1 says 'John Boozman IRA - See Attachment')
+df687d9b-c276-491b-9df6-dc650c327f93,2,3,,iShares Tr Barclys 10-20 Yr,John Boozman IRA,Sale,2017-01-13,"$1,001 - $15,000",Listed on attached broker statement page (form row 1 says 'John Boozman IRA - See Attachment'); attachment heading 'Assets Sold/Matured'
+df687d9b-c276-491b-9df6-dc650c327f93,2,4,,iShares Tr Index Barclys 7-10 Yr,John Boozman IRA,Sale,2017-01-13,"$1,001 - $15,000",Listed on attached broker statement page (form row 1 says 'John Boozman IRA - See Attachment'); attachment heading 'Assets Sold/Matured'
+df687d9b-c276-491b-9df6-dc650c327f93,2,5,,US Bancorp,John Boozman IRA,Sale,2017-01-25,"$1,001 - $15,000",Listed on attached broker statement page (form row 1 says 'John Boozman IRA - See Attachment'); attachment heading 'Assets Sold/Matured'
+612be9f2-83b7-4ae3-b107-458dd493b516,1,1,,"Rocky Branch Resort LLC, Rogers, AR (1/4 interest)",,Purchase,2020-10-08,"$100,001 - $250,000","Last digit of year written over the column line; reads 10/8/2020 (filed 2021-05-11). Private LLC interest, not a stock"
+de267ca2-8849-4bd9-a6a5-2ac1358b7d24,1,1,,"Rocky Branch Resort LLC, Rogers, AR (1/4 interest)",,Purchase,2021-07-28,"$100,001 - $250,000","Private LLC interest, not a stock"
+3E7456A0-0D3E-431F-AD3E-9644C9F22EF3,2,2,,Wilton GSE LLC,"Echo Bridge Realty Fund I, LP",Purchase,2013-12-20,"$250,001 - $500,000","Form row 1 'Echo Bridge Realty Fund I, LP' has no marks or date; treated as account heading"
+3E7456A0-0D3E-431F-AD3E-9644C9F22EF3,2,3,,Woodlee Terrace Apartments LP,"Echo Bridge Realty Fund I, LP",Sale,2014-01-08,"$100,001 - $250,000","Form row 1 'Echo Bridge Realty Fund I, LP' has no marks or date; treated as account heading"
+5716F08C-6F84-4AC6-B53B-C167E15E5B37,2,2,,Home Care Delivered,"Envest II, LLC",Sale,2014-01-09,"$15,001 - $50,000","Form row 1 'Envest II, LLC' has no marks or date; treated as account heading per instructions, but it may not apply to every row below"
+5716F08C-6F84-4AC6-B53B-C167E15E5B37,2,3,,"Alexandria RC Investors, LLC","Envest II, LLC",Purchase,2014-01-21,"$500,001 - $1,000,000","Form row 1 'Envest II, LLC' has no marks or date; treated as account heading per instructions, but it may not apply to every row below"
+5716F08C-6F84-4AC6-B53B-C167E15E5B37,2,4,,"EJF Select Fund, LP","Envest II, LLC",Sale,2014-01-22,"$1,000,001 - $5,000,000","Form row 1 'Envest II, LLC' has no marks or date; treated as account heading per instructions, but it may not apply to every row below"
+5716F08C-6F84-4AC6-B53B-C167E15E5B37,2,5,,"Ramsey Long Biased Fund, LP","Envest II, LLC",Sale,2014-01-22,"$1,000,001 - $5,000,000","Form row 1 'Envest II, LLC' has no marks or date; treated as account heading per instructions, but it may not apply to every row below"
+ABE5742E-C4DA-4833-819A-F5F2673CD7F1,2,1,,Columbia Capital LLC,,Sale,2014-04-04,"$1,001 - $15,000",
+ABE5742E-C4DA-4833-819A-F5F2673CD7F1,2,3,SP,Evergage,"(S, DC) Point Judith III (Q.P.), LP",Purchase,2014-05-02,"$1,001 - $15,000","Form row 2 '(S, DC) Point Judith III (Q.P.), LP' has no marks or date; treated as account heading. Heading is coded (S, DC) = spouse and dependent child; owner left blank because the code covers both and the row itself has no code; account held for spouse and dependent child"
+ABE5742E-C4DA-4833-819A-F5F2673CD7F1,2,4,SP,Expensify,"(S, DC) Point Judith III (Q.P.), LP",Purchase,2014-05-02,"$1,001 - $15,000","Form row 2 '(S, DC) Point Judith III (Q.P.), LP' has no marks or date; treated as account heading. Heading is coded (S, DC) = spouse and dependent child; owner left blank because the code covers both and the row itself has no code; account held for spouse and dependent child"
+ABE5742E-C4DA-4833-819A-F5F2673CD7F1,2,5,SP,Pixability,"(S, DC) Point Judith III (Q.P.), LP",Purchase,2014-05-02,"$1,001 - $15,000","Form row 2 '(S, DC) Point Judith III (Q.P.), LP' has no marks or date; treated as account heading. Heading is coded (S, DC) = spouse and dependent child; owner left blank because the code covers both and the row itself has no code; account held for spouse and dependent child"
+ABE5742E-C4DA-4833-819A-F5F2673CD7F1,2,6,SP,Powerhouse Dynamics,"(S, DC) Point Judith III (Q.P.), LP",Purchase,2014-05-02,"$1,001 - $15,000","Form row 2 '(S, DC) Point Judith III (Q.P.), LP' has no marks or date; treated as account heading. Heading is coded (S, DC) = spouse and dependent child; owner left blank because the code covers both and the row itself has no code; account held for spouse and dependent child"
+4FCBD8B2-6429-40A4-8927-4F75FD84D0E1,2,2,,The Pointe & Stono Shores,"Echo Bridge Realty Fund I, LP",Purchase,2014-06-29,"$100,001 - $250,000","Form row 1 'Echo Bridge Realty Fund I, LP' has no marks or date; treated as account heading per instructions"
+4FCBD8B2-6429-40A4-8927-4F75FD84D0E1,2,3,,Colt Telecom Group SA,"Echo Bridge Realty Fund I, LP",Sale,2014-07-02,"$50,001 - $100,000","Form row 1 'Echo Bridge Realty Fund I, LP' has no marks or date; treated as account heading per instructions, but Colt Telecom (a listed telecom stock) may not actually sit in that realty fund"
+4FCBD8B2-6429-40A4-8927-4F75FD84D0E1,2,4,,Colt Telecom Group SA,"Echo Bridge Realty Fund I, LP",Sale,2014-07-03,"$100,001 - $250,000","Form row 1 'Echo Bridge Realty Fund I, LP' has no marks or date; treated as account heading per instructions, but Colt Telecom (a listed telecom stock) may not actually sit in that realty fund"
+4FCBD8B2-6429-40A4-8927-4F75FD84D0E1,2,5,,Colt Telecom Group SA,"Echo Bridge Realty Fund I, LP",Sale,2014-07-09,"$15,001 - $50,000","Form row 1 'Echo Bridge Realty Fund I, LP' has no marks or date; treated as account heading per instructions, but Colt Telecom (a listed telecom stock) may not actually sit in that realty fund"
+4FCBD8B2-6429-40A4-8927-4F75FD84D0E1,2,6,,Colt Telecom Group SA,"Echo Bridge Realty Fund I, LP",Sale,2014-07-10,"$1,001 - $15,000","Form row 1 'Echo Bridge Realty Fund I, LP' has no marks or date; treated as account heading per instructions, but Colt Telecom (a listed telecom stock) may not actually sit in that realty fund"
+1FA31695-2481-47BC-A8B8-2B39D4D0B97E,2,2,,Empire Petroleum Partners LLC,Sachs Capital- Empire B LLC,Purchase,2014-11-21,"$250,001 - $500,000",Form row 1 'Sachs Capital- Empire B LLC' has no marks or date; treated as account heading
+F85505B5-C8FE-47E7-BB97-1FFF5CFEDC06,2,2,,Norwegian Crystals AS,"Novus Special Situations, LLC",Purchase,2015-01-15,"$100,001 - $250,000","Form row 1 'Novus Special Situations, LLC' has no marks or date; treated as account heading"
+1AF08743-0E7D-4B92-9BE7-B781FEC5AF66,2,2,SP,Expensify & Pixability,"(S)(DC) Point Judith III QP, L.P",Purchase,2015-02-18,"$15,001 - $50,000","Form row 1 '(S)(DC) Point Judith III QP, L.P' has no marks or date; treated as account heading coded spouse and dependent child; owner left blank because the row itself has no code. One row and one amount box cover two companies; account held for spouse and dependent child"
+C8764A1C-CD06-40E8-9D1F-DB0410E8869C,2,2,,BetterCloud,"New Amsterdam BC Investors, LLC",Purchase,2015-03-05,"$100,001 - $250,000","Form row 1 'New Amsterdam BC Investors, LLC' has no marks or date; treated as account heading"
+5EE1FCA0-CED0-435A-913F-C855893E1B0D,2,2,SP,"MedOptions, Inc.","(S) (DC) Point Judith Venture Fund, LP",Sale,2015-05-14,"$50,001 - $100,000","Form row 1 '(S) (DC) Point Judith Venture Fund, LP' has no marks or date; treated as account heading coded spouse and dependent child; owner left blank because the row itself has no code; account held for spouse and dependent child"
+5EE1FCA0-CED0-435A-913F-C855893E1B0D,2,3,SP,Alexandria RC Investors LLC,"(S) (DC) Point Judith Venture Fund, LP",Purchase,2015-05-21,"$100,001 - $250,000","Form row 1 '(S) (DC) Point Judith Venture Fund, LP' has no marks or date; treated as account heading coded spouse and dependent child; owner left blank because the row itself has no code; this asset appeared under 'Envest II, LLC' in the 2014-02-18 filing, so the heading may not apply to this row; account held for spouse and dependent child"
+4745FDCF-9BD0-4D2D-8B02-A9AB143A2246,2,2,,HCEB Legacy Heights,"Echo Bridge Realty Fund I, L.P",Sale,2014-09-17,"$50,001 - $100,000","Amendment box checked; cover letter says this 2014 transaction was found while preparing the 2014 annual report (late filing). Form row 1 'Echo Bridge Realty Fund I, L.P' has no marks or date; treated as account heading"
+7296D989-CF00-4F4D-BFD1-A80FA4970FFA,2,2,SP,ZoomandGo (dba: Bridj),"(S)(DC) Point Judith III QP, L.P",Purchase,2015-09-21,"$1,001 - $15,000","Form row 1 '(S)(DC) Point Judith III QP, L.P' has no marks or date; treated as account heading coded spouse and dependent child; owner left blank because the row itself has no code; account held for spouse and dependent child"
+793A1242-2824-489D-AF61-68A907B9C897,2,2,,Millennial Media,"Bear Creek Investors, LLC",Sale,2015-11-10,"$100,001 - $250,000","Form row 1 'Bear Creek Investors, LLC' has no marks or date; treated as account heading"
+793A1242-2824-489D-AF61-68A907B9C897,2,4,,"HCEB Waterhouse Place, LLC","Echo Bridge Realty Fund I, L.P",Sale,2015-11-10,"$100,001 - $250,000","Form row 3 'Echo Bridge Realty Fund I, L.P' has no marks or date; treated as account heading"
+793A1242-2824-489D-AF61-68A907B9C897,2,5,,"Harvest Intrexon Enterprise Fund I, LP","Echo Bridge Realty Fund I, L.P",Purchase,2015-11-20,"$15,001 - $50,000",Account filled from heading on row 3 per instructions; this fund may be a direct holding rather than inside the Echo Bridge realty fund
+4d359280-2f74-4c48-ad3f-211aeb7e6e3a,2,2,SP,AppCast,"(S)(DC) Point Judith III QP, L.P.",Purchase,2015-12-14,"$15,001 - $50,000","Form row 1 '(S)(DC) Point Judith III QP, L.P.' has no marks or date; treated as account heading coded spouse and dependent child; owner left blank because the row itself has no code; account held for spouse and dependent child"
+4d359280-2f74-4c48-ad3f-211aeb7e6e3a,2,4,,Norwegian Crystals AS,"Novus Special Situations, LLC",Purchase,2015-12-09,"$100,001 - $250,000","Form row 3 'Novus Special Situations, LLC' has no marks or date; treated as account heading"
+502ec7bf-0b40-4505-8301-45173f606924,2,1,,Alexandria RC Investors LLC,,Sale,2016-02-24,"$250,001 - $500,000",
+080b3b25-8b84-4e40-8816-9a4e71492c89,2,2,,"EB/GP3 Five Omni Way Holdings, LLC","Echo Bridge Realty Fund I, L.P",Sale,2016-03-16,"$1,000,001 - $5,000,000","Form row 1 'Echo Bridge Realty Fund I, L.P' has no marks or date; treated as account heading"
+c19189dd-dfbc-4ef0-bcf2-6b5cf518c2a4,2,2,,"The Gardens at Maplewood, LLC","Echo Bridge Realty Fund I, L.P",Sale,2016-06-24,"$500,001 - $1,000,000","Form row 1 'Echo Bridge Realty Fund I, L.P' has no marks or date; treated as account heading"
+c19189dd-dfbc-4ef0-bcf2-6b5cf518c2a4,2,4,,Airwest IX Warehouse,"Legacy Airwest IX, LLC",Purchase,2016-06-08,"$500,001 - $1,000,000","Form row 3 'Legacy Airwest IX, LLC' has no marks or date; treated as account heading"
+c19189dd-dfbc-4ef0-bcf2-6b5cf518c2a4,2,6,,Residence at North Penn,"Waypoint North Penn Investors, LP",Purchase,2016-06-10,"$500,001 - $1,000,000","Form row 5 'Waypoint North Penn Investors, LP' has no marks or date; treated as account heading"
+07653b65-14e6-42c1-9002-eb9a33ab450b,2,1,,"Harvest Intrexon Enterprise Fund I, LP",,Purchase,2016-07-15,"$15,001 - $50,000",
+a398d4c6-8fcf-4e32-bee2-e9af50c9e93e,1,2,SP,Narragansett Brewing Company,Point Judith Venture Fund LP (S) (DC),Sale,2016-09-12,"$1,001 - $15,000",Form row 1 'Point Judith Venture Fund LP (S) (DC)' has no marks or date; treated as account heading coded spouse and dependent child; owner left blank because the row itself has no code; account held for spouse and dependent child
+a398d4c6-8fcf-4e32-bee2-e9af50c9e93e,1,4,,"West Deptford Energy Holdings, LLC","WDE Partners, L.P",Sale,2016-09-15,"$1,000,001 - $5,000,000","Form row 3 'WDE Partners, L.P' has no marks or date; treated as account heading"
+8757b133-a1f5-43c9-93cd-d9f037bf7d5e,2,2,SP,"Nexamp, Inc.",(S) (DC) Point Judith Venture Fund III LP,Purchase,2016-10-11,"$1,001 - $15,000",Form row 1 '(S) (DC) Point Judith Venture Fund III LP' has no marks or date; treated as account heading coded spouse and dependent child; owner left blank because the row itself has no code; account held for spouse and dependent child
+A701D31F-B3B0-483E-8F38-729D0A97BA86,1,2,SP,"Falcon Edge Global, LP",(S) Peter L Malkin Family 2000 LLC,Sale,2015-06-30,"$100,001 - $250,000",
+A701D31F-B3B0-483E-8F38-729D0A97BA86,1,3,SP,"Kinrose Fund, LP",(S) Peter L Malkin Family 2000 LLC,Purchase,2015-02-27,"Over $1,000,000 (spouse or child asset)",
+A701D31F-B3B0-483E-8F38-729D0A97BA86,1,5,SP,"Kinrose Fund, LP",(S) EOAGT LLC,Purchase,2015-02-27,"$500,001 - $1,000,000",
+A701D31F-B3B0-483E-8F38-729D0A97BA86,1,7,SP,"Falcon Edge Global, LP",(S) Peter L Malkin Family 9 LLC,Sale,2015-06-30,"$100,001 - $250,000",
+A701D31F-B3B0-483E-8F38-729D0A97BA86,1,9,SP,"Falcon Edge Global, LP",(S) CMB 2009 GRAT - Peter L Malkin Family 9 LLC,Sale,2015-06-30,,"Two X marks in amount columns: $15,001 - $50,000 and $500,001 - $1,000,000; amount left blank"
+A701D31F-B3B0-483E-8F38-729D0A97BA86,1,11,SP,"Kinrose Fund, LP",Other One LLC,Purchase,2015-02-27,"$250,001 - $500,000",Heading 'Other One LLC:' has no (S) code but the row is coded (S)
+3c973abc-4ff7-4dbb-a52d-f8cc384b7794,1,2,SP,Kinrose Fund LP,(S) Peter L Malkin Family 2000 LLC,Purchase,2014-05-15,"Over $1,000,000 (spouse or child asset)","Amendment box checked; cover letter says this amends the PTR filed 2014-07-03 (previously amended 2015-08-18), based on K-1s received later"
+3c973abc-4ff7-4dbb-a52d-f8cc384b7794,1,3,SP,Trellus Partners,(S) Peter L Malkin Family 2000 LLC,Sale,2014-12-01,"$500,001 - $1,000,000","Amendment box checked; cover letter says this amends the PTR filed 2014-07-03 (previously amended 2015-08-18), based on K-1s received later"
+3c973abc-4ff7-4dbb-a52d-f8cc384b7794,1,5,SP,"Kinrose Fund, LP",(S) EOAGT LLC,Purchase,2014-05-15,"$500,001 - $1,000,000","Amendment box checked; cover letter says this amends the PTR filed 2014-07-03 (previously amended 2015-08-18), based on K-1s received later"
+3c973abc-4ff7-4dbb-a52d-f8cc384b7794,1,7,SP,Trellus Partners,(S) 3M's Partners LLC,Sale,2014-12-01,"$100,001 - $250,000","Amendment box checked; cover letter says this amends the PTR filed 2014-07-03 (previously amended 2015-08-18), based on K-1s received later"
+3c973abc-4ff7-4dbb-a52d-f8cc384b7794,1,9,SP,"RRE Ventures VI, LP",(S) Peter L Malkin Family 9 LLC,Purchase,2014-05-30,"$15,001 - $50,000","Amendment box checked; cover letter says this amends the PTR filed 2014-07-03 (previously amended 2015-08-18), based on K-1s received later"
+3c973abc-4ff7-4dbb-a52d-f8cc384b7794,1,10,SP,Trellus Partners,(S) Peter L Malkin Family 9 LLC,Sale,2014-12-01,"$50,001 - $100,000","Amendment box checked; cover letter says this amends the PTR filed 2014-07-03 (previously amended 2015-08-18), based on K-1s received later"
+3c973abc-4ff7-4dbb-a52d-f8cc384b7794,1,11,SP,BTG Estre Pedreira (Iron Fundo De Investimento),(S) Peter L Malkin Family 9 LLC,Purchase,2014-11-28,"$250,001 - $500,000","Amendment box checked; cover letter says this amends the PTR filed 2014-07-03 (previously amended 2015-08-18), based on K-1s received later"
+3c973abc-4ff7-4dbb-a52d-f8cc384b7794,1,12,SP,3M's Partners - Trellus Partners,(S) Peter L Malkin Family 9 LLC,Sale,2014-12-01,"$250,001 - $500,000","Amendment box checked; cover letter says this amends the PTR filed 2014-07-03 (previously amended 2015-08-18), based on K-1s received later"
+3c973abc-4ff7-4dbb-a52d-f8cc384b7794,2,2,SP,"RRE Ventures VI, LP",(S) CMB 2009 GRAT- Peter L Malkin Family 9 LLC,Purchase,2014-05-30,"$1,001 - $15,000","Amendment box checked; cover letter says this amends the PTR filed 2014-07-03 (previously amended 2015-08-18), based on K-1s received later; continuation page 2, heading on its row 1"
+3c973abc-4ff7-4dbb-a52d-f8cc384b7794,2,3,SP,Trellus Partners,(S) CMB 2009 GRAT- Peter L Malkin Family 9 LLC,Sale,2014-12-01,"$1,001 - $15,000","Amendment box checked; cover letter says this amends the PTR filed 2014-07-03 (previously amended 2015-08-18), based on K-1s received later; continuation page 2"
+3c973abc-4ff7-4dbb-a52d-f8cc384b7794,2,4,SP,BTG Estre Pedreira (Iron Fundo De Investimento),(S) CMB 2009 GRAT- Peter L Malkin Family 9 LLC,Purchase,2014-11-28,"$50,001 - $100,000","Amendment box checked; cover letter says this amends the PTR filed 2014-07-03 (previously amended 2015-08-18), based on K-1s received later; continuation page 2"
+3c973abc-4ff7-4dbb-a52d-f8cc384b7794,2,5,SP,3M's Partners - Trellus Partners,(S) CMB 2009 GRAT- Peter L Malkin Family 9 LLC,Sale,2014-12-01,"$100,001 - $250,000","Amendment box checked; cover letter says this amends the PTR filed 2014-07-03 (previously amended 2015-08-18), based on K-1s received later; continuation page 2"
+3c973abc-4ff7-4dbb-a52d-f8cc384b7794,2,6,SP,RCB Investment Partners,,Purchase,2014-12-31,"$500,001 - $1,000,000","Amendment box checked; cover letter says this amends the PTR filed 2014-07-03 (previously amended 2015-08-18), based on K-1s received later; continuation page 2; row is flush left (not indented under the CMB 2009 GRAT heading), so account left blank"
+3c973abc-4ff7-4dbb-a52d-f8cc384b7794,2,7,DC,RCB Investment Partners,Claire Blumenthal 2012 Trust,Purchase,2014-12-31,"Over $1,000,000 (spouse or child asset)","Amendment box checked; cover letter says this amends the PTR filed 2014-07-03 (previously amended 2015-08-18), based on K-1s received later; continuation page 2; row text is '(DC) Claire Blumenthal 2012 Trust -- RCB Investment Partners', flush left"
+d7d0f4d8-8262-438c-a058-d2c5e37dff39,2,2,SP,"Falcon Edge Global, LP",(S) Peter L Malkin Family 2000 LLC,Sale,2016-03-15,"$100,001 - $250,000",
+d7d0f4d8-8262-438c-a058-d2c5e37dff39,2,4,SP,"Falcon Edge Global, LP",(S) Peter L Malkin Family 9 LLC,Sale,2016-03-15,"$100,001 - $250,000",
+d7d0f4d8-8262-438c-a058-d2c5e37dff39,2,6,SP,"Falcon Edge Global, LP",(S) CMB 2009 GRAT - Peter L Malkin Family 9 LLC,Sale,2016-03-15,"$15,001 - $50,000",
+d7d0f4d8-8262-438c-a058-d2c5e37dff39,2,8,SP,Lucas Brand Special Investment,(S) Peter L Malkin Family 2000 LLC,Purchase,2016-03-19,"$50,001 - $100,000",
+e218c064-9915-4e51-9c4b-38065c6f822b,2,2,SP,Malkin Capital Fund (formerly reported as Kinrose Fund),(S) Peter L Malkin Family 2000 LLC,Purchase,2016-04-01,"Over $1,000,000 (spouse or child asset)",
+e218c064-9915-4e51-9c4b-38065c6f822b,2,4,SP,Malkin Capital Fund (formerly reported as Kinrose Fund),(S) Peter L Malkin Family 9 LLC,Purchase,2016-04-01,"Over $1,000,000 (spouse or child asset)",
+e218c064-9915-4e51-9c4b-38065c6f822b,2,6,SP,Malkin Capital Fund (formerly reported as Kinrose Fund),(S) CMB 2009 GRAT - Peter L Malkin Family 9 LLC,Purchase,2016-04-01,"$500,001 - $1,000,000","Heading row 5 has a stray X in the Purchase column but no date or amount; treated as a heading, not a trade"
+e218c064-9915-4e51-9c4b-38065c6f822b,2,8,SP,Malkin Capital Fund (formerly reported as Kinrose Fund),Larry Mae LLC,Purchase,2016-04-01,"Over $1,000,000 (spouse or child asset)",Heading 'Larry Mae LLC:' has no (S) code but the row is coded (S)
+e218c064-9915-4e51-9c4b-38065c6f822b,2,10,SP,Malkin Capital Fund (formerly reported as Kinrose Fund),(S) CMB 2010 Family Trust - Larry Mae LLC,Purchase,2016-04-01,"$250,001 - $500,000",
+e218c064-9915-4e51-9c4b-38065c6f822b,2,12,SP,Malkin Capital Fund (formerly reported as Kinrose Fund),(S) Hedge Holdings LLC,Purchase,2016-04-01,"Over $1,000,000 (spouse or child asset)",
+e218c064-9915-4e51-9c4b-38065c6f822b,3,2,SP,Malkin Capital Fund (formerly reported as Kinrose Fund),(S) Magnifique LLC,Purchase,2016-04-01,"$250,001 - $500,000",Continuation page 2; heading on its row 1
+664fa42a-d3e1-4871-8ed5-235d0ceec62a,2,2,SP,Malkin Capital Fund (formerly reported as Kinrose Fund),(S) 3M's Partners LLC,Purchase,2017-02-01,"$100,001 - $250,000",
+664fa42a-d3e1-4871-8ed5-235d0ceec62a,2,4,SP,3M's Partners LLC - Malkin Capital Fund (formerly reported as Kinrose Fund),(S) Peter L Malkin Family 9 LLC,Purchase,2017-02-01,"$250,001 - $500,000",
+664fa42a-d3e1-4871-8ed5-235d0ceec62a,2,6,SP,3M's Partners LLC - Malkin Capital Fund (formerly reported as Kinrose Fund),(S) CMB 2009 GRAT - Peter L Malkin Family 9 LLC,Purchase,2017-02-01,"$100,001 - $250,000",
+664fa42a-d3e1-4871-8ed5-235d0ceec62a,2,8,SP,Malkin Capital Fund (formerly reported as Kinrose Fund),(S) Hedge Holdings LLC,Purchase,2017-02-01,"Over $1,000,000 (spouse or child asset)",
+664fa42a-d3e1-4871-8ed5-235d0ceec62a,2,10,SP,Malkin Capital Fund (formerly reported as Kinrose Fund),(S) Magnifique LLC,Purchase,2017-02-01,"$500,001 - $1,000,000",
+2b07ac8b-6341-4450-9a12-ed0ad3fe7b8d,2,2,SP,"RRE Ventures VII, LP",(S) Peter L Malkin Family 9 LLC,Purchase,2017-04-05,"$15,001 - $50,000",
+2b07ac8b-6341-4450-9a12-ed0ad3fe7b8d,2,4,SP,"RRE Ventures VII, LP",(S) CMB 2009 GRAT - Peter L Malkin Family 9 LLC,Purchase,2017-04-05,"$1,001 - $15,000",
+3b49848e-ffef-40f0-bae2-134f42e73b99,2,2,SP,Malkin Capital Fund,(S) Hedge Holdings,Purchase,2017-10-31,"Over $1,000,000 (spouse or child asset)",
+3b49848e-ffef-40f0-bae2-134f42e73b99,2,4,SP,Malkin Capital Fund,(S) Peter L Malkin Family 9 LLC,Purchase,2017-10-31,"Over $1,000,000 (spouse or child asset)",
+3b49848e-ffef-40f0-bae2-134f42e73b99,2,6,SP,Malkin Capital Fund,(S) CMB 2009 GRAT - Peter L Malkin Family 9 LLC,Purchase,2017-10-31,"$500,001 - $1,000,000",
+3b49848e-ffef-40f0-bae2-134f42e73b99,2,8,SP,Malkin Capital Fund,(S) Magnifique LLC,Purchase,2017-10-31,"$100,001 - $250,000",
+3b49848e-ffef-40f0-bae2-134f42e73b99,2,10,SP,Malkin Capital Fund,(S) Peter L Malkin Family 2000 LLC,Purchase,2017-10-31,"Over $1,000,000 (spouse or child asset)",
+298ebe23-17e0-41d0-9e5c-c398ae350857,2,2,SP,"Valiant Capital Partners, L.P - Instacart Inc (Non-public Stock)",(S) Peter L Malkin Family 2000 LLC,Purchase,2018-10-30,"$100,001 - $250,000",
+298ebe23-17e0-41d0-9e5c-c398ae350857,2,3,SP,ELCM2 LLC,(S) Peter L Malkin Family 2000 LLC,Purchase,2018-10-30,"Over $1,000,000 (spouse or child asset)",
+298ebe23-17e0-41d0-9e5c-c398ae350857,2,6,SP,ELCM2 LLC,(S) 3M's Partners LLC,Purchase,2018-10-30,"Over $1,000,000 (spouse or child asset)",
+298ebe23-17e0-41d0-9e5c-c398ae350857,2,9,SP,ELCM2 LLC,(S) Peter L Malkin Family 9 LLC - 3M's Partners LLC,Purchase,2018-10-30,"Over $1,000,000 (spouse or child asset)",
+298ebe23-17e0-41d0-9e5c-c398ae350857,2,12,SP,ELCM2 LLC,(S) CMB 2009 GRAT - Peter L Malkin Family 9 LLC - 3M's Partners LLC,Purchase,2018-10-30,"Over $1,000,000 (spouse or child asset)",
+298ebe23-17e0-41d0-9e5c-c398ae350857,3,2,SP,ELCM2 LLC,(S) Peter L Malkin Family 9 LLC,Purchase,2018-10-30,"Over $1,000,000 (spouse or child asset)",Form continuation page 2
+298ebe23-17e0-41d0-9e5c-c398ae350857,3,5,SP,ELCM2 LLC,(S) CMB 2009 GRAT - Peter L Malkin Family 9 LLC,Purchase,2018-10-30,"Over $1,000,000 (spouse or child asset)",Form continuation page 2
+298ebe23-17e0-41d0-9e5c-c398ae350857,3,8,SP,ELCM2 LLC,(S) CMB 2010 Family Trust - LarryMae Partners LLC,Purchase,2018-10-30,"$500,001 - $1,000,000",Form continuation page 2
+298ebe23-17e0-41d0-9e5c-c398ae350857,3,11,SP,ELCM2 LLC,(S) Other One LLC,Purchase,2018-10-30,"$500,001 - $1,000,000",Form continuation page 2
+298ebe23-17e0-41d0-9e5c-c398ae350857,3,14,SP,ELCM2 LLC,(S) EAOGT LLC,Purchase,2018-10-30,"$500,001 - $1,000,000",Form continuation page 2; heading spelled 'EAOGT' here (other filings say 'EOAGT')
+298ebe23-17e0-41d0-9e5c-c398ae350857,4,2,SP,ELCM2 LLC,(S) Peter L Malkin Family 2000 LLC - AAM Partners LLC,Purchase,2018-10-30,"$100,001 - $250,000",Form continuation page 3
+298ebe23-17e0-41d0-9e5c-c398ae350857,4,5,SP,ELCM2 LLC,(S) New Things Partners LLC - AAM Partners LLC,Purchase,2018-10-30,"$15,001 - $50,000",Form continuation page 3
+298ebe23-17e0-41d0-9e5c-c398ae350857,4,8,SP,ELCM2 LLC,(S) Summa I LLC - AAM Partners LLC,Purchase,2018-10-30,"$250,001 - $500,000",Form continuation page 3
+298ebe23-17e0-41d0-9e5c-c398ae350857,4,11,SP,ELCM2 LLC,(S) Hedge Holdings LLC,Purchase,2018-10-30,"$250,001 - $500,000",Form continuation page 3
+298ebe23-17e0-41d0-9e5c-c398ae350857,4,14,SP,Map of Agriculture Group LTD (Non-Public Stock),(S) Magnifique LLC,Purchase,2018-11-06,"$100,001 - $250,000",Form continuation page 3
+298ebe23-17e0-41d0-9e5c-c398ae350857,4,15,SP,"Vanterra Accelerator Fund, L.P",(S) Magnifique LLC,Purchase,2018-10-29,"$100,001 - $250,000",Form continuation page 3
+bcf4205f-7df0-48c9-b51e-25c5b99b2bd2,2,2,SP,iHeartMedia Inc. (stock) (IHRT),Peter L Malkin Family 2000 LLC,Purchase,2020-03-09,"$100,001 - $250,000",
+bcf4205f-7df0-48c9-b51e-25c5b99b2bd2,2,3,SP,iHeartMedia Inc. (stock) (IHRT),Peter L Malkin Family 2000 LLC,Purchase,2020-03-12,"$100,001 - $250,000",
+bcf4205f-7df0-48c9-b51e-25c5b99b2bd2,2,4,SP,iHeartMedia Inc. (stock) (IHRT),Peter L Malkin Family 2000 LLC,Purchase,2020-03-13,"$100,001 - $250,000",
+5222f3bf-d740-4457-b3b9-190e56485109,2,2,SP,3G Radar FIC FIA 60 II,Peter L Malkin Family 9 LLC,Purchase,2020-05-18,"$100,001 - $250,000",
+5222f3bf-d740-4457-b3b9-190e56485109,2,3,SP,Torch Opportunity I LLC,Peter L Malkin Family 9 LLC,Purchase,2020-05-27,"$50,001 - $100,000",
+5222f3bf-d740-4457-b3b9-190e56485109,2,6,SP,3G Radar FIC FIA 60 II,CMB Family 2009 Trust - Peter L Malkin Family 9 LLC,Purchase,2020-05-18,"$50,001 - $100,000",no owner code on row or heading (trust account); owner left blank as written; the 2020-08-13 amendment letter (196d2697) lists CMB Family 2009 Trust holdings as Spouse; owner not marked; a later amendment calls this trust the spouse's
+5222f3bf-d740-4457-b3b9-190e56485109,2,7,SP,Torch Opportunity I LLC,CMB Family 2009 Trust - Peter L Malkin Family 9 LLC,Purchase,2020-05-27,"$15,001 - $50,000",no owner code on row or heading (trust account); owner left blank as written; the 2020-08-13 amendment letter (196d2697) lists CMB Family 2009 Trust holdings as Spouse; owner not marked; a later amendment calls this trust the spouse's
+5222f3bf-d740-4457-b3b9-190e56485109,2,10,SP,"Alexia Ventures 1, L.P.",Peter L Malkin Family 2000 LLC,Purchase,2020-06-09,"$15,001 - $50,000",
+5222f3bf-d740-4457-b3b9-190e56485109,3,2,SP,Map of Agriculture Group Limited,Magnifique LLC,Purchase,2020-06-22,"$15,001 - $50,000",
+196d2697-baa7-43ed-bbd2-f35823eae0f8,1,1,SP,"Revolution Ventures III, LP",Peter L. Malkin Family 2000 LLC,Purchase,2019-08-26,"$1,001 - $15,000","amendment letter table, not the form; corrects the transaction on the PTR filed 2019-08-30"
+196d2697-baa7-43ed-bbd2-f35823eae0f8,1,2,SP,Pacific Psychotherapy Technologies Inc. (private series B shares),Peter L. Malkin Family 9 LLC,Purchase,2019-09-09,"$1,001 - $15,000","amendment letter table, not the form; corrects the transaction on the PTR filed 2019-10-08"
+196d2697-baa7-43ed-bbd2-f35823eae0f8,2,1,SP,"Valiant Peregrine Fund, LP",Peter L. Malkin Family 2000 LLC,Purchase,2020-04-13,"$15,001 - $50,000","amendment letter table, not the form; corrects the transaction on the PTR filed 2020-02-04"
+196d2697-baa7-43ed-bbd2-f35823eae0f8,2,2,SP,"Valiant Peregrine Fund, LP",Peter L. Malkin Family 9 LLC,Purchase,2020-04-13,"$1,001 - $15,000","amendment letter table, not the form; corrects the transaction on the PTR filed 2020-02-04"
+196d2697-baa7-43ed-bbd2-f35823eae0f8,2,3,SP,"Valiant Peregrine Fund, LP",CMB Family 2009 Trust: Peter L. Malkin Family 9 LLC,Purchase,2020-04-13,"$1,001 - $15,000","amendment letter table, not the form; corrects the transaction on the PTR filed 2020-02-04"
+53a76d97-d1c7-4c80-999a-99d12987979b,2,2,SP,ELCM2 LLC,Peter L Malkin Family 2000 LLC - AAM Partners LLC,Sale,2020-07-24,"$100,001 - $250,000",
+53a76d97-d1c7-4c80-999a-99d12987979b,2,5,SP,ELCM2 LLC,New Things Partners LLC - AAM Partners LLC,Sale,2020-07-24,"$15,001 - $50,000",
+53a76d97-d1c7-4c80-999a-99d12987979b,2,8,SP,ELCM2 LLC,Summa I LLC - AAM Partners LLC,Sale,2020-07-24,"$250,001 - $500,000",
+53a76d97-d1c7-4c80-999a-99d12987979b,2,11,SP,ELCM2 LLC,LarryMae Partners LLC,Sale,2020-07-24,"Over $1,000,000 (spouse or child asset)",
+53a76d97-d1c7-4c80-999a-99d12987979b,3,2,SP,ELCM2 LLC,CMB 2010 Family Trust - LarryMae Partners LLC,Sale,2020-07-24,"$500,001 - $1,000,000",
+53a76d97-d1c7-4c80-999a-99d12987979b,3,5,SP,ELCM2 LLC,3M's Partners LLC,Sale,2020-07-24,"Over $1,000,000 (spouse or child asset)",
+53a76d97-d1c7-4c80-999a-99d12987979b,3,8,SP,ELCM2 LLC,Peter L Malkin Family 9 LLC - 3M's Partners LLC,Sale,2020-07-24,"Over $1,000,000 (spouse or child asset)",
+53a76d97-d1c7-4c80-999a-99d12987979b,3,11,SP,ELCM2 LLC,CMB Family 2009 Trust - Peter L Malkin Family 9 LLC - 3M's Partners LLC,Sale,2020-07-24,"$500,001 - $1,000,000",no owner code on row or heading (trust account); owner left blank as written; owner not marked; a later amendment calls this trust the spouse's
+53a76d97-d1c7-4c80-999a-99d12987979b,3,14,SP,ELCM2 LLC,Peter L Malkin Family 2000 LLC,Sale,2020-07-24,"Over $1,000,000 (spouse or child asset)",
+53a76d97-d1c7-4c80-999a-99d12987979b,3,15,SP,Kashmir Holdings LLC,Peter L Malkin Family 2000 LLC,Purchase,2020-08-17,"$50,001 - $100,000",
+53a76d97-d1c7-4c80-999a-99d12987979b,4,2,SP,ELCM2 LLC,Peter L Malkin Family 9 LLC,Sale,2020-07-24,"Over $1,000,000 (spouse or child asset)",
+53a76d97-d1c7-4c80-999a-99d12987979b,4,3,SP,Pinterest Inc (stock) (PINS),Peter L Malkin Family 9 LLC,Sale,2020-08-14,"Over $1,000,000 (spouse or child asset)",
+53a76d97-d1c7-4c80-999a-99d12987979b,4,6,SP,ELCM2 LLC,CMB Family 2009 Trust - Peter L Malkin Family 9 LLC,Sale,2020-07-24,"$1,000,001 - $5,000,000",no owner code on row or heading (trust account); owner left blank as written; owner not marked; a later amendment calls this trust the spouse's
+53a76d97-d1c7-4c80-999a-99d12987979b,4,7,SP,Pinterest Inc (stock) (PINS),CMB Family 2009 Trust - Peter L Malkin Family 9 LLC,Sale,2020-08-14,"$250,001 - $500,000",no owner code on row or heading (trust account); owner left blank as written; owner not marked; a later amendment calls this trust the spouse's
+de3406b8-6047-4f08-8c2e-2f20aa280112,2,2,SP,Feoh Investments,Peter L Malkin Family 2000 LLC,Purchase,2020-08-28,"$100,001 - $250,000",
+de3406b8-6047-4f08-8c2e-2f20aa280112,2,3,SP,Generation Capital Partners Product Labs LP,Peter L Malkin Family 2000 LLC,Purchase,2020-09-02,"$250,001 - $500,000",
+de3406b8-6047-4f08-8c2e-2f20aa280112,2,4,SP,Generation Capital Partners PayActiv (non-public Series C-2 shares),Peter L Malkin Family 2000 LLC,Purchase,2020-09-02,"$50,001 - $100,000",
+de3406b8-6047-4f08-8c2e-2f20aa280112,2,5,SP,Island Gardens Holdings LLC,Peter L Malkin Family 2000 LLC,Purchase,2020-09-29,"$250,001 - $500,000",
+de3406b8-6047-4f08-8c2e-2f20aa280112,2,7,SP,FoxTrot Ventures Incorporated,Peter L Malkin Family 2000 LLC - Mojo SPV 5 LLC,Purchase,2020-09-30,"$100,001 - $250,000","row 6 ""(S) Mojo SPV 5 LLC"" is an unmarked sub-heading under the 2000 LLC heading; combined in account"
+dbc1c728-6fe4-49d7-809b-d1c79f7b1376,2,2,SP,First Republic Bank (stock) (FRC),Peter L Malkin Family 2000 LLC - AAM Partners LLC,Sale,2020-11-24,"$250,001 - $500,000",
+dbc1c728-6fe4-49d7-809b-d1c79f7b1376,2,5,SP,First Republic Bank (stock) (FRC),New Things Partners LLC - AAM Partners LLC,Sale,2020-11-24,"$50,001 - $100,000",
+dbc1c728-6fe4-49d7-809b-d1c79f7b1376,2,8,SP,First Republic Bank (stock) (FRC),Summa I LLC - AAM Partners LLC,Sale,2020-11-24,"$500,001 - $1,000,000",
+f22c2d87-4f73-4469-8fcc-02c9567c6707,2,3,SP,Getta Holdings Inc - Series B-1 Preferred Stock,Peter L Malkin Family 2000 LLC - Mojo SPV 7 LLC,Purchase,2020-12-16,"$100,001 - $250,000","row 2 ""(S) Mojo SPV 7 LLC"" is an unmarked sub-heading under the 2000 LLC heading; combined in account"
+f22c2d87-4f73-4469-8fcc-02c9567c6707,2,4,SP,Getta Holdings Inc - Common Stock,Peter L Malkin Family 2000 LLC - Mojo SPV 7 LLC,Purchase,2020-12-16,"$15,001 - $50,000",
+f22c2d87-4f73-4469-8fcc-02c9567c6707,2,5,SP,"A-IC, a series of A-ST Opportunity Funds LLC",Peter L Malkin Family 2000 LLC - Mojo SPV 7 LLC,Purchase,2020-12-18,"$50,001 - $100,000",
+f22c2d87-4f73-4469-8fcc-02c9567c6707,2,6,SP,"Melitas Ventures Fund II, LP",Peter L Malkin Family 2000 LLC - Mojo SPV 7 LLC,Purchase,2020-12-29,"$1,001 - $15,000",account assumed to continue under the Mojo SPV 7 LLC sub-heading (no blank row separates it); could be directly under the 2000 LLC
+f22c2d87-4f73-4469-8fcc-02c9567c6707,2,9,SP,ELCM2 LLC,EOAGT LLC,Sale,2020-12-30,"$500,001 - $1,000,000",
+f22c2d87-4f73-4469-8fcc-02c9567c6707,2,10,SP,"Aravt Global Partners, LP",EOAGT LLC,Purchase,2020-12-30,"Over $1,000,000 (spouse or child asset)",
+f22c2d87-4f73-4469-8fcc-02c9567c6707,3,2,SP,"Aravt Global Partners, LP",LarryMae Partners LLC,Purchase,2020-12-30,"Over $1,000,000 (spouse or child asset)",
+f22c2d87-4f73-4469-8fcc-02c9567c6707,3,5,SP,"Aravt Global Partners, LP",CMB 2010 Family Trust - LarryMae Partners LLC,Purchase,2020-12-30,"$100,001 - $250,000",
+f37321cd-cd47-443b-8687-4093e9bd5a15,2,2,SP,9Yards Capital Fund II LP,CMB Family 2009 Trust - Peter L Malkin Family 9 LLC - 3M's Partners LLC,Purchase,2021-09-13,"$1,001 - $15,000",no owner code on row or heading (trust account); owner left blank as written; owner not marked; a later amendment calls this trust the spouse's
+f37321cd-cd47-443b-8687-4093e9bd5a15,2,5,SP,9Yards Capital Fund II LP,Peter L Malkin Family 9 LLC - 3M's Partners LLC,Purchase,2021-09-13,"$15,001 - $50,000",
+f37321cd-cd47-443b-8687-4093e9bd5a15,2,8,SP,9Yards Capital Fund II LP,3M's Partners LLC,Purchase,2021-09-13,"$1,001 - $15,000",
+f37321cd-cd47-443b-8687-4093e9bd5a15,2,11,SP,A-Star Partners Fund I LP,Peter L Malkin Family 2000 LLC,Purchase,2021-08-18,"$50,001 - $100,000",
+a84b299c-20ca-4f6d-8987-a23c5f5bcf54,2,2,SP,9Yards Opportunity LLC - Series 27 Taxbit (Non-public stock),CMB Family 2009 Trust - Peter L Malkin Family 9 LLC - 3M's Partners LLC,Purchase,2021-09-22,"$1,001 - $15,000",no owner code on row or heading (trust account); owner left blank as written; owner not marked; a later amendment calls this trust the spouse's
+a84b299c-20ca-4f6d-8987-a23c5f5bcf54,2,5,SP,9Yards Opportunity LLC - Series 27 Taxbit (Non-public stock),Peter L Malkin Family 9 LLC - 3M's Partners LLC,Purchase,2021-09-22,"$15,001 - $50,000",
+a84b299c-20ca-4f6d-8987-a23c5f5bcf54,2,8,SP,9Yards Opportunity LLC - Series 27 Taxbit (Non-public stock),3M's Partners LLC,Purchase,2021-09-22,"$1,001 - $15,000",
+a84b299c-20ca-4f6d-8987-a23c5f5bcf54,3,2,SP,Maya Capital Ventures II LP,Peter L Malkin Family 2000 LLC,Purchase,2021-09-02,"$15,001 - $50,000","low-resolution scan; ""II"" read as Roman numeral two"
+a84b299c-20ca-4f6d-8987-a23c5f5bcf54,3,3,SP,Maya Capital Co-Invest I - KOVI B (Non-public stock),Peter L Malkin Family 2000 LLC,Purchase,2021-09-02,"$15,001 - $50,000","low-resolution scan; ""Co-Invest I"" and ""KOVI B"" read at low resolution"
+a84b299c-20ca-4f6d-8987-a23c5f5bcf54,3,4,SP,Firefly - FI Fund I,Peter L Malkin Family 2000 LLC,Purchase,2021-09-10,"$50,001 - $100,000","low-resolution scan; asset name read as ""Firefly - FI Fund I"""
+a84b299c-20ca-4f6d-8987-a23c5f5bcf54,3,5,SP,Valiant Peregrine Fund 2 LP,Peter L Malkin Family 2000 LLC,Purchase,2021-09-29,"$1,001 - $15,000",
+a84b299c-20ca-4f6d-8987-a23c5f5bcf54,3,8,SP,Valiant Peregrine Fund 2 LP,Peter L Malkin Family 9 LLC,Purchase,2021-09-29,"$1,001 - $15,000",
+a84b299c-20ca-4f6d-8987-a23c5f5bcf54,3,11,SP,Valiant Peregrine Fund 2 LP,CMB Family 2009 Trust - Peter L Malkin Family 9 LLC,Purchase,2021-09-29,"$1,001 - $15,000",no owner code on row or heading (trust account); owner left blank as written; owner not marked; a later amendment calls this trust the spouse's
+e924e7a1-7b11-4bf6-85e0-2238bce7fb0f,2,2,SP,Olo Inc. (Stock) (OLO),Peter L Malkin Family 9 LLC,Sale,2021-10-08,"$15,001 - $50,000","footnote: On 9/30/21, RRE Ventures IV, L.P. distributed Olo Inc. Common Stock"
+e924e7a1-7b11-4bf6-85e0-2238bce7fb0f,2,3,SP,3G Radar Private Fund I LP,Peter L Malkin Family 9 LLC,Purchase,2021-10-14,"$15,001 - $50,000",
+e924e7a1-7b11-4bf6-85e0-2238bce7fb0f,2,6,SP,Olo Inc. (Stock) (OLO),CMB Family 2009 Trust - Peter L Malkin Family 9 LLC,Sale,2021-10-08,"$1,001 - $15,000","no owner code on row or heading (trust account); owner left blank as written; footnote: On 9/30/21, RRE Ventures IV, L.P. distributed Olo Inc. Common Stock; owner not marked; a later amendment calls this trust the spouse's"
+e924e7a1-7b11-4bf6-85e0-2238bce7fb0f,2,7,SP,3G Radar Private Fund I LP,CMB Family 2009 Trust - Peter L Malkin Family 9 LLC,Purchase,2021-10-14,"$1,001 - $15,000",no owner code on row or heading (trust account); owner left blank as written; owner not marked; a later amendment calls this trust the spouse's
+23551b1d-69dc-4622-9c3c-304ba11d4047,2,2,SP,BR Properties (Stock) (BRPR3),Peter L Malkin Family 9 LLC,Sale,2022-05-09,"$15,001 - $50,000",
+23551b1d-69dc-4622-9c3c-304ba11d4047,2,3,SP,BR Properties (Stock) (BRPR3),Peter L Malkin Family 9 LLC,Sale,2022-05-10,"$15,001 - $50,000",
+23551b1d-69dc-4622-9c3c-304ba11d4047,2,4,SP,BR Properties (Stock) (BRPR3),Peter L Malkin Family 9 LLC,Sale,2022-05-11,"$15,001 - $50,000",
+23551b1d-69dc-4622-9c3c-304ba11d4047,2,5,SP,BR Properties (Stock) (BRPR3),Peter L Malkin Family 9 LLC,Sale,2022-05-12,"$1,001 - $15,000",
+23551b1d-69dc-4622-9c3c-304ba11d4047,2,8,SP,BR Properties (Stock) (BRPR3),Peter L Malkin Family 2000 LLC,Sale,2022-05-09,"$1,001 - $15,000",
+23551b1d-69dc-4622-9c3c-304ba11d4047,2,9,SP,BR Properties (Stock) (BRPR3),Peter L Malkin Family 2000 LLC,Sale,2022-05-10,"$1,001 - $15,000",
+23551b1d-69dc-4622-9c3c-304ba11d4047,2,10,SP,BR Properties (Stock) (BRPR3),Peter L Malkin Family 2000 LLC,Sale,2022-05-11,"$1,001 - $15,000",
+23551b1d-69dc-4622-9c3c-304ba11d4047,2,11,SP,Decibel Partners II LP,Peter L Malkin Family 2000 LLC,Purchase,2022-05-12,"$1,001 - $15,000",
+23551b1d-69dc-4622-9c3c-304ba11d4047,2,12,SP,Keurig DR Pepper (Stock) (KDP),Peter L Malkin Family 2000 LLC,Sale,2022-04-28,"$250,001 - $500,000",footnote: Shares were distributed from ContiCoffee LP on 12/14/21
+23551b1d-69dc-4622-9c3c-304ba11d4047,3,2,SP,Keurig DR Pepper (Stock) (KDP),EOAGT,Sale,2022-04-28,"$100,001 - $250,000",footnote: Shares were distributed from ContiCoffee LP on 12/14/21
+77237d34-d0f2-4336-a25c-91fd0b107e14,2,2,SP,API Group Corp (Stock)(APG),Peter L Malkin Family 9 LLC,Purchase,2022-09-09,"$15,001 - $50,000",
+77237d34-d0f2-4336-a25c-91fd0b107e14,2,3,SP,API Group Corp (Stock)(APG),Peter L Malkin Family 9 LLC,Purchase,2022-09-12,"$1,001 - $15,000",
+77237d34-d0f2-4336-a25c-91fd0b107e14,2,4,SP,API Group Corp (Stock)(APG),Peter L Malkin Family 9 LLC,Purchase,2022-09-16,"$15,001 - $50,000",
+77237d34-d0f2-4336-a25c-91fd0b107e14,2,5,SP,API Group Corp (Stock)(APG),Peter L Malkin Family 9 LLC,Purchase,2022-09-19,"$15,001 - $50,000",
+77237d34-d0f2-4336-a25c-91fd0b107e14,2,6,SP,API Group Corp (Stock)(APG),Peter L Malkin Family 9 LLC,Purchase,2022-09-20,"$1,001 - $15,000",
+77237d34-d0f2-4336-a25c-91fd0b107e14,2,7,SP,API Group Corp (Stock)(APG),Peter L Malkin Family 9 LLC,Purchase,2022-09-21,"$100,001 - $250,000",
+e02847b3-30f1-40ae-90f0-f87752f56472,2,2,SP,ELCM2 LLC,3M's Partners LLC,Purchase,2022-10-25,"$500,001 - $1,000,000",
+e02847b3-30f1-40ae-90f0-f87752f56472,2,5,SP,ELCM2 LLC,Peter L Malkin Family 9 LLC - 3M's Partners LLC,Purchase,2022-10-25,"Over $1,000,000 (spouse or child asset)",
+e02847b3-30f1-40ae-90f0-f87752f56472,2,8,SP,ELCM2 LLC,Peter L Malkin Family 2000 LLC - AAM Partners LLC,Purchase,2022-10-25,"$500,001 - $1,000,000",
+e02847b3-30f1-40ae-90f0-f87752f56472,2,11,SP,ELCM2 LLC,New Things Partners LLC - AAM Partners LLC,Purchase,2022-10-25,"$100,001 - $250,000",
+e02847b3-30f1-40ae-90f0-f87752f56472,3,2,SP,ELCM2 LLC,Summa I LLC - AAM Partners LLC,Purchase,2022-10-25,"Over $1,000,000 (spouse or child asset)",
+e02847b3-30f1-40ae-90f0-f87752f56472,3,5,SP,ELCM2 LLC,CMB 2012 GST Trust - EOAGT LLC,Purchase,2022-10-25,"Over $1,000,000 (spouse or child asset)",
+e02847b3-30f1-40ae-90f0-f87752f56472,3,8,SP,ELCM2 LLC,Peter L Malkin Family 2000 LLC,Purchase,2022-10-25,"Over $1,000,000 (spouse or child asset)",
+e02847b3-30f1-40ae-90f0-f87752f56472,3,11,SP,ELCM2 LLC,Peter L Malkin Family 9 LLC,Purchase,2022-10-25,"Over $1,000,000 (spouse or child asset)",
+e02847b3-30f1-40ae-90f0-f87752f56472,3,14,SP,ELCM2 LLC,Hedge Holdings LLC,Purchase,2022-10-25,"$500,001 - $1,000,000",
+e02847b3-30f1-40ae-90f0-f87752f56472,3,17,SP,ELCM2 LLC,Larry Mae LLC,Purchase,2022-10-25,"Over $1,000,000 (spouse or child asset)",
+e02847b3-30f1-40ae-90f0-f87752f56472,4,2,SP,ELCM2 LLC,CMB 2010 Family Trust - Larry Mae LLC,Purchase,2022-10-25,"$250,001 - $500,000",
+e02847b3-30f1-40ae-90f0-f87752f56472,4,5,SP,ELCM2 LLC,Other One LLC,Purchase,2022-10-25,"$15,001 - $50,000",
+db14ceb9-7925-489e-99b2-003f5850eab4,2,2,SP,MUUS Convergence Fund II LP,Peter L Malkin Family 2000 LLC,Purchase,2023-03-08,"$15,001 - $50,000",
+5e3f0c2c-fff4-46b0-b29b-a6fe3fc87b61,2,2,SP,Robinhood Markets (Stock) (HOOD),Peter L Malkin Family 9 LLC,Sale,2023-06-29,"$50,001 - $100,000",footnote: Shares were originally distributed on 6/28/23 from Amplo I LP
+5e3f0c2c-fff4-46b0-b29b-a6fe3fc87b61,2,5,SP,Robinhood Markets (Stock) (HOOD),Peter L Malkin Family 2000 LLC,Sale,2023-06-29,"$15,001 - $50,000",footnote: Shares were originally distributed on 6/28/23 from Amplo I LP
+5e3f0c2c-fff4-46b0-b29b-a6fe3fc87b61,2,6,SP,ELCM2 LLC,Peter L Malkin Family 2000 LLC,Sale,2023-07-10,"$500,001 - $1,000,000",row has no owner code; owner SP taken from the (S) account heading
+5e3f0c2c-fff4-46b0-b29b-a6fe3fc87b61,2,7,SP,ELCM2 LLC,Peter L Malkin Family 2000 LLC,Sale,2023-07-17,"$500,001 - $1,000,000",row has no owner code; owner SP taken from the (S) account heading
+7ebf3c9c-8caf-4b75-8150-e0975727eed8,2,2,SP,Radius Global Infrastructure Inc (Stock)(RADI),Peter L Malkin Family 2000 LLC,Sale,2023-08-14,"$500,001 - $1,000,000",
+7ebf3c9c-8caf-4b75-8150-e0975727eed8,2,3,SP,Keurig Dr Pepper Inc (Stock)(KDP),Peter L Malkin Family 2000 LLC,Sale,2023-08-24,"$250,001 - $500,000",footnote: Shares were distributed from ContiCoffee LP on 8/9/23
+7ebf3c9c-8caf-4b75-8150-e0975727eed8,2,6,SP,Radius Global Infrastructure Inc (Stock)(RADI),LarryMae Partners LLC,Sale,2023-08-14,"$100,001 - $250,000",
+8372e04b-ed41-41f2-a780-f4ce4db9cac0,2,2,SP,"Tacombi Holding NA, LLC (Convertible Promissory Note - Class A Stock)",Peter L Malkin Family 2000 LLC,Purchase,2023-11-17,"$100,001 - $250,000",
+8372e04b-ed41-41f2-a780-f4ce4db9cac0,2,3,SP,"FoxTrot Ventures, Inc (Convertible Promissory Note - Series D Preferred Stock)",Peter L Malkin Family 2000 LLC,Purchase,2023-11-15,"$50,001 - $100,000",
+8372e04b-ed41-41f2-a780-f4ce4db9cac0,2,4,SP,IHeartMedia Inc (Stock)(IHRT),Peter L Malkin Family 2000 LLC,Sale,2023-11-14,"$50,001 - $100,000",
+8372e04b-ed41-41f2-a780-f4ce4db9cac0,2,5,SP,IHeartMedia Inc (Stock)(IHRT),Peter L Malkin Family 2000 LLC,Sale,2023-11-13,"$50,001 - $100,000",
+8372e04b-ed41-41f2-a780-f4ce4db9cac0,2,6,SP,IHeartMedia Inc (Stock)(IHRT),Peter L Malkin Family 2000 LLC,Sale,2023-11-10,"$50,001 - $100,000",
+8372e04b-ed41-41f2-a780-f4ce4db9cac0,2,7,SP,Radcliff BR I (Feeder) LLC,Peter L Malkin Family 2000 LLC,Purchase,2023-11-28,"$15,001 - $50,000",
+9335e60a-450c-464e-8452-8602eec4d2ad,2,2,SP,Alphabet Inc. (Stock)(GOOG),Peter L Malkin Family 2000 LLC,Sale,2023-12-29,"$250,001 - $500,000",
+9335e60a-450c-464e-8452-8602eec4d2ad,2,3,SP,Amazon Inc. (Stock)(AMZN),Peter L Malkin Family 2000 LLC,Sale,2023-12-29,"$250,001 - $500,000",
+9335e60a-450c-464e-8452-8602eec4d2ad,2,4,SP,Intel Corp. (Stock)(INTC),Peter L Malkin Family 2000 LLC,Sale,2023-12-29,"$250,001 - $500,000",
+9335e60a-450c-464e-8452-8602eec4d2ad,2,5,SP,Microsoft Corp. (Stock)(MSFT),Peter L Malkin Family 2000 LLC,Sale,2023-12-29,"$500,001 - $1,000,000",
+0663c4d9-f5f8-43d4-81d3-6d46b49d4dfd,2,2,SP,Valiant Capital Partners LP,Peter L Malkin Family 9 LLC,Sale,2024-01-29,"$250,001 - $500,000",
+0663c4d9-f5f8-43d4-81d3-6d46b49d4dfd,2,5,SP,Valiant Capital Partners LP,Hedge Holdings LLC,Sale,2024-01-30,"$100,001 - $250,000",
+0663c4d9-f5f8-43d4-81d3-6d46b49d4dfd,2,8,SP,Valiant Capital Partners LP,Other One LLC,Sale,2024-01-29,"$50,001 - $100,000",
+75a6a5f9-4076-45df-bd8e-6b884f7a2a2a,2,2,SP,Brazilian SELIC (LFT) Bonds (Held by BTG),Peter L Malkin Family 9 LLC,Purchase,2024-03-01,"$100,001 - $250,000","row has no owner code; owner SP taken from the (S) account heading; scan is skewed, column read against grid lines"
+75a6a5f9-4076-45df-bd8e-6b884f7a2a2a,2,3,SP,ELCM2 LLC,Peter L Malkin Family 9 LLC,Sale,2024-03-04,"$100,001 - $250,000","row has no owner code; owner SP taken from the (S) account heading; scan is skewed, column read against grid lines"
+75a6a5f9-4076-45df-bd8e-6b884f7a2a2a,2,6,SP,Brazilian SELIC (LFT) Bonds (Held by BTG),Peter L Malkin Family 2000 LLC,Purchase,2024-03-01,"$1,001 - $15,000",row has no owner code; owner SP taken from the (S) account heading
+75a6a5f9-4076-45df-bd8e-6b884f7a2a2a,2,9,SP,Irenic Capital Evergreen US Fund LP,Peter L Malkin Family 9 LLC - 3M's Partners LLC,Purchase,2024-03-01,"$250,001 - $500,000","row has no owner code; owner SP taken from the (S) account heading; scan is skewed, mark read as $250,001-$500,000 against grid lines"
+75a6a5f9-4076-45df-bd8e-6b884f7a2a2a,2,12,SP,Irenic Capital Evergreen US Fund LP,3M's Partners LLC,Purchase,2024-03-01,"$100,001 - $250,000","row has no owner code; owner SP taken from the (S) account heading; scan is skewed, mark read as $100,001-$250,000 against grid lines"
+3c3b2fe8-c1ea-4d84-b986-a4484cbead80,2,2,SP,Brazilian SELIC (LFT) Bonds (Held by BTG),Peter L Malkin Family 9 LLC,Sale,2024-04-17,"$100,001 - $250,000",
+3c3b2fe8-c1ea-4d84-b986-a4484cbead80,2,5,SP,Brazilian SELIC (LFT) Bonds (Held by BTG),Peter L Malkin Family 2000 LLC,Sale,2024-04-17,"$1,001 - $15,000",
+3c3b2fe8-c1ea-4d84-b986-a4484cbead80,2,6,SP,Radcliff PS I (Feeder) LLC,Peter L Malkin Family 2000 LLC,Purchase,2024-04-24,"$250,001 - $500,000",
+2cd90465-7aef-4f33-881a-57cbf4f439ef,2,2,SP,Sweetgreen Inc (Stock) (SG) [open short position],Peter L Malkin Family 2000 LLC,Sale,2024-05-13,"$250,001 - $500,000",short sale (opening a short position); footnote: Shares were originally distributed on 5/10/24 from Radcliff SG I (Feeder) LLC
+2cd90465-7aef-4f33-881a-57cbf4f439ef,2,3,SP,Sweetgreen Inc (Stock) (SG) [closed short position],Peter L Malkin Family 2000 LLC,Purchase,2024-05-21,"$250,001 - $500,000",purchase to close a short position
+d7e2b033-3bb4-4877-95fc-497264e9e0ce,2,2,SP,3G Courser Onshore Fund LP,Peter L Malkin Family 9 LLC,Sale,2024-07-09,"$50,001 - $100,000",
+d7e2b033-3bb4-4877-95fc-497264e9e0ce,2,5,SP,3G Courser Onshore Fund LP,Peter L Malkin Family 2000 LLC,Sale,2024-07-09,"$100,001 - $250,000",
+d7e2b033-3bb4-4877-95fc-497264e9e0ce,2,8,SP,3G Courser Onshore Fund LP,Peter L Malkin Family 9 LLC - 3M's Partners LLC,Sale,2024-07-09,"$15,001 - $50,000",
+d7e2b033-3bb4-4877-95fc-497264e9e0ce,2,11,SP,3G Courser Onshore Fund LP,3M's Partners LLC,Sale,2024-07-09,"$1,001 - $15,000",
+c6b29455-39fd-4033-93fe-f9b1d69c9751,2,2,SP,Lincoln Gaine LLC,Peter L Malkin Family 9 LLC - 3M's Partners LLC,Purchase,2024-08-21,"$1,001 - $15,000",
+c6b29455-39fd-4033-93fe-f9b1d69c9751,2,5,SP,Lincoln Gaine LLC,3M's Partners LLC,Purchase,2024-08-21,"$1,001 - $15,000",
+c6b29455-39fd-4033-93fe-f9b1d69c9751,2,8,SP,Lincoln Gaine LLC,Hedge Holdings LLC,Purchase,2024-08-21,"$1,001 - $15,000",
+c6b29455-39fd-4033-93fe-f9b1d69c9751,2,11,SP,Lincoln Gaine LLC,LarryMae Partners LLC,Purchase,2024-08-21,"$15,001 - $50,000",
+c6b29455-39fd-4033-93fe-f9b1d69c9751,3,2,SP,Lincoln Gaine LLC,Other One LLC,Purchase,2024-08-21,"$1,001 - $15,000",
+c6b29455-39fd-4033-93fe-f9b1d69c9751,3,5,SP,Lincoln Gaine LLC,Peter L Malkin Family 9 LLC,Purchase,2024-08-21,"$15,001 - $50,000",
+c6b29455-39fd-4033-93fe-f9b1d69c9751,3,8,SP,Lincoln Gaine LLC,Peter L Malkin Family 2000 LLC,Purchase,2024-08-21,"$50,001 - $100,000",
+c6b29455-39fd-4033-93fe-f9b1d69c9751,3,11,SP,Lincoln Gaine LLC,Summa I,Purchase,2024-08-21,"$1,001 - $15,000",
+520e479e-3586-4de5-a16b-cb7c22414594,2,2,SP,Brazilian SELIC (LFT) Bonds (Held by BTG),Peter L Malkin Family 9 LLC,Purchase,2024-09-02,"$250,001 - $500,000",
+520e479e-3586-4de5-a16b-cb7c22414594,2,3,SP,Going Down the Road Feeling Bad LLC,Peter L Malkin Family 9 LLC,Purchase,2024-09-09,"$250,001 - $500,000",
+520e479e-3586-4de5-a16b-cb7c22414594,2,4,SP,Brazilian SELIC (LTN) Fixed Rate Treasury (Held by BTG),Peter L Malkin Family 9 LLC,Purchase,2024-09-17,"$500,001 - $1,000,000",
+520e479e-3586-4de5-a16b-cb7c22414594,2,7,SP,Going Down the Road Feeling Bad LLC,Peter L Malkin Family 2000 LLC,Purchase,2024-09-09,"$500,001 - $1,000,000",
+520e479e-3586-4de5-a16b-cb7c22414594,2,10,SP,Going Down the Road Feeling Bad LLC,Peter L Malkin Family 9 LLC - 3M's Partners LLC,Purchase,2024-09-09,"$50,001 - $100,000",
+520e479e-3586-4de5-a16b-cb7c22414594,3,2,SP,Going Down the Road Feeling Bad LLC,3M's Partners LLC,Purchase,2024-09-09,"$15,001 - $50,000",
+520e479e-3586-4de5-a16b-cb7c22414594,3,5,SP,Going Down the Road Feeling Bad LLC,Hedge Holdings LLC,Purchase,2024-09-09,"$50,001 - $100,000",
+520e479e-3586-4de5-a16b-cb7c22414594,3,8,SP,Going Down the Road Feeling Bad LLC,LarryMae Partners LLC,Purchase,2024-09-09,"$100,001 - $250,000",
+520e479e-3586-4de5-a16b-cb7c22414594,3,11,SP,Going Down the Road Feeling Bad LLC,Other One LLC,Purchase,2024-09-09,"$15,001 - $50,000",
+520e479e-3586-4de5-a16b-cb7c22414594,3,14,SP,Going Down the Road Feeling Bad LLC,Summa I LLC,Purchase,2024-09-09,"$15,001 - $50,000",
+fde3b4a5-78ab-4ec7-a0a1-fc462d39649a,2,2,SP,Wake of the Flood LLC,Peter L Malkin Family 9 LLC,Purchase,2024-09-19,"$1,001 - $15,000",
+fde3b4a5-78ab-4ec7-a0a1-fc462d39649a,2,3,SP,Vapotherm Inc (Stock) (VAPO),Peter L Malkin Family 9 LLC,Sale,2024-09-19,"$1,001 - $15,000",
+fde3b4a5-78ab-4ec7-a0a1-fc462d39649a,2,4,SP,3G Courser Onshore Fund LP,Peter L Malkin Family 9 LLC,Sale,2024-10-07,"$50,001 - $100,000",
+fde3b4a5-78ab-4ec7-a0a1-fc462d39649a,2,7,SP,Wake of the Flood LLC,Peter L Malkin Family 2000 LLC,Purchase,2024-09-19,"$1,001 - $15,000",
+fde3b4a5-78ab-4ec7-a0a1-fc462d39649a,2,8,SP,Vapotherm Inc (Stock) (VAPO),Peter L Malkin Family 2000 LLC,Sale,2024-09-19,"$1,001 - $15,000",
+fde3b4a5-78ab-4ec7-a0a1-fc462d39649a,2,9,SP,3G Courser Onshore Fund LP,Peter L Malkin Family 2000 LLC,Sale,2024-10-07,"$50,001 - $100,000",
+fde3b4a5-78ab-4ec7-a0a1-fc462d39649a,2,12,SP,Vapotherm Inc (Stock) (VAPO),Hedge Holdings LLC,Sale,2024-09-19,"$1,001 - $15,000",
+fde3b4a5-78ab-4ec7-a0a1-fc462d39649a,3,2,SP,3G Courser Onshore Fund LP,3M's Partners LLC,Sale,2024-10-07,"$1,001 - $15,000",
+fde3b4a5-78ab-4ec7-a0a1-fc462d39649a,3,5,SP,Wake of the Flood LLC,Peter L Malkin Family 9 LLC - 3M's Partners LLC,Purchase,2024-09-19,"$1,001 - $15,000",
+fde3b4a5-78ab-4ec7-a0a1-fc462d39649a,3,6,SP,3G Courser Onshore Fund LP,Peter L Malkin Family 9 LLC - 3M's Partners LLC,Sale,2024-10-07,"$15,001 - $50,000",
+fde3b4a5-78ab-4ec7-a0a1-fc462d39649a,3,9,SP,Wake of the Flood LLC,LarryMae Partners LLC,Purchase,2024-09-19,"$1,001 - $15,000",
+fde3b4a5-78ab-4ec7-a0a1-fc462d39649a,3,10,SP,Vapotherm Inc (Stock) (VAPO),LarryMae Partners LLC,Sale,2024-09-19,"$1,001 - $15,000",
+fde3b4a5-78ab-4ec7-a0a1-fc462d39649a,3,13,SP,Vapotherm Inc (Stock) (VAPO),Magnifique LLC,Sale,2024-09-19,"$1,001 - $15,000",footnote: Shares were originally distributed on 7/14/23 from Parian Global Special Opportunity Fund II LP (fund name read from a blurry scan)
+9af2d969-8530-41e5-bba4-fbdfa7dce896,2,2,SP,Brazilian SELIC (LTN) Fixed Rate Treasury (Held by BTG),Peter L. Malkin Family 9 LLC,Sale,2024-11-18,"$250,001 - $500,000",
+9af2d969-8530-41e5-bba4-fbdfa7dce896,2,3,SP,Brazilian SELIC (NTN-B) Bonds (Held by BTG),Peter L. Malkin Family 9 LLC,Purchase,2024-11-18,"$250,001 - $500,000",
+f8c167e9-090d-471d-81c9-f8c7366420d1,1,1,SP,Sera Prognostics Inc-A (Stock) (SERA),Peter L. Malkin Family 2000 LLC,Sale,2025-08-14,"$1,001 - $15,000","amendment letter table, not the form; replaces page 1 line 7 of the PTR filed 2025-09-12 (the original row may already be in the electronic data)"
+068274e1-4b7a-4453-a242-563dde4c10d8,2,2,SP,ELCM2 LLC,3M's Partners LLC,Sale,2026-01-09,"$1,001 - $15,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,2,3,SP,Kirkowswald Global Macro Fund LP,3M's Partners LLC,Sale,2026-01-16,"$15,001 - $50,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,2,4,SP,Not Fade Away LLC,3M's Partners LLC,Purchase,2026-01-21,"$1,001 - $15,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,2,5,SP,MH Built to Last LLC,3M's Partners LLC,Sale,2026-01-28,"$15,001 - $50,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,2,8,SP,ELCM2 LLC,Peter L Malkin Family 9 LLC - 3M's Partners LLC,Sale,2026-01-09,"$1,001 - $15,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,2,9,SP,Kirkowswald Global Macro Fund LP,Peter L Malkin Family 9 LLC - 3M's Partners LLC,Sale,2026-01-16,"$50,001 - $100,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,2,10,SP,Not Fade Away LLC,Peter L Malkin Family 9 LLC - 3M's Partners LLC,Purchase,2026-01-21,"$1,001 - $15,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,2,11,SP,MH Built to Last LLC,Peter L Malkin Family 9 LLC - 3M's Partners LLC,Sale,2026-01-28,"$15,001 - $50,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,3,2,SP,Radar Private Fund I LP,Peter L Malkin Family 9 LLC,Sale,2026-01-08,"$1,001 - $15,000",footnote (1): Previously reported as 3G Radar Private Equity Fund I LP
+068274e1-4b7a-4453-a242-563dde4c10d8,3,3,SP,ELCM2 LLC,Peter L Malkin Family 9 LLC,Sale,2026-01-09,"$15,001 - $50,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,3,4,SP,ELCM2 LLC,Peter L Malkin Family 9 LLC,Purchase,2026-01-16,"$15,001 - $50,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,3,5,SP,Not Fade Away LLC,Peter L Malkin Family 9 LLC,Purchase,2026-01-21,"$15,001 - $50,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,3,6,SP,MH Northbound Train,Peter L Malkin Family 9 LLC,Purchase,2026-01-22,"$1,001 - $15,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,3,7,SP,MH Built to Last LLC,Peter L Malkin Family 9 LLC,Purchase,2026-01-27,"$15,001 - $50,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,3,8,SP,MH Built to Last LLC,Peter L Malkin Family 9 LLC,Sale,2026-01-28,"$250,001 - $500,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,3,11,SP,ELCM2 LLC,Peter L Malkin Family 2000 LLC,Sale,2026-01-09,"$100,001 - $250,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,3,12,SP,Not Fade Away LLC,Peter L Malkin Family 2000 LLC,Purchase,2026-01-21,"$15,001 - $50,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,3,13,SP,MH Northbound Train,Peter L Malkin Family 2000 LLC,Purchase,2026-01-22,"$1,001 - $15,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,3,14,SP,MH Built to Last LLC,Peter L Malkin Family 2000 LLC,Purchase,2026-01-27,"$15,001 - $50,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,3,15,SP,MH Built to Last LLC,Peter L Malkin Family 2000 LLC,Sale,2026-01-28,"$250,001 - $500,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,4,2,SP,ELCM2 LLC,Hedge Holdings LLC,Sale,2026-01-09,"$1,001 - $15,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,4,3,SP,ELCM2 LLC,Hedge Holdings LLC,Purchase,2026-01-16,"$1,001 - $15,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,4,4,SP,Not Fade Away LLC,Hedge Holdings LLC,Purchase,2026-01-21,"$1,001 - $15,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,4,5,SP,MH Built to Last LLC,Hedge Holdings LLC,Sale,2026-01-28,"$50,001 - $100,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,4,8,SP,ELCM2 LLC,LarryMae LLC,Sale,2026-01-09,"$1,001 - $15,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,4,9,SP,Kirkowswald Global Macro Fund LP,LarryMae LLC,Sale,2026-01-16,"$250,001 - $500,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,4,10,SP,ELCM2 LLC,LarryMae LLC,Purchase,2026-01-16,"$1,001 - $15,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,4,11,SP,Not Fade Away LLC,LarryMae LLC,Purchase,2026-01-21,"$1,001 - $15,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,4,12,SP,MH Northbound Train,LarryMae LLC,Purchase,2026-01-22,"$1,001 - $15,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,4,13,SP,MH Built to Last LLC,LarryMae LLC,Sale,2026-01-28,"$100,001 - $250,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,4,16,SP,MH Built to Last LLC,New Things Partners LLC,Sale,2026-01-28,"$1,001 - $15,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,5,2,SP,Not Fade Away LLC,Other One LLC,Purchase,2026-01-21,"$1,001 - $15,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,5,3,SP,MH Built to Last LLC,Other One LLC,Sale,2026-01-28,"$15,001 - $50,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,5,6,SP,ELCM2 LLC,Summa I LLC,Sale,2026-01-09,"$1,001 - $15,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,5,7,SP,Not Fade Away LLC,Summa I LLC,Purchase,2026-01-21,"$1,001 - $15,000",
+068274e1-4b7a-4453-a242-563dde4c10d8,5,8,SP,MH Built to Last LLC,Summa I LLC,Sale,2026-01-28,"$50,001 - $100,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,2,2,SP,Alpha Teknova Inc (Stock)(TKNO),Peter L Malkin Family 9 LLC,Sale,2026-07-08,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,2,3,SP,Alpha Teknova Inc (Stock)(TKNO),Peter L Malkin Family 9 LLC,Sale,2026-07-09,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,2,4,SP,Alpha Teknova Inc (Stock)(TKNO),Peter L Malkin Family 9 LLC,Sale,2026-07-10,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,2,5,SP,Alpha Teknova Inc (Stock)(TKNO),Peter L Malkin Family 9 LLC,Sale,2026-07-13,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,2,6,SP,Alpha Teknova Inc (Stock)(TKNO),Peter L Malkin Family 9 LLC,Sale,2026-07-14,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,2,7,SP,Alpha Teknova Inc (Stock)(TKNO),Peter L Malkin Family 9 LLC,Sale,2026-07-15,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,2,10,SP,Alpha Teknova Inc (Stock)(TKNO),Peter L Malkin Family 2000 LLC,Sale,2026-07-08,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,2,11,SP,Cvrx Inc (Stock) (CVRX),Peter L Malkin Family 2000 LLC,Sale,2026-07-08,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,2,12,SP,Alpha Teknova Inc (Stock)(TKNO),Peter L Malkin Family 2000 LLC,Sale,2026-07-09,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,2,13,SP,Alpha Teknova Inc (Stock)(TKNO),Peter L Malkin Family 2000 LLC,Sale,2026-07-10,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,2,14,SP,Alpha Teknova Inc (Stock)(TKNO),Peter L Malkin Family 2000 LLC,Sale,2026-07-13,"$15,001 - $50,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,3,1,SP,Alpha Teknova Inc (Stock)(TKNO),Peter L Malkin Family 2000 LLC,Sale,2026-07-14,"$15,001 - $50,000",account heading carried over from the previous page (no heading on this page)
+ec20cd93-6702-4a29-b3a6-983f4b17f365,3,2,SP,Alpha Teknova Inc (Stock)(TKNO),Peter L Malkin Family 2000 LLC,Sale,2026-07-15,"$15,001 - $50,000",account heading carried over from the previous page (no heading on this page)
+ec20cd93-6702-4a29-b3a6-983f4b17f365,3,3,SP,Alpha Teknova Inc (Stock)(TKNO),Peter L Malkin Family 2000 LLC,Sale,2026-07-16,"$1,001 - $15,000",account heading carried over from the previous page (no heading on this page)
+ec20cd93-6702-4a29-b3a6-983f4b17f365,3,6,SP,Alpha Teknova Inc (Stock)(TKNO),Hedge Holdings LLC,Sale,2026-07-08,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,3,7,SP,Cvrx Inc (Stock) (CVRX),Hedge Holdings LLC,Sale,2026-07-08,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,3,8,SP,Alpha Teknova Inc (Stock)(TKNO),Hedge Holdings LLC,Sale,2026-07-09,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,3,9,SP,Alpha Teknova Inc (Stock)(TKNO),Hedge Holdings LLC,Sale,2026-07-10,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,3,10,SP,Alpha Teknova Inc (Stock)(TKNO),Hedge Holdings LLC,Sale,2026-07-13,"$15,001 - $50,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,3,11,SP,Alpha Teknova Inc (Stock)(TKNO),Hedge Holdings LLC,Sale,2026-07-14,"$15,001 - $50,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,3,12,SP,Alpha Teknova Inc (Stock)(TKNO),Hedge Holdings LLC,Sale,2026-07-15,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,3,13,SP,Alpha Teknova Inc (Stock)(TKNO),Hedge Holdings LLC,Sale,2026-07-16,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,3,16,SP,Alpha Teknova Inc (Stock)(TKNO),LarryMae LLC,Sale,2026-07-08,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,3,17,SP,Alpha Teknova Inc (Stock)(TKNO),LarryMae LLC,Sale,2026-07-09,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,4,1,SP,Alpha Teknova Inc (Stock)(TKNO),LarryMae LLC,Sale,2026-07-10,"$1,001 - $15,000",account heading carried over from the previous page (no heading on this page)
+ec20cd93-6702-4a29-b3a6-983f4b17f365,4,2,SP,Alpha Teknova Inc (Stock)(TKNO),LarryMae LLC,Sale,2026-07-13,"$1,001 - $15,000",account heading carried over from the previous page (no heading on this page)
+ec20cd93-6702-4a29-b3a6-983f4b17f365,4,3,SP,Alpha Teknova Inc (Stock)(TKNO),LarryMae LLC,Sale,2026-07-14,"$1,001 - $15,000",account heading carried over from the previous page (no heading on this page)
+ec20cd93-6702-4a29-b3a6-983f4b17f365,4,4,SP,Alpha Teknova Inc (Stock)(TKNO),LarryMae LLC,Sale,2026-07-15,"$1,001 - $15,000",account heading carried over from the previous page (no heading on this page)
+ec20cd93-6702-4a29-b3a6-983f4b17f365,4,7,SP,Alpha Teknova Inc (Stock)(TKNO),Magnifique,Sale,2026-07-10,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,4,8,SP,Alpha Teknova Inc (Stock)(TKNO),Magnifique,Sale,2026-07-13,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,4,9,SP,Alpha Teknova Inc (Stock)(TKNO),Magnifique,Sale,2026-07-14,"$1,001 - $15,000",
+ec20cd93-6702-4a29-b3a6-983f4b17f365,4,10,SP,Alpha Teknova Inc (Stock)(TKNO),Magnifique,Sale,2026-07-15,"$1,001 - $15,000",
+0D70EF39-D892-4BEF-B1C9-121D4A30009F,1,1,JT,PEPSICO INC MC,,Sale,2013-12-31,"$15,001 - $50,000",amendment of 2014-01-30 filing (E1E79C60); handwritten (J) added; page rotated
+0D70EF39-D892-4BEF-B1C9-121D4A30009F,1,2,JT,SENIOR HSG PPTY TR SBI,,Sale,2013-12-31,"$15,001 - $50,000",amendment of 2014-01-30 filing (E1E79C60); handwritten (J) added; page rotated
+3505D650-4644-4A79-9A6D-1CC293292F5C,1,1,JT,PEPSICO INC NC,,Purchase,2013-05-21,"$15,001 - $50,000",page rotated
+3505D650-4644-4A79-9A6D-1CC293292F5C,1,2,JT,JPM CHASE XXIV 6.875%,,Sale,2013-05-08,"$1,001 - $15,000",page rotated
+3505D650-4644-4A79-9A6D-1CC293292F5C,1,3,JT,PROCTOR & GAMBLE,,Purchase,2013-05-07,"$15,001 - $50,000","page rotated; row printed in very small type and owner code is faint, read as (J); name spelled PROCTOR as written"
+3505D650-4644-4A79-9A6D-1CC293292F5C,1,4,JT,STARBUCKS CORP WASHINGTON,,Purchase,2013-04-30,"$1,001 - $15,000",page rotated
+3505D650-4644-4A79-9A6D-1CC293292F5C,1,5,JT,CSX CORP,,Purchase,2013-04-26,"$1,001 - $15,000",page rotated
+3505D650-4644-4A79-9A6D-1CC293292F5C,1,6,JT,VODAFONE GP PLC ADS NEW,,Purchase,2013-04-26,"$1,001 - $15,000",page rotated
+3505D650-4644-4A79-9A6D-1CC293292F5C,1,7,JT,UNITEDHEALTH GP INC,,Purchase,2013-04-26,"$1,001 - $15,000",page rotated
+3505D650-4644-4A79-9A6D-1CC293292F5C,1,8,DC,DEVON ENERGY CORP NEW,,Sale,2013-05-09,"$1,001 - $15,000","page rotated; owner code smudged, read as (DC)"
+3505D650-4644-4A79-9A6D-1CC293292F5C,1,9,DC,PEPSICO INC NC,,Purchase,2013-05-21,"$1,001 - $15,000",page rotated
+3505D650-4644-4A79-9A6D-1CC293292F5C,1,10,DC,GENERAL MILLS INC,,Purchase,2013-05-09,"$15,001 - $50,000",page rotated
+3505D650-4644-4A79-9A6D-1CC293292F5C,1,11,DC,AMAZON COM INC,,Purchase,2013-05-09,"$15,001 - $50,000",page rotated
+3505D650-4644-4A79-9A6D-1CC293292F5C,1,12,DC,ENTERPRISE PROD PRTNRS L P,,Sale,2013-05-09,"$15,001 - $50,000",page rotated

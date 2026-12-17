@@ -67,7 +67,9 @@ def main():
                 tags.add(CYBER)
             if sector or tags:
                 secs.append({"row_id": i, "sector": sector, "sector_basis": basis})
-            if not tags or t["in_office"] != "True":
+            # Only single-company stock is flagged. A fund (even a sector fund) holds many
+            # companies, so a member's knowledge of one company does little to its price.
+            if not tags or t["in_office"] != "True" or t["asset_class"] != "Stock":
                 continue
             for (com, sub), title in seats_on(t["bioguide"], t["transaction_date"]).items():
                 for ss, why in seat_sectors(com, sub):

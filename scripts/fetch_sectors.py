@@ -13,7 +13,7 @@ comes from D4TP_CONTACT_EMAIL in the central .env.
 
 The SEC's full name list (cik-lookup-data.txt) covers companies no longer listed.
 
-Usage: python3 scripts/fetch_sectors.py
+Usage: python3 scripts/fetch_sectors.py [trades.csv.gz out.csv]   (no arguments: Ohio files)
 """
 import csv, json, os, re, subprocess, sys, time, gzip
 

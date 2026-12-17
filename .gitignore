@@ -14,3 +14,6 @@ data/national/senate_html/
 data/national/.senate_cookies
 data/national/pdfs/
 data/committees/legislators-historical.yaml
+
+# Scanned Senate page images, rebuilt by scripts/national/senate_paper.py
+data/national/senate_paper/

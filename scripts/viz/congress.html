@@ -180,14 +180,15 @@ html.embed .short .overview { grid-template-columns: 1fr; }
     the 50 states who served in the 119th Congress, which began January 3, 2025,
     including members who have since left. Trades are counted while the person
     was in Congress, from January 2013 on.</p>
-    <p><strong>What a flag means.</strong> A flagged trade is a stock, or a
-    fund that invests in one industry, in an industry overseen by a committee or
-    subcommittee the member sat on that day. It shows an overlap of subject
+    <p><strong>What a flag means.</strong> A flagged trade is a single
+    company's stock, in an industry overseen by a committee or subcommittee the
+    member sat on that day. Funds are not flagged, even funds that invest in one
+    industry, because a fund holds many companies. It shows an overlap of subject
     matter. It is not a finding that the member broke a rule, knew anything the
     public did not, or traded because of committee work.</p>
     <p><strong>How industries are assigned.</strong> Stocks get an industry from
-    the company's SEC industry code. Funds get one only when the fund's name
-    names a single industry, such as a health care ETF. Broad funds, bonds, real
+    the company's SEC industry code. Funds whose names name a single industry,
+    such as a health care ETF, are labeled with it but not flagged. Bonds, real
     estate and private businesses are not flagged.</p>
     <p><strong>How committees are matched.</strong> Each committee's subject
     areas come from the House and Senate rules on committee jurisdiction,
@@ -200,9 +201,15 @@ html.embed .short .overview { grid-template-columns: 1fr; }
     ranges, not exact amounts, on periodic transaction reports and on yearly
     reports. A trade on more than one filing is counted once. House filings are
     read from the Clerk's PDFs; Senate filings from the Senate's electronic
-    reports. Scanned paper filings are counted but not read, except for Ohio's
-    House members, whose scans were typed in by hand. A member's details list
-    how many scanned filings were not read. Text read from PDFs can contain
+    reports. Most scanned paper filings were read by computer (OCR), and a
+    few were transcribed from the page images by an AI model. Each trade from
+    a scan carries a confidence grade. A: the computer read the line clearly.
+    B: medium to high confidence, including every AI transcription. C:
+    medium confidence; check the filing before relying on it. Lines below
+    medium confidence are left out, and a member's details say how many. In
+    a hand check of 449 computer-read lines on 40 random pages, about 3% of
+    A lines had an error, mostly in the asset name. Scans that could not be
+    read are counted but not shown. Text read from PDFs or scans can contain
     errors; each trade links to its filing.</p>
     <p><strong>"Reported more than 45 days after the trade"</strong> compares
     the trade date with the date the periodic report was filed. The STOCK Act
@@ -247,7 +254,7 @@ html.embed .short .overview { grid-template-columns: 1fr; }
   // One hue, light to dark, from D4TP blue
   const RAMP = ['#e3ecf6', '#b7cde8', '#7fa7d6', '#3f7cc0', '#0b5cab'];
 
-  // ---- Data: each trade is [day, type, asset, class, amount, industry, basis, owner, filing, late, seats, onPTR]
+  // ---- Data: each trade is [day, type, asset, class, amount, industry, basis, owner, filing, late, seats, onPTR, ocr]
   const TYPES = ['Purchase', 'Sale', 'Sale (partial)', 'Exchange'];
   const CLASSES = ['Stock', 'Fund', 'Bond', 'Real estate', 'Other'];
   const lowOf = a => { const m = /\$([\d,]+)/.exec(a); return m ? +m[1].replace(/,/g, '') : 0; };
@@ -265,7 +272,7 @@ html.embed .short .overview { grid-template-columns: 1fr; }
   const decode = m => m.dec || (m.dec = m.tr.map(r => ({
     d: iso(T0 + r[0] * DAY), t: TYPES[r[1]], a: DATA.assets[r[2]], c: CLASSES[r[3]], amt: DATA.amts[r[4]], lo: AMT_LO[r[4]],
     sec: DATA.secs[r[5]], basis: DATA.bases[r[6]], own: ['', 'SP', 'JT', 'DC'][r[7]], doc: DATA.docs[r[8]], late: r[9],
-    f: DATA.wl[r[10]].map(i => DATA.whys[i]), ptr: r[11] === 1 })));
+    f: DATA.wl[r[10]].map(i => DATA.whys[i]), ptr: r[11] === 1, ocr: r[12] || '' })));
 
   const through = fmtDate(DATA.asof);
   document.getElementById('through').textContent = `Data through ${through}.`;
@@ -407,6 +414,7 @@ html.embed .short .overview { grid-template-columns: 1fr; }
     facts.appendChild(h('li', null, `${N(sm.ptr_filings)} periodic transaction reports filed. ${N(m.nStock)} stock trades and ${N(sm.fund_trades)} fund trades.`));
     if (+sm.stock_trades_annual_only) facts.appendChild(h('li', null, `${N(sm.stock_trades_annual_only)} stock trades appear only on a yearly report, with no matching periodic report.`));
     if (+sm.ptr_trades_over_45_days) facts.appendChild(h('li', null, `${N(sm.ptr_trades_over_45_days)} trades were on periodic reports filed more than 45 days after the trade.`));
+    if (+sm.scanned_filings_ocr) facts.appendChild(h('li', null, `${N(sm.scanned_filings_ocr)} scanned paper ${pl(sm.scanned_filings_ocr, 'filing was', 'filings were')} read by computer (OCR). Names, dates or amounts may be misread; each trade links to its filing.${+sm.scanned_rows_skipped ? ` ${N(sm.scanned_rows_skipped)} ${pl(sm.scanned_rows_skipped, 'line', 'lines')} below medium confidence ${pl(sm.scanned_rows_skipped, 'is', 'are')} left out.` : ''}`));
     if (+sm.scanned_filings_unread) facts.appendChild(h('li', null, `${N(sm.scanned_filings_unread)} scanned paper ${pl(sm.scanned_filings_unread, 'filing was', 'filings were')} not read, so any trades on ${pl(sm.scanned_filings_unread, 'it', 'them')} are missing here.`));
     facts.appendChild(h('li', null, m.nFlag ? `${N(m.nFlag)} trades are in an industry overseen by one of their committees at the time (circled).` : 'No trades in an industry overseen by one of their committees at the time.'));
     const box = h('div', { class: 'chartbox' });
@@ -530,6 +538,7 @@ html.embed .short .overview { grid-template-columns: 1fr; }
     for (const f of t.f.slice(0, 3)) tip.appendChild(h('div', { class: 'row why' }, `${f[0]}${f[1] ? ': ' + f[1] : ''}${f[2] ? ' (' + f[2] + ')' : ''}`));
     if (t.f.length > 3) tip.appendChild(h('div', { class: 'd4-note' }, `and ${t.f.length - 3} more seats`));
     if (t.late) tip.appendChild(h('div', { class: 'd4-note' }, `Reported ${N(t.late)} days after the trade`));
+    if (t.ocr) tip.appendChild(h('div', { class: 'd4-note' }, `From a scanned form, confidence grade ${t.ocr}`));
     tip.classList.add('on');
     const bw = d.box.clientWidth, tw = tip.offsetWidth, th = tip.offsetHeight;
     let left = p.cx + 14; if (left + tw > bw - 4) left = p.cx - tw - 14;
@@ -555,6 +564,7 @@ html.embed .short .overview { grid-template-columns: 1fr; }
       row.appendChild(h('td', { class: 'num' }, t.d));
       row.appendChild(h('td', null, t.t));
       const a = h('td', null, t.a); if (t.own) a.appendChild(h('div', { class: 'muted' }, { SP: 'Spouse', JT: 'Joint', DC: 'Dependent child' }[t.own]));
+      if (t.ocr) a.appendChild(h('div', { class: 'muted' }, `From a scanned form, grade ${t.ocr}`));
       row.appendChild(a);
       row.appendChild(h('td', { class: 'num' }, t.amt));
       const sc = h('td', null, t.sec || ''); if (t.basis && t.sec) sc.appendChild(h('div', { class: 'muted' }, t.basis)); row.appendChild(sc);

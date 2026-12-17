@@ -48,6 +48,8 @@ def main():
     ax.tick_params(axis="y", length=0)
     ax.set_xlim(0, max(int(s["trades"]) for s in top) * 1.12)
     ax.xaxis.set_major_formatter(lambda v, _: f"{int(v):,}")
+    from matplotlib.ticker import MaxNLocator
+    ax.xaxis.set_major_locator(MaxNLocator(5, steps=[1, 2, 5, 10]))   # room for 5-digit labels
     ax.set_title(" ", pad=34)
     fig.canvas.draw()
     fig.set_layout_engine("none")

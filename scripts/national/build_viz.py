@@ -108,7 +108,7 @@ def main():
                 CLASS.get(t["asset_class"], 4), amts.add(t["amount_range"]), secs.add(s.get("sector", "")),
                 bases.add(s.get("sector_basis", "") if s.get("sector") else ""), OWN.get(t["owner"], 0),
                 docs.add(doc_ref(t["source_url"], t["filing_type"], t["filing_date"])), late,
-                wlists.add(sorted(wl)), 1 if t["on_ptr"] == "True" else 0])
+                wlists.add(sorted(wl)), 1 if t["on_ptr"] == "True" else 0, t.get("scan_grade", "")])
 
     members = []
     for b, m in mem.items():
@@ -136,7 +136,7 @@ def main():
             "d": m["district"], "p": m["party"], "cur": m["current"] == "True", "left": m["left_office"],
             "spans": [[max(a, "2013-01-01"), e] for a, e in spans if e > "2013-01-01"],
             "s": {k: s[k] for k in ("trades", "stock_trades", "fund_trades", "ptr_filings", "stock_trades_annual_only",
-                                     "ptr_trades_over_45_days", "years_counted", "scanned_filings_unread")},
+                                     "ptr_trades_over_45_days", "years_counted", "scanned_filings_ocr", "scanned_rows_skipped", "scanned_filings_unread")},
             "com": com, "tr": sorted(trades[b])})
     data = {"asof": asof, "assets": assets.items, "secs": secs.items, "bases": bases.items, "amts": amts.items,
             "docs": docs.items, "whys": whys.items, "wl": wlists.items, "members": members}

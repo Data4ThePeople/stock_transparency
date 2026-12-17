@@ -200,7 +200,8 @@ def main():
         if t["asset_class"] in ("Stock", "Fund") and re.search(CYBER_NAMES, t["asset"], re.I):
             tags.add(CYBER)
         t["sector"], t["sector_basis"] = sector, basis
-        if not tags or t["in_office"] != "True":
+        # Only single-company stock is flagged; funds hold many companies
+        if not tags or t["in_office"] != "True" or t["asset_class"] != "Stock":
             continue
         for (com, sub), title in seats_on(t["member"], t["transaction_date"]).items():
             for secs, why in seat_sectors(com, sub):
