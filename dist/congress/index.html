@@ -865,8 +865,26 @@ const DATA = {"asof":"2026-12-15","assets":["Telefonos de Mexico SA de CV Shares
   function buildBody(s) {
     const m = s.m, sm = m.s;
     const facts = h('ul', { class: 'facts' });
-    const sworn = m.sworn < '2013-01-01' ? 'In Congress since before 2013; trades counted from January 2013.' : `Sworn in to Congress ${fmtDate(m.sworn)}.`;
-    facts.appendChild(h('li', null, `${sworn}${m.cur ? '' : ` Left office ${fmtDate(m.left)}.`} ${N(m.nAll)} ${pl(m.nAll, 'trade', 'trades')} reported while in office, over ${sm.years_counted} years.`));
+    // Stretches in office; breaks of a week or less (a new term starting a day late) are not breaks
+    const per = [];
+    for (const [a, e] of m.spans) {
+      const p = per[per.length - 1];
+      if (p && (new Date(a) - new Date(p[1])) / 864e5 <= 7) p[1] = e > p[1] ? e : p[1]; else per.push([a, e]);
+    }
+    let sworn;
+    // A member who left before 2013 and came back: the first stretch is "before 2013"
+    const back = m.sworn < '2013-01-01' && per.length && per[0][0] > '2013-01-01';
+    if (per.length > 1 || back) {
+      const parts = per.map(([a, e], i) => {
+        const last = i === per.length - 1, end = fmtDate(last ? m.left : e);
+        if (i === 0 && !back && m.sworn < '2013-01-01') return `from before 2013 to ${end}`;
+        return last && m.cur ? `since ${fmtDate(a)}` : `from ${fmtDate(a)}, to ${end}`;
+      });
+      sworn = `In Congress ${back ? 'before 2013, and again ' : ''}${parts.join(', and again ')}.`;
+    } else {
+      sworn = (m.sworn < '2013-01-01' ? 'In Congress since before 2013; trades counted from January 2013.' : `Sworn in to Congress ${fmtDate(m.sworn)}.`) + (m.cur ? '' : ` Left office ${fmtDate(m.left)}.`);
+    }
+    facts.appendChild(h('li', null, `${sworn} ${N(m.nAll)} ${pl(m.nAll, 'trade', 'trades')} reported over ${sm.years_counted} years in office.`));
     facts.appendChild(h('li', null, `${N(sm.ptr_filings)} periodic transaction reports filed. ${N(m.nStock)} stock trades and ${N(sm.fund_trades)} fund trades.`));
     if (+sm.stock_trades_annual_only) facts.appendChild(h('li', null, `${N(sm.stock_trades_annual_only)} stock trades appear only on a yearly report, with no matching periodic report.`));
     if (+sm.ptr_trades_over_45_days) facts.appendChild(h('li', null, `${N(sm.ptr_trades_over_45_days)} trades were on periodic reports filed more than 45 days after the trade.`));
