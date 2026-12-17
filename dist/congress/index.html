@@ -509,10 +509,13 @@ html.embed .list { flex: 1 1 auto; min-height: 0; overflow: auto; }
 /* Short frames: the map gives its room to the list; the state menu still picks a state */
 html.embed .short .tiles, html.embed .short .maplegend { display: none; }
 html.embed .short .overview { grid-template-columns: 1fr; }
+.draft { margin: 0; padding: 4px 10px; border-left: 4px solid var(--d4-s7); background: var(--d4-bg-subtle);
+  font-size: 13px; line-height: 1.35; color: var(--d4-text); }
 </style>
 </head>
 <body>
 <div class="wrap d4-viz" id="wrap">
+<p class="draft" role="note"><strong>Draft:</strong> still being tested and checked for accuracy. Numbers may change.</p>
   <header class="page-only">
     <p class="d4-kicker">Members of Congress: disclosed trades and committee seats</p>
     <p class="caption">Trades reported by every member of the 119th Congress while in office, January 2013 to <span id="cap-through"></span>. Pick a state or search a name, then click a member for details.</p>
@@ -1132,7 +1135,11 @@ const DATA = {"asof":"2026-12-15","assets":["Telefonos de Mexico SA de CV Shares
   new ResizeObserver(() => {
     cancelAnimationFrame(raf);
     raf = requestAnimationFrame(() => {
-      document.getElementById('overview').classList.toggle('short', framed && wrap.clientHeight < 720);
+      // Hide the map when it would leave the member list under 200px (measured with the map shown)
+      const ov = document.getElementById('overview');
+      ov.classList.remove('short');
+      const listH = document.getElementById('list').getBoundingClientRect().height;
+      ov.classList.toggle('short', framed && (wrap.clientHeight < 720 || listH < 200));
       for (const s of rows.values()) { if (s.sec.isConnected) drawStrip(s); if (s.open) renderDetail(s); }
     });
   }).observe(wrap);
