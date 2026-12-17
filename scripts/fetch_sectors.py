@@ -105,6 +105,7 @@ def main():
     for a in assets:
         t = re.findall(r"\(([A-Za-z][A-Za-z.\-]{0,6})\)", a)
         t = t[-1].upper().replace(".", "-") if t else ""
+        t = "" if t in ("NEW", "OLD") else t   # "(NEW)" marks a successor company, not a ticker
         hit, how = (None, "") if a.lower() in ALIASES else (by_ticker.get(t), "ticker")
         if not hit:
             hit, how = by_name.get(clean(ALIASES.get(a.lower(), a))), "name"

@@ -155,7 +155,9 @@ Needs `pdfplumber`; the scan reader also needs `rapidocr_onnxruntime`,
   `output/national/members.csv`.
 - A line with no asset code that names one company (a broker's "CMN" label,
   or "Inc.," "Corp.," "plc," "ADR" or a share class, with no fund, bond or
-  partnership words) is counted as stock. Asset codes, owner codes and
+  partnership words) is counted as stock. ETFs filed as stock are counted as
+  funds, and options as Other. When a later filing repeats a trade (same
+  member, ticker, date, type and amount), it is kept once. Asset codes, owner codes and
   tickers are read without regard to case, because some PDFs garble the case.
 - Bank-issued structured notes (autocallable or market-linked notes) are
   counted as "Other," not as stock in the issuing bank.

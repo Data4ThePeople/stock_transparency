@@ -10,9 +10,9 @@ CSV. All checks pass.
 | Number | Recomputed | Shown |
 |---|---|---|
 | Members | 551 | 551 |
-| Trades in office, Jan 1, 2013 to Dec 15, 2026 | 139,345 | 139,345 |
-| Stock trades | 57,493 | 57,493 |
-| Flagged trades | 6,502 | 6,502 |
+| Trades in office, Jan 1, 2013 to Dec 15, 2026 | 139,181 | 139,181 |
+| Stock trades | 57,067 | 57,067 |
+| Flagged trades | 6,451 | 6,451 |
 | Members with a flag | 158 | 158 |
 | Flagged trades that are not stock | 0 | 0 |
 | Members whose trade, stock or flag counts differ | 0 | 0 |
@@ -40,8 +40,8 @@ date. 15 of 15 sampled unflagged stocks were correctly unflagged.
 | Finding | Fix |
 |---|---|
 | Garbled asset codes ("sT", "gS") classed Other; 924 stock trades lost | Codes read without regard to case |
-| Scanned "CMN" names and share-class names ("Alphabet Inc. - Class A") classed Other or Fund | Company-name rule (Method 2); stock trades rose to 57,493 |
-| Scanned "CMN" names never matched an SEC company | Squeezed-name match; 4,514 of 6,104 such trades now have an industry |
+| Scanned "CMN" names and share-class names ("Alphabet Inc. - Class A") classed Other or Fund | Company-name rule (Method 2) |
+| Scanned "CMN" names never matched an SEC company | Squeezed-name match; 4,538 of 6,087 such trades now have an industry |
 | Two scanned lines merged into one, graded A (226 Khanna rows) | Lines with two "CMN" names left out |
 | Misread years graded A (McCaul 8216935); 172 lines over 400 days before filing | Scanned dates over 365 days before the filing left out |
 | 1,022 A rows with a blank owner | Blank owner box graded B |
@@ -60,6 +60,26 @@ The agent described the roster problem as using the previous Congress's
 January 1 snapshot. The build in fact used the first complete snapshot of the
 new Congress (October 1, 2021, for Simpson's BHP trade), which can show seats
 the member did not yet hold. The fix above covers both readings.
+
+## Recheck of the fixes (December 17, 2026)
+
+A second fresh agent, again without the scripts, checked each fix against
+DATASETS.md and recomputed the headline numbers (139,345 trades, 57,493
+stock, 6,502 flagged, 158 members: all matched).
+
+| Finding | Result or fix |
+|---|---|
+| Garbled codes, owner codes, example lines, A rows with blank owner, McCaul year misreads, subcommittee seats | Pass |
+| Roster rule | Pass with the per-member reading of "complete"; DATASETS now says "for that member" |
+| SEC matches, random 40 | Pass; three wrong matches by former name found and disclosed; "(NEW)" no longer read as a ticker |
+| 130 duplicate groups (157 extra rows), mostly amendments adding an owner code | Repeats across filings kept once; 10 groups with different owner codes remain |
+| 285 Senate ETF rows and 38 options classed Stock; 24 ETF flags | ETF and fund-family names are Funds, options Other |
+| 8 merged Khanna lines without a second "CMN" | Rule widened to a "CMN" name followed by another name |
+| 120 Khanna rows with the owner code at the start of the name | Code moved to owner |
+| Stock with no code, random 60: 4 not single companies | ETF and option rules cover 3 of the 4 |
+
+After these fixes: 139,181 trades, 57,067 stock, 6,451 flagged, 158 members;
+`tieout.py` passes.
 
 **Not fixed, disclosed in DATASETS.md.** Clyburn's $908 exact-amount line
 (10001609) missed by the parser. SunEdison matched by a reused ticker (its

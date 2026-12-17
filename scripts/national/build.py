@@ -23,7 +23,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, date
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from build_delegation import TX, TYPES, DATE, asset_key, asset_class, lo_hi, iso, SCANNED_NO_TRADES
+from build_delegation import TX, TYPES, DATE, STRONG_FUND, asset_key, asset_class, lo_hi, iso, SCANNED_NO_TRADES
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DATA, OUT = f"{ROOT}/data/national", f"{ROOT}/output/national"
@@ -132,6 +132,43 @@ def fix_prefix(r):
     if m:
         r["asset"] = m.group(2)
         r["owner"] = r["owner"] or m.group(1) or ""
+
+
+def drop_amended_repeats(rows):
+    """A later filing (often an amendment) can repeat trades already kept from an earlier one,
+    sometimes adding an owner code the first left blank, so the first pass keeps both. Within a
+    member, asset (by ticker), date, type and amount, keep the rows of the one filing that lists
+    the trade most often (the earliest if tied) and list the other filings in also_reported_in.
+    A row with a blank owner joins the group with an owner code when there is exactly one."""
+    groups = defaultdict(list)
+    for r in rows:
+        groups[(r["bioguide"], tick_key(r["asset"]), r["transaction_date"], r["transaction_type"].split()[0],
+                r["amount_range"], r["owner"])].append(r)
+    by_trade = defaultdict(list)
+    for k in groups:
+        if k[5]:
+            by_trade[k[:5]].append(k)
+    for k in [k for k in groups if k[5] == ""]:
+        coded = by_trade.get(k[:5], [])
+        if len(coded) == 1:
+            groups[coded[0]] += groups.pop(k)
+    keep = []
+    for g in groups.values():
+        docs = defaultdict(list)
+        for r in g:
+            docs[r["doc_id"]].append(r)
+        if len(docs) == 1:
+            keep += g
+            continue
+        best = max(docs.values(), key=lambda d: (len(d), -min(datetime.fromisoformat(x["filing_date"]).toordinal() for x in d)))
+        owner = next((r["owner"] for r in g if r["owner"]), "")
+        other = " ".join(sorted(d for d in docs if d != best[0]["doc_id"]))
+        for r in best:
+            r["owner"] = r["owner"] or owner
+            r["on_ptr"] = r["on_ptr"] or any(x["on_ptr"] for x in g)
+            r["also_reported_in"] = " ".join(dict.fromkeys((r["also_reported_in"] + " " + other).split()))
+        keep += best
+    return keep
 
 
 def drop_scan_repeats(rows):
@@ -244,7 +281,7 @@ def real_asset(a):
 def one_line(a):
     """Not two form lines read as one: a broker statement name ends in "CMN" (common stock),
     so two of them in one asset name means two lines merged and one trade lost."""
-    return len(re.findall(r"CMN", a)) < 2
+    return len(re.findall(r"CMN\b|CMN(?=[A-Z]*$)", a)) < 2 and not re.search(r"CMN\s+\S*(INC|CORP|COMPANY|COMMONSTOCK)", a)
 
 
 def ok_date(d, filed):
@@ -300,6 +337,9 @@ def scanned_rows(filings, chamber, folder, skip):
         if clean:   # a filing with no clean rows stays counted as unread
             f["readable"] = "ocr"
         for r in clean:
+            lead = re.match(r"^(SP|JT|DC)\s+(.+)$", r["asset"])
+            if lead:   # owner code read into the name column
+                r = {**r, "asset": lead.group(2), "owner": r["owner"].strip() or lead.group(1)}
             name, fixed = fix(r["asset"])
             notes = ["Scanned paper form; read by OCR"]
             if fixed:
@@ -360,7 +400,7 @@ def main():
         fix_prefix(r)
         fix_merged(r)
     # The printed example line on paper forms ("Mega Corp"), wherever it was read or transcribed
-    rows = drop_scan_repeats([r for r in dedupe(hr + sr) if not re.search(r"mega\s*corp", r["asset"], re.I)])
+    rows = drop_amended_repeats(drop_scan_repeats([r for r in dedupe(hr + sr) if not re.search(r"mega\s*corp", r["asset"], re.I)]))
     for r in rows:
         m = members[r["bioguide"]]
         spans = json.loads(m["spans"])
@@ -373,6 +413,11 @@ def main():
         if r["asset_class"] == "Stock" and re.search(r"[(\s-]\s*[A-Za-z]{4,5}[Xx]\)?\s*$|money market|\bfds?\b|\bfund\b|portfol|\btiaa\b|\bcref\b|annuit|variable account",
                                                     r["asset"], re.I):
             r["asset_class"] = "Fund"
+        # ETFs filed under the Senate's "Stock" asset type, and options written as "XYZ CALL" or "PUT"
+        if r["asset_class"] == "Stock" and re.search(STRONG_FUND, r["asset"], re.I):
+            r["asset_class"] = "Fund"
+        if r["asset_class"] == "Stock" and re.search(r"\b(calls?|puts?|options?)\b", r["asset"], re.I):
+            r["asset_class"] = "Other"
         # Bank-issued structured notes (autocallable, market-linked) are not shares of the bank
         if re.search(r"autocallable|structured|market[- ]linked|contingent (coupon|income)|buffered|trigger (pls|notes?|autocallable)",
                      r["asset"] + " " + r.get("comment", ""), re.I):

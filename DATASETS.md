@@ -46,7 +46,7 @@ separate column without a range.
 
 **Missing data.** Some trades have no amount range (one in the built file).
 Some trades have no trade date that parses; those are kept but not counted as
-"in office" (526 trades have a blank `in_office`).
+"in office" (509 trades have a blank `in_office`).
 
 **Revisions.** Members file amendments. We keep each trade once, from the
 earliest filing that reports it, and list later filings in
@@ -68,6 +68,14 @@ and tickers come out in mixed case ("sT" for [ST], "sP" for SP, "(AlB)" for
 Some filings print an account or line number and the owner code ahead of the
 asset name ("2000076738 SP Albemarle Corporation (ALB)"); the number is
 dropped and the code moved to the owner field.
+
+A later filing, often an amendment, can repeat trades from an earlier one and
+add an owner code the first left blank. For each member, asset (by ticker),
+date, type and amount, we keep the rows of the one filing that lists the trade
+most often (the earliest if tied) and list the others in `also_reported_in`; a
+row with a blank owner joins a matching row with an owner code when there is
+exactly one. Rows that differ in owner code (spouse and joint, say) are kept
+as separate trades, so a few repeats with a mislabeled owner remain.
 
 One exact-amount line was missed in the check: Clyburn's annual report
 10001609 lists a $908 sale of an Oppenheimer fund that the parser did not
@@ -147,7 +155,10 @@ transcribed the same way (`data/manual_scanned_trades.csv`, `data/manual/`).
 
 A scanned line is also dropped when an electronic filing by the same member
 reports a trade with the same date, type and amount and a name that starts
-the same way; the electronic copy is kept.
+the same way; the electronic copy is kept. An owner code read at the start of
+the name ("SP Celgene Corp") is moved to the owner field. The 365-day rule
+applies to computer-read lines; the AI transcriptions of Ohio members' annual
+reports keep their dates.
 
 The grades were set against a hand check of 449 computer-read lines on 40
 random pages. About 3% of A lines had an error, mostly in the asset name.
@@ -156,7 +167,7 @@ mostly the month. The check had only 2 lines that would now be C, so the C
 error rate is not known.
 
 **Counts.** 659 scanned filings had at least one line kept; 434 of those had
-some lines left out. 20,460 lines were left out in all. Each
+some lines left out. 20,458 lines were left out in all. Each
 member's counts are in `output/national/members.csv`
 (`scanned_filings_ocr`, `scanned_rows_skipped`, `scanned_filings_unread`).
 
@@ -168,8 +179,8 @@ Gottheimer filing were missed this way). `ocr_pages_unused` in
 
 **Known quirks.** A thick ruled line through a row can look like an X in the
 top amount boxes; the stray-ink rule catches the cases we found. Two lines can
-be read as one; the rule on two broker-statement names catches the case where
-both names end in "CMN," but not every merge. Month 9 is
+be read as one; the rule on broker-statement names catches a "CMN" name
+followed by a second name or company suffix, but not every merge. Month 9 is
 sometimes read as 8. Text printed over a name (such as "SPX" on option lines)
 can be read as the owner. OCR'd names that contain a ticker in parentheses
 are matched by that ticker even when the rest of the name is garbled.
@@ -207,11 +218,12 @@ once a quarter from 2013 (`scripts/national/committees.py`).
 the months after a new Congress begins. A snapshot is complete when it has at
 least 70% of the rows of the largest snapshot in the same Congress, and it is
 used for a member only if it lists at least 70% of the most seats that member
-has in any snapshot of that Congress. A trade uses the latest complete
-snapshot on or before its date in the same Congress.
+has in any snapshot of that Congress. "Complete" below means both tests, for
+that member. A trade uses the latest complete snapshot on or before its date
+in the same Congress.
 
-Before a new Congress's first complete snapshot (as late as October 1 in
-2021), a trade uses that first complete snapshot, but only its seats the
+Before a new Congress's first complete snapshot for that member (as late as
+October 1 in 2021), a trade uses that first complete snapshot, but only its seats the
 member already held: in the last complete snapshot of the previous Congress,
 or in a partial snapshot of the new Congress dated on or before the trade. A
 new seat is not counted until a snapshot shows it. Seats between snapshots
@@ -229,9 +241,9 @@ traded.
 companies no longer listed), and `https://data.sec.gov/submissions/CIK##########.json`
 (SIC code). The SEC asks for a contact address in the User-Agent header.
 
-**Coverage.** 11,445 stock asset names in the national build; 7,925 matched to
-an SEC company, 7,796 of them with an industry code. Of 57,493 stock trades
-counted, 50,336 have an industry. Unmatched stocks have no industry and cannot
+**Coverage.** 11,272 stock asset names in the national build; 7,904 matched to
+an SEC company, 7,781 of them with an industry code. Of 57,067 stock trades
+counted, 50,271 have an industry. Unmatched stocks have no industry and cannot
 be flagged.
 
 **Known quirks.** Matching is by the ticker in the asset name, "(AAPL)", or
@@ -239,7 +251,10 @@ an identical cleaned name. Scanned names with the spaces lost
 ("STRYKERCORPCMN") are matched with spaces, punctuation, "CMN" and company
 suffixes removed from both names. A ticker can be reused by a later company;
 in the check, SunEdison (SUNE) was matched to SUNation Energy, which reuses
-the ticker. Merged or delisted companies keep their last SIC code.
+the ticker. Matching by a former company name can pick the wrong company; the
+check found PerkinElmer matched to Applied Biosystems, W.R. Grace to Sealed
+Air, and Wells Fargo to a Wells Fargo subsidiary. "(NEW)" after a name is not
+read as a ticker. Merged or delisted companies keep their last SIC code.
 
 **License and attribution.** Public, U.S. government. Credit: "SEC."
 
@@ -271,7 +286,9 @@ in `scripts/flag_overlaps.py`).
    label, or a company suffix or share class ("Inc.," "Corp.," "plc," "ADR,"
    "Class A"), with no fund, bond, partnership, option or account words. Names
    with no such marker ("MORGAN STANLEY," "ABBOTT LABORATORIES") stay Other,
-   so some single-company trades are still not counted as stock.
+   so some single-company trades are still not counted as stock. A line
+   classed Stock (by code, Senate asset type or name) whose name is an ETF or
+   fund family is a Fund, and an option ("SMCI PUT," "WYNN CALL") is Other.
 3. **Counts.** A member's counts cover trades in office from January 1, 2013
    through the latest filing date in the pull (December 15, 2026). Fourteen
    trades are dated after that, most with impossible years (2104, 3031) that
