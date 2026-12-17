@@ -7,7 +7,7 @@ ratings, or to solicit money. This project is news media publishing to the publi
 
 Electronic periodic transaction reports (PTRs) and the transactions part (Part 4b) of
 electronic annual reports are read from their HTML tables. Paper filings are scanned images and
-are counted but not read.
+are read by scripts/national/scan_read.py (see DATASETS.md).
 
 Writes data/national/senate_filings.csv and caches pages in data/national/senate_html/.
 

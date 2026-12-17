@@ -4,7 +4,7 @@ Inputs:
   - data/national/members.csv, house_filings.csv (scripts/national/roster.py)
   - data/national/parsed/house/*.json (scripts/national/house_fetch.py)
   - data/national/senate_filings.csv, senate_trades_raw.csv (scripts/national/senate_fetch.py)
-  - data/manual/*.csv and data/manual_scanned_trades.csv: scanned Ohio filings transcribed by hand
+  - data/manual/*.csv and data/manual_scanned_trades.csv: scanned Ohio filings transcribed from the page images by an AI model
   - data/national/scanned/*.json and senate_scanned/*.json: other scanned paper PTRs, read by
     scripts/national/scan_read.py (OCR for the text, ink in each box for the X marks)
 

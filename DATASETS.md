@@ -1,0 +1,245 @@
+# Datasets
+
+What each source is, how we read it, and the traps. The method that combines
+them is at the end. Written December 17, 2026, after the national build; it
+describes the code as it stands in `scripts/`.
+
+## House financial disclosures (Clerk of the House)
+
+**What it is.** Every financial disclosure filing by members of the House:
+periodic transaction reports (PTRs), annual reports, amendments, new filer and
+termination reports, and extension requests. A PTR lists trades: asset, owner
+(self, spouse, joint, dependent child), trade type, trade date, notification
+date and a dollar range. Annual reports list trades in Schedule B.
+
+**Where it comes from.** Yearly indexes at
+`https://disclosures-clerk.house.gov/public_disc/financial-pdfs/<year>FD.zip`
+(XML and text), and one PDF per filing: PTRs at
+`.../public_disc/ptr-pdfs/<year>/<doc_id>.pdf`, other filings at
+`.../public_disc/financial-pdfs/<year>/<doc_id>.pdf`. No login.
+
+**Version and vintage.** Indexes from 2012 through December 15, 2026, the
+latest filing date in our pull. The Clerk adds filings daily. A correction
+comes as a new amendment filing; old PDFs are not replaced.
+
+**Coverage.** Members of the 119th Congress from the 50 states, including
+those who left during it, and their House filings back to 2012. Senators who
+served in the House are matched too. Filings are matched to members by state,
+last name, and first name, nickname or middle name (`scripts/national/roster.py`).
+Delegates from DC and the territories are left out.
+
+Filings come in two forms. Electronic filings have a text layer and are parsed
+from it. Scanned paper filings are images; see "Scanned paper filings" below.
+Of 15,284 filings matched (House and Senate), 1,563 scanned filings from 2014
+on were not read at all.
+
+**Changes over time.** Some filers file on paper, which the Clerk posts as
+scans. Several paper form layouts are
+in use: the official form with checkboxes, typed forms with X marks, forms
+with extra columns (capital gains, partial sale, account title), and letters.
+Newer PDFs store some letters as null bytes, which the parser strips.
+
+**Suppressed, censored or masked values.** Amounts are reported only as
+ranges ($1,001 to $15,000, up to "Over $50,000,000"). The top range has no
+upper bound. Spouse or dependent assets over $1,000,000 can be reported in a
+separate column without a range.
+
+**Missing data.** Some trades have no amount range (one in the built file).
+Some trades have no trade date that parses; those are kept but not counted as
+"in office" (532 trades have a blank `in_office`).
+
+**Revisions.** Members file amendments. We keep each trade once, from the
+earliest filing that reports it, and list later filings in
+`also_reported_in`. Where an amendment changes an amount or a date, the
+original filing's values stand.
+
+**Units and rounding.** Dollars, as ranges. A few filings give an exact
+amount, which is kept as both ends of the range.
+
+**Known quirks.** Filers code ETFs as stock; names that look like funds are
+reclassified (see Method). Trades by a spouse or child are listed with an
+owner code, not always filled in. Asset names are free text, so one company
+appears under many spellings. Many filers report one trade on both a PTR and
+the annual report; those are matched and counted once.
+
+**Uncertainty.** None stated by the publisher. The filings are the members'
+own statements; the Clerk does not verify them.
+
+**License and attribution.** Public records. Credit: "House Clerk."
+
+## Senate financial disclosures (Secretary of the Senate, eFD)
+
+**What it is.** The same kinds of filings for senators: PTRs, annual reports
+(Part 4b lists transactions), and paper filings.
+
+**Where it comes from.** The Senate's Electronic Financial Disclosure site,
+`https://efdsearch.senate.gov`. Visitors must agree to its terms of use; the
+reports may not be used for a commercial purpose other than news media
+publishing to the public. Electronic reports are HTML tables. Paper filings are
+GIF images of each page (`scripts/national/senate_paper.py`).
+
+**Version and vintage.** Searched for the 100 current senators, through
+December 15, 2026.
+
+**Coverage.** Current senators only, and their Senate filings since 2012.
+House-era filings of senators come from the House Clerk.
+
+**Changes over time.** Some senators file on paper. The paper PTR form is portrait with 11 amount columns; the
+seventh is a box for spouse or child assets over $1,000,000. Some senators
+filed typed letters instead of the form.
+
+**Suppressed, censored or masked values.** Same ranges as the House. "Over
+$1,000,000" appears for spouse or child assets.
+
+**Missing data.** 480 Senate paper filings were not read.
+
+**Revisions.** Amendments are filed as new reports. Handled as for the House.
+
+**Known quirks.** The site sets a session cookie after the terms page; pages
+are cached in `data/national/senate_html/`.
+
+**License and attribution.** Public records, under the site's terms. Credit:
+"Senate Office of Public Records."
+
+## Scanned paper filings (our reading)
+
+This is not a source of its own but a step that turns images into rows, and
+it is where most errors in this project come from.
+
+**How they are read.** `scripts/national/scan_read.py` renders each page,
+finds the form's grid lines, reads the text columns by OCR (RapidOCR), and
+measures the ink in each trade-type and amount box to find the X. A page whose
+grid cannot be found is read again by finding the column headings. Senate
+forms and typed letters have their own readers. Asset names are matched
+against SEC company names (`scripts/national/scan_names.py`) when the match
+is close (similarity score 90 of 100 or more). Scanned Senate filings the
+reader could not handle were transcribed from the page images by an AI model
+(`data/national/senate_transcribed.csv`). The Ohio House members' scans were
+transcribed the same way (`data/manual_scanned_trades.csv`, `data/manual/`).
+
+**Confidence grades.** Each trade from a scan has `scan_grade`:
+
+- A: a House form line with OCR confidence of 0.9 or more and a readable owner
+  code.
+- B: OCR confidence from 0.8 to 0.9, an unreadable owner code (owner left
+  blank), any Senate scan line, or any AI transcription.
+- C: OCR confidence under 0.8, or stray ink in one other amount box.
+- Left out: no readable asset name (fewer than three letters), no X or two
+  Xs in the type or amount boxes, stray ink in two or more other amount
+  boxes, a date that does not exist or is after the filing date, the form's
+  printed example line ("Example: Mega Corp"), and every line on a House page
+  read by its column headings.
+
+The grades were set against a hand check of 449 computer-read lines on 40
+random pages. About 3% of A lines had an error, mostly in the asset name.
+Lines from pages read by column headings were wrong in 8 of 14 checked,
+mostly the month. The check had only 2 lines that would now be C, so the C
+error rate is not known.
+
+**Counts.** 671 scanned filings had at least one line kept; 435 of those had
+some lines left out. 20,064 lines were left out in all. Each
+member's counts are in `output/national/members.csv`
+(`scanned_filings_ocr`, `scanned_rows_skipped`, `scanned_filings_unread`).
+
+**Known quirks.** A thick ruled line through a row can look like an X in the
+top amount boxes; the stray-ink rule catches the cases we found. Month 9 is
+sometimes read as 8. Text printed over a name (such as "SPX" on option lines)
+can be read as the owner. OCR'd names that contain a ticker in parentheses
+are matched by that ticker even when the rest of the name is garbled.
+
+## Members and terms (congress-legislators)
+
+**What it is.** Every member's name, IDs (bioguide), party, state, district
+and term dates.
+
+**Where it comes from.** `unitedstates/congress-legislators` on GitHub,
+`legislators-current.yaml` and `legislators-historical.yaml`. Public domain.
+
+**Coverage.** Everyone who served in the 119th Congress on or after January 3,
+2025: 551 members (445 House, 106 Senate rows, counting a member once per
+chamber served in this Congress).
+
+**Known quirks.** A trade is "in office" when its date falls inside one of
+the member's terms, House or Senate. Counts start January 1, 2013.
+
+**License and attribution.** Public domain (CC0). Credit:
+"congress-legislators."
+
+## Committee seats (congress-legislators history)
+
+**What it is.** Each member's committee and subcommittee seats, with titles
+(chair, ranking member).
+
+**Where it comes from.** The git history of `committee-membership-current.yaml`
+and `committees-current.yaml` in `unitedstates/congress-legislators`, sampled
+once a quarter from 2013 (`scripts/national/committees.py`).
+
+**Coverage.** House and Senate, 2013 to now, quarterly snapshots.
+
+**Known quirks.** Some snapshots leave out subcommittee seats. A snapshot is
+used for a member only if it lists at least 70% of the most seats that member
+has in any snapshot of the same Congress. A trade uses the latest complete
+snapshot on or before its date in the same Congress, or the first one after
+it when the Congress has just begun. Seats between snapshots can be missed.
+
+**License and attribution.** Public domain (CC0).
+
+## Company industries (SEC EDGAR)
+
+**What it is.** The SEC's industry code (SIC) for each company whose stock was
+traded.
+
+**Where it comes from.** `https://www.sec.gov/files/company_tickers.json`
+(ticker, name, CIK), `cik-lookup-data.txt` (every name the SEC has, including
+companies no longer listed), and `https://data.sec.gov/submissions/CIK##########.json`
+(SIC code). The SEC asks for a contact address in the User-Agent header.
+
+**Coverage.** 9,581 stock asset names in the national build; 6,148 matched to
+an SEC company with an industry, 3,433 not. Unmatched stocks have no industry
+and cannot be flagged.
+
+**Known quirks.** Matching is by the ticker in the asset name, "(AAPL)", or
+an identical cleaned name. A ticker can be reused by a later company. Merged
+or delisted companies keep their last SIC code.
+
+**License and attribution.** Public, U.S. government. Credit: "SEC."
+
+## Committee jurisdictions (our mapping)
+
+**What it is.** A list of the industries each committee or subcommittee
+oversees (`data/committees/committee_sector_rules.csv`), written by us from
+the House and Senate rules on committee jurisdiction. Each row gives the
+committee, subcommittee, the sectors and a short description of the
+jurisdiction.
+
+**Known quirks.** This is a judgment, not a published table. A full-committee
+seat counts for the whole committee's list. Appropriations counts only by
+subcommittee. Industry sectors come from SIC codes grouped by us (`SIC_SECTORS`
+in `scripts/flag_overlaps.py`).
+
+# Method
+
+1. **Trades.** House and Senate filings are parsed into one list
+   (`scripts/national/build.py`). Each trade is kept once, from the earliest
+   filing that reports it. A trade on an annual report that matches one on a
+   PTR (same member, date and type, and a matching asset name) is counted once.
+2. **Asset class.** Stock, Fund, Bond, Real estate or Other, from the filer's
+   asset code, or from the name. Names that look like funds (mutual fund
+   tickers ending in X, "fund," "portfolio," TIAA, CREF, annuities, variable
+   accounts, money market) are Funds even when coded as stock.
+3. **Counts.** A member's counts cover trades in office from January 1, 2013
+   through the latest filing date in the pull (December 15, 2026). Two
+   electronic filings give trade dates after that, which look like typos in
+   the year; those trades are in the trade file but not in the counts.
+   "Reported more than 45 days after the trade" compares the trade date with
+   the PTR's filing date.
+4. **Flags.** A trade is flagged when it is a single-company stock, its
+   company's industry is on the list for a committee or subcommittee the
+   member sat on at the time of the trade (`scripts/national/flags.py`). Funds
+   are never flagged, even funds that invest in one industry. A flag is an
+   overlap between a trade and a committee's subject, not a finding that a
+   member broke a rule or used inside information.
+5. **Trade stats** (in the viz) use every trade a member reported while in
+   office. Average size and total value are ranges: the sum of the low ends
+   and the sum of the high ends. A range with no top makes the result "or
+   more."
