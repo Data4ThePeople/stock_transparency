@@ -10,19 +10,60 @@ CSV. All checks pass.
 | Number | Recomputed | Shown |
 |---|---|---|
 | Members | 551 | 551 |
-| Trades in office, Jan 1, 2013 to Dec 15, 2026 | 139,998 | 139,998 |
-| Stock trades | 51,373 | 51,373 |
-| Flagged trades | 6,841 | 6,841 |
-| Members with a flag | 168 | 168 |
+| Trades in office, Jan 1, 2013 to Dec 15, 2026 | 139,345 | 139,345 |
+| Stock trades | 57,493 | 57,493 |
+| Flagged trades | 6,502 | 6,502 |
+| Members with a flag | 158 | 158 |
 | Flagged trades that are not stock | 0 | 0 |
 | Members whose trade, stock or flag counts differ | 0 | 0 |
 | Still chart: top 15 names, trades and flags | match | match |
 | Scan rows without a grade | 0 | 0 |
 
-Found and fixed in the method text: two electronic filings give trade dates
-after the end of the data (typos in the year). The build leaves them out of
-the counts; `DATASETS.md` now says so.
+Rerun after the fixes below. The first run (139,998 trades, 51,373 stock,
+6,841 flagged, 168 members) also passed; the changes come from the fixes, not
+from a mismatch.
 
-## Independent tie-out
+## Independent tie-out (December 17, 2026)
 
-Pending.
+A fresh agent, given the sources, `DATASETS.md` and the built output but not
+the scripts or this file, pulled 48 filings for 12 members again and
+recomputed with its own code.
+
+**Held up.** All headline numbers recomputed exactly. On electronic filings,
+774 of 775 source trades matched on date, type, amount and owner. Senate
+paper filings matched on every line checked. 25 of 25 sampled flags were
+single companies with the right SEC industry; 24 had the seat on the trade
+date. 15 of 15 sampled unflagged stocks were correctly unflagged.
+
+**Found, and what changed.**
+
+| Finding | Fix |
+|---|---|
+| Garbled asset codes ("sT", "gS") classed Other; 924 stock trades lost | Codes read without regard to case |
+| Scanned "CMN" names and share-class names ("Alphabet Inc. - Class A") classed Other or Fund | Company-name rule (Method 2); stock trades rose to 57,493 |
+| Scanned "CMN" names never matched an SEC company | Squeezed-name match; 4,514 of 6,104 such trades now have an industry |
+| Two scanned lines merged into one, graded A (226 Khanna rows) | Lines with two "CMN" names left out |
+| Misread years graded A (McCaul 8216935); 172 lines over 400 days before filing | Scanned dates over 365 days before the filing left out |
+| 1,022 A rows with a blank owner | Blank owner box graded B |
+| Lines lost on a page without being counted (Gottheimer 9112457) | Cannot be measured; pages with no usable line counted (`ocr_pages_unused`, 2,246) and disclosed |
+| Gottheimer Microsoft 2/6/18 counted twice | Scanned line dropped when an electronic filing has the same trade |
+| Ticker case defeated the PTR/annual match ("AlB" vs "ALB") | Tickers matched without regard to case |
+| Account numbers ahead of asset names (141 rows) | Number dropped, owner code moved to owner |
+| Owner "sP" left out of the spouse share (359 rows) | Owner codes upper-cased |
+| Example "Mega Corp" lines in the trade file (5) | Dropped from every source |
+| Early-Congress flags rest on seats not yet shown in the new Congress (129 of 867 checked) | Before the first complete roster, only seats already held count; flagged trades fell by 634 from this rule |
+| Flags listed unrelated subcommittee seats | Subcommittee named only for a rule about that subcommittee |
+| DATASETS: 14 trades after the cutoff, not 2; "6,148 with an industry"; "current senators only" | Corrected |
+| Viz: "Most scanned paper filings were read by computer" | Corrected, with counts |
+
+The agent described the roster problem as using the previous Congress's
+January 1 snapshot. The build in fact used the first complete snapshot of the
+new Congress (October 1, 2021, for Simpson's BHP trade), which can show seats
+the member did not yet hold. The fix above covers both readings.
+
+**Not fixed, disclosed in DATASETS.md.** Clyburn's $908 exact-amount line
+(10001609) missed by the parser. SunEdison matched by a reused ticker (its
+industry code happens to match). Single-company names with no company marker
+("MORGAN STANLEY") stay Other. The committee jurisdiction findings (Science,
+Homeland Security, antitrust, THUD, Centene) go to Eric as proposed edits with
+the "why" check.

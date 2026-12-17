@@ -196,29 +196,38 @@ html.embed .short .overview { grid-template-columns: 1fr; }
     matter. It is not a finding that the member broke a rule, knew anything the
     public did not, or traded because of committee work.</p>
     <p><strong>How industries are assigned.</strong> Stocks get an industry from
-    the company's SEC industry code. Funds whose names name a single industry,
-    such as a health care ETF, are labeled with it but not flagged. Bonds, real
-    estate and private businesses are not flagged.</p>
+    the company's SEC industry code. About 12% of stock trades could not be
+    matched to an SEC company, so they have no industry and cannot be flagged.
+    Some single-company trades are listed under a bare name with no "Inc." or
+    other company marker and are counted as Other, not stock. Funds whose names
+    name a single industry, such as a health care ETF, are labeled with it but
+    not flagged. Bonds, real estate and private businesses are not flagged.</p>
     <p><strong>How committees are matched.</strong> Each committee's subject
     areas come from the House and Senate rules on committee jurisdiction,
     simplified into industry groups. A full-committee seat counts for the whole
     committee. Appropriations counts only by subcommittee. Committee seats come
     from quarterly snapshots of the congress-legislators project, using the
-    roster in effect on the trade date. The full rule list is in the project's
-    files.</p>
+    latest snapshot on or before the trade date. Early in a new Congress,
+    before a full roster is out, only seats the member already held count. The
+    full rule list is in the project's files.</p>
     <p><strong>What the filings show.</strong> Members report trades in dollar
     ranges, not exact amounts, on periodic transaction reports and on yearly
-    reports. A trade on more than one filing is counted once. House filings are
-    read from the Clerk's PDFs; Senate filings from the Senate's electronic
-    reports. Most scanned paper filings were read by computer (OCR), and a
-    few were transcribed from the page images by an AI model. Each trade from
-    a scan carries a confidence grade. A: the computer read the line clearly.
+    reports. A trade on more than one filing is matched by date, type and name
+    and counted once; a few repeats with very different names may remain.
+    House filings are read from the Clerk's PDFs; Senate filings from the
+    Senate's electronic reports and scanned paper forms. 659 scanned paper
+    filings were read by computer (OCR), in whole or in part, and a few were
+    transcribed from the page images by an AI model. Each trade from a scan
+    carries a confidence grade. A: the computer read the line clearly,
+    including a spouse, joint or child code.
     B: medium to high confidence, including every AI transcription. C:
     medium confidence; check the filing before relying on it. Lines below
     medium confidence are left out, and a member's details say how many. In
     a hand check of 449 computer-read lines on 40 random pages, about 3% of
-    A lines had an error, mostly in the asset name. Scans that could not be
-    read are counted but not shown. Text read from PDFs or scans can contain
+    A lines had an error, mostly in the asset name. On some pages the computer
+    can miss lines without counting them, so a scanned filing may list more
+    trades than shown. 1,575 scanned filings from 2014 on could not be read;
+    they are counted but not shown. Text read from PDFs or scans can contain
     errors; each trade links to its filing.</p>
     <p><strong>Trade stats</strong> use every trade a member reported while
     in office. Filings give dollar ranges, so the average size and total value

@@ -30,8 +30,8 @@ Delegates from DC and the territories are left out.
 
 Filings come in two forms. Electronic filings have a text layer and are parsed
 from it. Scanned paper filings are images; see "Scanned paper filings" below.
-Of 15,284 filings matched (House and Senate), 1,563 scanned filings from 2014
-on were not read at all.
+Of 15,284 filings matched (House and Senate), 1,575 scanned filings from 2014
+on were not read at all (1,294 House, 281 Senate).
 
 **Changes over time.** Some filers file on paper, which the Clerk posts as
 scans. Several paper form layouts are
@@ -46,7 +46,7 @@ separate column without a range.
 
 **Missing data.** Some trades have no amount range (one in the built file).
 Some trades have no trade date that parses; those are kept but not counted as
-"in office" (532 trades have a blank `in_office`).
+"in office" (526 trades have a blank `in_office`).
 
 **Revisions.** Members file amendments. We keep each trade once, from the
 earliest filing that reports it, and list later filings in
@@ -61,6 +61,17 @@ reclassified (see Method). Trades by a spouse or child are listed with an
 owner code, not always filled in. Asset names are free text, so one company
 appears under many spellings. Many filers report one trade on both a PTR and
 the annual report; those are matched and counted once.
+
+The null-byte PDFs (filed about 2018 to 2021) lose letters unevenly, so codes
+and tickers come out in mixed case ("sT" for [ST], "sP" for SP, "(AlB)" for
+(ALB)). Asset codes, owner codes and tickers are read without regard to case.
+Some filings print an account or line number and the owner code ahead of the
+asset name ("2000076738 SP Albemarle Corporation (ALB)"); the number is
+dropped and the code moved to the owner field.
+
+One exact-amount line was missed in the check: Clyburn's annual report
+10001609 lists a $908 sale of an Oppenheimer fund that the parser did not
+pick up. Other filings may have similar misses.
 
 **Uncertainty.** None stated by the publisher. The filings are the members'
 own statements; the Clerk does not verify them.
@@ -78,11 +89,11 @@ reports may not be used for a commercial purpose other than news media
 publishing to the public. Electronic reports are HTML tables. Paper filings are
 GIF images of each page (`scripts/national/senate_paper.py`).
 
-**Version and vintage.** Searched for the 100 current senators, through
-December 15, 2026.
+**Version and vintage.** Searched through December 15, 2026.
 
-**Coverage.** Current senators only, and their Senate filings since 2012.
-House-era filings of senators come from the House Clerk.
+**Coverage.** Everyone who served in the Senate in the 119th Congress,
+including those who left during it (106 people), and their Senate filings
+since 2012. House-era filings of senators come from the House Clerk.
 
 **Changes over time.** Some senators file on paper. The paper PTR form is portrait with 11 amount columns; the
 seventh is a box for spouse or child assets over $1,000,000. Some senators
@@ -91,7 +102,7 @@ filed typed letters instead of the form.
 **Suppressed, censored or masked values.** Same ranges as the House. "Over
 $1,000,000" appears for spouse or child assets.
 
-**Missing data.** 480 Senate paper filings were not read.
+**Missing data.** 487 of 715 Senate paper filings were not read.
 
 **Revisions.** Amendments are filed as new reports. Handled as for the House.
 
@@ -119,16 +130,24 @@ transcribed the same way (`data/manual_scanned_trades.csv`, `data/manual/`).
 
 **Confidence grades.** Each trade from a scan has `scan_grade`:
 
-- A: a House form line with OCR confidence of 0.9 or more and a readable owner
-  code.
-- B: OCR confidence from 0.8 to 0.9, an unreadable owner code (owner left
-  blank), any Senate scan line, or any AI transcription.
+- A: a House form line with OCR confidence of 0.9 or more and an owner code
+  (SP, JT or DC) read in the owner box.
+- B: OCR confidence from 0.8 to 0.9, an owner box read as blank or as an
+  unknown code (owner left blank), any Senate scan line, or any AI
+  transcription. A blank owner box usually means the member's own trade, but
+  the reader also misses some printed codes, so it is not graded A.
 - C: OCR confidence under 0.8, or stray ink in one other amount box.
 - Left out: no readable asset name (fewer than three letters), no X or two
   Xs in the type or amount boxes, stray ink in two or more other amount
-  boxes, a date that does not exist or is after the filing date, the form's
-  printed example line ("Example: Mega Corp"), and every line on a House page
-  read by its column headings.
+  boxes, a date that does not exist, is after the filing date or is more than
+  365 days before it (most often a misread year), two broker-statement names
+  in one line (two lines read as one), the form's printed example line
+  ("Example: Mega Corp"), and every line on a House page read by its column
+  headings.
+
+A scanned line is also dropped when an electronic filing by the same member
+reports a trade with the same date, type and amount and a name that starts
+the same way; the electronic copy is kept.
 
 The grades were set against a hand check of 449 computer-read lines on 40
 random pages. About 3% of A lines had an error, mostly in the asset name.
@@ -136,13 +155,21 @@ Lines from pages read by column headings were wrong in 8 of 14 checked,
 mostly the month. The check had only 2 lines that would now be C, so the C
 error rate is not known.
 
-**Counts.** 671 scanned filings had at least one line kept; 435 of those had
-some lines left out. 20,064 lines were left out in all. Each
+**Counts.** 659 scanned filings had at least one line kept; 434 of those had
+some lines left out. 20,460 lines were left out in all. Each
 member's counts are in `output/national/members.csv`
 (`scanned_filings_ocr`, `scanned_rows_skipped`, `scanned_filings_unread`).
 
+The left-out count covers only lines the reader found. On 2,246 pages it found
+lines but could use none of them, and on such a page it can also miss lines
+without seeing them (in the check, four trades on the first page of a
+Gottheimer filing were missed this way). `ocr_pages_unused` in
+`output/national/filings.csv` counts these pages for each filing.
+
 **Known quirks.** A thick ruled line through a row can look like an X in the
-top amount boxes; the stray-ink rule catches the cases we found. Month 9 is
+top amount boxes; the stray-ink rule catches the cases we found. Two lines can
+be read as one; the rule on two broker-statement names catches the case where
+both names end in "CMN," but not every merge. Month 9 is
 sometimes read as 8. Text printed over a name (such as "SPX" on option lines)
 can be read as the owner. OCR'd names that contain a ticker in parentheses
 are matched by that ticker even when the rest of the name is garbled.
@@ -176,11 +203,19 @@ once a quarter from 2013 (`scripts/national/committees.py`).
 
 **Coverage.** House and Senate, 2013 to now, quarterly snapshots.
 
-**Known quirks.** Some snapshots leave out subcommittee seats. A snapshot is
+**Known quirks.** Some snapshots leave out subcommittee seats, most often in
+the months after a new Congress begins. A snapshot is complete when it has at
+least 70% of the rows of the largest snapshot in the same Congress, and it is
 used for a member only if it lists at least 70% of the most seats that member
-has in any snapshot of the same Congress. A trade uses the latest complete
-snapshot on or before its date in the same Congress, or the first one after
-it when the Congress has just begun. Seats between snapshots can be missed.
+has in any snapshot of that Congress. A trade uses the latest complete
+snapshot on or before its date in the same Congress.
+
+Before a new Congress's first complete snapshot (as late as October 1 in
+2021), a trade uses that first complete snapshot, but only its seats the
+member already held: in the last complete snapshot of the previous Congress,
+or in a partial snapshot of the new Congress dated on or before the trade. A
+new seat is not counted until a snapshot shows it. Seats between snapshots
+can be missed.
 
 **License and attribution.** Public domain (CC0).
 
@@ -194,13 +229,17 @@ traded.
 companies no longer listed), and `https://data.sec.gov/submissions/CIK##########.json`
 (SIC code). The SEC asks for a contact address in the User-Agent header.
 
-**Coverage.** 9,581 stock asset names in the national build; 6,148 matched to
-an SEC company with an industry, 3,433 not. Unmatched stocks have no industry
-and cannot be flagged.
+**Coverage.** 11,445 stock asset names in the national build; 7,925 matched to
+an SEC company, 7,796 of them with an industry code. Of 57,493 stock trades
+counted, 50,336 have an industry. Unmatched stocks have no industry and cannot
+be flagged.
 
 **Known quirks.** Matching is by the ticker in the asset name, "(AAPL)", or
-an identical cleaned name. A ticker can be reused by a later company. Merged
-or delisted companies keep their last SIC code.
+an identical cleaned name. Scanned names with the spaces lost
+("STRYKERCORPCMN") are matched with spaces, punctuation, "CMN" and company
+suffixes removed from both names. A ticker can be reused by a later company;
+in the check, SunEdison (SUNE) was matched to SUNation Energy, which reuses
+the ticker. Merged or delisted companies keep their last SIC code.
 
 **License and attribution.** Public, U.S. government. Credit: "SEC."
 
@@ -213,8 +252,9 @@ committee, subcommittee, the sectors and a short description of the
 jurisdiction.
 
 **Known quirks.** This is a judgment, not a published table. A full-committee
-seat counts for the whole committee's list. Appropriations counts only by
-subcommittee. Industry sectors come from SIC codes grouped by us (`SIC_SECTORS`
+seat counts for the whole committee's list, and a flag names the
+full-committee seat; a subcommittee seat is named only when a rule is written
+for that subcommittee. Appropriations counts only by subcommittee. Industry sectors come from SIC codes grouped by us (`SIC_SECTORS`
 in `scripts/flag_overlaps.py`).
 
 # Method
@@ -226,11 +266,18 @@ in `scripts/flag_overlaps.py`).
 2. **Asset class.** Stock, Fund, Bond, Real estate or Other, from the filer's
    asset code, or from the name. Names that look like funds (mutual fund
    tickers ending in X, "fund," "portfolio," TIAA, CREF, annuities, variable
-   accounts, money market) are Funds even when coded as stock.
+   accounts, money market) are Funds even when coded as stock. A line with no
+   code that names one company is Stock: a broker's "CMN" (common stock)
+   label, or a company suffix or share class ("Inc.," "Corp.," "plc," "ADR,"
+   "Class A"), with no fund, bond, partnership, option or account words. Names
+   with no such marker ("MORGAN STANLEY," "ABBOTT LABORATORIES") stay Other,
+   so some single-company trades are still not counted as stock.
 3. **Counts.** A member's counts cover trades in office from January 1, 2013
-   through the latest filing date in the pull (December 15, 2026). Two
-   electronic filings give trade dates after that, which look like typos in
-   the year; those trades are in the trade file but not in the counts.
+   through the latest filing date in the pull (December 15, 2026). Fourteen
+   trades are dated after that, most with impossible years (2104, 3031) that
+   look like typos; they are in the trade file but not in the counts. Another
+   116 counted trades are dated after the filing that reports them; they are
+   counted and carry a note.
    "Reported more than 45 days after the trade" compares the trade date with
    the PTR's filing date.
 4. **Flags.** A trade is flagged when it is a single-company stock, its

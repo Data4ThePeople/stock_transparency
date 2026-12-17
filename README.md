@@ -130,6 +130,9 @@ Needs `pdfplumber`; the scan reader also needs `rapidocr_onnxruntime`,
 - In the national build, a quarterly roster snapshot is used for a member only
   if it lists at least 70% of the most seats that member has in any snapshot
   of the same Congress, because some snapshots leave out subcommittee seats.
+  Before a new Congress's first complete snapshot, only seats the member
+  already held (in the previous Congress, or in a partial snapshot dated on or
+  before the trade) count.
 - Scanned paper filings have no text layer. `scripts/national/scan_read.py`
   reads them by computer (OCR): it finds the form's grid, reads the text
   columns, and finds the X in the trade-type and amount columns. Names are
@@ -138,16 +141,21 @@ Needs `pdfplumber`; the scan reader also needs `rapidocr_onnxruntime`,
   page images by an AI model (`data/national/senate_transcribed.csv`,
   `data/manual_scanned_trades.csv`).
 - Each trade from a scan has a confidence grade in `scan_grade`. A: a House
-  form line with OCR confidence of 0.9 or more and a readable owner code. B:
-  OCR confidence from 0.8 to 0.9, an unreadable owner code, a Senate scan
-  line, or an AI transcription. C: OCR confidence under 0.8, or stray ink in
+  form line with OCR confidence of 0.9 or more and an owner code read in the
+  owner box. B: OCR confidence from 0.8 to 0.9, an owner box read as blank or
+  unreadable, a Senate scan line, or an AI transcription. C: OCR confidence under 0.8, or stray ink in
   one other amount cell. Lines below C are left out: no readable asset name,
   a missing or doubled X, stray ink in two or more other amount cells, an impossible
-  date, the form's printed example line, or a House page read by its column
+  date or one more than a year before the filing, two lines read as one, the
+  form's printed example line, or a House page read by its column
   headings (8 of 14 such lines checked had an error, mostly dates). A hand
   check of 449 computer-read lines on 40 random pages found an error in about
   3% of A lines, mostly in the asset name. Each member's counts of lines left
   out (`scanned_rows_skipped`) and of scanned filings not read are in
   `output/national/members.csv`.
+- A line with no asset code that names one company (a broker's "CMN" label,
+  or "Inc.," "Corp.," "plc," "ADR" or a share class, with no fund, bond or
+  partnership words) is counted as stock. Asset codes, owner codes and
+  tickers are read without regard to case, because some PDFs garble the case.
 - Bank-issued structured notes (autocallable or market-linked notes) are
   counted as "Other," not as stock in the issuing bank.

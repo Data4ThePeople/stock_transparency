@@ -62,6 +62,22 @@ def clean(name):
     return re.sub(r"[^a-z0-9]", "", n)
 
 
+SUFFIX = re.compile(r"(INCORPORATED|INC|CORPORATION|CORP|COMPANY|COMPANIES|CO|PLC|LTD|NV|SA|LLC|THE|NEW|DE|"
+                    r"CLASS[A-C]|CL[A-C]|COMMON|STOCK|SHARES|ORD|ADR|ADS|SPONSORED|VOTING|SERIES[A-C])$")
+
+
+def squeeze(name):
+    """Scanned broker statements print names with the spaces lost ("STRYKERCORPCMN"). Letters and
+    digits only, without the "CMN" (common stock) label or trailing company suffixes."""
+    n = re.sub(r"\s/[A-Z]{2,3}/\s*$", "", name.upper().strip())
+    n = re.sub(r"^THE", "", re.sub(r"[^A-Z0-9]", "", n.split("CMN")[0])).replace("INTERNATIONAL", "INTL")
+    while True:
+        m = SUFFIX.search(n)
+        if not m or m.start() < 4:
+            return n
+        n = n[:m.start()]
+
+
 def main():
     load_env(ROOT)
     ua = f"Data4ThePeople research {get_key('D4TP_CONTACT_EMAIL')}"
@@ -71,11 +87,15 @@ def main():
     for v in tick.values():
         by_name.setdefault(clean(v["title"]), v)
 
+    by_squeeze = {}
+    for v in tick.values():
+        by_squeeze.setdefault(squeeze(v["title"]), v)
     all_names = {}
     for line in open(f"{OUT}/cik-lookup-data.txt", encoding="latin-1"):
         parts = line.rstrip("\n").rsplit(":", 2)
         if len(parts) == 3 and parts[0]:
             all_names.setdefault(clean(parts[0]), []).append(parts[1])
+            all_names.setdefault("~" + squeeze(parts[0]), []).append(parts[1])
     src = sys.argv[1] if len(sys.argv) > 1 else f"{ROOT}/output/ohio_house_trades.csv"
     dest = sys.argv[2] if len(sys.argv) > 2 else f"{OUT}/stock_sic.csv"
     opener = gzip.open if src.endswith(".gz") else open
@@ -88,8 +108,13 @@ def main():
         hit, how = (None, "") if a.lower() in ALIASES else (by_ticker.get(t), "ticker")
         if not hit:
             hit, how = by_name.get(clean(ALIASES.get(a.lower(), a))), "name"
+        sq = squeeze(a) if "CMN" in a or " " not in a.strip() else ""
+        if not hit and len(sq) >= 5:
+            hit, how = by_squeeze.get(sq), "name without spaces"
         if not hit:  # older or delisted companies: every name the SEC has on file
             key = clean(ALIASES.get(a.lower(), a))
+            if not all_names.get(key) and len(sq) >= 5:
+                key = "~" + sq
             best = None
             for cik in all_names.get(key, [])[:6]:
                 p = get(f"https://data.sec.gov/submissions/CIK{cik}.json", f"{OUT}/submissions/CIK{cik}.json", ua)

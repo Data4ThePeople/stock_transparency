@@ -70,7 +70,7 @@ def house_rows(members):
             d = r.get("detail", {})
             raw.append({"bioguide": f["bioguide"], "chamber": "House", "transaction_date": iso(r["date"]),
                         "transaction_type": TX[r["tx"]] + (" (partial)" if r["partial"] else ""),
-                        "asset": r["asset"], "asset_code": r["code"], "owner": r["owner"] or "",
+                        "asset": r["asset"], "asset_code": (r["code"] or "").upper(), "owner": (r["owner"] or "").upper(),
                         "amount_range": r["amt"], "filing_type": TYPES.get(ft, ft), "doc_id": f["doc_id"],
                         "filing_date": iso(f["filing_date"]), "report_year": f["year"], "source_url": j["url"],
                         "description": d.get("D") or d.get("DESCRIPTION", ""),
@@ -122,6 +122,36 @@ def senate_rows():
 MERGED = re.compile(r"^(?:(SP|JT|DC)\s+)?(" + DATE + r")\s+([PSE])(?:\s*\(partial\))?\s+(\$[\d,]+(?:\.\d\d)?)\s+(.+)$")
 
 
+ACCT_PREFIX = re.compile(r"^\d{6,}\s+(?:(SP|JT|DC)\s+)?(.+)$")
+
+
+def fix_prefix(r):
+    """Some filings print an account or line number and the owner code ahead of the asset name
+    ("2000076738 SP Albemarle Corporation (ALB)"). Move the owner code to the owner field."""
+    m = ACCT_PREFIX.match(r["asset"])
+    if m:
+        r["asset"] = m.group(2)
+        r["owner"] = r["owner"] or m.group(1) or ""
+
+
+def drop_scan_repeats(rows):
+    """Drop a scanned line when an electronic filing by the same member reports the same trade
+    (date, type, amount and a similar name). The electronic copy is the more reliable."""
+    sq = lambda x: re.sub(r"[^a-z]", "", x.lower())
+    elec = defaultdict(list)
+    for r in rows:
+        if not r.get("scan_grade"):
+            elec[(r["bioguide"], r["transaction_date"], r["transaction_type"].split()[0], r["amount_range"])].append(sq(r["asset"]))
+    keep = []
+    for r in rows:
+        if r.get("scan_grade"):
+            names = elec.get((r["bioguide"], r["transaction_date"], r["transaction_type"].split()[0], r["amount_range"]), [])
+            if any(n[:6] == sq(r["asset"])[:6] for n in names):
+                continue
+        keep.append(r)
+    return keep
+
+
 def fix_merged(r):
     """Some older annual reports list small trades as "owner date type $amount asset" on one line,
     which the parser reads as the asset name of the row before. Read that line as its own trade."""
@@ -133,13 +163,19 @@ def fix_merged(r):
              note="Read from a line that mixed two entries; check the filing")
 
 
+def tick_key(asset):
+    """asset_key, but a ticker in mixed case from garbled PDF text ("(AlB)") matches "(ALB)"."""
+    t = re.search(r"\(([A-Za-z][A-Za-z.\-]{0,6})\)\s*$", asset)
+    return t.group(1).upper() if t else asset_key(asset)
+
+
 def dedupe(raw):
     """Keep each trade once, from the earliest filing that reports it (as in build_delegation.py)."""
     raw.sort(key=lambda r: (r["filing_date"], r["doc_id"]))
     trades, occ = {}, Counter()
     for r in raw:
         tx = r["transaction_type"].split()[0]
-        base = (r["bioguide"], asset_key(r["asset"]), r["transaction_date"], tx, r["owner"])
+        base = (r["bioguide"], tick_key(r["asset"]), r["transaction_date"], tx, r["owner"])
         occ[base + (r["doc_id"],)] += 1
         key = base + (occ[base + (r["doc_id"],)],)
         if key in trades:
@@ -175,6 +211,28 @@ def dedupe(raw):
     return [r for r in rows if not r.get("_drop")]
 
 
+NOT_ONE_COMPANY = (r"\betf\b|\bfunds?\b|\bfds?\b|ishares|\bspdr\b|vanguard|invesco|powershares|proshares|wisdomtree|"
+                   r"\bindex\b|xtrackers|select sector|money market|portfol|\btiaa\b|\bcref\b|annuit|admiral|instl|"
+                   r"lifetime|target (date|retirement)|\bl\.?p\.?$|\bl\.?p\b|\bllc\b|partners|treas|bond|munic|\bnotes?\b|"
+                   r"option|\bcall\b|\bput\b|warrant|rights|units?\b|preferred|\bpfd\b|\bcl [a-z] shs\b|[A-Za-z]{4}[Xx]\)?\s*$|"
+                   r"^[A-Z]{4}X\b|first trust|investment company|\bacc(oun)?t\b|\bsep\b|\bshs\b")
+
+
+def company(r):
+    """A single company's shares that the filer's code (or no code) left as Fund or Other:
+    a broker's "CMN" (common stock) label, or a company suffix or share class, with no fund,
+    bond, partnership or option words. Only for rows with no asset code or a garbled one."""
+    if r.get("asset_code") not in ("", "ST") or r.get("asset_type"):
+        return False
+    a = r["asset"]
+    if "CMN" in a and not re.search(r"\betf\b|\bfunds?\b|\bfds?\b|ishares|spdr|vanguard|proshares|invesco", a, re.I):
+        return True
+    if re.search(NOT_ONE_COMPANY, a, re.I):
+        return False
+    return bool(re.search(r"\b(inc|corp|corporation|company|plc|ltd|n\.?v|s\.?a|ag|adr|ads|depositary|"
+                          r"common (stock|shares)|class [a-c])\b\.?", a, re.I))
+
+
 OWNER_OCR = {"SP": "SP", "S": "SP", "P": "SP", "DC": "DC", "D": "DC", "C": "DC", "JT": "JT", "J": "JT", "T": "JT"}
 
 
@@ -183,10 +241,18 @@ def real_asset(a):
     return sum(c.isalpha() for c in a) >= 3 and not re.search(r"example|mega\s*corp", a, re.I)
 
 
+def one_line(a):
+    """Not two form lines read as one: a broker statement name ends in "CMN" (common stock),
+    so two of them in one asset name means two lines merged and one trade lost."""
+    return len(re.findall(r"CMN", a)) < 2
+
+
 def ok_date(d, filed):
-    """A real date, not after the filing date."""
+    """A real date, not after the filing date and not more than a year before it. A periodic
+    report is due within 45 days, so a scanned date over a year old is most often a misread year."""
     try:
-        return datetime.fromisoformat(d) <= datetime.fromisoformat(filed)
+        gap = (datetime.fromisoformat(filed) - datetime.fromisoformat(d)).days
+        return 0 <= gap <= 365
     except (ValueError, TypeError):
         return False
 
@@ -206,8 +272,8 @@ def scan_grade(r, chamber):
         return None         # ink in several amount cells, as where a ruled line runs through the row
     if conf < 0.8 or stray:
         return "C"
-    if conf < 0.9 or r["owner"] not in OWNER_OCR and r["owner"].strip():
-        return "B"
+    if conf < 0.9 or r["owner"].strip() not in OWNER_OCR:
+        return "B"          # includes a blank owner box: self, or a code the reader missed
     return "A"
 
 
@@ -223,11 +289,14 @@ def scanned_rows(filings, chamber, folder, skip):
         f = by_doc.get(j["doc_id"])
         if not f or j["doc_id"] in skip or j.get("error"):
             continue
-        clean = [r for r in j["rows"] if real_asset(r["asset"]) and not r["flags"] and ok_date(r["date"], f["filing_date"])
-                 and scan_grade(r, chamber)]
+        clean = [r for r in j["rows"] if real_asset(r["asset"]) and one_line(r["asset"]) and not r["flags"]
+                 and ok_date(r["date"], f["filing_date"]) and scan_grade(r, chamber)]
         f["ocr_rows"] = len(clean)
         f["ocr_rows_skipped"] = len(j["rows"]) - len(clean)
         f["ocr_pages_failed"] = sum(bool(q["problem"]) for q in j["pages"])
+        # Pages where lines were found but none could be used. The reader can also miss lines
+        # on such a page without seeing them, so the filing may hold more trades than skipped.
+        f["ocr_pages_unused"] = len({r["page"] for r in j["rows"]} - {r["page"] for r in clean})
         if clean:   # a filing with no clean rows stays counted as unread
             f["readable"] = "ocr"
         for r in clean:
@@ -288,13 +357,17 @@ def main():
     filings = hf + sf
     asof = max(f["filing_date"] for f in filings)
     for r in hr:
+        fix_prefix(r)
         fix_merged(r)
-    rows = dedupe(hr + sr)
+    # The printed example line on paper forms ("Mega Corp"), wherever it was read or transcribed
+    rows = drop_scan_repeats([r for r in dedupe(hr + sr) if not re.search(r"mega\s*corp", r["asset"], re.I)])
     for r in rows:
         m = members[r["bioguide"]]
         spans = json.loads(m["spans"])
         r["amount_low"], r["amount_high"] = lo_hi(r["amount_range"])
         r["asset_class"] = asset_class(r)
+        if r["asset_class"] in ("Fund", "Other") and company(r):
+            r["asset_class"] = "Stock"
         # Mutual funds coded as stock: five- or six-letter tickers ending in X, fund words in the
         # name, or retirement accounts (TIAA, CREF, annuities)
         if r["asset_class"] == "Stock" and re.search(r"[(\s-]\s*[A-Za-z]{4,5}[Xx]\)?\s*$|money market|\bfds?\b|\bfund\b|portfol|\btiaa\b|\bcref\b|annuit|variable account",
@@ -324,7 +397,7 @@ def main():
             "also_reported_in", "on_ptr", "days_to_ptr", "description", "comment", "source_url", "note", "scan_grade"]
     with gzip.open(f"{OUT}/trades.csv.gz", "wt", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=cols, extrasaction="ignore"); w.writeheader(); w.writerows(rows)
-    fcols = ["bioguide", "chamber", "doc_id", "filing_type", "filing_date", "year", "url", "readable", "trades_parsed", "ocr_rows", "ocr_rows_skipped", "ocr_pages_failed", "title"]
+    fcols = ["bioguide", "chamber", "doc_id", "filing_type", "filing_date", "year", "url", "readable", "trades_parsed", "ocr_rows", "ocr_rows_skipped", "ocr_pages_failed", "ocr_pages_unused", "title"]
     with open(f"{OUT}/filings.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=fcols, extrasaction="ignore"); w.writeheader(); w.writerows(filings)
 

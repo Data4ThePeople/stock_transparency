@@ -1,8 +1,12 @@
 """Committee overlap flags for every member of the 119th Congress, House and Senate.
 
-Uses the method and rules of scripts/flag_overlaps.py (see its docstring), with one addition: a
-roster snapshot is used for a member only if it lists at least 70% of the most seats that member
-has in any snapshot of the same Congress. Applied to
+Uses the method and rules of scripts/flag_overlaps.py (see its docstring), with three additions:
+  - A roster snapshot is used for a member only if it lists at least 70% of the most seats that
+    member has in any snapshot of the same Congress.
+  - Before a new Congress's first complete roster, a seat in that roster counts only if the member
+    already held it: in the last complete roster of the previous Congress, or in a partial roster
+    of the new Congress dated on or before the trade.
+  - A subcommittee seat is listed only for a rule about that subcommittee. Applied to
 output/national/trades.csv.gz, data/national/assignments.csv and data/sectors/stock_sic_national.csv.
 
 Writes output/national/overlaps.csv (one row per flagged trade and seat) and
@@ -47,8 +51,19 @@ def main():
         c = congress(day)
         same = [d for d in by_congress.get(c, []) if len(snaps[d].get(b, {})) >= 0.7 * most[(b, c)]]
         before = [d for d in same if d <= day]
-        pick = before[-1] if before else (same[0] if same else None)
-        return snaps[pick].get(b, {}) if pick else {}
+        if before:
+            return snaps[before[-1]].get(b, {})
+        if not same:
+            return {}
+        # Early in a Congress, before its first complete roster: a seat in that roster counts only
+        # if the member already held it, in the last complete roster of the previous Congress or in
+        # an earlier, partial roster of this Congress dated on or before the trade.
+        old = [d for d in by_congress.get(c - 1, []) if len(snaps[d].get(b, {})) >= 0.7 * most[(b, c - 1)]]
+        held = set(snaps[old[-1]].get(b, {})) if old else set()
+        for d in snaps:
+            if congress(d) == c and d <= day:
+                held |= set(snaps[d].get(b, {}))
+        return {k: v for k, v in snaps[same[0]].get(b, {}).items() if k in held}
 
     out, secs = [], []
     with gzip.open(f"{OUT}/trades.csv.gz", "rt") as fh:
@@ -72,7 +87,10 @@ def main():
             if not tags or t["in_office"] != "True" or t["asset_class"] != "Stock":
                 continue
             for (com, sub), title in seats_on(t["bioguide"], t["transaction_date"]).items():
-                for ss, why in seat_sectors(com, sub):
+                # A subcommittee seat is listed only for a rule about that subcommittee; the
+                # full-committee seat carries the committee-wide rules.
+                full = seat_sectors(com, "") if sub else []
+                for ss, why in [x for x in seat_sectors(com, sub) if x not in full]:
                     hit = tags & set(ss)
                     if hit:
                         out.append({"row_id": i, "bioguide": t["bioguide"], "transaction_date": t["transaction_date"],

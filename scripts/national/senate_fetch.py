@@ -1,4 +1,5 @@
-"""Find, download and parse Senate financial disclosure reports for the 100 current senators.
+"""Find, download and parse Senate financial disclosure reports for everyone in data/national/members.csv
+who served in the Senate in the 119th Congress, including those who left.
 
 Source: the Senate's Electronic Financial Disclosure site, https://efdsearch.senate.gov. Its
 search page asks each visitor to agree that the reports will not be used for an unlawful
