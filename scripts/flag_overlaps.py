@@ -31,8 +31,8 @@ from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-FIN, RE_, HEALTH, ENERGY, MINING, DEFENSE, TECH, TELECOM, TRANSPORT, CONSTR, FOOD, CHEM, EDU = (
-    "Banking, finance and insurance", "Real estate and homebuilding", "Health care and drugs",
+FIN, INS, RE_, HEALTH, ENERGY, MINING, DEFENSE, TECH, TELECOM, TRANSPORT, CONSTR, FOOD, CHEM, EDU = (
+    "Banking and finance", "Insurance", "Real estate and homebuilding", "Health care and drugs",
     "Energy and utilities", "Mining and metals", "Defense and aerospace", "Technology",
     "Telecom and media", "Transportation", "Construction and engineering", "Food and agriculture",
     "Chemicals", "Education")
@@ -41,10 +41,11 @@ PIPE, CYBER = "Pipelines", "Cybersecurity"
 PIPE_SIC = [(4610, 4619), (4922, 4923)]
 CYBER_NAMES = r"cyber|palo alto|fireeye|mandiant|crowdstrike|fortinet|zscaler|sentinelone|okta|check point"
 
-# (low SIC, high SIC, sector); first match wins
+# (low SIC, high SIC, sector); first match wins. Health insurers (6324) are health care.
 SIC_SECTORS = [
     (1520, 1531, RE_), (6500, 6599, RE_), (6798, 6798, RE_),
-    (6000, 6499, FIN), (6700, 6799, FIN),
+    (6324, 6324, HEALTH), (6300, 6499, INS),
+    (6000, 6299, FIN), (6700, 6799, FIN),
     (2833, 2836, HEALTH), (3841, 3851, HEALTH), (5047, 5047, HEALTH), (5122, 5122, HEALTH),
     (5912, 5912, HEALTH), (8000, 8099, HEALTH),
     (1200, 1399, ENERGY), (2911, 2999, ENERGY), (3533, 3533, ENERGY), (4610, 4619, ENERGY),
@@ -65,7 +66,8 @@ SIC_SECTORS = [
 FUND_SECTORS = [
     (r"health ?care|biotech|pharma|medical|life sciences", HEALTH),
     (r"\benergy\b|\boil\b|natural gas|\bmlp\b|alerian|utilities", ENERGY),
-    (r"financial|\bbanks?\b|regional bank|insurance|broker", FIN),
+    (r"financial|\bbanks?\b|regional bank|broker", FIN),
+    (r"insurance", INS),
     (r"real estate|\breit\b|homebuilder", RE_),
     (r"technology|\btech\b|semiconductor|cloud|cyber ?security|internet|software", TECH),
     (r"aerospace|defense", DEFENSE),
@@ -80,48 +82,48 @@ FUND_EXCLUDE = r"bond|income|treasury|muni|loan|credit|target|retirement|balance
 COMMITTEE_SECTORS = [
     (r"Agriculture$", "", [FOOD], "Farm programs, food and nutrition, agricultural chemicals"),
     (r"Armed Services", "", [DEFENSE], "Defense Department programs and weapons buying"),
-    (r"Financial Services", "", [FIN, RE_], "Banks, securities, insurance, housing finance"),
+    (r"Financial Services", "", [FIN, INS, RE_], "Banks, securities, insurance, housing finance"),
     (r"Energy and Commerce", "", [ENERGY, HEALTH, TELECOM, TECH, CHEM],
      "Energy, health care and drugs, telecom, internet commerce, chemicals and consumer protection"),
     (r"Energy and Commerce", r"Consumer Protection|Digital Commerce", [TECH, TRANSPORT],
      "Online commerce, consumer products, motor vehicle safety"),
-    (r"Ways and Means", "", [HEALTH], "Medicare and health tax policy"),
+    (r"Ways and Means", "", [HEALTH], "Taxes and trade; matched here for Medicare and health care"),
     (r"Transportation and Infrastructure", "", [TRANSPORT, CONSTR],
      "Highways, aviation, rail, shipping and public works"),
     (r"Transportation and Infrastructure", r"Pipelines", [PIPE], "Pipeline safety"),
     (r"Natural Resources", "", [ENERGY, MINING], "Oil, gas, coal and mining on public lands"),
-    (r"Science, Space", "", [DEFENSE, TECH, ENERGY], "Space programs, federal research, energy research"),
-    (r"Homeland Security$", "", [DEFENSE, CYBER], "Border and transportation security, cybersecurity"),
-    (r"Intelligence", "", [DEFENSE, CYBER], "Intelligence programs, defense technology, cybersecurity"),
+    (r"Science, Space", "", [DEFENSE, ENERGY], "Space programs, federal research, energy research"),
+    (r"Homeland Security$", "", [CYBER], "Border and transportation security, cybersecurity"),
+    (r"Intelligence", "", [DEFENSE, CYBER], "Intelligence agencies, including Defense Department intelligence programs, and cybersecurity"),
     (r"Education", "", [EDU], "Schools, colleges and student loans"),
     (r"Education", r"Health, Employment", [HEALTH], "Employer health plans"),
     (r"Veterans", "", [HEALTH], "Veterans' health care"),
-    (r"Judiciary", r"Intellectual Property|Competition|Internet", [TECH, HEALTH],
-     "Antitrust, patents and the internet"),
+    (r"Judiciary", r"Intellectual Property|Internet", [TECH, HEALTH],
+     "Patents, copyright and the internet"),
     (r"Oversight", r"Health ?Care|Healthcare", [HEALTH], "Oversight of federal health programs"),
     (r"Oversight", r"Energy Policy", [ENERGY], "Oversight of energy policy"),
     (r"Oversight", r"Cybersecurity, Information Technology", [TECH], "Federal technology and cybersecurity"),
     (r"Oversight", r"Transportation and Public Assets", [TRANSPORT], "Oversight of transportation agencies"),
     # Senate committees
     (r"Agriculture, Nutrition", "", [FOOD], "Farm programs, food and nutrition, agricultural chemicals"),
-    (r"Banking, Housing", "", [FIN, RE_], "Banks, securities, insurance, housing finance"),
+    (r"Banking, Housing", "", [FIN, RE_], "Banks, securities, housing finance"),
     (r"Commerce, Science, and Transportation", "", [TELECOM, TECH, TRANSPORT],
      "Telecom, internet commerce, aviation, rail, shipping and consumer products"),
     (r"Environment and Public Works", "", [CONSTR, TRANSPORT, CHEM], "Highways, public works and the EPA"),
-    (r"Committee on Finance$", "", [HEALTH], "Medicare, Medicaid and health tax policy"),
+    (r"Committee on Finance$", "", [HEALTH], "Taxes and trade; matched here for Medicare and health care"),
     (r"Health, Education, Labor", "", [HEALTH], "Health care, drugs and medical devices"),
-    (r"Homeland Security and Governmental", "", [DEFENSE, CYBER], "Border and transportation security, cybersecurity"),
+    (r"Homeland Security and Governmental", "", [CYBER], "Border and transportation security, cybersecurity"),
     (r"Judiciary", r"Privacy, Technology", [TECH], "Technology and privacy law"),
     (r"Appropriations", r"^Agriculture", [FOOD, HEALTH], "Spending for USDA and the FDA"),
     (r"Appropriations", r"^Commerce, Justice, Science", [DEFENSE], "Spending for NASA and the Commerce Department"),
     (r"Appropriations", r"^Defense", [DEFENSE], "Defense spending"),
     (r"Appropriations", r"^Energy and Water", [ENERGY], "Spending for the Energy Department and Army Corps"),
-    (r"Appropriations", r"^Financial Service", [FIN, TELECOM], "Spending for Treasury, the SEC and the FCC"),
-    (r"Appropriations", r"^Homeland Security", [DEFENSE, CYBER], "Homeland Security spending"),
+    (r"Appropriations", r"^Financial Service", [FIN, INS, TELECOM], "Spending for Treasury, the SEC and the FCC"),
+    (r"Appropriations", r"^Homeland Security", [CYBER], "Homeland Security spending"),
     (r"Appropriations", r"^Interior", [ENERGY, MINING, CHEM], "Spending for Interior and the EPA"),
     (r"Appropriations", r"^Labor, Health", [HEALTH, EDU], "Spending for health and education agencies"),
     (r"Appropriations", r"^Military Construction", [CONSTR, HEALTH], "Military construction and veterans' health spending"),
-    (r"Appropriations", r"^Transportation", [TRANSPORT, CONSTR, RE_], "Spending for transportation and HUD"),
+    (r"Appropriations", r"^Transportation", [TRANSPORT, CONSTR], "Spending for transportation and HUD"),
 ]
 
 

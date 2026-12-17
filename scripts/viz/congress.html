@@ -152,7 +152,7 @@ html.embed .short .overview { grid-template-columns: 1fr; }
       <select class="d4-menu" id="sort" aria-label="Sort members">
         <option value="trades">Most trades</option>
         <option value="flag">Most flagged</option>
-        <option value="late">Most reported late</option>
+        <option value="late">Most reported after 45 days</option>
         <option value="name">By state and name</option>
       </select>
     </div>
@@ -188,13 +188,25 @@ html.embed .short .overview { grid-template-columns: 1fr; }
     <p><strong>Who is included.</strong> Every senator and representative from
     the 50 states who served in the 119th Congress, which began January 3, 2025,
     including members who have since left. Trades are counted while the person
-    was in Congress, from January 2013 on.</p>
+    was in Congress, from January 2013 on. Periodic transaction reports began
+    in July 2012 under the STOCK Act; the count starts with the first full
+    year. Some trades are not in any filing: trades of $1,000 or less,
+    holdings in a qualified blind trust, and assets of a spouse or child that
+    the member has no knowledge of, that did not come from the member, and that
+    the member gets no benefit from. A member with few trades here may still
+    have traded.</p>
     <p><strong>What a flag means.</strong> A flagged trade is a single
     company's stock, in an industry overseen by a committee or subcommittee the
     member sat on that day. Funds are not flagged, even funds that invest in one
     industry, because a fund holds many companies. It shows an overlap of subject
     matter. It is not a finding that the member broke a rule, knew anything the
-    public did not, or traded because of committee work.</p>
+    public did not, or traded because of committee work. No law or House or
+    Senate rule bars members from owning or trading stock in industries their
+    committees oversee. The STOCK Act of 2012 says members are not exempt from
+    insider trading laws and may not use nonpublic information from their work
+    to make a private profit. Bills to ban or limit stock trading by members
+    have been introduced in recent Congresses; as of December 2026, none has
+    become law.</p>
     <p><strong>How industries are assigned.</strong> Stocks get an industry from
     the company's SEC industry code. About 12% of stock trades could not be
     matched to an SEC company, so they have no industry and cannot be flagged.
@@ -205,7 +217,10 @@ html.embed .short .overview { grid-template-columns: 1fr; }
     <p><strong>How committees are matched.</strong> Each committee's subject
     areas come from the House and Senate rules on committee jurisdiction,
     simplified into industry groups. A full-committee seat counts for the whole
-    committee. Appropriations counts only by subcommittee. Committee seats come
+    committee. Appropriations counts only by subcommittee, because each
+    subcommittee writes the spending bill for its own agencies. Taxes and trade
+    (Ways and Means, Senate Finance) touch every industry; they are matched
+    here only for health care. Committee seats come
     from quarterly snapshots of the congress-legislators project, using the
     latest snapshot on or before the trade date. Early in a new Congress,
     before a full roster is out, only seats the member already held count. The
@@ -229,15 +244,29 @@ html.embed .short .overview { grid-template-columns: 1fr; }
     trades than shown. 1,575 scanned filings from 2014 on could not be read;
     they are counted but not shown. Text read from PDFs or scans can contain
     errors; each trade links to its filing.</p>
+    <p><strong>"Appears only on a yearly report"</strong> means we found no
+    matching trade on a periodic report. Yearly reports must list every trade
+    over $1,000. A trade can be missing from periodic reports because the
+    report was filed on paper and could not be read, because our matching
+    missed it, or because the ethics committee waived periodic reports for a
+    trust. The filings do not say which.</p>
     <p><strong>Trade stats</strong> use every trade a member reported while
     in office. Filings give dollar ranges, so the average size and total value
     are ranges: the low ends of the ranges added up, and the high ends. A
     range with no top, such as "Over $50,000,000," makes the total "or more."
-    Trades by a spouse or child count only where the filing says so.</p>
+    The total adds purchases and sales together; it is not money invested or a
+    gain or loss. A spouse's or child's asset held apart from the member is
+    reported only as "Over $1,000,000" once it passes $1 million, so totals for
+    those trades can be well below the real amounts. The spouse or child share
+    counts trades marked spouse or dependent child where the filing says so;
+    joint accounts are not in it.</p>
     <p><strong>"Reported more than 45 days after the trade"</strong> compares
-    the trade date with the date the periodic report was filed. The STOCK Act
-    sets 45 days as the outer limit. The filings do not say why a report came
-    late.</p>
+    the trade date with the date the periodic report was filed. The law gives
+    members 30 days from when they learn of a trade, and no more than 45 days
+    from the trade itself. A report filed more than 30 days past its deadline
+    carries a $200 fee, which the House or Senate ethics committee can waive in
+    extraordinary circumstances. The filings do not say why a report came late
+    or whether a fee was paid.</p>
     <p><strong>The small bar charts</strong> count trades per quarter on a
     compressed scale: a full-height bar is 50 or more trades. Senate filing
     links open the Senate's site, which asks readers to accept its terms of use
@@ -500,7 +529,7 @@ html.embed .short .overview { grid-template-columns: 1fr; }
     }
     facts.appendChild(h('li', null, `${sworn} ${N(m.nAll)} ${pl(m.nAll, 'trade', 'trades')} reported over ${sm.years_counted} years in office.`));
     facts.appendChild(h('li', null, `${N(sm.ptr_filings)} periodic transaction reports filed. ${N(m.nStock)} stock trades and ${N(sm.fund_trades)} fund trades.`));
-    if (+sm.stock_trades_annual_only) facts.appendChild(h('li', null, `${N(sm.stock_trades_annual_only)} stock trades appear only on a yearly report, with no matching periodic report.`));
+    if (+sm.stock_trades_annual_only) facts.appendChild(h('li', null, `${N(sm.stock_trades_annual_only)} stock trades appear only on a yearly report; we found no matching periodic report (see notes).`));
     if (+sm.ptr_trades_over_45_days) facts.appendChild(h('li', null, `${N(sm.ptr_trades_over_45_days)} trades were on periodic reports filed more than 45 days after the trade.`));
     if (+sm.scanned_filings_ocr) facts.appendChild(h('li', null, `${N(sm.scanned_filings_ocr)} scanned paper ${pl(sm.scanned_filings_ocr, 'filing was', 'filings were')} read by computer (OCR). Names, dates or amounts may be misread; each trade links to its filing.${+sm.scanned_rows_skipped ? ` ${N(sm.scanned_rows_skipped)} ${pl(sm.scanned_rows_skipped, 'line', 'lines')} below medium confidence ${pl(sm.scanned_rows_skipped, 'is', 'are')} left out.` : ''}`));
     if (+sm.scanned_filings_unread) facts.appendChild(h('li', null, `${N(sm.scanned_filings_unread)} scanned paper ${pl(sm.scanned_filings_unread, 'filing was', 'filings were')} not read, so any trades on ${pl(sm.scanned_filings_unread, 'it', 'them')} are missing here.`));

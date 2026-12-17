@@ -2,8 +2,10 @@ sic_low,sic_high,sector
 1520,1531,Real estate and homebuilding
 6500,6599,Real estate and homebuilding
 6798,6798,Real estate and homebuilding
-6000,6499,"Banking, finance and insurance"
-6700,6799,"Banking, finance and insurance"
+6324,6324,Health care and drugs
+6300,6499,Insurance
+6000,6299,Banking and finance
+6700,6799,Banking and finance
 2833,2836,Health care and drugs
 3841,3851,Health care and drugs
 5047,5047,Health care and drugs

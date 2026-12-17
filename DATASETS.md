@@ -269,8 +269,26 @@ jurisdiction.
 **Known quirks.** This is a judgment, not a published table. A full-committee
 seat counts for the whole committee's list, and a flag names the
 full-committee seat; a subcommittee seat is named only when a rule is written
-for that subcommittee. Appropriations counts only by subcommittee. Industry sectors come from SIC codes grouped by us (`SIC_SECTORS`
-in `scripts/flag_overlaps.py`).
+for that subcommittee. Appropriations counts only by subcommittee, because
+each subcommittee writes the spending bill for its own agencies. Ways and
+Means and Senate Finance (taxes and trade) touch every industry and are
+matched only for health care. Industry sectors come from SIC codes grouped by
+us (`SIC_SECTORS` in `scripts/flag_overlaps.py`). Health insurers (SIC 6324)
+are Health care; other insurers (SIC 6300 to 6499) are Insurance, which House
+Financial Services and the Financial Services appropriations subcommittees
+cover and Senate Banking does not (its rule lists deposit insurance only).
+
+Choices made from the rules (December 17, 2026): House Science, Space, and
+Technology covers Energy and Defense and aerospace (NASA contractors), not
+Technology. House and Senate Homeland Security and the Homeland Security
+appropriations subcommittees cover Cybersecurity only; defense buying belongs
+to Armed Services. Intelligence keeps Defense and aerospace because its rules
+include the Defense Department's intelligence activities. Judiciary
+antitrust subcommittees are not matched, since antitrust law covers all
+commerce; the intellectual property and internet subcommittees are. The
+Transportation and HUD appropriations subcommittees cover Transportation and
+Construction, not Real estate, because the Real estate sector holds every
+REIT, not housing alone.
 
 # Method
 
@@ -296,7 +314,10 @@ in `scripts/flag_overlaps.py`).
    116 counted trades are dated after the filing that reports them; they are
    counted and carry a note.
    "Reported more than 45 days after the trade" compares the trade date with
-   the PTR's filing date.
+   the PTR's filing date. The law's deadline is 30 days from when the member
+   learns of the trade and no more than 45 days from the trade (5 U.S.C.
+   13105(l)); a late fee of $200 applies past 30 days after the deadline and
+   can be waived. Filings do not say whether a fee was paid.
 4. **Flags.** A trade is flagged when it is a single-company stock, its
    company's industry is on the list for a committee or subcommittee the
    member sat on at the time of the trade (`scripts/national/flags.py`). Funds

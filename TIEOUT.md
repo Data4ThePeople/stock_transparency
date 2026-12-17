@@ -12,14 +12,15 @@ CSV. All checks pass.
 | Members | 551 | 551 |
 | Trades in office, Jan 1, 2013 to Dec 15, 2026 | 139,181 | 139,181 |
 | Stock trades | 57,067 | 57,067 |
-| Flagged trades | 6,451 | 6,451 |
-| Members with a flag | 158 | 158 |
+| Flagged trades | 6,054 | 6,054 |
+| Members with a flag | 157 | 157 |
 | Flagged trades that are not stock | 0 | 0 |
 | Members whose trade, stock or flag counts differ | 0 | 0 |
 | Still chart: top 15 names, trades and flags | match | match |
 | Scan rows without a grade | 0 | 0 |
 
-Rerun after the fixes below. The first run (139,998 trades, 51,373 stock,
+Rerun after the fixes below and the committee mapping edits Eric accepted
+(at the end of this file). The first run (139,998 trades, 51,373 stock,
 6,841 flagged, 168 members) also passed; the changes come from the fixes, not
 from a mismatch.
 
@@ -85,5 +86,16 @@ After these fixes: 139,181 trades, 57,067 stock, 6,451 flagged, 158 members;
 (10001609) missed by the parser. SunEdison matched by a reused ticker (its
 industry code happens to match). Single-company names with no company marker
 ("MORGAN STANLEY") stay Other. The committee jurisdiction findings (Science,
-Homeland Security, antitrust, THUD, Centene) go to Eric as proposed edits with
+Homeland Security, antitrust, THUD, Centene) went to Eric as proposed edits with
 the "why" check.
+
+## Committee mapping edits (December 17, 2026)
+
+Eric accepted all 16 edits from the "why" check. The mapping changes (Science
+without Technology, Homeland Security without Defense, no antitrust
+subcommittees, THUD without Real estate, insurers out of Senate Banking,
+health insurers to Health care) take flagged trades from 6,451 to 6,054: 577
+trades lost every flag and 180 gained one, mostly health insurers now matched
+to health committees. Members with a flag go from 158 to 157 (Christian D.
+Menefee has none). Ohio delegation flags, built on the same rules, go from 156
+to 143 trades. `tieout.py` passes.
