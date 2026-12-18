@@ -273,7 +273,11 @@ for that subcommittee. Appropriations counts only by subcommittee, because
 each subcommittee writes the spending bill for its own agencies. Ways and
 Means and Senate Finance (taxes and trade) touch every industry and are
 matched only for health care. Industry sectors come from SIC codes grouped by
-us (`SIC_SECTORS` in `scripts/flag_overlaps.py`). Health insurers (SIC 6324)
+us (`SIC_SECTORS` in `scripts/flag_overlaps.py`). As of December 17, 2026, 20,629 of 57,067
+stock trades (36%) have no industry: about 12% could not be matched to an SEC
+company, and the rest have SIC codes outside every group (retail, consumer
+goods, restaurants, machinery). Amazon's SIC code is 5961, catalog and
+mail-order retail, so it has no industry. Health insurers (SIC 6324)
 are Health care; other insurers (SIC 6300 to 6499) are Insurance, which House
 Financial Services and the Financial Services appropriations subcommittees
 cover and Senate Banking does not (its rule lists deposit insurance only).
