@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Congress members' disclosed trades and committee seats</title>
-<meta name="description" content="Stock, fund and other trades disclosed by every member of the 119th Congress since 2013, with their committee seats and trades in industries their committees oversee.">
+<meta name="description" content="Stock, fund and other trades disclosed by every member of the 119th Congress since 2013, with their committee seats and trades in companies and industries their committees oversee.">
 <style>
 /* ==== d4tp_chart.css (pasted from ~/.claude/d4tp-process; do not edit here) ==== */
 /*__D4CSS__*/
@@ -169,7 +169,7 @@ html.embed .short .overview { grid-template-columns: 1fr; }
       <ul class="d4-legend legend" aria-label="Key">
         <li class="buy">Purchases</li>
         <li class="sell">Sales</li>
-        <li class="flag">Circled or orange: industry their committee oversees</li>
+        <li class="flag">Circled or orange: company or industry their committee oversees</li>
       </ul>
     </div>
   </div>
@@ -196,8 +196,8 @@ html.embed .short .overview { grid-template-columns: 1fr; }
     the member gets no benefit from. A member with few trades here may still
     have traded.</p>
     <p><strong>What a flag means.</strong> A flagged trade is a single
-    company's stock, in an industry overseen by a committee or subcommittee the
-    member sat on that day. Funds are not flagged, even funds that invest in one
+    company's stock, in a company or industry overseen by a committee or
+    subcommittee the member sat on that day. Funds are not flagged, even funds that invest in one
     industry, because a fund holds many companies. It shows an overlap of subject
     matter. It is not a finding that the member broke a rule, knew anything the
     public did not, or traded because of committee work. No law or House or
@@ -207,24 +207,32 @@ html.embed .short .overview { grid-template-columns: 1fr; }
     to make a private profit. Bills to ban or limit stock trading by members
     have been introduced in recent Congresses; as of December 2026, none has
     become law.</p>
-    <p><strong>How industries are assigned.</strong> Stocks get an industry from
-    the company's SEC industry code. About 12% of stock trades could not be
-    matched to an SEC company, and about 24% more are in industries no
-    committee rule covers, such as retail and consumer goods, so 36% of stock
-    trades cannot be flagged. The SEC code reflects a company's main business
-    when it registered; Amazon, for example, is coded as a mail-order retailer,
-    not a technology company.
+    <p><strong>How stocks are matched to committees.</strong> The 100 largest
+    US companies by market value, which make up 28% of stock trades here, each
+    have their own list of committees, researched and sourced one company at a
+    time. A committee is on a company's list when its written rules cover one
+    of the company's main businesses or its main regulator, or when it held a
+    hearing, investigation or report on the company; a hearing counts from the
+    Congress in which it was held onward. Matches the evidence supports less
+    strongly are labeled "weaker match." Each flag links to the documents it
+    rests on. Every other stock gets an industry
+    from the company's SEC industry code. About 11% of stock trades could not
+    be matched to an SEC company, and about 18% more are outside the 100
+    largest companies and in industries no committee rule covers, such as
+    retail and consumer goods, so 29% of stock trades cannot be flagged.
     Some single-company trades are listed under a bare name with no "Inc." or
     other company marker and are counted as Other, not stock. Funds whose names
     name a single industry, such as a health care ETF, are labeled with it but
     not flagged. Bonds, real estate and private businesses are not flagged.</p>
-    <p><strong>How committees are matched.</strong> Each committee's subject
-    areas come from the House and Senate rules on committee jurisdiction,
-    simplified into industry groups. A full-committee seat counts for the whole
+    <p><strong>How committees are matched to industries.</strong> For stocks
+    outside the 100 largest companies, each committee's subject areas come from
+    the House and Senate rules on committee jurisdiction, simplified into
+    industry groups. A full-committee seat counts for the whole
     committee. Appropriations counts only by subcommittee, because each
     subcommittee writes the spending bill for its own agencies. Taxes and trade
     (Ways and Means, Senate Finance) touch every industry; they are matched
-    here only for health care. Committee seats come
+    here only for health care, and Ways and Means only for health services and
+    insurance, since its rule leaves out programs paid from general revenue. Committee seats come
     from quarterly snapshots of the congress-legislators project, using the
     latest snapshot on or before the trade date. Early in a new Congress,
     before a full roster is out, only seats the member already held count. The
@@ -310,6 +318,16 @@ html.embed .short .overview { grid-template-columns: 1fr; }
   // One hue, light to dark, from D4TP blue
   const RAMP = ['#e3ecf6', '#b7cde8', '#7fa7d6', '#3f7cc0', '#0b5cab'];
 
+  // Source links for a flag, labeled by site
+  function srcLinks(urls) {
+    const d = h('div', { class: 'muted src' }, urls.length > 1 ? 'Sources: ' : 'Source: ');
+    urls.forEach((u, i) => {
+      let host = u; try { host = new URL(u).hostname.replace(/^www\./, ''); } catch (e) {}
+      if (i) d.appendChild(document.createTextNode(', '));
+      d.appendChild(h('a', { href: u, target: '_blank', rel: 'noopener' }, host));
+    });
+    return d;
+  }
   // ---- Data: each trade is [day, type, asset, class, amount, industry, basis, owner, filing, late, seats, onPTR, ocr]
   const TYPES = ['Purchase', 'Sale', 'Sale (partial)', 'Exchange'];
   const CLASSES = ['Stock', 'Fund', 'Bond', 'Real estate', 'Other'];
@@ -537,7 +555,7 @@ html.embed .short .overview { grid-template-columns: 1fr; }
     if (+sm.ptr_trades_over_45_days) facts.appendChild(h('li', null, `${N(sm.ptr_trades_over_45_days)} trades were on periodic reports filed more than 45 days after the trade.`));
     if (+sm.scanned_filings_ocr) facts.appendChild(h('li', null, `${N(sm.scanned_filings_ocr)} scanned paper ${pl(sm.scanned_filings_ocr, 'filing was', 'filings were')} read by computer (OCR). Names, dates or amounts may be misread; each trade links to its filing.${+sm.scanned_rows_skipped ? ` ${N(sm.scanned_rows_skipped)} ${pl(sm.scanned_rows_skipped, 'line', 'lines')} below medium confidence ${pl(sm.scanned_rows_skipped, 'is', 'are')} left out.` : ''}`));
     if (+sm.scanned_filings_unread) facts.appendChild(h('li', null, `${N(sm.scanned_filings_unread)} scanned paper ${pl(sm.scanned_filings_unread, 'filing was', 'filings were')} not read, so any trades on ${pl(sm.scanned_filings_unread, 'it', 'them')} are missing here.`));
-    facts.appendChild(h('li', null, m.nFlag ? `${N(m.nFlag)} trades are in an industry overseen by one of their committees at the time (circled).` : 'No trades in an industry overseen by one of their committees at the time.'));
+    facts.appendChild(h('li', null, m.nFlag ? `${N(m.nFlag)} trades are in a company or industry overseen by one of their committees at the time (circled).` : 'No trades in a company or industry overseen by one of their committees at the time.'));
     const st = tradeStats(m);
     const stats = h('div');
     if (st) {
@@ -643,7 +661,7 @@ html.embed .short .overview { grid-template-columns: 1fr; }
     d.geom = { W, H };
     const nf = tr.filter(t => t.f.length).length;
     d.desc.textContent = tr.length
-      ? `Dot chart of ${N(tr.length)} trades by ${m.n} from ${fmtDate(tr[0].d)} to ${fmtDate(tr[tr.length - 1].d)}, by reported dollar range, with ${N(nf)} in an industry overseen by one of their committees. Committee seats are shown as bars above. Arrow keys move from trade to trade.`
+      ? `Dot chart of ${N(tr.length)} trades by ${m.n} from ${fmtDate(tr[0].d)} to ${fmtDate(tr[tr.length - 1].d)}, by reported dollar range, with ${N(nf)} in a company or industry overseen by one of their committees. Committee seats are shown as bars above. Arrow keys move from trade to trade.`
       : `${m.n} has no trades in this view.`;
     if (d.focus >= d.pts.length) d.focus = -1;
   }
@@ -701,7 +719,7 @@ html.embed .short .overview { grid-template-columns: 1fr; }
       row.appendChild(h('td', { class: 'num' }, t.amt));
       const sc = h('td', null, t.sec || ''); if (t.basis && t.sec) sc.appendChild(h('div', { class: 'muted' }, t.basis)); row.appendChild(sc);
       const w = h('td');
-      for (const f of t.f) { const dv = h('div'); dv.appendChild(h('span', { class: 'why' }, `${f[0]}${f[1] ? ': ' + f[1] : ''}`)); if (f[2]) dv.appendChild(document.createTextNode(` (${f[2]})`)); dv.appendChild(h('div', { class: 'muted' }, f[3])); w.appendChild(dv); }
+      for (const f of t.f) { const dv = h('div'); dv.appendChild(h('span', { class: 'why' }, `${f[0]}${f[1] ? ': ' + f[1] : ''}`)); if (f[2]) dv.appendChild(document.createTextNode(` (${f[2]})`)); dv.appendChild(h('div', { class: 'muted' }, f[3])); if (f[4] && f[4].length) dv.appendChild(srcLinks(f[4])); w.appendChild(dv); }
       row.appendChild(w);
       const doc = t.doc, fc = h('td');
       fc.appendChild(h('a', { href: docURL(doc), target: '_blank', rel: 'noopener' }, doc[3] === 'Periodic Transaction Report' ? 'Periodic report' : doc[3]));

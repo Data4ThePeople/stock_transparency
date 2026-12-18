@@ -95,7 +95,7 @@ html.embed .list { flex: 1 1 auto; min-height: 0; overflow: auto; }
     <ul class="d4-legend legend" aria-label="Key">
       <li class="buy">Purchases</li>
       <li class="sell">Sales</li>
-      <li class="flag">Circled: industry their committee oversees</li>
+      <li class="flag">Circled: company or industry their committee oversees</li>
     </ul>
     <div class="d4-controls">
       <div class="d4-seg" role="radiogroup" aria-label="Which trades">
@@ -123,18 +123,23 @@ html.embed .list { flex: 1 1 auto; min-height: 0; overflow: auto; }
 
   <div class="d4-notes" id="notes" hidden>
     <p><strong>What a flag means.</strong> A circled trade is a single
-    company's stock, in an industry overseen by a committee or subcommittee the
-    member sat on in the same two-year Congress. Funds are not flagged, even
+    company's stock, in a company or industry overseen by a committee or
+    subcommittee the member sat on in the same two-year Congress. Funds are not flagged, even
     funds that invest in one industry, because a fund holds many companies. It shows an
     overlap of subject matter. It is not a finding that the member broke a rule,
     knew anything the public did not, or traded because of committee work.</p>
-    <p><strong>How industries are assigned.</strong> Stocks get an industry from
+    <p><strong>How stocks are matched to committees.</strong> The 100 largest
+    US companies by market value each have their own list of committees,
+    researched and sourced one company at a time, from the committees' written
+    rules and from hearings, investigations and reports on the company. Matches
+    the evidence supports less strongly are labeled "weaker match." Each flag
+    links to the documents it rests on. Every other stock gets an industry from
     the company's SEC industry code. Funds whose names name a single
     industry, such as a health care ETF, are labeled with it but not flagged.
     Bonds, real estate the member owns directly and private businesses are not
     flagged.</p>
-    <p><strong>How committees are matched.</strong> Each committee's subject
-    areas come from the House rules on committee jurisdiction, simplified into
+    <p><strong>How committees are matched to industries.</strong> For stocks
+    outside the 100 largest companies, each committee's subject areas come from the House rules on committee jurisdiction, simplified into
     the industry groups above. A full-committee seat counts for the whole
     committee. Appropriations counts only by subcommittee. Committee seats come
     from quarterly snapshots of the congress-legislators project, using the
@@ -172,6 +177,16 @@ html.embed .list { flex: 1 1 auto; min-height: 0; overflow: auto; }
   const NS = 'http://www.w3.org/2000/svg';
   const el = (n, a, parent) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); if (parent) parent.appendChild(e); return e; };
   const h = (tag, attrs, text) => { const e = document.createElement(tag); if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; };
+  // Source links for a flag, labeled by site
+  function srcLinks(urls) {
+    const d = h('div', { class: 'muted' }, urls.length > 1 ? 'Sources: ' : 'Source: ');
+    urls.forEach((u, i) => {
+      let host = u; try { host = new URL(u).hostname.replace(/^www\./, ''); } catch (e) {}
+      if (i) d.appendChild(document.createTextNode(', '));
+      d.appendChild(h('a', { href: u, target: '_blank', rel: 'noopener' }, host));
+    });
+    return d;
+  }
   const css = getComputedStyle(document.getElementById('wrap'));
   const C = k => css.getPropertyValue(k).trim();
   const N = n => Number(n).toLocaleString('en-US');
@@ -257,7 +272,7 @@ html.embed .list { flex: 1 1 auto; min-height: 0; overflow: auto; }
     if (+sm.stock_trades_annual_only) facts.appendChild(h('li', null, `${N(sm.stock_trades_annual_only)} stock trades appear only on a yearly report, with no matching periodic report.`));
     if (+sm.ptr_trades_over_45_days) facts.appendChild(h('li', null, `${N(sm.ptr_trades_over_45_days)} trades were on periodic reports filed more than 45 days after the trade.`));
     const nf = flagged(m);
-    facts.appendChild(h('li', null, nf ? `${N(nf)} trades are in an industry overseen by one of their committees at the time (circled).` : 'No trades in an industry overseen by one of their committees at the time.'));
+    facts.appendChild(h('li', null, nf ? `${N(nf)} trades are in a company or industry overseen by one of their committees at the time (circled).` : 'No trades in a company or industry overseen by one of their committees at the time.'));
     const box = h('div', { class: 'chartbox' });
     const svg = el('svg', { class: 'detail', role: 'img', tabindex: '0' });
     const desc = h('p', { hidden: '' }); const did = 'desc-' + m.dist; desc.id = did; svg.setAttribute('aria-labelledby', did);
@@ -351,7 +366,7 @@ html.embed .list { flex: 1 1 auto; min-height: 0; overflow: auto; }
     const nf = tr.filter(t => t.f.length).length;
     const first = tr[0], last = tr[tr.length - 1];
     d.desc.textContent = tr.length
-      ? `Dot chart of ${N(tr.length)} trades by ${m.name} from ${fmtDate(first.d)} to ${fmtDate(last.d)}, by reported dollar range, with ${N(nf)} in an industry overseen by one of their committees. Committee seats are shown as bars above. Arrow keys move from trade to trade.`
+      ? `Dot chart of ${N(tr.length)} trades by ${m.name} from ${fmtDate(first.d)} to ${fmtDate(last.d)}, by reported dollar range, with ${N(nf)} in a company or industry overseen by one of their committees. Committee seats are shown as bars above. Arrow keys move from trade to trade.`
       : `${m.name} has no trades in this view.`;
     if (d.focus >= d.pts.length) d.focus = -1;
   }
@@ -406,7 +421,7 @@ html.embed .list { flex: 1 1 auto; min-height: 0; overflow: auto; }
       row.appendChild(h('td', { class: 'num' }, t.amt));
       const sc = h('td', null, t.sec || ''); if (t.basis && t.sec) sc.appendChild(h('div', { class: 'muted' }, t.basis)); row.appendChild(sc);
       const w = h('td');
-      for (const f of t.f) { const dv = h('div'); dv.appendChild(h('span', { class: 'why' }, `${f[0]}${f[1] ? ': ' + f[1] : ''}`)); if (f[2]) dv.appendChild(document.createTextNode(` (${f[2]})`)); dv.appendChild(h('div', { class: 'muted' }, f[3])); w.appendChild(dv); }
+      for (const f of t.f) { const dv = h('div'); dv.appendChild(h('span', { class: 'why' }, `${f[0]}${f[1] ? ': ' + f[1] : ''}`)); if (f[2]) dv.appendChild(document.createTextNode(` (${f[2]})`)); dv.appendChild(h('div', { class: 'muted' }, f[3])); if (f[4] && f[4].length) dv.appendChild(srcLinks(f[4])); w.appendChild(dv); }
       row.appendChild(w);
       const doc = DATA.docs[t.doc]; const fc = h('td');
       const link = h('a', { href: doc[0], target: '_blank', rel: 'noopener' }, doc[1] === 'Periodic Transaction Report' ? 'Periodic report' : doc[1]);

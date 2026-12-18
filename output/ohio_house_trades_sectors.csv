@@ -164,7 +164,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 162,Dave Joyce,2013-07-09,iShares Brazil,Fund,,
 163,Dave Joyce,2013-07-17,EMC,Stock,Technology,SEC industry 3572: Computer Storage Devices
 164,Dave Joyce,2013-07-24,Quanta,Stock,Construction and engineering,SEC industry 1731: Electrical Work
-165,Dave Joyce,2013-08-01,3M,Stock,Health care and drugs,SEC industry 3841: Surgical & Medical Instruments & Apparatus
+165,Dave Joyce,2013-08-01,3M,Stock,Drugs and medical devices,SEC industry 3841: Surgical & Medical Instruments & Apparatus
 166,Dave Joyce,2013-08-02,Potash,Stock,Food and agriculture,SEC industry 2870: Agricultural Chemicals
 167,Dave Joyce,2013-08-09,First Solar,Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
 168,Dave Joyce,2013-08-12,Lennar,Stock,Real estate and homebuilding,SEC industry 1520: General Bldg Contractors - Residential Bldgs
@@ -233,8 +233,8 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 231,Dave Joyce,2014-02-03,Whirlpool Corp.,Stock,,SEC industry 3630: Household Appliances
 232,Dave Joyce,2014-02-03,Whirlpool Corp.,Stock,,SEC industry 3630: Household Appliances
 233,Dave Joyce,2014-02-03,Annaly Capital Management Inc,Stock,Real estate and homebuilding,SEC industry 6798: Real Estate Investment Trusts
-234,Dave Joyce,2014-02-05,CVS,Stock,Health care and drugs,SEC industry 5912: Retail-Drug Stores and Proprietary Stores
-235,Dave Joyce,2014-02-05,CVS Health Corp.,Stock,Health care and drugs,SEC industry 5912: Retail-Drug Stores and Proprietary Stores
+234,Dave Joyce,2014-02-05,CVS,Stock,Health services and insurance,SEC industry 5912: Retail-Drug Stores and Proprietary Stores
+235,Dave Joyce,2014-02-05,CVS Health Corp.,Stock,Health services and insurance,SEC industry 5912: Retail-Drug Stores and Proprietary Stores
 236,Dave Joyce,2014-02-14,Walter Investment Management Corp.,Stock,Banking and finance,SEC industry 6162: Mortgage Bankers & Loan Correspondents
 237,Dave Joyce,2014-02-14,Palo Alto Networks Inc.,Stock,Technology,"SEC industry 3577: Computer Peripheral Equipment, NEC"
 238,Dave Joyce,2014-02-25,iShares MSCI Canada,Fund,,
@@ -259,7 +259,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 257,Dave Joyce,2014-04-10,iShares MSCI EAFE Index,Fund,,
 258,Dave Joyce,2014-04-11,KBR Inc.,Stock,Construction and engineering,SEC industry 1600: Heavy Construction Other Than Bldg Const - Contractors
 259,Dave Joyce,2014-04-11,KBR,Stock,Construction and engineering,SEC industry 1600: Heavy Construction Other Than Bldg Const - Contractors
-260,Dave Joyce,2014-04-11,UnitedHealth Group Inc,Stock,Health care and drugs,SEC industry 6324: Hospital & Medical Service Plans
+260,Dave Joyce,2014-04-11,UnitedHealth Group Inc,Stock,Health services and insurance,SEC industry 6324: Hospital & Medical Service Plans
 261,Dave Joyce,2014-04-18,Philip Morris,Stock,,SEC industry 2111: Cigarettes
 262,Dave Joyce,2014-05-06,Lennar Corp.,Stock,Real estate and homebuilding,SEC industry 1520: General Bldg Contractors - Residential Bldgs
 263,Dave Joyce,2014-05-06,KBR,Stock,Construction and engineering,SEC industry 1600: Heavy Construction Other Than Bldg Const - Contractors
@@ -295,8 +295,8 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 293,Dave Joyce,2014-08-13,National Oilwell Varco Inc.,Stock,Energy and utilities,SEC industry 3533: Oil & Gas Field Machinery & Equipment
 294,Dave Joyce,2014-08-14,Palo Alto Networks Inc.,Stock,Technology,"SEC industry 3577: Computer Peripheral Equipment, NEC"
 295,Dave Joyce,2014-08-15,Palo Alto Networks Inc.,Stock,Technology,"SEC industry 3577: Computer Peripheral Equipment, NEC"
-296,Dave Joyce,2014-08-18,Aetna Inc.,Stock,Health care and drugs,SEC industry 6324: Hospital & Medical Service Plans
-297,Dave Joyce,2014-08-18,Abbott Laboratories,Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+296,Dave Joyce,2014-08-18,Aetna Inc.,Stock,Health services and insurance,SEC industry 6324: Hospital & Medical Service Plans
+297,Dave Joyce,2014-08-18,Abbott Laboratories,Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 298,Dave Joyce,2014-08-18,CBS Outdoor Americas Inc,Stock,Real estate and homebuilding,SEC industry 6798: Real Estate Investment Trusts
 299,Dave Joyce,2014-08-18,NorthStar Asset Mgmt Group,Stock,Real estate and homebuilding,SEC industry 6500: Real Estate
 300,Dave Joyce,2014-08-21,FireEye Inc.,Stock,Technology,"SEC industry 3577: Computer Peripheral Equipment, NEC"
@@ -332,13 +332,13 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 330,Dave Joyce,2014-11-12,ETFS Physical Precious Metal Basket,Fund,,
 331,Dave Joyce,2014-11-12,SPDR Euro STOXX 50 ETF,Fund,,
 332,Dave Joyce,2014-11-14,Starbucks Corp.,Stock,,SEC industry 5810: Retail-Eating & Drinking Places
-333,Dave Joyce,2014-12-03,Guggenheim S&P Healthcare Equal Wt,Fund,Health care and drugs,"Sector fund, by name"
+333,Dave Joyce,2014-12-03,Guggenheim S&P Healthcare Equal Wt,Fund,Health care,"Sector fund, by name"
 334,Dave Joyce,2014-12-03,iShares Goldman Sachs Nat Res,Fund,,
 335,Dave Joyce,2014-12-03,iShares US Home Construction,Fund,,
 336,Dave Joyce,2014-12-03,Market Vectors Oil Services,Fund,Energy and utilities,"Sector fund, by name"
 337,Dave Joyce,2014-12-03,iShares MSCI EAFE Index,Fund,,
 338,Dave Joyce,2014-12-05,Oppenheimer Developing Markets Y,Fund,,
-339,Dave Joyce,2014-12-08,Guggenheim S&P Healthcare Equal,Fund,Health care and drugs,"Sector fund, by name"
+339,Dave Joyce,2014-12-08,Guggenheim S&P Healthcare Equal,Fund,Health care,"Sector fund, by name"
 340,Dave Joyce,2014-12-10,Baker Hughes Inc.,Stock,Energy and utilities,SEC industry 3533: Oil & Gas Field Machinery & Equipment
 341,Dave Joyce,2014-12-10,American Realty Capital Partners,Stock,,
 342,Dave Joyce,2014-12-10,Paragon Offshore Ltd.,Stock,Energy and utilities,SEC industry 1381: Drilling Oil & Gas Wells
@@ -346,8 +346,8 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 344,Dave Joyce,2014-12-11,Touchstone Sands Capital Inst Gr,Fund,,
 345,Dave Joyce,2014-12-11,Touchstone Sands Capital Inst Gr,Fund,,
 346,Dave Joyce,2014-12-12,Dividend Plus+ Income FD-Instl Class,Fund,,
-347,Dave Joyce,2014-12-16,Biogen Idec Inc,Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
-348,Dave Joyce,2014-12-16,Express Scripts Holding Co.,Stock,Health care and drugs,SEC industry 5912: Retail-Drug Stores and Proprietary Stores
+347,Dave Joyce,2014-12-16,Biogen Idec Inc,Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+348,Dave Joyce,2014-12-16,Express Scripts Holding Co.,Stock,Health services and insurance,SEC industry 5912: Retail-Drug Stores and Proprietary Stores
 349,Dave Joyce,2014-12-17,Dividend Plus+ Income Fd-Instl Class,Fund,,
 350,Dave Joyce,2014-12-17,ETFS Physical Precious Metal Basket,Fund,,
 351,Dave Joyce,2014-12-17,iPath DJ-AIG Commodity Index Fund,Other,,
@@ -364,7 +364,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 362,Dave Joyce,2015-01-14,PulteGroup Inc,Stock,Real estate and homebuilding,SEC industry 1531: Operative Builders
 363,Dave Joyce,2015-01-23,"Intercontinental Exchange, Inc.",Stock,Banking and finance,"SEC industry 6200: Security & Commodity Brokers, Dealers, Exchanges & Services"
 364,Dave Joyce,2015-01-23,Occidental Petroleum,Stock,Energy and utilities,SEC industry 1311: Crude Petroleum & Natural Gas
-365,Dave Joyce,2015-01-30,Gilead Sciences Inc,Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+365,Dave Joyce,2015-01-30,Gilead Sciences Inc,Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
 366,Dave Joyce,2015-01-30,Cameron International,Stock,Energy and utilities,SEC industry 3533: Oil & Gas Field Machinery & Equipment
 367,Dave Joyce,2015-01-30,Chicago Bridge & Iron Co.,Stock,Construction and engineering,SEC industry 1700: Construction - Special Trade Contractors
 368,Dave Joyce,2015-02-05,D R Horton Inc,Stock,Real estate and homebuilding,SEC industry 1531: Operative Builders
@@ -377,14 +377,14 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 375,Dave Joyce,2015-02-20,Michael Kors Holdings Ltd,Stock,,SEC industry 3100: Leather & Leather Products
 376,Dave Joyce,2015-02-23,TransCanada Corp,Stock,Energy and utilities,SEC industry 4922: Natural Gas Transmission
 377,Dave Joyce,2015-02-23,Baker Hughes Inc.,Stock,Energy and utilities,SEC industry 3533: Oil & Gas Field Machinery & Equipment
-378,Dave Joyce,2015-03-03,Johnson & Johnson,Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
-379,Dave Joyce,2015-03-05,Johnson & Johnson,Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
-380,Dave Joyce,2015-03-05,Aetna Inc.,Stock,Health care and drugs,SEC industry 6324: Hospital & Medical Service Plans
+378,Dave Joyce,2015-03-03,Johnson & Johnson,Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
+379,Dave Joyce,2015-03-05,Johnson & Johnson,Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
+380,Dave Joyce,2015-03-05,Aetna Inc.,Stock,Health services and insurance,SEC industry 6324: Hospital & Medical Service Plans
 381,Dave Joyce,2015-03-06,EMC Corporation,Stock,Technology,SEC industry 3572: Computer Storage Devices
 382,Dave Joyce,2015-03-06,General Electric Company,Stock,,SEC industry 3600: Electronic & Other Electrical Equipment (No Computer Equip)
 383,Dave Joyce,2015-03-06,Qihoo 360 Technology Co Ltd,Stock,Technology,SEC industry 7371: Services-Computer Programming Services
 384,Dave Joyce,2015-03-06,Qihoo 360 Technology Co Ltd,Stock,Technology,SEC industry 7371: Services-Computer Programming Services
-385,Dave Joyce,2015-03-06,UnitedHealth Group Inc,Stock,Health care and drugs,SEC industry 6324: Hospital & Medical Service Plans
+385,Dave Joyce,2015-03-06,UnitedHealth Group Inc,Stock,Health services and insurance,SEC industry 6324: Hospital & Medical Service Plans
 386,Dave Joyce,2015-03-10,Chesapeake Energy Corp,Stock,Energy and utilities,SEC industry 1311: Crude Petroleum & Natural Gas
 387,Dave Joyce,2015-03-24,Starbucks Corp,Stock,,SEC industry 5810: Retail-Eating & Drinking Places
 388,Dave Joyce,2015-03-24,Starbucks Corp,Stock,,SEC industry 5810: Retail-Eating & Drinking Places
@@ -404,23 +404,23 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 402,Dave Joyce,2015-06-19,Vanguard/Windsor II Admiral Shares,Fund,,
 403,Dave Joyce,2015-07-08,Intel Corp,Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
 404,Dave Joyce,2015-07-08,Avnet,Stock,,"SEC industry 5065: Wholesale-Electronic Parts & Equipment, NEC"
-405,Dave Joyce,2015-07-27,Merck & Co,Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+405,Dave Joyce,2015-07-27,Merck & Co,Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 406,Dave Joyce,2015-07-27,Silver Wheaton Corp,Stock,Mining and metals,SEC industry 1040: Gold and Silver Ores
 407,Dave Joyce,2015-08-13,American Tower,Stock,Real estate and homebuilding,SEC industry 6798: Real Estate Investment Trusts
 408,Dave Joyce,2015-08-13,Apple Inc,Stock,Technology,SEC industry 3571: Electronic Computers
 409,Dave Joyce,2015-08-13,Costco Wholesale Corp,Stock,,SEC industry 5331: Retail-Variety Stores
-410,Dave Joyce,2015-08-13,iShares NASDAQ Biotech Index,Fund,Health care and drugs,"Sector fund, by name"
+410,Dave Joyce,2015-08-13,iShares NASDAQ Biotech Index,Fund,Health care,"Sector fund, by name"
 411,Dave Joyce,2015-08-13,Occidental Petroleum,Stock,Energy and utilities,SEC industry 1311: Crude Petroleum & Natural Gas
-412,Dave Joyce,2015-08-13,Biogen Inc,Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+412,Dave Joyce,2015-08-13,Biogen Inc,Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
 413,Dave Joyce,2015-08-13,Chesapeake Energy Corp.,Stock,Energy and utilities,SEC industry 1311: Crude Petroleum & Natural Gas
 414,Dave Joyce,2015-08-13,First Solar Inc,Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
-415,Dave Joyce,2015-08-13,Gilead Sciences Inc,Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+415,Dave Joyce,2015-08-13,Gilead Sciences Inc,Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
 416,Dave Joyce,2015-08-13,Intel Corp,Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
 417,Dave Joyce,2015-08-13,Michael Kors Holdings Ltd,Stock,,SEC industry 3100: Leather & Leather Products
 418,Dave Joyce,2015-08-13,Estee Lauder,Stock,Chemicals,"SEC industry 2844: Perfumes, Cosmetics & Other Toilet Preparations"
 419,Dave Joyce,2015-08-13,Exelon Corp,Stock,Energy and utilities,SEC industry 4931: Electric & Other Services Combined
 420,Dave Joyce,2015-08-13,Mead Johnson Nutrition,Stock,Food and agriculture,SEC industry 2000: Food and Kindred Products
-421,Dave Joyce,2015-08-15,iShares NASDAQ Biotech Index,Fund,Health care and drugs,"Sector fund, by name"
+421,Dave Joyce,2015-08-15,iShares NASDAQ Biotech Index,Fund,Health care,"Sector fund, by name"
 422,Dave Joyce,2015-10-07,Adobe Systems,Stock,Technology,SEC industry 7372: Services-Prepackaged Software
 423,Dave Joyce,2015-10-07,JPMorgan Chase & Co.,Stock,Banking and finance,SEC industry 6021: National Commercial Banks
 424,Dave Joyce,2015-10-07,Estee Lauder,Stock,Chemicals,"SEC industry 2844: Perfumes, Cosmetics & Other Toilet Preparations"
@@ -476,19 +476,19 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 474,Dave Joyce,2017-01-30,iShares Russell 2000 ETF (IWM),Fund,,
 475,Dave Joyce,2017-01-30,iShares Russell 1000 Growth ETF (IWF),Fund,,
 476,Dave Joyce,2017-02-17,iShares Nasdaq Biotechnology Index Fund (IBB),Fund,,
-477,Dave Joyce,2017-02-17,SPDR Series Trust SPDR S&P Biotech ETF (XBI),Fund,Health care and drugs,"Sector fund, by name"
+477,Dave Joyce,2017-02-17,SPDR Series Trust SPDR S&P Biotech ETF (XBI),Fund,Health care,"Sector fund, by name"
 478,Dave Joyce,2017-02-23,iShares Nasdaq biotechnology Index Fund (Ibb),Fund,,
-479,Dave Joyce,2017-02-23,SPDR Series Trust SPDR S&P biotech ETF (XbI),Fund,Health care and drugs,"Sector fund, by name"
+479,Dave Joyce,2017-02-23,SPDR Series Trust SPDR S&P biotech ETF (XbI),Fund,Health care,"Sector fund, by name"
 480,Dave Joyce,2017-03-13,"PowerShares QQQ Trust, Series 1 (QQQ)",Fund,,
 481,Dave Joyce,2017-03-13,UBS AG ETN (MLPI),Stock,,
-482,Dave Joyce,2017-03-17,Guggenheim S&P 500 Equal Weight Healthcare ETF (RYH),Fund,Health care and drugs,"Sector fund, by name"
+482,Dave Joyce,2017-03-17,Guggenheim S&P 500 Equal Weight Healthcare ETF (RYH),Fund,Health care,"Sector fund, by name"
 483,Dave Joyce,2017-03-17,PowerShares Dynamic Build & Construction (PKB),Fund,,
 484,Dave Joyce,2017-03-17,UBS AG ETN (MLPI),Stock,,
 485,Dave Joyce,2017-03-17,"PowerShares QQQ Trust, Series 1 (QQQ)",Fund,,
 486,Dave Joyce,2017-03-17,SPDR S&P bank ETF (KbE),Fund,Banking and finance,"Sector fund, by name"
 487,Dave Joyce,2017-03-20,GS FIN CORP MTN ZERO CPN,Stock,,
 488,Dave Joyce,2017-03-20,40054L2M5,Bond,,
-489,Dave Joyce,2017-03-22,Guggenheim S&P 500 Equal Weight Healthcare ETF (RYH),Fund,Health care and drugs,"Sector fund, by name"
+489,Dave Joyce,2017-03-22,Guggenheim S&P 500 Equal Weight Healthcare ETF (RYH),Fund,Health care,"Sector fund, by name"
 490,Dave Joyce,2017-03-22,SPDR S&P Bank ETF (KBE),Fund,Banking and finance,"Sector fund, by name"
 491,Dave Joyce,2017-03-22,UBS AG ETN (MLPI),Stock,,
 492,Dave Joyce,2017-05-18,Vanguard FTSE Developed Markets ETF (VEA),Fund,,
@@ -535,11 +535,11 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 533,Dave Joyce,2018-03-29,JPMorgan Chase Capital XVI JP Morgan Alerian MLP ETN (AMJ),Stock,,
 534,Dave Joyce,2018-03-29,MAI MANAgED VoLATILITY (maipx),Other,,
 535,Dave Joyce,2018-03-29,MAI Managed Volatilty Fund MAIPX,Fund,,
-536,Dave Joyce,2018-03-29,"Merck & Company, Inc. Common Stock (MRK)",Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+536,Dave Joyce,2018-03-29,"Merck & Company, Inc. Common Stock (MRK)",Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 537,Dave Joyce,2018-03-29,"Nike, Inc. (NKE)",Stock,,SEC industry 3021: Rubber & Plastics Footwear
 538,Dave Joyce,2018-03-29,oppenheimer Developing Markets (odvyx),Other,,
 539,Dave Joyce,2018-03-29,SPDR S&P bank ETF (KbE),Fund,Banking and finance,"Sector fund, by name"
-540,Dave Joyce,2018-03-29,UnitedHealth group Incorporated Common Stock (UNH),Stock,Health care and drugs,SEC industry 6324: Hospital & Medical Service Plans
+540,Dave Joyce,2018-03-29,UnitedHealth group Incorporated Common Stock (UNH),Stock,Health services and insurance,SEC industry 6324: Hospital & Medical Service Plans
 541,Dave Joyce,2018-06-06,SPDR bloomberg barclays High Yield bond ETF (JNK),Fund,,
 542,Dave Joyce,2018-06-15,Vanguard/Windsor II Admiral (vwnax),Fund,,
 543,Dave Joyce,2018-08-17,Stone Ridge Reinsurance Fund,Fund,Insurance,"Sector fund, by name"
@@ -626,7 +626,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 624,Dave Joyce,2023-06-23,TC Energy Corporation (TRP),Stock,Energy and utilities,SEC industry 4922: Natural Gas Transmission
 625,Dave Joyce,2023-06-30,"BlackRock, Inc. (BLK)",Stock,Banking and finance,"SEC industry 6211: Security Brokers, Dealers & Flotation Companies"
 626,Dave Joyce,2023-06-30,"Golub Capital BDC, Inc. - Closed End Fund (GBDC)",Fund,,
-627,Dave Joyce,2023-06-30,SPDR Series Trust SPDR S&P Biotech ETF (XBI),Fund,Health care and drugs,"Sector fund, by name"
+627,Dave Joyce,2023-06-30,SPDR Series Trust SPDR S&P Biotech ETF (XBI),Fund,Health care,"Sector fund, by name"
 628,Dave Joyce,2024-11-19,MAI Managed Income Fund,Fund,,
 629,Dave Joyce,2025-01-10,MAI Managed,Other,,
 630,David Taylor,2025-01-30,JP Morgan Chase & Co. Common Stock (JPM),Stock,Banking and finance,SEC industry 6021: National Commercial Banks
@@ -649,7 +649,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 647,David Taylor,2025-02-20,Kroger Company (KR),Stock,,SEC industry 5411: Retail-Grocery Stores
 648,David Taylor,2025-02-20,The J.M. Smucker Company Common Stock (SJM),Stock,Food and agriculture,"SEC industry 2033: Canned, Fruits, Veg, Preserves, Jams & Jellies"
 649,David Taylor,2025-02-25,Apple Inc. - Common Stock (AAPL),Stock,Technology,SEC industry 3571: Electronic Computers
-650,David Taylor,2025-02-25,UnitedHealth Group Incorporated Common Stock (UNH),Stock,Health care and drugs,SEC industry 6324: Hospital & Medical Service Plans
+650,David Taylor,2025-02-25,UnitedHealth Group Incorporated Common Stock (UNH),Stock,Health services and insurance,SEC industry 6324: Hospital & Medical Service Plans
 651,David Taylor,2025-02-25,Parker-Hannifin Corporation Common Stock (PH),Stock,,SEC industry 3490: Miscellaneous Fabricated Metal Products
 652,David Taylor,2025-02-25,"Eaton Corporation, PLC Ordinary Shares (ETN)",Stock,,SEC industry 3590: Misc Industrial & Commercial Machinery & Equipment
 653,David Taylor,2025-02-25,Visa Inc. (V),Stock,,"SEC industry 7389: Services-Business Services, NEC"
@@ -669,12 +669,12 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 667,David Taylor,2025-02-25,Broadcom Inc. - Common Stock (AVGO),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
 668,David Taylor,2025-02-25,Chevron Corporation Common Stock (CVX),Stock,Energy and utilities,SEC industry 2911: Petroleum Refining
 669,David Taylor,2025-02-25,Kroger Company (KR),Stock,,SEC industry 5411: Retail-Grocery Stores
-670,David Taylor,2025-02-25,Amgen Inc. - Common Stock (AMGN),Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+670,David Taylor,2025-02-25,Amgen Inc. - Common Stock (AMGN),Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
 671,David Taylor,2025-02-25,Fifth Third Bancorp - Common Stock (FITB),Stock,Banking and finance,SEC industry 6022: State Commercial Banks
 672,David Taylor,2025-02-25,Marathon Petroleum Corporation Common Stock (MPC),Stock,Energy and utilities,SEC industry 2911: Petroleum Refining
-673,David Taylor,2025-02-25,Vertex Pharmaceuticals Incorporated - Common Stock (VRTX),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+673,David Taylor,2025-02-25,Vertex Pharmaceuticals Incorporated - Common Stock (VRTX),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 674,David Taylor,2025-02-25,"Medpace Holdings, Inc. - Common Stock (MEDP)",Stock,,SEC industry 8731: Services-Commercial Physical & Biological Research
-675,David Taylor,2025-02-25,Invesco Pharmaceuticals ETF (PJP),Fund,Health care and drugs,"Sector fund, by name"
+675,David Taylor,2025-02-25,Invesco Pharmaceuticals ETF (PJP),Fund,Health care,"Sector fund, by name"
 676,David Taylor,2025-02-25,Invesco S&P 500 Equal Weight Consumer Discretionary ETF (RSPD),Fund,,
 677,David Taylor,2025-03-04,Schwab Total Stock Market Index Fd Select Shs a Series of Schwab Capit (SWTSX),Fund,,
 678,David Taylor,2025-03-04,New Perspective Fund - Class F-3 (FNPFX),Fund,,
@@ -706,10 +706,10 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 704,David Taylor,2025-05-13,Microsoft Corporation - Common Stock (MSFT),Stock,Technology,SEC industry 7372: Services-Prepackaged Software
 705,David Taylor,2025-05-14,Broadcom Inc. - Common Stock (AVGO),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
 706,David Taylor,2025-05-14,Fifth Third Bancorp - Common Stock (FITB),Stock,Banking and finance,SEC industry 6022: State Commercial Banks
-707,David Taylor,2025-05-14,UnitedHealth Group Incorporated Common Stock (UNH),Stock,Health care and drugs,SEC industry 6324: Hospital & Medical Service Plans
-708,David Taylor,2025-05-14,UnitedHealth Group Incorporated Common Stock (UNH),Stock,Health care and drugs,SEC industry 6324: Hospital & Medical Service Plans
-709,David Taylor,2025-05-14,iShares U.S. Health Care Providers ETF (IHF),Fund,Health care and drugs,"Sector fund, by name"
-710,David Taylor,2025-05-14,iShares U.S. Health Care Providers ETF (IHF),Fund,Health care and drugs,"Sector fund, by name"
+707,David Taylor,2025-05-14,UnitedHealth Group Incorporated Common Stock (UNH),Stock,Health services and insurance,SEC industry 6324: Hospital & Medical Service Plans
+708,David Taylor,2025-05-14,UnitedHealth Group Incorporated Common Stock (UNH),Stock,Health services and insurance,SEC industry 6324: Hospital & Medical Service Plans
+709,David Taylor,2025-05-14,iShares U.S. Health Care Providers ETF (IHF),Fund,Health care,"Sector fund, by name"
+710,David Taylor,2025-05-14,iShares U.S. Health Care Providers ETF (IHF),Fund,Health care,"Sector fund, by name"
 711,David Taylor,2025-05-15,"Installed Building Products, Inc. Common Stock (IBP)",Stock,Real estate and homebuilding,SEC industry 1520: General Bldg Contractors - Residential Bldgs
 712,David Taylor,2025-06-11,JP Morgan Chase & Co. Common Stock (JPM),Stock,Banking and finance,SEC industry 6021: National Commercial Banks
 713,David Taylor,2025-06-11,"Salesforce, Inc. Common Stock (CRM)",Stock,Technology,SEC industry 7372: Services-Prepackaged Software
@@ -718,13 +718,13 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 716,David Taylor,2025-06-24,"Eaton Corporation, PLC Ordinary Shares (ETN)",Stock,,SEC industry 3590: Misc Industrial & Commercial Machinery & Equipment
 717,David Taylor,2025-06-24,Apple Inc. - Common Stock (AAPL),Stock,Technology,SEC industry 3571: Electronic Computers
 718,David Taylor,2025-06-24,"Home Depot, Inc. (HD)",Stock,,SEC industry 5211: Retail-Lumber & Other Building Materials Dealers
-719,David Taylor,2025-06-24,Amgen Inc. - Common Stock (AMGN),Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+719,David Taylor,2025-06-24,Amgen Inc. - Common Stock (AMGN),Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
 720,David Taylor,2025-06-24,"Prologis, Inc. Common Stock (PLD)",Stock,Real estate and homebuilding,SEC industry 6798: Real Estate Investment Trusts
 721,David Taylor,2025-06-24,Procter & Gamble Company (PG),Stock,Chemicals,"SEC industry 2840: Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
 722,David Taylor,2025-06-24,RPM International Inc. Common Stock (RPM),Stock,Chemicals,"SEC industry 2851: Paints, Varnishes, Lacquers, Enamels & Allied Prods"
 723,David Taylor,2025-06-24,Chevron Corporation Common Stock (CVX),Stock,Energy and utilities,SEC industry 2911: Petroleum Refining
 724,David Taylor,2025-06-24,Alphabet Inc. - Class A Common Stock (GOOGL),Stock,Technology,"SEC industry 7370: Services-Computer Programming, Data Processing, Etc."
-725,David Taylor,2025-06-24,Vertex Pharmaceuticals Incorporated - Common Stock (VRTX),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+725,David Taylor,2025-06-24,Vertex Pharmaceuticals Incorporated - Common Stock (VRTX),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 726,David Taylor,2025-06-24,"American Electric Power Company, Inc. (AEP)",Stock,Energy and utilities,SEC industry 4911: Electric Services
 727,David Taylor,2025-06-24,Progressive Corporation (PGR),Stock,Insurance,"SEC industry 6331: Fire, Marine & Casualty Insurance"
 728,David Taylor,2025-06-24,"Medpace Holdings, Inc. - Common Stock (MEDP)",Stock,,SEC industry 8731: Services-Commercial Physical & Biological Research
@@ -738,7 +738,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 736,David Taylor,2025-06-24,Broadcom Inc. - Common Stock (AVGO),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
 737,David Taylor,2025-06-24,Lam Research Corporation - Common Stock (LRCX),Stock,,"SEC industry 3559: Special Industry Machinery, NEC"
 738,David Taylor,2025-06-24,"Eaton Corporation, PLC Ordinary Shares (ETN)",Stock,,SEC industry 3590: Misc Industrial & Commercial Machinery & Equipment
-739,David Taylor,2025-06-24,Invesco Pharmaceuticals ETF (PJP),Fund,Health care and drugs,"Sector fund, by name"
+739,David Taylor,2025-06-24,Invesco Pharmaceuticals ETF (PJP),Fund,Health care,"Sector fund, by name"
 740,David Taylor,2025-06-25,"Home Depot, Inc. (HD)",Stock,,SEC industry 5211: Retail-Lumber & Other Building Materials Dealers
 741,David Taylor,2025-06-25,RPM International Inc. Common Stock (RPM),Stock,Chemicals,"SEC industry 2851: Paints, Varnishes, Lacquers, Enamels & Allied Prods"
 742,David Taylor,2025-07-18,AT&T Inc. (T),Stock,Telecom and media,SEC industry 4813: Telephone Communications (No Radiotelephone)
@@ -753,26 +753,26 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 751,David Taylor,2025-08-07,Procter & Gamble Company (PG),Stock,Chemicals,"SEC industry 2840: Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
 752,David Taylor,2025-08-07,"Prologis, Inc. Common Stock (PLD)",Stock,Real estate and homebuilding,SEC industry 6798: Real Estate Investment Trusts
 753,David Taylor,2025-08-07,"Salesforce, Inc. Common Stock (CRM)",Stock,Technology,SEC industry 7372: Services-Prepackaged Software
-754,David Taylor,2025-08-07,Vertex Pharmaceuticals Incorporated - Common Stock (VRTX),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+754,David Taylor,2025-08-07,Vertex Pharmaceuticals Incorporated - Common Stock (VRTX),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 755,David Taylor,2025-08-13,"Installed Building Products, Inc. Common Stock (IBP)",Stock,Real estate and homebuilding,SEC industry 1520: General Bldg Contractors - Residential Bldgs
 756,David Taylor,2025-08-13,Procter & Gamble Company (PG),Stock,Chemicals,"SEC industry 2840: Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
 757,David Taylor,2025-08-13,Visa Inc. (V),Stock,,"SEC industry 7389: Services-Business Services, NEC"
 758,David Taylor,2025-08-13,Visa Inc. (V),Stock,,"SEC industry 7389: Services-Business Services, NEC"
-759,David Taylor,2025-08-14,Eli Lilly and Company Common Stock (LLY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
-760,David Taylor,2025-08-14,Eli Lilly and Company Common Stock (LLY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+759,David Taylor,2025-08-14,Eli Lilly and Company Common Stock (LLY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
+760,David Taylor,2025-08-14,Eli Lilly and Company Common Stock (LLY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 761,David Taylor,2025-08-14,Marathon Petroleum Corporation Common Stock (MPC),Stock,Energy and utilities,SEC industry 2911: Petroleum Refining
 762,David Taylor,2025-08-14,"Prologis, Inc. Common Stock (PLD)",Stock,Real estate and homebuilding,SEC industry 6798: Real Estate Investment Trusts
-763,David Taylor,2025-08-14,iShares U.S. Health Care Providers ETF (IHF),Fund,Health care and drugs,"Sector fund, by name"
-764,David Taylor,2025-08-14,iShares U.S. Health Care Providers ETF (IHF),Fund,Health care and drugs,"Sector fund, by name"
+763,David Taylor,2025-08-14,iShares U.S. Health Care Providers ETF (IHF),Fund,Health care,"Sector fund, by name"
+764,David Taylor,2025-08-14,iShares U.S. Health Care Providers ETF (IHF),Fund,Health care,"Sector fund, by name"
 765,David Taylor,2025-09-03,Alphabet Inc. - Class A Common Stock (GOOGL),Stock,Technology,"SEC industry 7370: Services-Computer Programming, Data Processing, Etc."
 766,David Taylor,2025-09-03,Alphabet Inc. - Class A Common Stock (GOOGL),Stock,Technology,"SEC industry 7370: Services-Computer Programming, Data Processing, Etc."
 767,David Taylor,2025-09-03,"Salesforce, Inc. Common Stock (CRM)",Stock,Technology,SEC industry 7372: Services-Prepackaged Software
-768,David Taylor,2025-09-09,Amgen Inc. - Common Stock (AMGN),Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+768,David Taylor,2025-09-09,Amgen Inc. - Common Stock (AMGN),Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
 769,David Taylor,2025-09-09,"American Electric Power Company, Inc. (AEP)",Stock,Energy and utilities,SEC industry 4911: Electric Services
 770,David Taylor,2025-09-09,"Eaton Corporation, PLC Ordinary Shares (ETN)",Stock,,SEC industry 3590: Misc Industrial & Commercial Machinery & Equipment
 771,David Taylor,2025-09-09,Broadcom Inc. - Common Stock (AVGO),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
-772,David Taylor,2025-09-09,Vertex Pharmaceuticals Incorporated - Common Stock (VRTX),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
-773,David Taylor,2025-09-09,Amgen Inc. - Common Stock (AMGN),Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+772,David Taylor,2025-09-09,Vertex Pharmaceuticals Incorporated - Common Stock (VRTX),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
+773,David Taylor,2025-09-09,Amgen Inc. - Common Stock (AMGN),Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
 774,David Taylor,2025-09-09,Broadcom Inc. - Common Stock (AVGO),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
 775,David Taylor,2025-09-16,Kroger Company (KR),Stock,,SEC industry 5411: Retail-Grocery Stores
 776,David Taylor,2025-09-22,"American Electric Power Company, Inc. (AEP)",Stock,Energy and utilities,SEC industry 4911: Electric Services
@@ -806,11 +806,11 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 804,David Taylor,2025-11-11,"Home Depot, Inc. (HD)",Stock,,SEC industry 5211: Retail-Lumber & Other Building Materials Dealers
 805,David Taylor,2025-11-11,RPM International Inc. Common Stock (RPM),Stock,Chemicals,"SEC industry 2851: Paints, Varnishes, Lacquers, Enamels & Allied Prods"
 806,David Taylor,2025-11-12,Visa Inc. (V),Stock,,"SEC industry 7389: Services-Business Services, NEC"
-807,David Taylor,2025-12-03,Amgen Inc. - Common Stock (AMGN),Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
-808,David Taylor,2025-12-03,Amgen Inc. - Common Stock (AMGN),Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+807,David Taylor,2025-12-03,Amgen Inc. - Common Stock (AMGN),Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+808,David Taylor,2025-12-03,Amgen Inc. - Common Stock (AMGN),Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
 809,David Taylor,2025-12-03,Visa Inc. (V),Stock,,"SEC industry 7389: Services-Business Services, NEC"
 810,David Taylor,2025-12-10,"Eaton Corporation, PLC Ordinary Shares (ETN)",Stock,,SEC industry 3590: Misc Industrial & Commercial Machinery & Equipment
-811,David Taylor,2025-12-10,Eli Lilly and Company Common Stock (LLY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+811,David Taylor,2025-12-10,Eli Lilly and Company Common Stock (LLY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 812,David Taylor,2025-12-10,"Home Depot, Inc. (HD)",Stock,,SEC industry 5211: Retail-Lumber & Other Building Materials Dealers
 813,David Taylor,2025-12-30,Baron Emerging Markets Fd Inst Shs (BEXIX),Fund,,
 814,David Taylor,2026-01-08,Broadcom Inc. - Common Stock (AVGO),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
@@ -824,11 +824,11 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 822,David Taylor,2026-01-09,Procter & Gamble Company (PG),Stock,Chemicals,"SEC industry 2840: Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
 823,David Taylor,2026-01-16,Alphabet Inc. - Class A Common Stock (GOOGL),Stock,Technology,"SEC industry 7370: Services-Computer Programming, Data Processing, Etc."
 824,David Taylor,2026-01-16,"American Electric Power Company, Inc. (AEP)",Stock,Energy and utilities,SEC industry 4911: Electric Services
-825,David Taylor,2026-01-16,Amgen Inc. - Common Stock (AMGN),Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+825,David Taylor,2026-01-16,Amgen Inc. - Common Stock (AMGN),Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
 826,David Taylor,2026-01-16,Apple Inc. - Common Stock (AAPL),Stock,Technology,SEC industry 3571: Electronic Computers
 827,David Taylor,2026-01-16,Broadcom Inc. - Common Stock (AVGO),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
 828,David Taylor,2026-01-16,"Eaton Corporation, PLC Ordinary Shares (ETN)",Stock,,SEC industry 3590: Misc Industrial & Commercial Machinery & Equipment
-829,David Taylor,2026-01-16,Eli Lilly and Company Common Stock (LLY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+829,David Taylor,2026-01-16,Eli Lilly and Company Common Stock (LLY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 830,David Taylor,2026-01-16,"Home Depot, Inc. (HD)",Stock,,SEC industry 5211: Retail-Lumber & Other Building Materials Dealers
 831,David Taylor,2026-01-16,"Installed Building Products, Inc. Common Stock (IBP)",Stock,Real estate and homebuilding,SEC industry 1520: General Bldg Contractors - Residential Bldgs
 832,David Taylor,2026-01-16,JP Morgan Chase & Co. Common Stock (JPM),Stock,Banking and finance,SEC industry 6021: National Commercial Banks
@@ -842,7 +842,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 840,David Taylor,2026-01-16,RPM International Inc. Common Stock (RPM),Stock,Chemicals,"SEC industry 2851: Paints, Varnishes, Lacquers, Enamels & Allied Prods"
 841,David Taylor,2026-01-16,Visa Inc. (V),Stock,,"SEC industry 7389: Services-Business Services, NEC"
 842,David Taylor,2026-01-29,"Amazon.com, Inc. - Common Stock (AMZN)",Stock,,SEC industry 5961: Retail-Catalog & Mail-Order Houses
-843,David Taylor,2026-01-29,Amgen Inc. - Common Stock (AMGN),Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+843,David Taylor,2026-01-29,Amgen Inc. - Common Stock (AMGN),Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
 844,David Taylor,2026-01-29,AT&T Inc. (T),Stock,Telecom and media,SEC industry 4813: Telephone Communications (No Radiotelephone)
 845,David Taylor,2026-01-29,Broadcom Inc. - Common Stock (AVGO),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
 846,David Taylor,2026-01-29,"Installed Building Products, Inc. Common Stock (IBP)",Stock,Real estate and homebuilding,SEC industry 1520: General Bldg Contractors - Residential Bldgs
@@ -853,9 +853,9 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 851,David Taylor,2026-01-29,"Prologis, Inc. Common Stock (PLD)",Stock,Real estate and homebuilding,SEC industry 6798: Real Estate Investment Trusts
 852,David Taylor,2026-01-29,RPM International Inc. Common Stock (RPM),Stock,Chemicals,"SEC industry 2851: Paints, Varnishes, Lacquers, Enamels & Allied Prods"
 853,David Taylor,2026-01-29,"Salesforce, Inc. Common Stock (CRM)",Stock,Technology,SEC industry 7372: Services-Prepackaged Software
-854,David Taylor,2026-01-29,Vertex Pharmaceuticals Incorporated - Common Stock (VRTX),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+854,David Taylor,2026-01-29,Vertex Pharmaceuticals Incorporated - Common Stock (VRTX),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 855,David Taylor,2026-02-09,"Amazon.com, Inc. - Common Stock (AMZN)",Stock,,SEC industry 5961: Retail-Catalog & Mail-Order Houses
-856,David Taylor,2026-02-09,Eli Lilly and Company Common Stock (LLY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+856,David Taylor,2026-02-09,Eli Lilly and Company Common Stock (LLY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 857,David Taylor,2026-02-09,Microsoft Corporation - Common Stock (MSFT),Stock,Technology,SEC industry 7372: Services-Prepackaged Software
 858,David Taylor,2026-02-09,Parker-Hannifin Corporation Common Stock (PH),Stock,,SEC industry 3490: Miscellaneous Fabricated Metal Products
 859,David Taylor,2026-02-09,Procter & Gamble Company (PG),Stock,Chemicals,"SEC industry 2840: Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
@@ -865,13 +865,13 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 863,David Taylor,2026-02-26,Alphabet Inc. - Class A Common Stock (GOOGL),Stock,Technology,"SEC industry 7370: Services-Computer Programming, Data Processing, Etc."
 864,David Taylor,2026-02-26,"Amazon.com, Inc. - Common Stock (AMZN)",Stock,,SEC industry 5961: Retail-Catalog & Mail-Order Houses
 865,David Taylor,2026-02-26,"American Electric Power Company, Inc. (AEP)",Stock,Energy and utilities,SEC industry 4911: Electric Services
-866,David Taylor,2026-02-26,Amgen Inc. - Common Stock (AMGN),Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+866,David Taylor,2026-02-26,Amgen Inc. - Common Stock (AMGN),Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
 867,David Taylor,2026-02-26,Apple Inc. - Common Stock (AAPL),Stock,Technology,SEC industry 3571: Electronic Computers
 868,David Taylor,2026-02-26,AT&T Inc. (T),Stock,Telecom and media,SEC industry 4813: Telephone Communications (No Radiotelephone)
 869,David Taylor,2026-02-26,Broadcom Inc. - Common Stock (AVGO),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
 870,David Taylor,2026-02-26,Chevron Corporation Common Stock (CVX),Stock,Energy and utilities,SEC industry 2911: Petroleum Refining
 871,David Taylor,2026-02-26,"Eaton Corporation, PLC Ordinary Shares (ETN)",Stock,,SEC industry 3590: Misc Industrial & Commercial Machinery & Equipment
-872,David Taylor,2026-02-26,Eli Lilly and Company Common Stock (LLY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+872,David Taylor,2026-02-26,Eli Lilly and Company Common Stock (LLY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 873,David Taylor,2026-02-26,Fifth Third Bancorp - Common Stock (FITB),Stock,Banking and finance,SEC industry 6022: State Commercial Banks
 874,David Taylor,2026-02-26,"Installed Building Products, Inc. Common Stock (IBP)",Stock,Real estate and homebuilding,SEC industry 1520: General Bldg Contractors - Residential Bldgs
 875,David Taylor,2026-02-26,International Business Machines Corporation Common Stock (IBM),Stock,Technology,SEC industry 3570: Computer & office Equipment
@@ -928,7 +928,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 926,David Taylor,2026-06-05,Alphabet Inc. - Class A Common Stock (GOOGL),Stock,Technology,"SEC industry 7370: Services-Computer Programming, Data Processing, Etc."
 927,David Taylor,2026-06-05,"Amazon.com, Inc. - Common Stock (AMZN)",Stock,,SEC industry 5961: Retail-Catalog & Mail-Order Houses
 928,David Taylor,2026-06-05,"American Electric Power Company, Inc. (AEP)",Stock,Energy and utilities,SEC industry 4911: Electric Services
-929,David Taylor,2026-06-05,Amgen Inc. - Common Stock (AMGN),Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+929,David Taylor,2026-06-05,Amgen Inc. - Common Stock (AMGN),Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
 930,David Taylor,2026-06-05,AT&T Inc. (T),Stock,Telecom and media,SEC industry 4813: Telephone Communications (No Radiotelephone)
 931,David Taylor,2026-06-05,Kroger Company (KR),Stock,,SEC industry 5411: Retail-Grocery Stores
 932,David Taylor,2026-06-05,Lam Research Corporation - Common Stock (LRCX),Stock,,"SEC industry 3559: Special Industry Machinery, NEC"
@@ -951,16 +951,16 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 949,David Taylor,2026-08-14,"Installed Building Products, Inc. Common Stock (IBP)",Stock,Real estate and homebuilding,SEC industry 1520: General Bldg Contractors - Residential Bldgs
 950,David Taylor,2026-08-26,"American Electric Power Company, Inc. (AEP)",Stock,Energy and utilities,SEC industry 4911: Electric Services
 951,David Taylor,2026-08-26,"American Electric Power Company, Inc. (AEP)",Stock,Energy and utilities,SEC industry 4911: Electric Services
-952,David Taylor,2026-08-26,Amgen Inc. - Common Stock (AMGN),Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
-953,David Taylor,2026-08-26,Amgen Inc. - Common Stock (AMGN),Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+952,David Taylor,2026-08-26,Amgen Inc. - Common Stock (AMGN),Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+953,David Taylor,2026-08-26,Amgen Inc. - Common Stock (AMGN),Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
 954,David Taylor,2026-08-26,Broadcom Inc. - Common Stock (AVGO),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
 955,David Taylor,2026-08-26,Broadcom Inc. - Common Stock (AVGO),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
 956,David Taylor,2026-08-26,Fifth Third Bancorp - Common Stock (FITB),Stock,Banking and finance,SEC industry 6022: State Commercial Banks
 957,David Taylor,2026-08-26,Microsoft Corporation - Common Stock (MSFT),Stock,Technology,SEC industry 7372: Services-Prepackaged Software
-958,David Taylor,2026-08-26,Vertex Pharmaceuticals Incorporated - Common Stock (VRTX),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+958,David Taylor,2026-08-26,Vertex Pharmaceuticals Incorporated - Common Stock (VRTX),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 959,David Taylor,2026-09-08,"Installed Building Products, Inc. Common Stock (IBP)",Stock,Real estate and homebuilding,SEC industry 1520: General Bldg Contractors - Residential Bldgs
 960,David Taylor,2026-09-08,Procter & Gamble Company (PG),Stock,Chemicals,"SEC industry 2840: Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics"
-961,David Taylor,2026-09-22,Amgen Inc. - Common Stock (AMGN),Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+961,David Taylor,2026-09-22,Amgen Inc. - Common Stock (AMGN),Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
 962,David Taylor,2026-09-22,"Home Depot, Inc. (HD)",Stock,,SEC industry 5211: Retail-Lumber & Other Building Materials Dealers
 963,David Taylor,2026-09-22,"Home Depot, Inc. (HD)",Stock,,SEC industry 5211: Retail-Lumber & Other Building Materials Dealers
 964,David Taylor,2026-09-22,Marathon Petroleum Corporation Common Stock (MPC),Stock,Energy and utilities,SEC industry 2911: Petroleum Refining
@@ -980,14 +980,14 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 978,David Taylor,2026-10-15,Visa Inc. (V),Stock,,"SEC industry 7389: Services-Business Services, NEC"
 979,David Taylor,2026-11-03,Alphabet Inc. - Class A Common Stock (GOOGL),Stock,Technology,"SEC industry 7370: Services-Computer Programming, Data Processing, Etc."
 980,David Taylor,2026-11-03,Alphabet Inc. - Class A Common Stock (GOOGL),Stock,Technology,"SEC industry 7370: Services-Computer Programming, Data Processing, Etc."
-981,David Taylor,2026-11-03,Amgen Inc. - Common Stock (AMGN),Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
-982,David Taylor,2026-11-03,Amgen Inc. - Common Stock (AMGN),Stock,Health care and drugs,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+981,David Taylor,2026-11-03,Amgen Inc. - Common Stock (AMGN),Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
+982,David Taylor,2026-11-03,Amgen Inc. - Common Stock (AMGN),Stock,Drugs and medical devices,"SEC industry 2836: Biological Products, (No Diagnostic Substances)"
 983,David Taylor,2026-11-03,AT&T Inc. (T),Stock,Telecom and media,SEC industry 4813: Telephone Communications (No Radiotelephone)
 984,David Taylor,2026-11-03,AT&T Inc. (T),Stock,Telecom and media,SEC industry 4813: Telephone Communications (No Radiotelephone)
 985,David Taylor,2026-11-03,"Eaton Corporation, PLC Ordinary Shares (ETN)",Stock,,SEC industry 3590: Misc Industrial & Commercial Machinery & Equipment
 986,David Taylor,2026-11-03,"Eaton Corporation, PLC Ordinary Shares (ETN)",Stock,,SEC industry 3590: Misc Industrial & Commercial Machinery & Equipment
-987,David Taylor,2026-11-03,Eli Lilly and Company Common Stock (LLY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
-988,David Taylor,2026-11-03,Eli Lilly and Company Common Stock (LLY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+987,David Taylor,2026-11-03,Eli Lilly and Company Common Stock (LLY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
+988,David Taylor,2026-11-03,Eli Lilly and Company Common Stock (LLY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 989,David Taylor,2026-11-03,"Installed Building Products, Inc. Common Stock (IBP)",Stock,Real estate and homebuilding,SEC industry 1520: General Bldg Contractors - Residential Bldgs
 990,David Taylor,2026-11-03,Kroger Company (KR),Stock,,SEC industry 5411: Retail-Grocery Stores
 991,David Taylor,2026-11-03,Kroger Company (KR),Stock,,SEC industry 5411: Retail-Grocery Stores
@@ -1036,7 +1036,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 1034,Greg Landsman,2023-01-18,"Ameriprise Financial, Inc. Common Stock (AMP)",Stock,Banking and finance,SEC industry 6282: Investment Advice
 1035,Greg Landsman,2023-01-18,"Diamondback Energy, Inc. - Common Stock (FANG)",Stock,Energy and utilities,SEC industry 1311: Crude Petroleum & Natural Gas
 1036,Greg Landsman,2023-01-18,Dollar General Corporation Common Stock (DG),Stock,,SEC industry 5331: Retail-Variety Stores
-1037,Greg Landsman,2023-01-18,Eli Lilly and Company Common Stock (LLY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+1037,Greg Landsman,2023-01-18,Eli Lilly and Company Common Stock (LLY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 1038,Greg Landsman,2023-01-18,First Trust Dorsey Wright Focus 5 ETF (FV),Fund,,
 1039,Greg Landsman,2023-01-18,Honeywell International Inc. (HON),Stock,Defense and aerospace,SEC industry 3724: Aircraft Engines & Engine Parts
 1040,Greg Landsman,2023-01-18,Horizon Pharma,Other,,
@@ -1047,9 +1047,9 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 1045,Greg Landsman,2023-01-18,First Trust Dorsey Wright Focus 5 ETF (FV),Fund,,
 1046,Greg Landsman,2023-02-01,Horizon Pharma,Other,,
 1047,Greg Landsman,2023-02-01,NVIDIA Corporation - Common Stock (NVDA),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
-1048,Greg Landsman,2023-02-01,"Intuitive Surgical, Inc. - Common Stock (ISRG)",Stock,Health care and drugs,"SEC industry 3842: Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+1048,Greg Landsman,2023-02-01,"Intuitive Surgical, Inc. - Common Stock (ISRG)",Stock,Drugs and medical devices,"SEC industry 3842: Orthopedic, Prosthetic & Surgical Appliances & Supplies"
 1049,Greg Landsman,2023-02-02,"BlackRock, Inc. Common Stock (BLK)",Stock,Banking and finance,"SEC industry 6211: Security Brokers, Dealers & Flotation Companies"
-1050,Greg Landsman,2023-02-02,Eli Lilly and Company Common Stock (LLY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+1050,Greg Landsman,2023-02-02,Eli Lilly and Company Common Stock (LLY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 1051,Greg Landsman,2023-02-03,Horizon Therapeutics Public Limited Company - Ordinary Shares (HZNP),Stock,,
 1052,Greg Landsman,2023-03-09,"BlackRock, Inc. Common Stock (BLK)",Stock,Banking and finance,"SEC industry 6211: Security Brokers, Dealers & Flotation Companies"
 1053,Greg Landsman,2023-03-09,"Uber Technologies, Inc. Common Stock (UBER)",Stock,,"SEC industry 7389: Services-Business Services, NEC"
@@ -1060,32 +1060,32 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 1058,Greg Landsman,2023-04-24,"Salesforce, Inc. Common Stock (CRM)",Stock,Technology,SEC industry 7372: Services-Prepackaged Software
 1059,Greg Landsman,2023-04-24,"Uber Technologies, Inc. Common Stock (UBER)",Stock,,"SEC industry 7389: Services-Business Services, NEC"
 1060,Greg Landsman,2023-04-27,Parker-Hannifin Corporation Common Stock (PH),Stock,,SEC industry 3490: Miscellaneous Fabricated Metal Products
-1061,Greg Landsman,2023-05-04,"Intuitive Surgical, Inc. - Common Stock (ISRG)",Stock,Health care and drugs,"SEC industry 3842: Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+1061,Greg Landsman,2023-05-04,"Intuitive Surgical, Inc. - Common Stock (ISRG)",Stock,Drugs and medical devices,"SEC industry 3842: Orthopedic, Prosthetic & Surgical Appliances & Supplies"
 1062,Greg Landsman,2023-05-04,Parker-Hannifin Corporation Common Stock (PH),Stock,,SEC industry 3490: Miscellaneous Fabricated Metal Products
-1063,Greg Landsman,2023-05-11,Eli Lilly and Company Common Stock (LLY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+1063,Greg Landsman,2023-05-11,Eli Lilly and Company Common Stock (LLY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 1064,Greg Landsman,2023-05-11,"United Rentals, Inc. Common Stock (URI)",Stock,,"SEC industry 7359: Services-Equipment Rental & Leasing, NEC"
 1065,Greg Landsman,2023-05-23,Adobe Inc. - Common Stock (ADBE),Stock,Technology,SEC industry 7372: Services-Prepackaged Software
 1066,Greg Landsman,2023-05-23,"CrowdStrike Holdings, Inc. - Class A Common Stock (CRWD)",Stock,Technology,SEC industry 7372: Services-Prepackaged Software
 1067,Greg Landsman,2023-05-25,"Uber Technologies, Inc. Common Stock (UBER)",Stock,,"SEC industry 7389: Services-Business Services, NEC"
 1068,Greg Landsman,2023-05-30,"Analog Devices, Inc. - Common Stock (ADI)",Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
-1069,Greg Landsman,2023-05-30,"Intuitive Surgical, Inc. - Common Stock (ISRG)",Stock,Health care and drugs,"SEC industry 3842: Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+1069,Greg Landsman,2023-05-30,"Intuitive Surgical, Inc. - Common Stock (ISRG)",Stock,Drugs and medical devices,"SEC industry 3842: Orthopedic, Prosthetic & Surgical Appliances & Supplies"
 1070,Greg Landsman,2023-05-30,Microsoft Corporation - Common Stock (MSFT),Stock,Technology,SEC industry 7372: Services-Prepackaged Software
 1071,Greg Landsman,2023-05-30,NVIDIA Corporation - Common Stock (NVDA),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
 1072,Greg Landsman,2023-06-06,Apple Inc. - Common Stock (AAPL),Stock,Technology,SEC industry 3571: Electronic Computers
 1073,Greg Landsman,2023-06-22,Linde plc - Ordinary Shares (LIN),Stock,Chemicals,SEC industry 2810: Industrial Inorganic Chemicals
 1074,Greg Landsman,2023-06-23,"Uber Technologies, Inc. Common Stock (UBER)",Stock,,"SEC industry 7389: Services-Business Services, NEC"
 1075,Greg Landsman,2023-07-03,Retirement Date Fund 2040,Fund,,
-1076,Greg Landsman,2023-08-02,"Intuitive Surgical, Inc. - Common Stock (ISRG)",Stock,Health care and drugs,"SEC industry 3842: Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+1076,Greg Landsman,2023-08-02,"Intuitive Surgical, Inc. - Common Stock (ISRG)",Stock,Drugs and medical devices,"SEC industry 3842: Orthopedic, Prosthetic & Surgical Appliances & Supplies"
 1077,Greg Landsman,2023-08-02,Microsoft Corporation - Common Stock (MSFT),Stock,Technology,SEC industry 7372: Services-Prepackaged Software
 1078,Greg Landsman,2023-08-02,NVIDIA Corporation - Common Stock (NVDA),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
 1079,Greg Landsman,2023-08-02,"Uber Technologies, Inc. Common Stock (UBER)",Stock,,"SEC industry 7389: Services-Business Services, NEC"
-1080,Greg Landsman,2023-08-11,"Regeneron Pharmaceuticals, Inc. - Common Stock (REGN)",Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+1080,Greg Landsman,2023-08-11,"Regeneron Pharmaceuticals, Inc. - Common Stock (REGN)",Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 1081,Greg Landsman,2023-08-15,"Estee Lauder Companies, Inc. (EL)",Stock,Chemicals,"SEC industry 2844: Perfumes, Cosmetics & Other Toilet Preparations"
 1082,Greg Landsman,2023-09-19,"Cheniere Energy, Inc. Common Stock (LNG)",Stock,Energy and utilities,SEC industry 4924: Natural Gas Distribution
 1083,Greg Landsman,2023-09-21,RTX Corporation Common Stock (RTX),Stock,Defense and aerospace,SEC industry 3724: Aircraft Engines & Engine Parts
 1084,Greg Landsman,2023-10-02,Retirement Date Fund 2040,Fund,,
 1085,Greg Landsman,2023-10-12,Alphabet Inc. - Class A Common Stock (GOOGL),Stock,Technology,"SEC industry 7370: Services-Computer Programming, Data Processing, Etc."
-1086,Greg Landsman,2023-10-12,"Intuitive Surgical, Inc. - Common Stock (ISRG)",Stock,Health care and drugs,"SEC industry 3842: Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+1086,Greg Landsman,2023-10-12,"Intuitive Surgical, Inc. - Common Stock (ISRG)",Stock,Drugs and medical devices,"SEC industry 3842: Orthopedic, Prosthetic & Surgical Appliances & Supplies"
 1087,Greg Landsman,2023-10-18,"Diamondback Energy, Inc. - Common Stock (FANG)",Stock,Energy and utilities,SEC industry 1311: Crude Petroleum & Natural Gas
 1088,Greg Landsman,2023-10-18,"Salesforce, Inc. Common Stock (CRM)",Stock,Technology,SEC industry 7372: Services-Prepackaged Software
 1089,Greg Landsman,2023-11-15,"Cadence Design Systems, Inc. - Common Stock (CDNS)",Stock,Technology,SEC industry 7372: Services-Prepackaged Software
@@ -1107,7 +1107,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 1105,Greg Landsman,2024-05-15,"Uber Technologies, Inc. Common Stock (UBER)",Stock,,"SEC industry 7389: Services-Business Services, NEC"
 1106,Greg Landsman,2024-05-29,Alphabet Inc. - Class A Common Stock (GOOGL),Stock,Technology,"SEC industry 7370: Services-Computer Programming, Data Processing, Etc."
 1107,Greg Landsman,2024-05-29,Apple Inc. - Common Stock (AAPL),Stock,Technology,SEC industry 3571: Electronic Computers
-1108,Greg Landsman,2024-05-29,"Cencora, Inc. Common Stock (COR)",Stock,Health care and drugs,"SEC industry 5122: Wholesale-Drugs, Proprietaries & Druggists' Sundries"
+1108,Greg Landsman,2024-05-29,"Cencora, Inc. Common Stock (COR)",Stock,Drugs and medical devices,"SEC industry 5122: Wholesale-Drugs, Proprietaries & Druggists' Sundries"
 1109,Greg Landsman,2024-05-29,Exxon Mobil Corporation Common Stock (XOM),Stock,Energy and utilities,SEC industry 2911: Petroleum Refining
 1110,Greg Landsman,2024-05-29,Microsoft Corporation - Common Stock (MSFT),Stock,Technology,SEC industry 7372: Services-Prepackaged Software
 1111,Greg Landsman,2024-05-29,NVIDIA Corporation - Common Stock (NVDA),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
@@ -1115,16 +1115,16 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 1113,Greg Landsman,2024-05-29,"Ulta Beauty, Inc. - Common Stock (ULTA)",Stock,,"SEC industry 5990: Retail-Retail Stores, NEC"
 1114,Greg Landsman,2024-05-29,Veralto Corp Common Stock (VLTO),Stock,,SEC industry 3825: Instruments For Meas & Testing of  Electricity & Elec Signals
 1115,Greg Landsman,2024-06-03,"Amazon.com, Inc. - Common Stock (AMZN)",Stock,,SEC industry 5961: Retail-Catalog & Mail-Order Houses
-1116,Greg Landsman,2024-06-03,Eli Lilly and Company Common Stock (LLY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+1116,Greg Landsman,2024-06-03,Eli Lilly and Company Common Stock (LLY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 1117,Greg Landsman,2024-06-03,NVIDIA Corporation - Common Stock (NVDA),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
 1118,Greg Landsman,2024-06-03,Parker-Hannifin Corporation Common Stock (PH),Stock,,SEC industry 3490: Miscellaneous Fabricated Metal Products
 1119,Greg Landsman,2024-06-03,"United Rentals, Inc. Common Stock (URI)",Stock,,"SEC industry 7359: Services-Equipment Rental & Leasing, NEC"
-1120,Greg Landsman,2024-06-20,"Intuitive Surgical, Inc. - Common Stock (ISRG)",Stock,Health care and drugs,"SEC industry 3842: Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+1120,Greg Landsman,2024-06-20,"Intuitive Surgical, Inc. - Common Stock (ISRG)",Stock,Drugs and medical devices,"SEC industry 3842: Orthopedic, Prosthetic & Surgical Appliances & Supplies"
 1121,Greg Landsman,2024-06-20,"United Rentals, Inc. Common Stock (URI)",Stock,,"SEC industry 7359: Services-Equipment Rental & Leasing, NEC"
 1122,Greg Landsman,2024-07-03,Retirement Date Fund 2040,Fund,,
 1123,Greg Landsman,2024-07-17,"Diamondback Energy, Inc. - Common Stock (FANG)",Stock,Energy and utilities,SEC industry 1311: Crude Petroleum & Natural Gas
-1124,Greg Landsman,2024-07-17,"Intuitive Surgical, Inc. - Common Stock (ISRG)",Stock,Health care and drugs,"SEC industry 3842: Orthopedic, Prosthetic & Surgical Appliances & Supplies"
-1125,Greg Landsman,2024-07-17,"Intuitive Surgical, Inc. - Common Stock (ISRG)",Stock,Health care and drugs,"SEC industry 3842: Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+1124,Greg Landsman,2024-07-17,"Intuitive Surgical, Inc. - Common Stock (ISRG)",Stock,Drugs and medical devices,"SEC industry 3842: Orthopedic, Prosthetic & Surgical Appliances & Supplies"
+1125,Greg Landsman,2024-07-17,"Intuitive Surgical, Inc. - Common Stock (ISRG)",Stock,Drugs and medical devices,"SEC industry 3842: Orthopedic, Prosthetic & Surgical Appliances & Supplies"
 1126,Greg Landsman,2024-07-17,"L3Harris Technologies, Inc. Common Stock (LHX)",Stock,Defense and aerospace,"SEC industry 3812: Search, Detection, Navigation, Guidance, Aeronautical Sys"
 1127,Greg Landsman,2024-08-14,Adobe Inc. - Common Stock (ADBE),Stock,Technology,SEC industry 7372: Services-Prepackaged Software
 1128,Greg Landsman,2024-08-14,"Arista Networks, Inc. Common Stock (ANET)",Stock,Technology,SEC industry 3576: Computer Communications Equipment
@@ -1143,11 +1143,11 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 1141,Greg Landsman,2024-10-15,Linde plc - Ordinary Shares (LIN),Stock,Chemicals,SEC industry 2810: Industrial Inorganic Chemicals
 1142,Greg Landsman,2024-10-15,"NextEra Energy, Inc. Common Stock (NEE)",Stock,Energy and utilities,SEC industry 4911: Electric Services
 1143,Greg Landsman,2024-10-15,"NextEra Energy, Inc. Common Stock (NEE)",Stock,Energy and utilities,SEC industry 4911: Electric Services
-1144,Greg Landsman,2024-10-15,"Pfizer, Inc. Common Stock (PFE)",Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+1144,Greg Landsman,2024-10-15,"Pfizer, Inc. Common Stock (PFE)",Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 1145,Greg Landsman,2024-10-15,Phillips 66 Common Stock (PSX),Stock,Energy and utilities,SEC industry 2911: Petroleum Refining
-1146,Greg Landsman,2024-10-15,"Regeneron Pharmaceuticals, Inc. - Common Stock (REGN)",Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+1146,Greg Landsman,2024-10-15,"Regeneron Pharmaceuticals, Inc. - Common Stock (REGN)",Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 1147,Greg Landsman,2024-11-08,"Ameriprise Financial, Inc. Common Stock (AMP)",Stock,Banking and finance,SEC industry 6282: Investment Advice
-1148,Greg Landsman,2024-11-08,Eli Lilly and Company Common Stock (LLY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+1148,Greg Landsman,2024-11-08,Eli Lilly and Company Common Stock (LLY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 1149,Greg Landsman,2024-11-08,"United Rentals, Inc. Common Stock (URI)",Stock,,"SEC industry 7359: Services-Equipment Rental & Leasing, NEC"
 1150,Greg Landsman,2024-12-19,"BlackRock, Inc. Common Stock (BLK)",Stock,Banking and finance,"SEC industry 6211: Security Brokers, Dealers & Flotation Companies"
 1151,Greg Landsman,2024-12-19,"United Rentals, Inc. Common Stock (URI)",Stock,,"SEC industry 7359: Services-Equipment Rental & Leasing, NEC"
@@ -1180,9 +1180,9 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 1178,Greg Landsman,2025-03-27,Apple Inc. - Common Stock (AAPL),Stock,Technology,SEC industry 3571: Electronic Computers
 1179,Greg Landsman,2025-03-27,"Arista Networks, Inc. Common Stock (ANET)",Stock,Technology,SEC industry 3576: Computer Communications Equipment
 1180,Greg Landsman,2025-03-27,"BlackRock, Inc. Common Stock (BLK)",Stock,Banking and finance,"SEC industry 6211: Security Brokers, Dealers & Flotation Companies"
-1181,Greg Landsman,2025-03-27,Bristol-Myers Squibb Company Common Stock (BMY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+1181,Greg Landsman,2025-03-27,Bristol-Myers Squibb Company Common Stock (BMY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 1182,Greg Landsman,2025-03-27,"Cadence Design Systems, Inc. - Common Stock (CDNS)",Stock,Technology,SEC industry 7372: Services-Prepackaged Software
-1183,Greg Landsman,2025-03-27,"Cencora, Inc. Common Stock (COR)",Stock,Health care and drugs,"SEC industry 5122: Wholesale-Drugs, Proprietaries & Druggists' Sundries"
+1183,Greg Landsman,2025-03-27,"Cencora, Inc. Common Stock (COR)",Stock,Drugs and medical devices,"SEC industry 5122: Wholesale-Drugs, Proprietaries & Druggists' Sundries"
 1184,Greg Landsman,2025-03-27,Costco Wholesale Corporation - Common Stock (COST),Stock,,SEC industry 5331: Retail-Variety Stores
 1185,Greg Landsman,2025-03-27,Costco Wholesale Corporation - Common Stock (COST),Stock,,SEC industry 5331: Retail-Variety Stores
 1186,Greg Landsman,2025-03-27,Costco Wholesale Corporation - Common Stock (COST),Stock,,SEC industry 5331: Retail-Variety Stores
@@ -1209,10 +1209,10 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 1207,Greg Landsman,2025-03-27,Thermo Fisher Scientific Inc Common Stock (TMO),Stock,,"SEC industry 3829: Measuring & Controlling Devices, NEC"
 1208,Greg Landsman,2025-03-27,"Uber Technologies, Inc. Common Stock (UBER)",Stock,,"SEC industry 7389: Services-Business Services, NEC"
 1209,Greg Landsman,2025-03-27,"United Rentals, Inc. Common Stock (URI)",Stock,,"SEC industry 7359: Services-Equipment Rental & Leasing, NEC"
-1210,Greg Landsman,2025-03-27,UnitedHealth Group Incorporated Common Stock (UNH),Stock,Health care and drugs,SEC industry 6324: Hospital & Medical Service Plans
+1210,Greg Landsman,2025-03-27,UnitedHealth Group Incorporated Common Stock (UNH),Stock,Health services and insurance,SEC industry 6324: Hospital & Medical Service Plans
 1211,Greg Landsman,2025-03-27,Visa Inc. (V),Stock,,"SEC industry 7389: Services-Business Services, NEC"
 1212,Greg Landsman,2025-03-27,Walt Disney Company (DIS),Stock,,SEC industry 7990: Services-Miscellaneous Amusement & Recreation
-1213,Greg Landsman,2025-03-27,Zoetis Inc. Class A Common Stock (ZTS),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+1213,Greg Landsman,2025-03-27,Zoetis Inc. Class A Common Stock (ZTS),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 1214,Greg Landsman,2025-03-28,Retirement Date Fund 2040,Fund,,
 1215,Greg Landsman,2025-04-28,Artisan Emerging Markets Debt Opportunities Fund - Institutional Shares (APHOX),Fund,,
 1216,Greg Landsman,2025-04-28,Artisan International Value Fd Insti Shs (APHKX),Fund,,
@@ -1612,7 +1612,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 1610,Max Miller,2026-09-30,"Mercato Partners Traverse IV QP, LP (GLAS Funds, LP)",Fund,,
 1611,Max Miller,2026-10-01,"AIX Ventures Fund II, LP (GLAS Funds, LP)",Fund,,
 1612,Max Miller,2026-11-05,"AIX Ventures Fund II, LP (GLAS Funds, LP)",Fund,,
-1613,Michael Rulli,2024-11-26,"Pfizer, Inc. Common Stock (PFE)",Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+1613,Michael Rulli,2024-11-26,"Pfizer, Inc. Common Stock (PFE)",Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 1614,Michael Rulli,2024-12-12,Thermo Fisher Scientific Inc Common Stock (TMO),Stock,,"SEC industry 3829: Measuring & Controlling Devices, NEC"
 1615,Michael Rulli,2024-12-16,"ServiceNow, Inc. Common Stock (NOW)",Stock,Technology,SEC industry 7372: Services-Prepackaged Software
 1616,Michael Rulli,2025-01-14,Oracle Corporation Common Stock (ORCL),Stock,Technology,SEC industry 7372: Services-Prepackaged Software
@@ -1625,9 +1625,9 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 1623,Michael Rulli,2025-09-18,"Meta Platforms, Inc. - Class A Common Stock (META)",Stock,Technology,"SEC industry 7370: Services-Computer Programming, Data Processing, Etc."
 1624,Michael Rulli,2025-10-06,GE Vernova Inc. Common Stock (GEV),Stock,,SEC industry 3600: Electronic & Other Electrical Equipment (No Computer Equip)
 1625,Michael Rulli,2025-10-27,Apple Inc. - Common Stock (AAPL),Stock,Technology,SEC industry 3571: Electronic Computers
-1626,Michael Rulli,2025-12-02,Eli Lilly and Company Common Stock (LLY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+1626,Michael Rulli,2025-12-02,Eli Lilly and Company Common Stock (LLY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 1627,Michael Rulli,2025-12-03,Coca-Cola Company (KO),Stock,Food and agriculture,SEC industry 2080: Beverages
-1628,Michael Rulli,2026-01-02,Eli Lilly and Company Common Stock (LLY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+1628,Michael Rulli,2026-01-02,Eli Lilly and Company Common Stock (LLY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 1629,Michael Rulli,2026-01-09,"Meta Platforms, Inc. - Class A Common Stock (META)",Stock,Technology,"SEC industry 7370: Services-Computer Programming, Data Processing, Etc."
 1630,Michael Rulli,2026-01-09,Palantir Technologies Inc. - Class A Common Stock (PLTR),Stock,Technology,SEC industry 7372: Services-Prepackaged Software
 1631,Michael Rulli,2026-02-05,Microsoft Corporation - Common Stock (MSFT),Stock,Technology,SEC industry 7372: Services-Prepackaged Software
@@ -1641,7 +1641,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 1639,Michael Rulli,2026-06-25,Microsoft Corporation - Common Stock (MSFT),Stock,Technology,SEC industry 7372: Services-Prepackaged Software
 1640,Michael Rulli,2026-06-25,NVIDIA Corporation - Common Stock (NVDA),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
 1641,Michael Rulli,2026-06-29,Alphabet Inc. - Class A Common Stock (GOOGL),Stock,Technology,"SEC industry 7370: Services-Computer Programming, Data Processing, Etc."
-1642,Michael Rulli,2026-07-01,Eli Lilly and Company Common Stock (LLY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+1642,Michael Rulli,2026-07-01,Eli Lilly and Company Common Stock (LLY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 1643,Michael Rulli,2026-07-01,KLA Corporation - Common Stock (KLAC),Stock,,SEC industry 3827: Optical Instruments & Lenses
 1644,Michael Rulli,2026-08-06,Crown Castle Inc. Common Stock (CCI),Stock,Real estate and homebuilding,SEC industry 6798: Real Estate Investment Trusts
 1645,Michael Rulli,2026-08-07,"Equinix, Inc. - Common Stock (EQIX)",Stock,Real estate and homebuilding,SEC industry 6798: Real Estate Investment Trusts
@@ -1654,7 +1654,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 1652,Michael Rulli,2026-10-16,"WesBanco, Inc. - Common Stock (WSBC)",Stock,Banking and finance,SEC industry 6021: National Commercial Banks
 1653,Michael Rulli,2026-10-28,NVIDIA Corporation - Common Stock (NVDA),Stock,Technology,SEC industry 3674: Semiconductors & Related Devices
 1654,Michael Rulli,2026-11-04,Alphabet Inc. - Class A Common Stock (GOOGL),Stock,Technology,"SEC industry 7370: Services-Computer Programming, Data Processing, Etc."
-1655,Michael Rulli,2026-11-04,Eli Lilly and Company Common Stock (LLY),Stock,Health care and drugs,SEC industry 2834: Pharmaceutical Preparations
+1655,Michael Rulli,2026-11-04,Eli Lilly and Company Common Stock (LLY),Stock,Drugs and medical devices,SEC industry 2834: Pharmaceutical Preparations
 1656,Michael Rulli,2026-11-04,Lumentum Holdings Inc. - Common Stock (LITE),Stock,Technology,"SEC industry 3669: Communications Equipment, NEC"
 1657,Michael Rulli,2026-11-04,Microsoft Corporation - Common Stock (MSFT),Stock,Technology,SEC industry 7372: Services-Prepackaged Software
 1658,Michael Rulli,2026-11-12,Costco Wholesale Corporation - Common Stock (COST),Stock,,SEC industry 5331: Retail-Variety Stores
@@ -1878,7 +1878,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 1876,Mike Turner,2015-05-01,SPDR Barclays High Yield Bond ETF (JNK),Fund,,
 1877,Mike Turner,2015-05-01,SPDR Select Sector Fund - Consumer Discretionary (XLY),Fund,,
 1878,Mike Turner,2015-05-01,SPDR Select Sector Fund - Financial (XLF),Fund,Banking and finance,"Sector fund, by name"
-1879,Mike Turner,2015-05-01,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+1879,Mike Turner,2015-05-01,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 1880,Mike Turner,2015-05-01,Vanguard Consumer Staples ETF - DNQ (VDC),Fund,,
 1881,Mike Turner,2015-05-01,Vanguard Energy ETF (VDE),Fund,Energy and utilities,"Sector fund, by name"
 1882,Mike Turner,2015-05-01,Vanguard Industrials ETF - DNQ (VIS),Fund,,
@@ -1944,7 +1944,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 1942,Mike Turner,2015-08-12,SPDR Barclays High Yield Bond ETF (JNK),Fund,,
 1943,Mike Turner,2015-08-12,SPDR Select Sector Fund - Consumer Discretionary (XLY),Fund,,
 1944,Mike Turner,2015-08-12,SPDR Select Sector Fund - Financial (XLF),Fund,Banking and finance,"Sector fund, by name"
-1945,Mike Turner,2015-08-12,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+1945,Mike Turner,2015-08-12,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 1946,Mike Turner,2015-08-12,Stewart Capital Mid Cap Fund,Fund,,
 1947,Mike Turner,2015-08-12,Vanguard Consumer Staples ETF - DNQ (VDC),Fund,,
 1948,Mike Turner,2015-08-12,Vanguard Energy ETF (VDE),Fund,Energy and utilities,"Sector fund, by name"
@@ -1975,7 +1975,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 1973,Mike Turner,2015-09-09,BlackRock Global Allocation Fund Investor C Shares,Fund,,
 1974,Mike Turner,2015-09-09,iShares MBS ETF (MBB),Fund,,
 1975,Mike Turner,2015-09-09,SPDR Select Sector Fund - Consumer Discretionary (XLY),Fund,,
-1976,Mike Turner,2015-09-09,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+1976,Mike Turner,2015-09-09,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 1977,Mike Turner,2015-09-09,Vanguard Energy ETF (VDE),Fund,Energy and utilities,"Sector fund, by name"
 1978,Mike Turner,2015-09-09,Vanguard Industrials ETF - DNQ (VIS),Fund,,
 1979,Mike Turner,2015-09-09,Vanguard Information Tech ETF - DNQ (VGT),Fund,Technology,"Sector fund, by name"
@@ -2031,7 +2031,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 2029,Mike Turner,2016-03-11,SPDR Bloomberg Barclays 1-3 Month T-Bill ETF (BIL),Fund,,
 2030,Mike Turner,2016-03-11,Vanguard REIT ETF - DNQ (VNQ),Fund,Real estate and homebuilding,"Sector fund, by name"
 2031,Mike Turner,2016-03-11,Vanguard Short-Term Government ETF (VGSH),Fund,,
-2032,Mike Turner,2016-03-11,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+2032,Mike Turner,2016-03-11,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 2033,Mike Turner,2016-03-11,Vanguard Consumer Staples ETF - DNQ (VDC),Fund,,
 2034,Mike Turner,2016-03-22,Blackstone Alt Multi Strat Fund,Fund,,
 2035,Mike Turner,2016-03-23,MESA ARIZ UTIL SYS REV RF APR16 5.00% JUL01 2026,Other,,
@@ -2088,7 +2088,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 2086,Mike Turner,2016-06-22,iShares MSCI Canada Index Fund (EWC),Fund,,
 2087,Mike Turner,2016-06-30,UNIVERSITY WASH UNIV REVS GEN SER B RF MAR15 5.00% JUN01 2022,Other,,
 2088,Mike Turner,2016-07-25,iShares MSCI Pacific Ex-Japan Index Fund (EPP),Fund,,
-2089,Mike Turner,2016-07-25,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+2089,Mike Turner,2016-07-25,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 2090,Mike Turner,2016-07-25,WisdomTree Europe Hedged Equity Fund (HEDJ),Fund,,
 2091,Mike Turner,2016-07-25,iShares Core MSCI Emerging Markets ETF (IEMG),Fund,,
 2092,Mike Turner,2016-07-25,iShares MSCI Pacific Ex-Japan Index Fund (EPP),Fund,,
@@ -2132,16 +2132,16 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 2130,Mike Turner,2017-07-18,SPDR Select Sector Fund - Energy Select Sector (XLE),Fund,Energy and utilities,"Sector fund, by name"
 2131,Mike Turner,2017-07-25,SPDR Select Sector Fund - Energy Select Sector (XLE),Fund,Energy and utilities,"Sector fund, by name"
 2132,Mike Turner,2017-08-11,SPDR Select Sector Fund - Energy Select Sector (XLE),Fund,Energy and utilities,"Sector fund, by name"
-2133,Mike Turner,2017-08-11,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+2133,Mike Turner,2017-08-11,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 2134,Mike Turner,2017-09-25,First Trust Cloud Computing ETF (SKYY),Fund,Technology,"Sector fund, by name"
 2135,Mike Turner,2017-09-25,First Trust DJ Internet Index Fund (FDN),Fund,Technology,"Sector fund, by name"
 2136,Mike Turner,2017-09-25,iShares Nasdaq Biotechnology Index Fund (IBB),Fund,,
 2137,Mike Turner,2017-09-25,SPDR Select Sector Fund - Consumer Discretionary (XLY),Fund,,
-2138,Mike Turner,2017-09-25,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+2138,Mike Turner,2017-09-25,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 2139,Mike Turner,2017-10-24,iShares MSCI Eurozone ETF (EZU),Fund,,
 2140,Mike Turner,2017-10-24,WisdomTree Europe Hedged Equity Fund (HEDJ),Fund,,
 2141,Mike Turner,2017-12-05,iShares MSCI Eurozone ETF (EZU),Fund,,
-2142,Mike Turner,2017-12-05,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+2142,Mike Turner,2017-12-05,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 2143,Mike Turner,2017-12-05,Vanguard Information Tech ETF (VGT),Fund,Technology,"Sector fund, by name"
 2144,Mike Turner,2017-12-05,"WisdomTree Europe Hedged Equity Fund (HEDJ) * Asset class details available at the bottom of this form. For the complete list of asset type abbreviations, please visit",Fund,,
 2145,Mike Turner,2018-03-06,First Trust Cloud Computing ETF (SKYY),Fund,Technology,"Sector fund, by name"
@@ -2175,7 +2175,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 2173,Mike Turner,2018-03-08,SPDR Select Sector Fund - Consumer Discretionary (XLY),Fund,,
 2174,Mike Turner,2018-03-08,SPDR Select Sector Fund - Energy Select Sector (XLE),Fund,Energy and utilities,"Sector fund, by name"
 2175,Mike Turner,2018-03-08,SPDR Select Sector Fund - Financial (XLF),Fund,Banking and finance,"Sector fund, by name"
-2176,Mike Turner,2018-03-08,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+2176,Mike Turner,2018-03-08,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 2177,Mike Turner,2018-03-08,Vanguard Consumer Staples ETF (VDC),Fund,,
 2178,Mike Turner,2018-03-08,Vanguard Industrials ETF (VIS),Fund,,
 2179,Mike Turner,2018-03-08,Vanguard Information Tech ETF (VGT),Fund,Technology,"Sector fund, by name"
@@ -2194,7 +2194,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 2192,Mike Turner,2018-03-26,SPDR Select Sector Fund - Consumer Discretionary (XLY),Fund,,
 2193,Mike Turner,2018-03-26,SPDR Select Sector Fund - Energy Select Sector (XLE),Fund,Energy and utilities,"Sector fund, by name"
 2194,Mike Turner,2018-03-26,SPDR Select Sector Fund - Financial (XLF),Fund,Banking and finance,"Sector fund, by name"
-2195,Mike Turner,2018-03-26,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+2195,Mike Turner,2018-03-26,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 2196,Mike Turner,2018-03-26,SPDR Select Sector Fund - Utilities (XLU),Fund,Energy and utilities,"Sector fund, by name"
 2197,Mike Turner,2018-03-26,Vanguard Consumer Staples ETF (VDC),Fund,,
 2198,Mike Turner,2018-03-26,Vanguard Industrials ETF (VIS),Fund,,
@@ -2228,10 +2228,10 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 2226,Mike Turner,2019-01-16,Vanguard Short-Term Bond ETF (BSV),Fund,,
 2227,Mike Turner,2019-01-16,"Vanguard Short-Term Corporate Bond ETF (VCSH) * Asset class details available at the bottom of this form. For the complete list of asset type abbreviations, please visit",Fund,,
 2228,Mike Turner,2019-03-20,Vanguard Consumer Staples ETF (VDC),Fund,,
-2229,Mike Turner,2019-04-23,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+2229,Mike Turner,2019-04-23,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 2230,Mike Turner,2019-06-13,iShares Core MSCI EAFE ETF (IEFA),Fund,,
 2231,Mike Turner,2019-06-13,iShares Core MSCI Emerging Markets ETF (IEMG),Fund,,
-2232,Mike Turner,2019-07-16,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+2232,Mike Turner,2019-07-16,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 2233,Mike Turner,2019-07-16,Vanguard Information Tech ETF (VGT),Fund,Technology,"Sector fund, by name"
 2234,Mike Turner,2019-08-15,BlackRock Liquidity Fund,Fund,,
 2235,Mike Turner,2019-09-12,SPDR Select Sector Fund - Financial (XLF),Fund,Banking and finance,"Sector fund, by name"
@@ -2260,7 +2260,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 2258,Mike Turner,2020-05-12,First Trust DJ Internet Index Fund (FDN),Fund,Technology,"Sector fund, by name"
 2259,Mike Turner,2020-05-12,iShares Nasdaq Biotechnology Index Fund (IBB),Fund,,
 2260,Mike Turner,2020-05-12,Real Estate Select Sector SPDR Fund (XLRE),Fund,Real estate and homebuilding,"Sector fund, by name"
-2261,Mike Turner,2020-05-12,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+2261,Mike Turner,2020-05-12,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 2262,Mike Turner,2020-05-12,The Communication Services Select Sector SPDR Fund (XLC),Fund,,
 2263,Mike Turner,2020-05-12,Vanguard Consumer Staples ETF (VDC),Fund,,
 2264,Mike Turner,2020-05-12,Vanguard Industrials ETF (VIS),Fund,,
@@ -2276,7 +2276,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 2274,Mike Turner,2020-10-14,SPDR Select Sector Fund - Utilities (XLU),Fund,Energy and utilities,"Sector fund, by name"
 2275,Mike Turner,2021-01-12,iShares 20+ Year Treasury Bond ETF (TLT),Fund,,
 2276,Mike Turner,2021-01-12,iShares MBS ETF (MBB),Fund,,
-2277,Mike Turner,2021-01-12,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+2277,Mike Turner,2021-01-12,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 2278,Mike Turner,2021-01-12,The Communication Services Select Sector SPDR Fund (XLC),Fund,,
 2279,Mike Turner,2021-01-12,Vanguard Consumer Staples ETF (VDC),Fund,,
 2280,Mike Turner,2021-01-12,Vanguard Information Tech ETF (VGT),Fund,Technology,"Sector fund, by name"
@@ -2293,7 +2293,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 2291,Mike Turner,2021-07-12,Pacer Benchmark Data & Infrastructure Real Estate SCTR ETF (SRVR),Fund,Real estate and homebuilding,"Sector fund, by name"
 2292,Mike Turner,2021-07-12,SPDR Select Sector Fund - Consumer Discretionary (XLY),Fund,,
 2293,Mike Turner,2021-07-12,SPDR Select Sector Fund - Financial (XLF),Fund,Banking and finance,"Sector fund, by name"
-2294,Mike Turner,2021-07-12,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+2294,Mike Turner,2021-07-12,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 2295,Mike Turner,2021-07-12,Vanguard Materials ETF (VAW),Fund,Mining and metals,"Sector fund, by name"
 2296,Mike Turner,2021-10-20,Vanguard Industrials ETF (VIS),Fund,,
 2297,Mike Turner,2021-10-20,Vanguard Intermediate-Term Corporate Bond ETF (VCIT),Fund,,
@@ -2314,7 +2314,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 2312,Mike Turner,2022-05-11,Fidelity MSCI Utilities Index ETF (FUTY),Fund,Energy and utilities,"Sector fund, by name"
 2313,Mike Turner,2022-05-11,Real Estate Select Sector SPDR Fund (The) (XLRE),Fund,Real estate and homebuilding,"Sector fund, by name"
 2314,Mike Turner,2022-05-11,Schwab Short-Term U.S. Treasury ETF (SCHO),Fund,,
-2315,Mike Turner,2022-05-11,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+2315,Mike Turner,2022-05-11,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 2316,Mike Turner,2022-05-11,The Communication Services Select Sector SPDR Fund (XLC),Fund,,
 2317,Mike Turner,2022-05-11,TSTXX - Blackrock Liq Fund,Fund,,
 2318,Mike Turner,2022-05-11,Vanguard Short-Term Corporate Bond ETF (VCSH),Fund,,
@@ -2349,7 +2349,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 2347,Mike Turner,2023-01-20,iShares U.S. Regional Banks ETF (IAT),Fund,Banking and finance,"Sector fund, by name"
 2348,Mike Turner,2023-01-20,Pacer Data & Infrastructure Real Estate ETF (SRVR),Fund,Real estate and homebuilding,"Sector fund, by name"
 2349,Mike Turner,2023-01-20,Schwab Short-Term U.S. Treasury ETF (SCHO),Fund,,
-2350,Mike Turner,2023-01-20,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+2350,Mike Turner,2023-01-20,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 2351,Mike Turner,2023-01-20,Vanguard Intermediate-Term Corporate Bond ETF (VCIT),Fund,,
 2352,Mike Turner,2023-01-20,Vanguard Small-Cap ETF (VB),Fund,,
 2353,Mike Turner,2023-04-13,Invesco KBW Bank ETF (KBWB),Fund,Banking and finance,"Sector fund, by name"
@@ -2375,7 +2375,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 2373,Mike Turner,2024-02-14,Real Estate Select Sector SPDR Fund (XLRE),Fund,Real estate and homebuilding,"Sector fund, by name"
 2374,Mike Turner,2024-02-14,iShares MBS ETF (MBB),Fund,,
 2375,Mike Turner,2024-02-14,iShares U.S. Home Construction ETF (ITB),Fund,,
-2376,Mike Turner,2024-02-14,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care and drugs,"Sector fund, by name"
+2376,Mike Turner,2024-02-14,SPDR Select Sector Fund - Health Care (XLV),Fund,Health care,"Sector fund, by name"
 2377,Mike Turner,2024-02-14,SPDR Select Sector Fund - Consumer Discretionary (XLY),Fund,,
 2378,Mike Turner,2024-09-10,iShares U.S. Aerospace & Defense ETF (ITA),Fund,Defense and aerospace,"Sector fund, by name"
 2379,Mike Turner,2024-09-10,SPDR Select Sector Fund - Consumer Discretionary (XLY),Fund,,
@@ -2392,7 +2392,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 2390,Mike Turner,2024-10-10,Vanguard Intermediate-Term Treasury ETF (VGIT),Fund,,
 2391,Mike Turner,2024-11-19,Preferred Deposit Money Market Cusip 99861VDM0,Other,,
 2392,Mike Turner,2025-01-16,iShares Core MSCI Emerging Markets ETF (IEMG),Fund,,
-2393,Mike Turner,2025-01-16,State Street Health Care Select Sector SPDR ETF (XLV),Fund,Health care and drugs,"Sector fund, by name"
+2393,Mike Turner,2025-01-16,State Street Health Care Select Sector SPDR ETF (XLV),Fund,Health care,"Sector fund, by name"
 2394,Mike Turner,2025-01-16,iShares Core MSCI EAFE ETF (IEFA),Fund,,
 2395,Mike Turner,2025-01-16,Vanguard Industrials ETF (VIS),Fund,,
 2396,Mike Turner,2025-03-14,iShares U.S. Aerospace & Defense ETF (ITA),Fund,Defense and aerospace,"Sector fund, by name"
@@ -2408,7 +2408,7 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 2406,Mike Turner,2025-03-14,Vanguard Intermediate-Term Corporate Bond ETF (VCIT),Fund,,
 2407,Mike Turner,2025-08-13,Vanguard Intermediate-Term Corporate Bond ETF (VCIT),Fund,,
 2408,Mike Turner,2025-08-13,State Street Energy Select Sector SPDR ETF (XLE),Fund,Energy and utilities,"Sector fund, by name"
-2409,Mike Turner,2025-08-13,State Street Health Care Select Sector SPDR ETF (XLV),Fund,Health care and drugs,"Sector fund, by name"
+2409,Mike Turner,2025-08-13,State Street Health Care Select Sector SPDR ETF (XLV),Fund,Health care,"Sector fund, by name"
 2410,Mike Turner,2025-08-13,First Trust NASDAQ Cybersecurity ETF (CIBR),Fund,Technology,"Sector fund, by name"
 2411,Mike Turner,2025-08-13,First Trust Cloud Computing ETF (SKYY),Fund,Technology,"Sector fund, by name"
 2412,Mike Turner,Monthly,Vanguard Inst. Target Ret. 2035 Fund (VITFX),Fund,,
@@ -2435,4 +2435,4 @@ row_id,member,transaction_date,asset,asset_class,sector,sector_basis
 2433,Warren Davidson,2021-11-19,Gemini USD,Other,,
 2434,Warren Davidson,2021-11-23,Gemini USD,Other,,
 2435,Warren Davidson,2021-12-10,"R&E, LLC",Real estate,,
-2436,Warren Davidson,2026-03-23,GE HealthCare Technologies Inc. - Common Stock (GEHC),Stock,Health care and drugs,SEC industry 3844: X-Ray Apparatus & Tubes & Related Irradiation Apparatus
+2436,Warren Davidson,2026-03-23,GE HealthCare Technologies Inc. - Common Stock (GEHC),Stock,Drugs and medical devices,SEC industry 3844: X-Ray Apparatus & Tubes & Related Irradiation Apparatus

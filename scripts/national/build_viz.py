@@ -100,7 +100,7 @@ def main():
                 name = short_committee(o["committee"])
                 if two:
                     name += " (Senate)" if o["committee"].startswith("Senate") else " (House)"
-                wl.append(whys.add([name, o["subcommittee"], o["title"], o["why"]]))
+                wl.append(whys.add([name, o["subcommittee"], o["title"], o["why"], o["sources"].split("|")]))
             s = sect.get(i, {})
             late = int(t["days_to_ptr"]) if t["days_to_ptr"] and int(t["days_to_ptr"]) > 45 else 0
             trades[t["bioguide"]].append([

@@ -72,7 +72,7 @@ def main():
                 if k in seen:
                     continue
                 seen.add(k)
-                why.append([short_committee("House " + o["committee"]), o["subcommittee"], o["title"], o["jurisdiction"]])
+                why.append([short_committee("House " + o["committee"]), o["subcommittee"], o["title"], o["jurisdiction"], o["jurisdiction_sources"].split("|")])
             rows.append({
                 "d": t["transaction_date"], "t": t["transaction_type"], "a": t["asset"], "c": t["asset_class"],
                 "amt": t["amount_range"], "lo": int(t["amount_low"] or 0),

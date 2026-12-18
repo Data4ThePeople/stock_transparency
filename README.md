@@ -2,7 +2,7 @@
 
 Trades disclosed by members of Congress, pulled from House and Senate
 financial disclosure filings, with each member's committee seats and a flag
-for trades in industries their committees oversee. Covers every senator and
+for trades in companies and industries their committees oversee. Covers every senator and
 representative from the 50 states who served in the 119th Congress, with a
 closer look at Ohio's delegation and Rep. Joyce Beatty (OH-03).
 
@@ -70,6 +70,12 @@ Run in this order:
   committee or subcommittee the member sat on at the time
   (`output/ohio_house_overlaps.csv`). The rules it uses are written out in
   `data/committees/committee_sector_rules.csv` and `data/sectors/sector_rules.csv`.
+- `data/committees/company_rules.csv`: for the 100 largest US companies by
+  market value, the committees that oversee each one, researched one company
+  at a time, with links to the sources (`company_list.csv` lists the
+  companies; `company_rejected.csv` lists committees considered and not
+  matched, with the reason). These replace the industry rule for those
+  companies.
 - `scripts/build_viz.py` and `scripts/viz/template.html`: the interactive viz,
   `dist/index.html`. `scripts/build_still.py` makes its still picture,
   `dist/ohio-house-trades.png`.
@@ -85,6 +91,11 @@ Run in this order:
   history once a quarter.
 - Company industries: SEC EDGAR company tickers, company names and
   submissions (SIC codes).
+- Committees for the 100 largest companies: House Rule X, Senate Rule XXV,
+  committee and appropriations subcommittee jurisdiction statements, hearings
+  and reports (govinfo.gov, congress.gov, committee websites), FTC and CPSC
+  actions, CMS's Medicare drug price negotiation lists, and each company's
+  10-K. The company list is companiesmarketcap.com, read December 18, 2026.
 
 ## Rebuild
 
@@ -121,9 +132,13 @@ Needs `pdfplumber`; the scan reader also needs `rapidocr_onnxruntime`,
   source and later filings listed in `also_reported_in`.
 - Newer report PDFs store some letters as null bytes; the script strips them
   before parsing.
-- A committee overlap flag means a trade is in an industry that one of the
-  member's committees or subcommittees oversees, using the roster in effect on
-  the trade date. It is not a finding that the member broke a rule or traded
+- A committee overlap flag means a trade is in a company or industry that
+  one of the member's committees or subcommittees oversees, using the roster
+  in effect on the trade date. For the 100 largest companies, a committee
+  oversees a company when its written rules cover one of the company's main
+  businesses or main regulator, or when it held a hearing, investigation or
+  report on the company (counted from that Congress on). Each flag in the viz
+  links to the sources behind it, and weaker matches are labeled. It is not a finding that the member broke a rule or traded
   on information the public did not have. Only single-company stocks can be
   flagged. Funds, even ones that invest in one industry, are not, because a
   fund holds many companies.

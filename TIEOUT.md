@@ -1,6 +1,6 @@
 # Tie-out
 
-## Claude's tie-out (December 17, 2026)
+## Claude's tie-out (December 18, 2026)
 
 `python3 scripts/national/tieout.py` recomputes the national viz's numbers from
 `output/national/trades.csv.gz` and `overlaps.csv` and compares them with
@@ -12,15 +12,16 @@ CSV. All checks pass.
 | Members | 551 | 551 |
 | Trades in office, Jan 1, 2013 to Dec 15, 2026 | 139,181 | 139,181 |
 | Stock trades | 57,067 | 57,067 |
-| Flagged trades | 6,054 | 6,054 |
-| Members with a flag | 157 | 157 |
+| Flagged trades | 5,966 | 5,966 |
+| Members with a flag | 159 | 159 |
 | Flagged trades that are not stock | 0 | 0 |
 | Members whose trade, stock or flag counts differ | 0 | 0 |
 | Still chart: top 15 names, trades and flags | match | match |
 | Scan rows without a grade | 0 | 0 |
 
-Rerun after the fixes below and the committee mapping edits Eric accepted
-(at the end of this file). The first run (139,998 trades, 51,373 stock,
+Rerun after the fixes below, the committee mapping edits Eric accepted, and
+the company-by-company mapping for the 100 largest companies (both at the end
+of this file). The first run (139,998 trades, 51,373 stock,
 6,841 flagged, 168 members) also passed; the changes come from the fixes, not
 from a mismatch.
 
@@ -99,3 +100,27 @@ trades lost every flag and 180 gained one, mostly health insurers now matched
 to health committees. Members with a flag go from 158 to 157 (Christian D.
 Menefee has none). Ohio delegation flags, built on the same rules, go from 156
 to 143 trades. `tieout.py` passes.
+
+## Company mapping for the 100 largest companies (December 18, 2026)
+
+Eric accepted 14 rules for the researched company lists
+(`data/committees/company_rules.csv`, 575 matches) and for splitting health
+care into two sectors. Flagged trades go from 6,054 to 5,966: 1,228 trades lost
+every flag and 1,140 gained one. In the 100 largest companies, flagged trades go
+from 2,272 to 2,510 (1,370 flagged both before and after; 1,087 of the 2,510 rest
+only on weaker matches). Outside them, splitting health care removes 326 flags
+on drug and device makers (Ways and Means, Labor-HHS spending, House Education
+and Judiciary patents subcommittees) and adds none, taking other stocks from
+3,782 to 3,456. Members with a flag go from 157 to 159: Tom Cole, Linda T.
+Sánchez, Thomas Massie, Adam B. Schiff and Steve Scalise now have none, and
+Sara Jacobs, Tim Kaine, Shri Thanedar, David J. Taylor, Mike Kennedy, Lori
+Trahan and J.D. Vance now have one or more. Ohio delegation flags go from 143
+to 141 trades. `tieout.py` passes.
+
+Source links: 203 distinct links in `company_rules.csv` were requested by
+script. Of the first 173, 161 returned 200, nine were sec.gov annual reports
+(403 to scripts, which the SEC blocks without a contact header), and three were
+cut short by spaces or an apostrophe or had moved (now fixed). Of
+the 30 links added for FTC and CPSC actions, ftc.gov and cpsc.gov refuse
+scripted requests; seven ftc.gov links checked by hand all loaded.
+

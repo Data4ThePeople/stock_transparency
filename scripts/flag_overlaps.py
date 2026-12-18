@@ -17,6 +17,9 @@ Method:
      committee's list. Appropriations counts only by subcommittee, because its subcommittees
      each write one spending bill.
   4. A trade is flagged when its sector is on the list for one of the member's seats.
+  5. The 100 largest US companies by market value skip steps 1, 3 and 4: each has its own
+     researched list of committees (data/committees/company_rules.csv), matched by the
+     company's SEC CIK (load_company_rules, company_hit below).
 
 A flag means an overlap between a trade and a committee's subject area. It is not a finding that
 the member broke a rule or acted on inside information.
@@ -31,8 +34,9 @@ from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-FIN, INS, RE_, HEALTH, ENERGY, MINING, DEFENSE, TECH, TELECOM, TRANSPORT, CONSTR, FOOD, CHEM, EDU = (
-    "Banking and finance", "Insurance", "Real estate and homebuilding", "Health care and drugs",
+FIN, INS, RE_, HEALTH, DRUGS, ENERGY, MINING, DEFENSE, TECH, TELECOM, TRANSPORT, CONSTR, FOOD, CHEM, EDU = (
+    "Banking and finance", "Insurance", "Real estate and homebuilding", "Health services and insurance",
+    "Drugs and medical devices",
     "Energy and utilities", "Mining and metals", "Defense and aerospace", "Technology",
     "Telecom and media", "Transportation", "Construction and engineering", "Food and agriculture",
     "Chemicals", "Education")
@@ -41,12 +45,14 @@ PIPE, CYBER = "Pipelines", "Cybersecurity"
 PIPE_SIC = [(4610, 4619), (4922, 4923)]
 CYBER_NAMES = r"cyber|palo alto|fireeye|mandiant|crowdstrike|fortinet|zscaler|sentinelone|okta|check point"
 
-# (low SIC, high SIC, sector); first match wins. Health insurers (6324) are health care.
+# (low SIC, high SIC, sector); first match wins. Health insurers (6324) are health services.
+# Health care funds keep one label of their own (funds are never flagged).
+HEALTH_FUND = "Health care"
 SIC_SECTORS = [
     (1520, 1531, RE_), (6500, 6599, RE_), (6798, 6798, RE_),
     (6324, 6324, HEALTH), (6300, 6499, INS),
     (6000, 6299, FIN), (6700, 6799, FIN),
-    (2833, 2836, HEALTH), (3841, 3851, HEALTH), (5047, 5047, HEALTH), (5122, 5122, HEALTH),
+    (2833, 2836, DRUGS), (3841, 3851, DRUGS), (5047, 5047, DRUGS), (5122, 5122, DRUGS),
     (5912, 5912, HEALTH), (8000, 8099, HEALTH),
     (1200, 1399, ENERGY), (2911, 2999, ENERGY), (3533, 3533, ENERGY), (4610, 4619, ENERGY),
     (4900, 4991, ENERGY), (5171, 5172, ENERGY),
@@ -64,7 +70,7 @@ SIC_SECTORS = [
 
 # Fund names that name one industry. Funds with bond or income words are left out.
 FUND_SECTORS = [
-    (r"health ?care|biotech|pharma|medical|life sciences", HEALTH),
+    (r"health ?care|biotech|pharma|medical|life sciences", HEALTH_FUND),
     (r"\benergy\b|\boil\b|natural gas|\bmlp\b|alerian|utilities", ENERGY),
     (r"financial|\bbanks?\b|regional bank|broker", FIN),
     (r"insurance", INS),
@@ -83,11 +89,11 @@ COMMITTEE_SECTORS = [
     (r"Agriculture$", "", [FOOD], "Farm programs, food and nutrition, agricultural chemicals"),
     (r"Armed Services", "", [DEFENSE], "Defense Department programs and weapons buying"),
     (r"Financial Services", "", [FIN, INS, RE_], "Banks, securities, insurance, housing finance"),
-    (r"Energy and Commerce", "", [ENERGY, HEALTH, TELECOM, TECH, CHEM],
+    (r"Energy and Commerce", "", [ENERGY, HEALTH, DRUGS, TELECOM, TECH, CHEM],
      "Energy, health care and drugs, telecom, internet commerce, chemicals and consumer protection"),
     (r"Energy and Commerce", r"Consumer Protection|Digital Commerce", [TECH, TRANSPORT],
      "Online commerce, consumer products, motor vehicle safety"),
-    (r"Ways and Means", "", [HEALTH], "Taxes and trade; matched here for Medicare and health care"),
+    (r"Ways and Means", "", [HEALTH], "Taxes and trade; matched here for Medicare's payroll-funded hospital insurance"),
     (r"Transportation and Infrastructure", "", [TRANSPORT, CONSTR],
      "Highways, aviation, rail, shipping and public works"),
     (r"Transportation and Infrastructure", r"Pipelines", [PIPE], "Pipeline safety"),
@@ -97,10 +103,10 @@ COMMITTEE_SECTORS = [
     (r"Intelligence", "", [DEFENSE, CYBER], "Intelligence agencies, including Defense Department intelligence programs, and cybersecurity"),
     (r"Education", "", [EDU], "Schools, colleges and student loans"),
     (r"Education", r"Health, Employment", [HEALTH], "Employer health plans"),
-    (r"Veterans", "", [HEALTH], "Veterans' health care"),
-    (r"Judiciary", r"Intellectual Property|Internet", [TECH, HEALTH],
+    (r"Veterans", "", [HEALTH, DRUGS], "Veterans' health care"),
+    (r"Judiciary", r"Intellectual Property|Internet", [TECH, DRUGS],
      "Patents, copyright and the internet"),
-    (r"Oversight", r"Health ?Care|Healthcare", [HEALTH], "Oversight of federal health programs"),
+    (r"Oversight", r"Health ?Care|Healthcare", [HEALTH, DRUGS], "Oversight of federal health programs"),
     (r"Oversight", r"Energy Policy", [ENERGY], "Oversight of energy policy"),
     (r"Oversight", r"Cybersecurity, Information Technology", [TECH], "Federal technology and cybersecurity"),
     (r"Oversight", r"Transportation and Public Assets", [TRANSPORT], "Oversight of transportation agencies"),
@@ -110,19 +116,19 @@ COMMITTEE_SECTORS = [
     (r"Commerce, Science, and Transportation", "", [TELECOM, TECH, TRANSPORT],
      "Telecom, internet commerce, aviation, rail, shipping and consumer products"),
     (r"Environment and Public Works", "", [CONSTR, TRANSPORT, CHEM], "Highways, public works and the EPA"),
-    (r"Committee on Finance$", "", [HEALTH], "Taxes and trade; matched here for Medicare and health care"),
-    (r"Health, Education, Labor", "", [HEALTH], "Health care, drugs and medical devices"),
+    (r"Committee on Finance$", "", [HEALTH, DRUGS], "Taxes and trade; matched here for Medicare and Medicaid"),
+    (r"Health, Education, Labor", "", [HEALTH, DRUGS], "Health care, drugs and medical devices"),
     (r"Homeland Security and Governmental", "", [CYBER], "Border and transportation security, cybersecurity"),
     (r"Judiciary", r"Privacy, Technology", [TECH], "Technology and privacy law"),
-    (r"Appropriations", r"^Agriculture", [FOOD, HEALTH], "Spending for USDA and the FDA"),
+    (r"Appropriations", r"^Agriculture", [FOOD, DRUGS], "Spending for USDA and the FDA"),
     (r"Appropriations", r"^Commerce, Justice, Science", [DEFENSE], "Spending for NASA and the Commerce Department"),
     (r"Appropriations", r"^Defense", [DEFENSE], "Defense spending"),
     (r"Appropriations", r"^Energy and Water", [ENERGY], "Spending for the Energy Department and Army Corps"),
     (r"Appropriations", r"^Financial Service", [FIN, INS, TELECOM], "Spending for Treasury, the SEC and the FCC"),
     (r"Appropriations", r"^Homeland Security", [CYBER], "Homeland Security spending"),
     (r"Appropriations", r"^Interior", [ENERGY, MINING, CHEM], "Spending for Interior and the EPA"),
-    (r"Appropriations", r"^Labor, Health", [HEALTH, EDU], "Spending for health and education agencies"),
-    (r"Appropriations", r"^Military Construction", [CONSTR, HEALTH], "Military construction and veterans' health spending"),
+    (r"Appropriations", r"^Labor, Health", [HEALTH, EDU], "Spending for health agencies other than the FDA, and for education"),
+    (r"Appropriations", r"^Military Construction", [CONSTR, HEALTH, DRUGS], "Military construction and veterans' health spending"),
     (r"Appropriations", r"^Transportation", [TRANSPORT, CONSTR], "Spending for transportation and HUD"),
 ]
 
@@ -162,8 +168,49 @@ def seat_sectors(committee, sub):
     return out
 
 
+def load_company_rules():
+    """The 100 largest US companies by market value each have their own committee list, researched
+    and sourced one by one (data/committees/company_rules.csv). Returns ({cik: ticker}, {ticker: rules})."""
+    ciks, rules = {}, defaultdict(list)
+    for r in csv.DictReader(open(f"{ROOT}/data/committees/company_list.csv")):
+        for c in r["ciks"].split("|"):
+            ciks[c] = r["ticker"]
+    for r in csv.DictReader(open(f"{ROOT}/data/committees/company_rules.csv")):
+        r["subs"] = set(filter(None, r["subcommittees"].split("|")))
+        rules[r["ticker"]].append(r)
+    return ciks, rules
+
+
+def company_hit(rules, com, sub, day):
+    """The best company rule that one seat matches on a trade date, or None.
+
+    A rule with scope "committee" (a jurisdiction match outside Appropriations, or a hearing the full
+    committee held) counts for the full-committee seat, and for the subcommittee seats it lists. A
+    rule with scope "subcommittees" (Appropriations, or a hearing a subcommittee held) counts only
+    for the subcommittee seats it lists. Each rule applies from its start date (for a hearing or
+    report, the start of the Congress in which it happened) to its end date, if any."""
+    ok = [r for r in rules if r["committee"] == com and r["from"] <= day and (not r["to"] or day <= r["to"])
+          and ((sub in r["subs"]) if sub else r["scope"] == "committee")]
+    ok.sort(key=lambda r: (r["confidence"] != "high", r["ground"] != "company oversight"))
+    return ok[0] if ok else None
+
+
+# The written rules the industry mapping is drawn from, linked from each industry-rule flag.
+HOUSE_RULES = "https://rules.house.gov/sites/evo-subsites/rules.house.gov/files/documents/houserules119thupdated.pdf"
+SENATE_RULES = "https://www.rules.senate.gov/rules-of-the-senate"
+
+
+def rule_sources(committee):
+    return SENATE_RULES if committee.startswith("Senate") else HOUSE_RULES
+
+
+def company_why(r):
+    return r["why"] + (" (weaker match)" if r["confidence"] != "high" else "")
+
+
 def main():
-    sic = {r["asset"]: r for r in csv.DictReader(open(f"{ROOT}/data/sectors/stock_sic.csv"))}
+    co_cik, co_rules = load_company_rules()
+    sic ={r["asset"]: r for r in csv.DictReader(open(f"{ROOT}/data/sectors/stock_sic.csv"))}
     # Roster snapshots. Snapshots taken while a new Congress is still filling its committees are
     # incomplete; a snapshot counts as complete when it has at least 70% of the most rows any
     # snapshot in that Congress has.
@@ -202,10 +249,22 @@ def main():
         if t["asset_class"] in ("Stock", "Fund") and re.search(CYBER_NAMES, t["asset"], re.I):
             tags.add(CYBER)
         t["sector"], t["sector_basis"] = sector, basis
+        tk = co_cik.get(sic[t["asset"]]["cik"]) if t["asset_class"] == "Stock" and t["asset"] in sic else None
         # Only single-company stock is flagged; funds hold many companies
-        if not tags or t["in_office"] != "True" or t["asset_class"] != "Stock":
+        if (not tags and not tk) or t["in_office"] != "True" or t["asset_class"] != "Stock":
             continue
         for (com, sub), title in seats_on(t["member"], t["transaction_date"]).items():
+            if tk:
+                r = company_hit(co_rules[tk], com, sub, t["transaction_date"])
+                if r:
+                    out.append({"row_id": i, "member": t["member"], "transaction_date": t["transaction_date"],
+                                "transaction_type": t["transaction_type"], "asset": t["asset"],
+                                "asset_class": t["asset_class"], "amount_range": t["amount_range"],
+                                "sector": f"Company: {tk}", "sector_basis": basis, "congress": congress(t["transaction_date"]),
+                                "committee": com.replace("House ", ""), "subcommittee": sub, "title": title,
+                                "jurisdiction": company_why(r), "jurisdiction_sources": r["sources"],
+                                "doc_id": t["doc_id"], "source_url": t["source_url"]})
+                continue
             for secs, why in seat_sectors(com, sub):
                 hit = tags & set(secs)
                 if hit:
@@ -214,7 +273,8 @@ def main():
                                 "asset_class": t["asset_class"], "amount_range": t["amount_range"], "sector": "; ".join(sorted(hit)),
                                 "sector_basis": basis, "congress": congress(t["transaction_date"]),
                                 "committee": com.replace("House ", ""), "subcommittee": sub, "title": title,
-                                "jurisdiction": why, "doc_id": t["doc_id"], "source_url": t["source_url"]})
+                                "jurisdiction": why, "jurisdiction_sources": rule_sources(com),
+                                "doc_id": t["doc_id"], "source_url": t["source_url"]})
     with open(f"{ROOT}/output/ohio_house_overlaps.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
     with open(f"{ROOT}/output/ohio_house_trades_sectors.csv", "w", newline="") as fh:

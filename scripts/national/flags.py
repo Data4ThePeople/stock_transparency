@@ -1,12 +1,15 @@
 """Committee overlap flags for every member of the 119th Congress, House and Senate.
 
-Uses the method and rules of scripts/flag_overlaps.py (see its docstring), with three additions:
+Uses the method and rules of scripts/flag_overlaps.py (see its docstring), with four additions:
   - A roster snapshot is used for a member only if it lists at least 70% of the most seats that
     member has in any snapshot of the same Congress.
   - Before a new Congress's first complete roster, a seat in that roster counts only if the member
     already held it: in the last complete roster of the previous Congress, or in a partial roster
     of the new Congress dated on or before the trade.
-  - A subcommittee seat is listed only for a rule about that subcommittee. Applied to
+  - A subcommittee seat is listed only for a rule about that subcommittee.
+  - A stock of one of the 100 largest US companies by market value (data/committees/company_list.csv)
+    is matched by that company's own sourced committee list (data/committees/company_rules.csv),
+    not by its industry. Applied to
 output/national/trades.csv.gz, data/national/assignments.csv and data/sectors/stock_sic_national.csv.
 
 Writes output/national/overlaps.csv (one row per flagged trade and seat) and
@@ -19,13 +22,15 @@ import csv, gzip, os, re, sys
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from flag_overlaps import sic_sector, fund_sector, seat_sectors, congress, PIPE, PIPE_SIC, CYBER, CYBER_NAMES
+from flag_overlaps import (sic_sector, fund_sector, seat_sectors, congress, PIPE, PIPE_SIC, CYBER, CYBER_NAMES,
+                           load_company_rules, company_hit, company_why, rule_sources)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = f"{ROOT}/output/national"
 
 
 def main():
+    co_cik, co_rules = load_company_rules()
     sic = {r["asset"]: r for r in csv.DictReader(open(f"{ROOT}/data/sectors/stock_sic_national.csv"))}
     snaps = defaultdict(lambda: defaultdict(dict))
     for r in csv.DictReader(open(f"{ROOT}/data/national/assignments.csv")):
@@ -82,11 +87,23 @@ def main():
                 tags.add(CYBER)
             if sector or tags:
                 secs.append({"row_id": i, "sector": sector, "sector_basis": basis})
+            # The 100 largest companies use their own committee list instead of the industry rule.
+            tk = co_cik.get(s["cik"]) if s else None
             # Only single-company stock is flagged. A fund (even a sector fund) holds many
             # companies, so a member's knowledge of one company does little to its price.
-            if not tags or t["in_office"] != "True" or t["asset_class"] != "Stock":
+            if (not tags and not tk) or t["in_office"] != "True" or t["asset_class"] != "Stock":
                 continue
             for (com, sub), title in seats_on(t["bioguide"], t["transaction_date"]).items():
+                if tk:
+                    r = company_hit(co_rules[tk], com, sub, t["transaction_date"])
+                    if r:
+                        out.append({"row_id": i, "bioguide": t["bioguide"], "transaction_date": t["transaction_date"],
+                                    "transaction_type": t["transaction_type"], "asset": t["asset"],
+                                    "asset_class": t["asset_class"], "amount_range": t["amount_range"],
+                                    "sector": f"Company: {tk}", "sector_basis": basis, "committee": com,
+                                    "subcommittee": sub, "title": title, "why": company_why(r),
+                                    "sources": r["sources"]})
+                    continue
                 # A subcommittee seat is listed only for a rule about that subcommittee; the
                 # full-committee seat carries the committee-wide rules.
                 full = seat_sectors(com, "") if sub else []
@@ -97,7 +114,8 @@ def main():
                                     "transaction_type": t["transaction_type"], "asset": t["asset"],
                                     "asset_class": t["asset_class"], "amount_range": t["amount_range"],
                                     "sector": "; ".join(sorted(hit)), "sector_basis": basis, "committee": com,
-                                    "subcommittee": sub, "title": title, "why": why})
+                                    "subcommittee": sub, "title": title, "why": why,
+                                    "sources": rule_sources(com)})
     with open(f"{OUT}/overlaps.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
     with gzip.open(f"{OUT}/trade_sectors.csv.gz", "wt", newline="") as fh:

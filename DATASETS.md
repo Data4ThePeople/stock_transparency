@@ -266,19 +266,30 @@ the House and Senate rules on committee jurisdiction. Each row gives the
 committee, subcommittee, the sectors and a short description of the
 jurisdiction.
 
-**Known quirks.** This is a judgment, not a published table. A full-committee
+**Known quirks.** This is a judgment, not a published table. It is used for
+every stock except the 100 largest companies, which have their own list (next
+section). A full-committee
 seat counts for the whole committee's list, and a flag names the
 full-committee seat; a subcommittee seat is named only when a rule is written
 for that subcommittee. Appropriations counts only by subcommittee, because
 each subcommittee writes the spending bill for its own agencies. Ways and
 Means and Senate Finance (taxes and trade) touch every industry and are
-matched only for health care. Industry sectors come from SIC codes grouped by
-us (`SIC_SECTORS` in `scripts/flag_overlaps.py`). As of December 17, 2026, 20,629 of 57,067
-stock trades (36%) have no industry: about 12% could not be matched to an SEC
-company, and the rest have SIC codes outside every group (retail, consumer
-goods, restaurants, machinery). Amazon's SIC code is 5961, catalog and
-mail-order retail, so it has no industry. Health insurers (SIC 6324)
-are Health care; other insurers (SIC 6300 to 6499) are Insurance, which House
+matched only for health care: Senate Finance for all of it, since its rule
+covers health programs under the Social Security Act (Medicare and Medicaid),
+and Ways and Means for health services and insurance only, since its rule
+leaves out health programs paid from general revenue rather than payroll
+taxes. Industry sectors come from SIC codes grouped by
+us (`SIC_SECTORS` in `scripts/flag_overlaps.py`). As of December 18, 2026,
+16,728 of 57,067 stock trades (29%) cannot be flagged: 6,459 (11%) could not
+be matched to an SEC company, and 10,269 (18%) are outside the 100 largest
+companies and have SIC codes outside every group (retail, consumer goods,
+restaurants, machinery). Health care is two sectors. Drugs and medical
+devices (SIC 2833 to 2836, 3841 to 3851, 5047, 5122) are matched to the
+agriculture spending subcommittees, which fund the FDA, and not to the Labor,
+Health and Human Services subcommittees, whose bill leaves out the FDA. Health
+services and insurance (health insurers, SIC 6324; drugstores, 5912;
+hospitals, doctors and labs, 8000 to 8099) are matched to Labor, Health and
+Human Services. Other insurers (SIC 6300 to 6499) are Insurance, which House
 Financial Services and the Financial Services appropriations subcommittees
 cover and Senate Banking does not (its rule lists deposit insurance only).
 
@@ -293,6 +304,83 @@ commerce; the intellectual property and internet subcommittees are. The
 Transportation and HUD appropriations subcommittees cover Transportation and
 Construction, not Real estate, because the Real estate sector holds every
 REIT, not housing alone.
+
+## Committees for the 100 largest companies (our research)
+
+**What it is.** For each of the 100 largest US companies by market value, a
+list of the committees and subcommittees that oversee it, researched and
+sourced one company at a time (`data/committees/company_rules.csv`, one row
+per match). These lists replace the industry rule for these companies' stock.
+`data/committees/company_list.csv` gives the companies, their SEC CIK numbers
+and the annual report (10-K) used; `data/committees/company_rejected.csv`
+gives the committees considered and not matched, with the reason.
+
+**Where it comes from.** The company list is the US list at
+companiesmarketcap.com, read December 18, 2026, skipping two private companies
+(SpaceX and Anthropic). Each company's most recent 10-K gives its main lines
+of business and regulators. The committee rules are House Rule X and Senate
+Rule XXV, the committees' own subcommittee jurisdiction statements, and the
+House and Senate appropriations subcommittee jurisdiction lists. Hearings,
+reports and investigations come from govinfo.gov, congress.gov and committee
+websites. FTC and CPSC actions come from ftc.gov and cpsc.gov. Drugs selected
+for Medicare price negotiation come from cms.gov and each company's 10-K.
+Every row links its sources, and each flag in the viz links to the sources
+of the match behind it. A flag from the industry rule links to the House or
+Senate rules the mapping is drawn from.
+
+**Coverage.** 100 companies; 575 committee matches, 493 on jurisdiction
+and 82 on oversight of the company itself. 16,198 of 57,067 stock trades
+counted (28%) are in these companies.
+
+**How a match is made.** Each row rests on one of two grounds.
+- *Jurisdiction*: a written rule names a subject that is one of the company's
+  main lines of business, or names its main regulator. Broad clauses that fit
+  every company (interstate commerce, taxes, antitrust, patents) do not count.
+  An appropriations subcommittee counts only if it funds the company's main
+  regulator or a major customer named in the 10-K.
+- *Company oversight*: a hearing, investigation, subpoena or report about the
+  company, from 2013 on. A hearing or report about a named group of five
+  companies or fewer counts, as a weaker match. A letter counts only if the
+  committee followed it with a hearing or report; letters from single members
+  or from the minority party do not count.
+
+Rules applied to every company (accepted December 18, 2026):
+1. A jurisdiction match counts for every member of the full committee, and
+   for the subcommittees it names. Appropriations counts only by subcommittee.
+   Oversight of a company counts only for the panel that held it.
+2. Oversight of a company counts from the start of the Congress in which it
+   happened, onward. It does not reach back to earlier trades.
+3. Each match is graded strong or weaker. Weaker matches are kept and are
+   labeled "weaker match" on the flag.
+4. The consumer protection subcommittees (House Energy and Commerce, Senate
+   Commerce) count only for companies the FTC or CPSC took action against: a
+   lawsuit, complaint, settlement, consent order or civil penalty, from 2013
+   on, including merger orders. The spending subcommittees that fund the FTC
+   and CPSC count only where, in addition, the 10-K names the FTC or CPSC as a
+   main regulator (Amazon, Meta, Procter & Gamble). An action against a
+   business the company bought later is not counted.
+5. A committee that oversees a company's customers does not count (for
+   example, utilities that buy power plant equipment).
+6. Export controls (House Foreign Affairs, Senate Banking) count only where
+   the 10-K ties them to the company's main products or a large share of
+   revenue, not where it lists them as a general risk.
+7. For drug makers, the Ways and Means health subcommittee and Senate Finance
+   count, as weaker matches, only where the 10-K names a drug selected for
+   Medicare price negotiation, from the date CMS selected it.
+8. Senate Banking is not matched to insurers.
+9. Senate Homeland Security is matched to the cybersecurity companies
+   (Palo Alto Networks, CrowdStrike, Fortinet, Cloudflare), as the industry
+   rule does for cybersecurity.
+
+**Known quirks.** The market value list shows no "as of" date and may lag
+current prices; it was not checked against a second dated source. A company
+is matched by CIK, so a trade in a company the SEC files under a different CIK
+(an older registrant, a holding company) is matched only when that CIK is
+listed. GE's matches are split by period, before and after its 2023 and 2024
+spinoffs. Searches for hearings used govinfo.gov, congress.gov and committee
+sites; a hearing not indexed there may be missing. Older subcommittee
+jurisdiction statements (before the 118th Congress) were not all read; the
+subcommittee names in each row cover the names used since 2013.
 
 # Method
 
@@ -322,9 +410,12 @@ REIT, not housing alone.
    learns of the trade and no more than 45 days from the trade (5 U.S.C.
    13105(l)); a late fee of $200 applies past 30 days after the deadline and
    can be waived. Filings do not say whether a fee was paid.
-4. **Flags.** A trade is flagged when it is a single-company stock, its
-   company's industry is on the list for a committee or subcommittee the
-   member sat on at the time of the trade (`scripts/national/flags.py`). Funds
+4. **Flags.** A trade is flagged when it is a single-company stock and a
+   committee or subcommittee the member sat on at the time of the trade
+   oversees it (`scripts/national/flags.py`). For the 100 largest companies,
+   that means the company's own list (`company_rules.csv`); for every other
+   stock, its industry is on the committee's list
+   (`committee_sector_rules.csv`). Funds
    are never flagged, even funds that invest in one industry. A flag is an
    overlap between a trade and a committee's subject, not a finding that a
    member broke a rule or used inside information.
