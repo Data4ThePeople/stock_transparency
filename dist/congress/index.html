@@ -1580,9 +1580,9 @@ const DATA = {"asof":"2026-12-15","assets":["Telefonos de Mexico SA de CV Shares
     if (it.tr.length > 6) tip.appendChild(h('div', { class: 'd4-note' }, `and ${it.tr.length - 6} more trades`));
     for (const k of it.k8) tip.appendChild(h('div', { class: 'row k8' }, `8-K filing: ${k[1]}`));
     for (const k of it.ev) {
-      let host = ''; try { host = new URL(k[3]).hostname.replace(/^www\./, ''); } catch (e) {}
+      const hosts = k[3].split(' | ').map(u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; } });
       tip.appendChild(h('div', { class: 'row ev' }, k[1]));
-      tip.appendChild(h('div', { class: 'd4-note' }, `Source: ${host}`));
+      tip.appendChild(h('div', { class: 'd4-note' }, `${hosts.length > 1 ? 'Sources' : 'Source'}: ${hosts.join(', ')}`));
     }
     tip.classList.add('on');
     const bw = coBox.clientWidth, tw = tip.offsetWidth, th = tip.offsetHeight;
@@ -1676,8 +1676,14 @@ const DATA = {"asof":"2026-12-15","assets":["Telefonos de Mexico SA de CV Shares
     table(document.getElementById('co-events'), ['Date', 'Kind', 'What', 'Source'],
       evRows.filter(r => !yr || r[0].startsWith(String(yr))).sort((p, q) => p[0] < q[0] ? 1 : -1).map(r => {
         const w = h('span'); w.appendChild(h('b', null, r[2])); if (r[3]) w.appendChild(h('div', { class: 'muted' }, r[3]));
-        let host = r[4]; try { host = new URL(r[4]).hostname.replace(/^www\./, ''); } catch (e) {}
-        return { cells: [r[0], r[1], w, h('a', { href: r[4], target: '_blank', rel: 'noopener' }, host)], num: [0] };
+        // An event can rest on more than one source, separated by " | "
+        const src = h('span');
+        r[4].split(' | ').forEach((u, i) => {
+          let host = u; try { host = new URL(u).hostname.replace(/^www\./, ''); } catch (e) {}
+          if (i) src.appendChild(document.createTextNode(', '));
+          src.appendChild(h('a', { href: u, target: '_blank', rel: 'noopener' }, host));
+        });
+        return { cells: [r[0], r[1], w, src], num: [0] };
       }));
   }
 

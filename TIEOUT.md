@@ -188,3 +188,17 @@ government sources linked in each row of `data/company/events/`; each date
 was checked against at least one news report. The viz checker ran at 360,
 600, 780 and 1100 pixels for Exxon 2026 and XLE 2025, with the same known
 warnings as above.
+
+## Iran events: fresh-agent tie-out and "why" check (December 29, 2026)
+
+A fresh agent checked all 29 events against the web: every date held. It
+found one wrong order of events (November 2: Brent fell during the day;
+the Qeshm strike was reported after the close), one wrong count (August 24:
+Treasury says "over 60," not "nearly 60"), two times no source confirms
+(April 17, June 14; dropped), two confidence levels too high under the
+method (April 15, May 7; now medium) and "up to $7 billion" (now "about").
+A second fresh agent's "why" check flagged rows missing a cause or the other
+side's account. Each was researched, the source text saved and the quotes
+checked word for word; Eric accepted all 30 edits. One event was added
+(March 2, 2026: Iran declares the Strait of Hormuz closed), for 30 in all.
+

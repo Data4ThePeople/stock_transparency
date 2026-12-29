@@ -452,14 +452,19 @@ subcommittee names in each row cover the names used since 2013.
 - **Nvidia:** 21 events, December 2021 to December 2026; 16 high
   confidence, 5 medium. None from 2013 to 2020 was found that was about
   Nvidia alone and large enough to include.
-- **Exxon Mobil and the energy fund XLE:** the same 29 events about Iran and
-  the Iran war, February 2025 to December 2026, each with the time of day
-  where reported (before or after market hours). Three are news reports, not
+- **Exxon Mobil and the energy fund XLE:** the same 30 events about Iran and
+  the Iran war, February 2025 to December 2026. Each says whether it came
+  before or after market hours where a source reports the time, and an event
+  can link more than one source. Where a claim comes from one side (the US
+  or Iran), the description says who made it, and gives the other side's
+  response where one was reported. Three are news reports, not
   announcements: reports of large oil futures trades placed minutes before
   Trump's posts (March 24, 2026), and of regulators reviewing them (April 15
-  and May 7, 2026). Those reports concern oil futures traders; none names a
-  member of Congress. A wider list of oil-market and Exxon events was
-  researched but is not shown yet.
+  and May 7, 2026). Those reports concern oil futures traders; each of the
+  three says that no member of Congress is named, and no trader had been
+  named or charged as of December 2026. The April 15 and May 7 reports rest
+  on unnamed sources, so they are rated medium. A wider list of oil-market
+  and Exxon events was researched but is not shown yet.
 
 # Method
 
