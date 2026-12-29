@@ -143,3 +143,15 @@ Senate Intelligence (22) and Senate Aging (2) had linked to the Senate rules,
 which do not cover those committees; they now link to S. Res. 400 and to the
 Aging committee's founding resolution, as reprinted in the Congressional
 Record.
+
+
+## Two judgment calls reversed (December 29, 2026)
+
+Eric accepted four recommendations on judgment calls. Two keep the method as
+it was: Medicare drug price matches start on the date Medicare picked the
+drug, and FTC and CPSC matches apply in all years. Two change it. J&J's two
+FTC rows were dropped; they rested only on the 2017 Integra merger order, in
+which J&J was the seller. GE's six Armed Services and defense spending rows
+now apply from 2013, not 2024. Flagged trades went from 5,966 to 6,023: 64
+trades gained a flag (all GE) and 7 J&J trades lost their only flag. Members
+with a flag stay at 159. Ohio flags are unchanged. `tieout.py` passes.

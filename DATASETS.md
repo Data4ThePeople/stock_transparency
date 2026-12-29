@@ -373,7 +373,9 @@ Rules applied to every company (accepted December 18, 2026):
 4. The consumer protection subcommittees (House Energy and Commerce, Senate
    Commerce) count only for companies the FTC or CPSC took action against: a
    lawsuit, complaint, settlement, consent order or civil penalty, from 2013
-   on, including merger orders. The spending subcommittees that fund the FTC
+   on, including merger orders where the company was the buyer or the target.
+   A company that only sold a business to the merging buyer does not count.
+   The spending subcommittees that fund the FTC
    and CPSC count only where, in addition, the 10-K names the FTC or CPSC as a
    main regulator (Amazon, Meta, Procter & Gamble). An action against a
    business the company bought later is not counted.
@@ -394,8 +396,8 @@ Rules applied to every company (accepted December 18, 2026):
 current prices; it was not checked against a second dated source. A company
 is matched by CIK, so a trade in a company the SEC files under a different CIK
 (an older registrant, a holding company) is matched only when that CIK is
-listed. GE's matches are split by period, before and after its 2023 and 2024
-spinoffs. Searches for hearings used govinfo.gov, congress.gov and committee
+listed. GE's health care and finance matches end when it left those
+businesses; its jet engine and defense matches apply in all years. Searches for hearings used govinfo.gov, congress.gov and committee
 sites; a hearing not indexed there may be missing. Older subcommittee
 jurisdiction statements (before the 118th Congress) were not all read; the
 subcommittee names in each row cover the names used since 2013.
