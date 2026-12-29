@@ -474,6 +474,9 @@ svg text { font-family: var(--d4-font-body); }
 .tblwrap td, .tblwrap th { text-align: left; white-space: normal; vertical-align: top; }
 .tblwrap td.num { white-space: nowrap; }
 .tblwrap tr.flagged td { background: #fdf3ea; }
+.tblwrap tr.cur td { background: var(--d4-accent-subtle); }
+.yearpick { display: inline-flex; align-items: center; gap: 6px; }
+.yearpick .d4-button:disabled { color: var(--d4-text-muted); cursor: default; text-decoration: none; }
 .tblwrap .why { color: var(--d4-s7-text); font-weight: 600; }
 .tblwrap .muted { color: var(--d4-text-muted); font-size: 13px; }
 .empty { color: var(--d4-text-muted); font-size: 14px; margin: 0; padding: 12px 4px; }
@@ -560,7 +563,11 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
   <div class="mode" id="mode-company" hidden>
     <div class="d4-controls">
       <select class="d4-menu" id="co" aria-label="Company"></select>
-      <select class="d4-menu" id="period" aria-label="Years shown"><option value="">2013 to now</option></select>
+      <span class="yearpick">
+        <button class="d4-button" id="yr-prev" aria-label="Previous year">‹ Previous</button>
+        <select class="d4-menu" id="period" aria-label="Year shown"></select>
+        <button class="d4-button" id="yr-next" aria-label="Next year">Next ›</button>
+      </span>
       <div class="d4-seg" role="radiogroup" aria-label="Which trades">
         <label><input type="radio" name="ctr" value="all" checked>All trades</label>
         <label><input type="radio" name="ctr" value="flag">Flagged</label>
@@ -1277,7 +1284,7 @@ const DATA = {"asof":"2026-12-15","assets":["Telefonos de Mexico SA de CV Shares
       set('mode', mode, 'member');
       for (const k of ['co', 'period', 'ctr', 'mv', 'k8', 'ev']) u.searchParams.delete(k);
       if (mode === 'company') {
-        set('co', CO.t, DATA.cos.length ? DATA.cos[0].t : ''); set('period', CO.period); set('ctr', CO.ctr, 'all');
+        set('co', CO.t, DATA.cos.length ? DATA.cos[0].t : ''); set('period', CO.period, LASTY); set('ctr', CO.ctr, 'all');
         for (const k of ['mv', 'k8', 'ev']) if (!CO[k]) u.searchParams.set(k, '0');
       }
       history.replaceState(null, '', u);
@@ -1286,7 +1293,9 @@ const DATA = {"asof":"2026-12-15","assets":["Telefonos de Mexico SA de CV Shares
 
   // ==== Company view: a stock's price with every member trade, filings, events and unusual moves
   let mode = 'member';
-  const CO = { files: {}, t: DATA.cos.length ? DATA.cos[0].t : '', period: '', ctr: 'all', mv: true, k8: true, ev: true, focus: -1, pts: [] };
+  // One year at a time: every year at once is too crowded to read. Opens on the latest year.
+  const LASTY = DATA.asof.slice(0, 4);
+  const CO = { files: {}, t: DATA.cos.length ? DATA.cos[0].t : '', period: LASTY, ctr: 'all', mv: true, k8: true, ev: true, focus: -1, pts: [] };
   const coSel = document.getElementById('co'), perSel = document.getElementById('period');
   for (const c of DATA.cos) coSel.appendChild(h('option', { value: c.t }, `${c.n} (${c.t})`));
   for (let y = +DATA.asof.slice(0, 4); y >= 2013; y--) perSel.appendChild(h('option', { value: String(y) }, String(y)));
@@ -1571,8 +1580,10 @@ const DATA = {"asof":"2026-12-15","assets":["Telefonos de Mexico SA de CV Shares
     const name = D.n;
     // Unusual moves, newest first, with trades in the 30 days before each
     const yr = CO.period ? +CO.period : 0;
-    const moves = D.ab.filter(a => a.length > 4 && (!yr || iso(dayMs(a[0])).startsWith(String(yr)))).reverse();
-    document.getElementById('co-moves-note').textContent = `${N(moves.length)} ${pl(moves.length, 'day', 'days')}${yr ? ' in ' + yr : ' since 2013'} when ${name} moved at least ${D.threshold} times its usual gap from the market. "Typical" is the trades in the year before the 30 days, scaled to 30 days.${CO.ctr === 'flag' ? ' Flagged trades only.' : ''}`;
+    // Every year's moves, so patterns across years show; the year on the chart is shaded
+    const moves = D.ab.filter(a => a.length > 4).reverse();
+    const nYr = moves.filter(a => iso(dayMs(a[0])).startsWith(String(yr))).length;
+    document.getElementById('co-moves-note').textContent = `${N(moves.length)} ${pl(moves.length, 'day', 'days')} since 2013 when ${name} moved at least ${D.threshold} times its usual gap from the market; ${nYr ? `the ${N(nYr)} in ${yr} ${pl(nYr, 'is', 'are')} shaded` : `none in ${yr}`}. Click a date to see it on the chart. "Typical" is the trades in the year before the 30 days, scaled to 30 days.${CO.ctr === 'flag' ? ' Flagged trades only.' : ''}`;
     table(document.getElementById('co-moves'), ['Date', 'Move beyond the market', 'Trades in the 30 days before', 'Typical 30 days', 'Members who traded then'],
       moves.map(a => {
         const ms = dayMs(a[0]), w0 = ms - D.before * DAY, b0 = w0 - 365 * DAY;
@@ -1580,10 +1591,10 @@ const DATA = {"asof":"2026-12-15","assets":["Telefonos de Mexico SA de CV Shares
         const base = tr.filter(x2 => { const t = parse(x2.t.d); return t >= b0 && t < w0; }).length * D.before / 365;
         const nb = win.filter(x2 => isBuy(x2.t)).length, ns = win.filter(x2 => isSell(x2.t)).length;
         const db = h('button', { class: 'linkbtn' }, iso(ms));
-        db.addEventListener('click', () => { CO.period = iso(ms).slice(0, 4); perSel.value = CO.period; renderCo(true); writeURL(); const i = pxAt(D, ms); coSvg.focus(); showCoTip(i); });
+        db.addEventListener('click', () => { setYear(iso(ms).slice(0, 4)); const i = pxAt(D, ms); coSvg.focus(); showCoTip(i); });
         const mems = h('span');
         [...new Map(win.map(x2 => [x2.m.id, x2.m])).values()].forEach((m, j) => { if (j) mems.appendChild(document.createTextNode(', ')); mems.appendChild(memBtn(m)); });
-        return { cells: [db, `${sgn(a[1])} (stock ${sgn(a[2])}, S&P 500 ${sgn(a[3])})`, win.length ? `${N(win.length)}: ${N(nb)} ${pl(nb, 'purchase', 'purchases')}, ${N(ns)} ${pl(ns, 'sale', 'sales')}` : '0', base.toFixed(1), mems], num: [0, 3] };
+        return { cls: iso(ms).startsWith(String(yr)) ? 'cur' : '', cells: [db, `${sgn(a[1])} (stock ${sgn(a[2])}, S&P 500 ${sgn(a[3])})`, win.length ? `${N(win.length)}: ${N(nb)} ${pl(nb, 'purchase', 'purchases')}, ${N(ns)} ${pl(ns, 'sale', 'sales')}` : '0', base.toFixed(1), mems], num: [0, 3] };
       }));
     // Members who traded the company
     const by = new Map();
@@ -1621,7 +1632,7 @@ const DATA = {"asof":"2026-12-15","assets":["Telefonos de Mexico SA de CV Shares
     writeURL();
   }
   function goCompany(t) {
-    CO.t = t; coSel.value = t; CO.period = ''; perSel.value = '';
+    CO.t = t; coSel.value = t; CO.period = LASTY; perSel.value = LASTY; yearButtons();
     setMode('company');
     if (!framed) window.scrollTo(0, 0); else document.getElementById('mode-company').scrollTop = 0;
   }
@@ -1634,7 +1645,14 @@ const DATA = {"asof":"2026-12-15","assets":["Telefonos de Mexico SA de CV Shares
   }
   for (const r of document.querySelectorAll('input[name=mode]')) r.addEventListener('change', () => setMode(r.value));
   coSel.addEventListener('change', () => { CO.t = coSel.value; hideCoTip(); loadCo(); writeURL(); });
-  perSel.addEventListener('change', () => { CO.period = perSel.value; hideCoTip(); renderCo(true); writeURL(); });
+  function yearButtons() {
+    document.getElementById('yr-prev').disabled = +CO.period <= 2013;
+    document.getElementById('yr-next').disabled = CO.period >= LASTY;
+  }
+  function setYear(y) { CO.period = String(y); perSel.value = CO.period; yearButtons(); hideCoTip(); renderCo(true); writeURL(); }
+  perSel.addEventListener('change', () => setYear(perSel.value));
+  document.getElementById('yr-prev').addEventListener('click', () => { if (+CO.period > 2013) setYear(+CO.period - 1); });
+  document.getElementById('yr-next').addEventListener('click', () => { if (CO.period < LASTY) setYear(+CO.period + 1); });
   for (const r of document.querySelectorAll('input[name=ctr]')) r.addEventListener('change', () => { CO.ctr = r.value; hideCoTip(); renderCo(true); writeURL(); });
   for (const k of ['mv', 'k8', 'ev']) document.getElementById('lay-' + k).addEventListener('change', e => { CO[k] = e.target.checked; hideCoTip(); renderCo(true); writeURL(); });
   document.addEventListener('pointerdown', e => { if (!coSvg.contains(e.target)) hideCoTip(); });
@@ -1655,7 +1673,7 @@ const DATA = {"asof":"2026-12-15","assets":["Telefonos de Mexico SA de CV Shares
     if (q.get('ctr') === 'flag') CO.ctr = 'flag';
     for (const k of ['mv', 'k8', 'ev']) if (q.get(k) === '0') CO[k] = false;
   } catch (e) {}
-  coSel.value = CO.t; perSel.value = CO.period;
+  coSel.value = CO.t; perSel.value = CO.period; yearButtons();
   document.querySelector(`input[name=ctr][value="${CO.ctr}"]`).checked = true;
   for (const k of ['mv', 'k8', 'ev']) document.getElementById('lay-' + k).checked = CO[k];
   for (const id of toOpen) { const m = DATA.members.find(m => m.id === id); if (m) row(m).open = true; }
