@@ -195,13 +195,16 @@ def company_hit(rules, com, sub, day):
     return ok[0] if ok else None
 
 
-# The written rules the industry mapping is drawn from, linked from each industry-rule flag.
+# The written rules the industry mapping is drawn from, linked from each industry-rule flag. Each
+# committee's link opens at its own clause (data/committees/committee_rule_links.csv); a committee
+# not listed there gets the whole House or Senate rules.
 HOUSE_RULES = "https://rules.house.gov/sites/evo-subsites/rules.house.gov/files/documents/houserules119thupdated.pdf"
-SENATE_RULES = "https://www.rules.senate.gov/rules-of-the-senate"
+SENATE_RULES = "https://www.rules.senate.gov/download/the-rules-of-the-senate-117th"
+RULE_LINKS = {r["committee"]: r["url"] for r in csv.DictReader(open(f"{ROOT}/data/committees/committee_rule_links.csv"))}
 
 
 def rule_sources(committee):
-    return SENATE_RULES if committee.startswith("Senate") else HOUSE_RULES
+    return RULE_LINKS.get(committee) or (SENATE_RULES if committee.startswith("Senate") else HOUSE_RULES)
 
 
 def company_why(r):

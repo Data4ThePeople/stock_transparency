@@ -124,3 +124,22 @@ cut short by spaces or an apostrophe or had moved (now fixed). Of
 the 30 links added for FTC and CPSC actions, ftc.gov and cpsc.gov refuse
 scripted requests; seven ftc.gov links checked by hand all loaded.
 
+
+## Links to the page or passage (December 21, 2026)
+
+Source links now open at the page or passage a decision rests on, where we
+could place one. Flag counts do not change: 5,966 flagged trades, 159 members
+with a flag; `tieout.py` passes. Of 10,004 source links on flags, 6,386 open
+at a PDF page, 969 at a highlighted phrase on a web page, and 2,649 stay plain.
+Each of the 52 distinct web page phrase links outside sec.gov was opened in
+headless Chrome: 46 passed a scripted check that the phrase is on screen, and
+the other 6 were checked by screenshot, where 5 landed on the phrase and 1 did
+not scroll (an Oversight Committee press release), so it was made plain. The
+9 sec.gov annual report links could not be opened in a script (the SEC blocks
+headless browsers); each phrase was confirmed to appear once in the filing's
+text. Senate rules links moved from the rules.senate.gov web page, whose text
+sits in collapsed sections, to the same site's PDF of the rules. Flags for
+Senate Intelligence (22) and Senate Aging (2) had linked to the Senate rules,
+which do not cover those committees; they now link to S. Res. 400 and to the
+Aging committee's founding resolution, as reprinted in the Congressional
+Record.

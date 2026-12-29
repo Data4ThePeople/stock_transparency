@@ -133,7 +133,7 @@ html.embed .list { flex: 1 1 auto; min-height: 0; overflow: auto; }
     researched and sourced one company at a time, from the committees' written
     rules and from hearings, investigations and reports on the company. Matches
     the evidence supports less strongly are labeled "weaker match." Each flag
-    links to the documents it rests on. Every other stock gets an industry from
+    links to the documents it rests on, opening at the page or passage where we could. Every other stock gets an industry from
     the company's SEC industry code. Funds whose names name a single
     industry, such as a health care ETF, are labeled with it but not flagged.
     Bonds, real estate the member owns directly and private businesses are not
@@ -183,7 +183,8 @@ html.embed .list { flex: 1 1 auto; min-height: 0; overflow: auto; }
     urls.forEach((u, i) => {
       let host = u; try { host = new URL(u).hostname.replace(/^www\./, ''); } catch (e) {}
       if (i) d.appendChild(document.createTextNode(', '));
-      d.appendChild(h('a', { href: u, target: '_blank', rel: 'noopener' }, host));
+      const pg = /#page=(\d+)/.exec(u);   // a PDF link opens at the page the decision rests on
+      d.appendChild(h('a', { href: u, target: '_blank', rel: 'noopener' }, host + (pg ? ', page ' + pg[1] : '')));
     });
     return d;
   }

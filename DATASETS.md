@@ -325,8 +325,26 @@ reports and investigations come from govinfo.gov, congress.gov and committee
 websites. FTC and CPSC actions come from ftc.gov and cpsc.gov. Drugs selected
 for Medicare price negotiation come from cms.gov and each company's 10-K.
 Every row links its sources, and each flag in the viz links to the sources
-of the match behind it. A flag from the industry rule links to the House or
-Senate rules the mapping is drawn from.
+of the match behind it. A flag from the industry rule links to the committee's
+own clause in the House or Senate rules the mapping is drawn from
+(`data/committees/committee_rule_links.csv`): House Rule X, the Senate rules
+PDF from rules.senate.gov (Rule XXV), S. Res. 400 for Senate Intelligence,
+and the committee's founding resolution, as reprinted in the Congressional
+Record, for Senate Aging.
+
+**Links to the page or passage.** Where we could, a source link opens at the
+spot the decision rests on. A PDF link ends in `#page=N` and opens at that
+page; a web page link ends in a text fragment (`#:~:text=...`) that scrolls to
+a quoted phrase and highlights it. To place them, we downloaded each source,
+found the evidence quoted in the row (or, failing that, the subcommittee's
+name, the drug named for Medicare negotiation, or the committee's own clause),
+and kept a phrase of 3 to 10 words that appears only once on the page. Each
+web page link was opened in Chrome to confirm it lands on the phrase. A link
+stays plain when the page is short, when the spot is already at the top, when
+the site blocks automated reading (ftc.gov, webharvest.gov), or when the text
+sits behind a menu that a link cannot open (Senate Appropriations subcommittee
+pages). Older browsers and some phone browsers ignore the page or phrase and
+open the document at the top.
 
 **Coverage.** 100 companies; 575 committee matches, 493 on jurisdiction
 and 82 on oversight of the company itself. 16,198 of 57,067 stock trades
