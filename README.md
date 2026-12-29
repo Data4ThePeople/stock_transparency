@@ -2,7 +2,9 @@
 
 Trades disclosed by members of Congress, pulled from House and Senate
 financial disclosure filings, with each member's committee seats and a flag
-for trades in companies and industries their committees oversee. Covers every senator and
+for trades in companies and industries their committees oversee. A company
+view shows one company's stock price with every member trade in it, its 8-K
+filings, outside events and unusual moves in the stock. Covers every senator and
 representative from the 50 states who served in the 119th Congress, with a
 closer look at Ohio's delegation and Rep. Joyce Beatty (OH-03).
 
@@ -34,6 +36,12 @@ Run in this order:
 - `../fetch_sectors.py output/national/trades.csv.gz data/sectors/stock_sic_national.csv`:
   SEC industry codes for every traded company.
 - `flags.py`: committee overlap flags (`output/national/overlaps.csv`).
+- `../company/fetch_prices.py`, `../company/fetch_8k.py` and
+  `../company/build_company.py`: the company view. For each company in
+  `data/company/companies.csv` (Nvidia so far): daily prices, 8-K filings,
+  outside events (`data/company/events/`), unusual moves in the stock and the
+  member trades before them (`dist/congress/company/<TICKER>.json`,
+  `output/company/<TICKER>_moves.csv`).
 - `build_viz.py` and `build_still.py`: `dist/congress/index.html` and its still
   picture `dist/congress/congress-trades.png`.
 
@@ -102,7 +110,9 @@ Run in this order:
 ```bash
 for s in roster house_fetch senate_fetch committees build; do python3 scripts/national/$s.py; done
 python3 scripts/fetch_sectors.py output/national/trades.csv.gz data/sectors/stock_sic_national.csv
-python3 scripts/national/flags.py && python3 scripts/national/build_viz.py && python3 scripts/national/build_still.py
+python3 scripts/company/fetch_prices.py && python3 scripts/company/fetch_8k.py
+python3 scripts/national/flags.py && python3 scripts/company/build_company.py
+python3 scripts/national/build_viz.py && python3 scripts/national/build_still.py
 python3 scripts/build_delegation.py              # Ohio House delegation
 python3 scripts/fetch_committees.py              # committee seats
 python3 scripts/fetch_sectors.py                 # company industries (SEC)

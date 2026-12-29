@@ -402,6 +402,57 @@ sites; a hearing not indexed there may be missing. Older subcommittee
 jurisdiction statements (before the 118th Congress) were not all read; the
 subcommittee names in each row cover the names used since 2013.
 
+## Stock prices (Yahoo Finance)
+
+- **What:** daily closing prices for each company in the company view and
+  for SPY, a fund that tracks the S&P 500, from January 2012.
+- **Where:** Yahoo Finance's public chart service, read by
+  `scripts/company/fetch_prices.py` into `data/company/prices/<TICKER>.csv`.
+  Pulled December 29, 2026; the current day is dropped, since its price is
+  not final until the market closes.
+- **Fields:** `close` is adjusted for stock splits, the price a reader sees
+  on a stock chart; `adj_close` is also adjusted for dividends and is used
+  for daily returns.
+- **Checks:** SPY's daily moves were compared with the Federal Reserve's
+  S&P 500 index series (FRED `SP500`, 2,511 days from December 2016): the
+  typical gap was 0.03 percentage points, and the largest gaps were on days of
+  sharp swings (March 2020, April 2025), when the fund's and the index's
+  closing prices are set at slightly different moments. Nvidia's own prices
+  have no second full source yet: Stooq and Nasdaq block scripted downloads.
+  Its 17.0% drop on January 27, 2025 matches the drop given in news reports
+  of that day.
+
+## Company filings (SEC 8-K)
+
+- **What:** each company's 8-K reports, which companies file within four
+  business days of events they judge important to investors: results,
+  executive changes, major agreements, shareholder votes and other events.
+- **Where:** the company's SEC filing index (data.sec.gov submissions) and
+  each filing's main document, read by `scripts/company/fetch_8k.py` into
+  `data/company/8k/<TICKER>.csv`. Requests carry a contact address, as the
+  SEC asks.
+- **Fields:** the label comes from the filing's item numbers in plain words
+  ("2.02" is "Quarterly or yearly results"); item 9.01 (exhibits) is not
+  counted as an event. The summary is the first sentences of the first item,
+  cut at about 240 characters. A filing that only points to an exhibit has no
+  summary.
+
+## Outside events (our research)
+
+- **What:** events outside the company that bear on its stock, such as
+  export rules, antitrust actions and announcements by the President. Not
+  the company's own results or product news, which are in its 8-K filings.
+- **Where:** `data/company/events/<TICKER>.csv`, researched one event at a
+  time, with a source link for each. Government sources (Federal Register,
+  Commerce Department, White House, FTC) or the company's own 8-K are used
+  where they exist; otherwise a news report.
+- **Fields:** date the event became public, label, one-sentence description,
+  source link and type, and confidence. Medium confidence means the date or
+  the fact rests on one report or on unnamed sources.
+- **Nvidia:** 21 events, December 2021 to December 2026; 16 high
+  confidence, 5 medium. None from 2013 to 2020 was found that was about
+  Nvidia alone and large enough to include.
+
 # Method
 
 1. **Trades.** House and Senate filings are parsed into one list
@@ -443,3 +494,24 @@ subcommittee names in each row cover the names used since 2013.
    office. Average size and total value are ranges: the sum of the low ends
    and the sum of the high ends. A range with no top makes the result "or
    more."
+6. **Company view.** A trade is in a company when its asset name matches the
+   company's name pattern (`data/company/companies.csv`; for Nvidia, "nvidia,"
+   "nvdia" or the ticker "NVDA") or, for stock, when its SEC company number
+   is the company's (`scripts/company/match.py`). Funds are never matched.
+   Options are trades with the filer's option code or the words put, call or
+   option in the name or description; the kind (call, put) comes from those
+   words. The view uses the same trades as the member view: in office, dated
+   2013 through the latest filing.
+7. **Unusual moves** (`scripts/company/build_company.py`). For each trading
+   day, the stock's return is compared with what its relation to the market
+   over the previous 250 trading days predicts: a straight-line fit of the
+   stock's daily return on SPY's (a market model). The difference is the
+   abnormal return. A day is an unusual move when it is at least 4 times the
+   standard deviation of the differences over those 250 days. For Nvidia
+   that gives 26 days from 2013 to December 28, 2026. For each move, the view
+   counts member trades in the 30 calendar days before it and compares them
+   with a typical 30 days: trades in the 365 days before that window,
+   multiplied by 30/365. Trades before a move are not evidence that anyone
+   knew of it: amounts are ranges, a spouse or adviser may have made the
+   trade, and most trades became public weeks later. The count is a pointer
+   to look closer, not a test.

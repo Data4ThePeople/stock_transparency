@@ -123,6 +123,33 @@ html.embed .list { flex: 1 1 auto; min-height: 0; overflow: auto; }
 /* Short frames: the map gives its room to the list; the state menu still picks a state */
 html.embed .short .tiles, html.embed .short .maplegend { display: none; }
 html.embed .short .overview { grid-template-columns: 1fr; }
+/* Member view or company view */
+.modebar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 15px; font-weight: 600; }
+.mode[hidden] { display: none !important; }
+#mode-member { display: contents; }
+#mode-company { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+#mode-company > * { min-width: 0; max-width: 100%; }
+html.embed #mode-company { flex: 1 1 auto; min-height: 0; overflow: auto; }
+.co-sum { margin: 0; font-size: 15px; }
+.co-sum b { font-weight: 700; }
+.co-sum .fl { color: var(--d4-s7-text); font-weight: 600; }
+.legend .opt { color: var(--d4-text); }
+.legend .mv { color: var(--d4-text-muted); }
+.legend .ev { color: var(--d4-s5-text); }
+svg.cochart { display: block; width: 100%; overflow: visible; }
+svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset: 2px; }
+.cochart .ptitle { fill: var(--d4-text); font-size: 14px; font-weight: 600; }
+.cochart .mvlab { fill: var(--d4-text); font-size: 14px; font-weight: 600; }
+.sec-h { margin: 14px 0 0; font-size: 15px; font-weight: 600; }
+.sec-note { margin: 0; font-size: 14px; color: var(--d4-text-muted); }
+.d4-tooltip .ev { color: var(--d4-s5-text); font-weight: 600; }
+.d4-tooltip .k8 { color: var(--d4-text); }
+.d4-tooltip .mv { font-weight: 600; }
+.linkbtn { font: inherit; color: var(--d4-accent); background: none; border: 0; padding: 0; cursor: pointer; text-align: left; text-decoration: underline;
+  min-height: 32px; display: inline-flex; align-items: center; }
+@media (pointer: coarse) { .linkbtn { min-height: 44px; } }
+.linkbtn:hover { color: var(--d4-accent-hover); }
+.colink { font-size: 13px; }
 .draft { margin: 0; padding: 4px 10px; border-left: 4px solid var(--d4-s7); background: var(--d4-bg-subtle);
   font-size: 13px; line-height: 1.35; color: var(--d4-text); }
 </style>
@@ -132,9 +159,54 @@ html.embed .short .overview { grid-template-columns: 1fr; }
 <p class="draft" role="note"><strong>Draft:</strong> still being tested and checked for accuracy. Numbers may change.</p>
   <header class="page-only">
     <p class="d4-kicker">Members of Congress: disclosed trades and committee seats</p>
-    <p class="caption">Trades reported by every member of the 119th Congress while in office, January 2013 to <span id="cap-through"></span>. Pick a state or search a name, then click a member for details.</p>
+    <p class="caption" id="cap-member">Trades reported by every member of the 119th Congress while in office, January 2013 to <span id="cap-through"></span>. Pick a state or search a name, then click a member for details.</p>
+    <p class="caption" id="cap-company" hidden>A company's daily stock price with every trade members of Congress reported in it, the company's 8-K filings, outside events and unusual moves in the stock.</p>
   </header>
 
+  <div class="modebar">
+    <span id="mode-label">Look up by</span>
+    <div class="d4-seg" role="radiogroup" aria-labelledby="mode-label">
+      <label><input type="radio" name="mode" value="member" checked>Member of Congress</label>
+      <label><input type="radio" name="mode" value="company">Company</label>
+    </div>
+  </div>
+
+  <div class="mode" id="mode-company" hidden>
+    <div class="d4-controls">
+      <select class="d4-menu" id="co" aria-label="Company"></select>
+      <select class="d4-menu" id="period" aria-label="Years shown"><option value="">2013 to now</option></select>
+      <div class="d4-seg" role="radiogroup" aria-label="Which trades">
+        <label><input type="radio" name="ctr" value="all" checked>All trades</label>
+        <label><input type="radio" name="ctr" value="flag">Flagged</label>
+      </div>
+      <label class="d4-check"><input type="checkbox" id="lay-mv" checked>Unusual moves</label>
+      <label class="d4-check"><input type="checkbox" id="lay-k8" checked>8-K filings</label>
+      <label class="d4-check"><input type="checkbox" id="lay-ev" checked>Outside events</label>
+    </div>
+    <p class="co-sum" id="co-sum">Loading…</p>
+    <ul class="d4-legend legend" aria-label="Key">
+      <li class="buy">▲ Purchases</li>
+      <li class="sell">▼ Sales</li>
+      <li class="opt">△ Hollow: options</li>
+      <li class="flag">◯ Circled: their committee oversees the company</li>
+      <li class="mv">Gray band: unusual move</li>
+      <li class="ev">◆ Outside event</li>
+    </ul>
+    <div class="chartbox" id="co-box">
+      <svg class="cochart" id="co-svg" role="img" tabindex="0" aria-labelledby="co-desc"></svg>
+      <p id="co-desc" hidden></p>
+      <div class="d4-tooltip" id="co-tip" role="status" aria-live="polite"></div>
+    </div>
+    <p class="sec-h" id="co-moves-h">Unusual moves, and member trades in the 30 days before each</p>
+    <p class="sec-note" id="co-moves-note"></p>
+    <div class="tblwrap" id="co-moves"></div>
+    <p class="sec-h" id="co-mem-h">Members who traded</p>
+    <div class="tblwrap" id="co-members"></div>
+    <p class="sec-h">8-K filings and outside events</p>
+    <div class="tblwrap" id="co-events"></div>
+  </div>
+
+  <div class="mode" id="mode-member">
   <div class="top">
     <div class="d4-controls">
       <input class="search" id="q" type="search" placeholder="Search a name" aria-label="Search members by name">
@@ -175,9 +247,10 @@ html.embed .short .overview { grid-template-columns: 1fr; }
   </div>
 
   <div class="list" id="list"></div>
+  </div>
 
   <p class="d4-footer" id="footer">
-    <span>Built by <b>Data 4 The People</b>. Sources: House Clerk, Senate Office of Public Records, SEC, congress-legislators. <span id="through"></span></span>
+    <span>Built by <b>Data 4 The People</b>. Sources: House Clerk, Senate Office of Public Records, SEC, congress-legislators, Yahoo Finance. <span id="through"></span></span>
     <span class="links">
       <button class="d4-disclose" id="notes-btn" aria-expanded="false" aria-controls="notes">Notes and disclaimers</button>
       <a href="https://github.com/Data4ThePeople/stock_transparency#readme" target="_blank" rel="noopener">How we built this</a>
@@ -284,6 +357,34 @@ html.embed .short .overview { grid-template-columns: 1fr; }
     links open the Senate's site, which asks readers to accept its terms of use
     first.</p>
     <p>On the detail chart, arrow keys move from trade to trade when it has focus.</p>
+    <p><strong>The company view</strong> shows a company's daily closing stock
+    price, adjusted for stock splits, on a log scale, where equal steps up mean
+    equal percentage gains. Every trade members reported in the company is
+    marked on the day of the trade. Trades are matched by the company's name or
+    its SEC company number; funds are not included. Options are marked by the
+    filing's option code or the words put, call or option. A trade is circled
+    when a committee or subcommittee the member sat on that day oversees the
+    company, by the same rules as the member view.</p>
+    <p><strong>An unusual move</strong> is a day the stock moved much more
+    than the stock market would explain. For each day, we estimate how the
+    stock usually moves with the S&amp;P 500 (the SPY fund) over the previous
+    250 trading days, and compare the day's move with that. A day is marked
+    when the gap is at least 4 times the usual size of the gaps in those 250
+    days. Many unusual moves fall on the day after the company reports its
+    results. The count of trades in the 30 days before a move is compared with a
+    typical 30 days: the trades in the year before that window, scaled to 30
+    days. Trades before a move do not show that anyone knew about it ahead of
+    time. Trades are reported in dollar ranges, a trade can be made by a
+    spouse or an adviser, and most trades became public weeks later, when they
+    were filed.</p>
+    <p><strong>Company filings</strong> are 8-K reports to the SEC, which
+    companies file for events they judge important to investors. The label
+    comes from the filing's item numbers; the summary is the first sentences of
+    the filing. <strong>Outside events</strong>, such as export rules, were
+    researched one at a time; the list under the chart links to each
+    filing and each event's source. Prices are from Yahoo Finance;
+    daily moves in the SPY fund were checked against the Federal Reserve's
+    S&amp;P 500 series.</p>
   </div>
 </div>
 
@@ -394,7 +495,9 @@ html.embed .short .overview { grid-template-columns: 1fr; }
   const decode = m => m.dec || (m.dec = m.tr.map(r => ({
     d: iso(T0 + r[0] * DAY), t: TYPES[r[1]], a: DATA.assets[r[2]], c: CLASSES[r[3]], amt: DATA.amts[r[4]], lo: AMT_LO[r[4]],
     sec: DATA.secs[r[5]], basis: DATA.bases[r[6]], own: ['', 'SP', 'JT', 'DC'][r[7]], doc: DATA.docs[r[8]], late: r[9],
-    f: DATA.wl[r[10]].map(i => DATA.whys[i]), ptr: r[11] === 1, ocr: r[12] || '' })));
+    f: DATA.wl[r[10]].map(i => DATA.whys[i]), ptr: r[11] === 1, ocr: r[12] || '',
+    co: r.length > 13 ? r[13] : -1, opt: r[14] || 0 })));
+  const OPTS = ['', 'call option', 'put option', 'option'];
 
   const through = fmtDate(DATA.asof);
   document.getElementById('through').textContent = `Data through ${through}.`;
@@ -716,6 +819,12 @@ html.embed .short .overview { grid-template-columns: 1fr; }
       row.appendChild(h('td', null, t.t));
       const a = h('td', null, t.a); if (t.own) a.appendChild(h('div', { class: 'muted' }, { SP: 'Spouse', JT: 'Joint', DC: 'Dependent child' }[t.own]));
       if (t.ocr) a.appendChild(h('div', { class: 'muted' }, `From a scanned form, grade ${t.ocr}`));
+      if (t.opt) a.appendChild(h('div', { class: 'muted' }, OPTS[t.opt][0].toUpperCase() + OPTS[t.opt].slice(1)));
+      if (t.co >= 0) {
+        const b = h('button', { class: 'linkbtn colink' }, `See all trades in ${DATA.cos[t.co].n}`);
+        b.addEventListener('click', () => goCompany(DATA.cos[t.co].t));
+        a.appendChild(b);
+      }
       row.appendChild(a);
       row.appendChild(h('td', { class: 'num' }, t.amt));
       const sc = h('td', null, t.sec || ''); if (t.basis && t.sec) sc.appendChild(h('div', { class: 'muted' }, t.basis)); row.appendChild(sc);
@@ -779,9 +888,370 @@ html.embed .short .overview { grid-template-columns: 1fr; }
       const set = (k, v, def) => { if (v && v !== def) u.searchParams.set(k, v); else u.searchParams.delete(k); };
       set('q', ui.q); set('state', ui.state); set('ch', ui.ch); set('view', ui.view, 'all'); set('sort', ui.sort, 'trades');
       set('open', [...rows.values()].filter(s => s.open).map(s => s.m.id).join(','));
+      set('mode', mode, 'member');
+      for (const k of ['co', 'period', 'ctr', 'mv', 'k8', 'ev']) u.searchParams.delete(k);
+      if (mode === 'company') {
+        set('co', CO.t, DATA.cos.length ? DATA.cos[0].t : ''); set('period', CO.period); set('ctr', CO.ctr, 'all');
+        for (const k of ['mv', 'k8', 'ev']) if (!CO[k]) u.searchParams.set(k, '0');
+      }
       history.replaceState(null, '', u);
     } catch (e) {}
   }
+
+  // ==== Company view: a stock's price with every member trade, filings, events and unusual moves
+  let mode = 'member';
+  const CO = { files: {}, t: DATA.cos.length ? DATA.cos[0].t : '', period: '', ctr: 'all', mv: true, k8: true, ev: true, focus: -1, pts: [] };
+  const coSel = document.getElementById('co'), perSel = document.getElementById('period');
+  for (const c of DATA.cos) coSel.appendChild(h('option', { value: c.t }, `${c.n} (${c.t})`));
+  for (let y = +DATA.asof.slice(0, 4); y >= 2013; y--) perSel.appendChild(h('option', { value: String(y) }, String(y)));
+  const coSvg = document.getElementById('co-svg'), coTip = document.getElementById('co-tip'), coBox = document.getElementById('co-box');
+  const dayMs = d => T0 + d * DAY;
+  const usd = v => '$' + (v >= 1000 ? N(Math.round(v)) : v.toFixed(2));
+  const sgn = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1) + '%';
+  const coIdx = t => DATA.cos.findIndex(c => c.t === t);
+
+  // Every member trade in a company, oldest first
+  const coCache = {};
+  function coTrades(ci) {
+    if (coCache[ci]) return coCache[ci];
+    const out = [];
+    for (const m of DATA.members) {
+      const dec = decode(m);
+      m.tr.forEach((r, i) => { if (r.length > 13 && r[13] === ci) out.push({ m, t: dec[i] }); });
+    }
+    out.sort((a, b) => a.t.d < b.t.d ? -1 : a.t.d > b.t.d ? 1 : 0);
+    return (coCache[ci] = out);
+  }
+  const coShown = ci => coTrades(ci).filter(x => CO.ctr === 'all' || x.t.f.length);
+
+  function prep(t, d) {
+    d.pxMs = d.px.map(p => dayMs(p[0]));
+    d.abBy = new Map(d.ab.map(a => [a[0], a]));
+    CO.files[t] = d;
+  }
+  function loadCo() {
+    const t = CO.t;
+    if (!CO.files[t] && DATA.coPre && DATA.coPre[t]) prep(t, DATA.coPre[t]);
+    if (CO.files[t]) { renderCo(true); return; }
+    document.getElementById('co-sum').textContent = 'Loading…';
+    fetch(`company/${t}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+      prep(t, d);
+      if (CO.t === t && mode === 'company') renderCo(true);
+    }).catch(() => { document.getElementById('co-sum').textContent = 'The stock price file could not be loaded. Open this page from its web address, not from a saved copy.'; });
+  }
+
+  // Index of the last trading day on or before ms (or the first one after, if none)
+  function pxAt(D, ms) {
+    let lo = 0, hi = D.pxMs.length - 1;
+    if (ms < D.pxMs[0]) return 0;
+    while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (D.pxMs[mid] <= ms) lo = mid; else hi = mid - 1; }
+    return lo;
+  }
+
+  function logTicks(lo, hi, y, gap) {
+    for (const set of [[1, 1.5, 2, 3, 5, 7], [1, 2, 5], [1, 3], [1]]) {
+      const v = [];
+      for (let k = Math.floor(Math.log10(lo)) - 1; k <= Math.ceil(Math.log10(hi)); k++) for (const m of set) { const x = m * 10 ** k; if (x >= lo && x <= hi) v.push(x); }
+      v.sort((a, b) => a - b);
+      if (v.length >= 2 && v.every((x, i) => !i || Math.abs(y(v[i - 1]) - y(x)) >= gap)) return v;
+    }
+    return [lo, hi];
+  }
+
+  function renderCo(withTables) {
+    const D = CO.files[CO.t]; if (!D) return;
+    const ci = coIdx(CO.t), all = coTrades(ci), tr = coShown(ci), name = D.n;
+    // Summary line
+    const sum = document.getElementById('co-sum'); sum.textContent = '';
+    const nMem = new Set(all.map(x => x.m.id)).size, fl = all.filter(x => x.t.f.length), nOpt = all.filter(x => x.t.opt).length;
+    sum.appendChild(h('b', null, `${N(all.length)} trades in ${name}`));
+    sum.appendChild(document.createTextNode(` by ${N(nMem)} members of Congress since 2013, ${N(nOpt)} of them options. `));
+    sum.appendChild(h('span', { class: 'fl' }, `${N(fl.length)} flagged`));
+    sum.appendChild(document.createTextNode(`, by ${N(new Set(fl.map(x => x.m.id)).size)} members. Stock price through ${fmtDate(D.through)}.`));
+
+    // Time span shown
+    const yr = CO.period ? +CO.period : 0;
+    const end = parse(D.through) + 4 * DAY;
+    const a0 = yr ? Date.UTC(yr, 0, 1) : T0, a1 = yr ? Math.min(Date.UTC(yr + 1, 0, 1), end) : end;
+    const W = coBox.clientWidth || 700, narrow = W < 600;
+    const mL = narrow ? 44 : 58, mR = 12;
+    const x = ms => mL + (ms - a0) / (a1 - a0) * (W - mL - mR);
+    const i0 = pxAt(D, a0), i1 = pxAt(D, a1);
+    let lo = Infinity, hi = 0;
+    for (let i = i0; i <= i1; i++) { const c = D.px[i][1]; if (c < lo) lo = c; if (c > hi) hi = c; }
+    lo /= 1.1; hi *= yr ? 1.12 : 1.3;   // headroom for sales drawn above the line
+    const pTop = 46, pH = narrow ? 200 : 270, pBot = pTop + pH;
+    const y = v => pTop + (Math.log(hi) - Math.log(v)) / (Math.log(hi) - Math.log(lo)) * pH;
+    const tTop = pBot + 44, tH = 96, tMid = tTop + tH / 2;
+    const eTop = tTop + tH + 40, eH = 34, H = eTop + eH + 26;
+    coSvg.setAttribute('viewBox', `0 0 ${W} ${H}`); coSvg.setAttribute('width', W); coSvg.setAttribute('height', H);
+    while (coSvg.firstChild) coSvg.removeChild(coSvg.firstChild);
+    const g = el('g', {}, coSvg);
+    const title = (yy, s) => { const t = el('text', { x: 0, y: yy, class: 'ptitle' }, g); t.textContent = s; return t; };
+
+    // Price lane
+    title(14, `${name} stock price${narrow ? '' : ', daily close, log scale'}`);
+    for (const v of logTicks(lo, hi, y, 26)) {
+      el('line', { x1: mL, x2: W - mR, y1: y(v), y2: y(v), stroke: C('--d4-grid'), 'stroke-width': 1, 'shape-rendering': 'crispEdges' }, g);
+      const t = el('text', { x: mL - 6, y: y(v) + 4, 'text-anchor': 'end', 'font-size': narrow ? 13 : 14, fill: C('--d4-text-muted') }, g);
+      t.textContent = v >= 1000 ? '$' + N(v) : '$' + (+v.toFixed(2));
+    }
+    // Unusual moves: a gray band on the day; the three largest in view get their size
+    const mvs = CO.mv ? D.ab.filter(a => a.length > 4 && dayMs(a[0]) >= a0 && dayMs(a[0]) <= a1) : [];
+    const bw = Math.max(3, (W - mL - mR) / ((a1 - a0) / DAY) * 1.4);
+    for (const a of mvs) el('rect', { x: x(dayMs(a[0])) - bw / 2, y: pTop, width: bw, height: pH, fill: '#e9ebee' }, g);
+    if (!narrow) {
+      const placed = [];
+      for (const a of mvs.slice().sort((p, q) => Math.abs(q[1]) - Math.abs(p[1])).slice(0, 3)) {
+        const xx = x(dayMs(a[0]));
+        if (placed.some(p => Math.abs(p - xx) < 56)) continue;
+        placed.push(xx);
+        const t = el('text', { x: xx, y: pTop - 6, 'text-anchor': 'middle', class: 'mvlab' }, g);
+        t.textContent = sgn(a[1]);
+        const w = t.getComputedTextLength();
+        if (xx - w / 2 < mL) t.setAttribute('x', mL + w / 2); else if (xx + w / 2 > W) t.setAttribute('x', W - w / 2);
+      }
+    }
+    // The price line
+    let dP = '';
+    for (let i = i0; i <= i1; i++) dP += (dP ? 'L' : 'M') + x(D.pxMs[i]).toFixed(1) + ',' + y(D.px[i][1]).toFixed(1);
+    el('path', { d: dP, fill: 'none', stroke: C('--d4-s3'), 'stroke-width': 1.5, 'stroke-linejoin': 'round' }, g);
+    // Trades: purchases point up from below the line, sales point down from above it
+    const inView = tr.filter(x2 => { const ms = parse(x2.t.d); return ms >= a0 && ms <= a1; });
+    const stack = new Map();
+    for (const it of inView) {
+      const t = it.t, ms = parse(t.d), k = t.d + (isBuy(t) ? 'b' : 's');
+      const n = stack.get(k) || 0; stack.set(k, n + 1);
+      const cx = x(ms), py = y(D.px[pxAt(D, ms)][1]);
+      const buy = isBuy(t), sell = isSell(t), col = buy ? C('--d4-s1') : sell ? C('--d4-s2') : C('--d4-context');
+      const s = yr ? 5 : 3.6, step = yr ? 9 : 4;   // smaller marks when every year is shown
+      const cy = buy ? py + s + 5 + n * step : py - s - 5 - n * step;
+      const pts = buy ? `${cx},${cy - s} ${cx + s},${cy + s * 0.8} ${cx - s},${cy + s * 0.8}` : `${cx},${cy + s} ${cx + s},${cy - s * 0.8} ${cx - s},${cy - s * 0.8}`;
+      if (buy || sell) el('polygon', { points: pts, fill: t.opt ? '#fff' : col, stroke: col, 'stroke-width': t.opt ? 1.6 : 0.5, 'fill-opacity': t.opt ? 1 : 0.9 }, g);
+      else el('circle', { cx, cy, r: 4, fill: col }, g);
+      if (t.f.length) el('circle', { cx, cy: cy + (buy ? 1 : -1), r: s + 3.5, fill: 'none', stroke: C('--d4-s7'), 'stroke-width': 1.6 }, g);
+    }
+
+    // Trades per month (per week when one year is shown): purchases up, sales down
+    title(tTop - 16, narrow ? `Trades per ${yr ? 'week' : 'month'}` : `Member trades per ${yr ? 'week' : 'month'}: purchases above the line, sales below`);
+    const binOf = ms => yr ? Math.floor((ms - a0) / (7 * DAY)) : (new Date(ms).getUTCFullYear() * 12 + new Date(ms).getUTCMonth());
+    const binStart = b => yr ? a0 + b * 7 * DAY : Date.UTC(Math.floor(b / 12), b % 12, 1);
+    const binEnd = b => yr ? a0 + (b + 1) * 7 * DAY : Date.UTC(Math.floor(b / 12), b % 12 + 1, 1);
+    const bins = new Map();
+    for (const it of inView) {
+      const b = binOf(parse(it.t.d)), v = bins.get(b) || [0, 0];
+      if (isBuy(it.t)) v[0]++; else if (isSell(it.t)) v[1]++;
+      bins.set(b, v);
+    }
+    const maxN = Math.max(1, ...[...bins.values()].map(v => Math.max(v[0], v[1])));
+    el('line', { x1: mL, x2: W - mR, y1: tMid, y2: tMid, stroke: C('--d4-grid-line') || C('--d4-text-muted'), 'stroke-width': 1, 'shape-rendering': 'crispEdges' }, g);
+    for (const [lab, yy] of [[N(maxN), tTop + 4], [N(maxN), tTop + tH]]) {
+      const t = el('text', { x: mL - 6, y: yy + 4, 'text-anchor': 'end', 'font-size': 13, fill: C('--d4-text-muted') }, g); t.textContent = lab;
+    }
+    for (const [b, [nb, ns]] of bins) {
+      const xa = x(Math.max(a0, binStart(b))) + 0.5, xb = x(Math.min(a1, binEnd(b))) - 0.5, w = Math.max(1.5, xb - xa);
+      const sc = v => v / maxN * (tH / 2 - 4);
+      if (nb) el('rect', { x: xa, y: tMid - sc(nb), width: w, height: sc(nb), fill: C('--d4-s1') }, g);
+      if (ns) el('rect', { x: xa, y: tMid, width: w, height: sc(ns), fill: C('--d4-s2') }, g);
+    }
+
+    // Filings and events lane
+    title(eTop - 12, CO.k8 && CO.ev ? '8-K filings (gray ticks) and outside events (green)' : CO.k8 ? '8-K filings' : CO.ev ? 'Outside events' : 'Filings and events: hidden');
+    const k8s = CO.k8 ? D.k8.filter(k => { const ms = parse(k[0]); return ms >= a0 && ms <= a1; }) : [];
+    const evs = CO.ev ? D.ev.filter(k => { const ms = parse(k[0]); return ms >= a0 && ms <= a1; }) : [];
+    el('line', { x1: mL, x2: W - mR, y1: eTop + eH, y2: eTop + eH, stroke: C('--d4-grid'), 'stroke-width': 1 }, g);
+    for (const k of k8s) { const xx = x(parse(k[0])); el('line', { x1: xx, x2: xx, y1: eTop + eH - 12, y2: eTop + eH, stroke: C('--d4-context'), 'stroke-width': 1.5 }, g); }
+    for (const k of evs) { const xx = x(parse(k[0])), yy = eTop + 8; el('polygon', { points: `${xx},${yy - 6} ${xx + 6},${yy} ${xx},${yy + 6} ${xx - 6},${yy}`, fill: C('--d4-s5') }, g); }
+
+    // Time axis
+    const axY = eTop + eH;
+    const ticks = [];
+    if (yr) for (let mo = 0; mo < 12; mo += narrow ? 3 : 2) ticks.push([Date.UTC(yr, mo, 1), MON[mo]]);
+    else for (let y2 = 2013; y2 <= new Date(a1).getUTCFullYear(); y2++) if (!narrow || y2 % 3 === 1) ticks.push([Date.UTC(y2, 0, 1), narrow ? "'" + String(y2).slice(2) : String(y2)]);
+    for (const [ms, lab] of ticks) {
+      if (ms < a0 || ms > a1) continue;
+      const xx = x(ms);
+      el('line', { x1: xx, x2: xx, y1: axY, y2: axY + 5, stroke: C('--d4-grid'), 'stroke-width': 1 }, g);
+      const t = el('text', { x: xx + 3, y: axY + 19, 'font-size': narrow ? 13 : 14, fill: C('--d4-text-muted') }, g);
+      t.textContent = lab;
+      if (xx + 3 + t.getComputedTextLength() > W) t.remove();
+    }
+
+    // Crosshair and the points of interest the keyboard steps through
+    CO.cross = el('line', { x1: 0, x2: 0, y1: pTop, y2: axY, stroke: C('--d4-text-muted'), 'stroke-width': 1, style: 'display:none' }, g);
+    CO.dot = el('circle', { r: 4, fill: C('--d4-s3'), stroke: '#fff', 'stroke-width': 1.5, style: 'display:none' }, g);
+    CO.geo = { x, y, a0, a1, i0, i1, H, W, mL, mR };
+    const poi = new Set();
+    for (const it of inView) poi.add(pxAt(D, parse(it.t.d)));
+    for (const a of mvs) poi.add(pxAt(D, dayMs(a[0])));
+    for (const k of k8s.concat(evs)) poi.add(pxAt(D, parse(k[0])));
+    CO.pts = [...poi].filter(i => i >= i0 && i <= i1).sort((p, q) => p - q);
+    if (CO.focus >= 0 && (CO.focus < i0 || CO.focus > i1)) hideCoTip();
+    const first = D.px[i0], last = D.px[i1];
+    document.getElementById('co-desc').textContent = `Line chart of ${name}'s daily closing stock price from ${fmtDate(iso(dayMs(first[0])))}, ${usd(first[1])}, to ${fmtDate(iso(dayMs(last[0])))}, ${usd(last[1])}, with ${N(inView.length)} member trades marked, ${N(mvs.length)} unusual moves, ${N(k8s.length)} 8-K filings and ${N(evs.length)} outside events. Arrow keys move between days with a trade, filing, event or unusual move.`;
+    if (withTables) renderCoTables(D, ci, tr);
+  }
+
+  // What happened on a trading day: trades since the previous trading day, filings and events
+  function dayItems(D, i) {
+    const hiMs = D.pxMs[i], loMs = i > 0 ? D.pxMs[i - 1] : hiMs - DAY;
+    const inDay = ms => ms > loMs && ms <= hiMs;
+    return {
+      tr: coShown(coIdx(CO.t)).filter(x2 => inDay(parse(x2.t.d))),
+      k8: CO.k8 ? D.k8.filter(k => inDay(parse(k[0]))) : [],
+      ev: CO.ev ? D.ev.filter(k => inDay(parse(k[0]))) : [],
+    };
+  }
+  function showCoTip(i) {
+    const D = CO.files[CO.t], G = CO.geo; if (!D || !G) return;
+    CO.focus = i;
+    const ms = D.pxMs[i], c = D.px[i][1], xx = G.x(ms), yy = G.y(c);
+    CO.cross.setAttribute('x1', xx); CO.cross.setAttribute('x2', xx); CO.cross.style.display = '';
+    CO.dot.setAttribute('cx', xx); CO.dot.setAttribute('cy', yy); CO.dot.style.display = '';
+    const tip = coTip; while (tip.firstChild) tip.removeChild(tip.firstChild);
+    tip.appendChild(h('b', null, fmtDate(iso(ms))));
+    tip.appendChild(h('div', { class: 'row' }, `Close ${usd(c)}`));
+    const ab = D.abBy.get(D.px[i][0]);
+    if (ab) {
+      tip.appendChild(h('div', { class: 'row' }, `Day's change ${sgn(ab[2])}; S&P 500 ${sgn(ab[3])}`));
+      if (ab.length > 4 && CO.mv) tip.appendChild(h('div', { class: 'row mv' }, `Unusual move: ${sgn(ab[1])} beyond what the market explains`));
+    }
+    const it = dayItems(D, i);
+    for (const x2 of it.tr.slice(0, 6)) {
+      const t = x2.t;
+      tip.appendChild(h('div', { class: 'row ' + (isBuy(t) ? 'buy' : isSell(t) ? 'sell' : '') }, `${x2.m.n}: ${t.t.toLowerCase()}${t.opt ? ', ' + OPTS[t.opt] : ''}, ${t.amt}`));
+      if (t.f.length) tip.appendChild(h('div', { class: 'row why' }, `Flagged: ${t.f.map(f => f[0] + (f[1] ? ': ' + f[1] : '')).slice(0, 2).join('; ')}`));
+    }
+    if (it.tr.length > 6) tip.appendChild(h('div', { class: 'd4-note' }, `and ${it.tr.length - 6} more trades`));
+    for (const k of it.k8) tip.appendChild(h('div', { class: 'row k8' }, `8-K filing: ${k[1]}`));
+    for (const k of it.ev) {
+      let host = ''; try { host = new URL(k[3]).hostname.replace(/^www\./, ''); } catch (e) {}
+      tip.appendChild(h('div', { class: 'row ev' }, k[1]));
+      tip.appendChild(h('div', { class: 'd4-note' }, `Source: ${host}`));
+    }
+    tip.classList.add('on');
+    const bw = coBox.clientWidth, tw = tip.offsetWidth, th = tip.offsetHeight;
+    let left = xx + 14; if (left + tw > bw - 4) left = xx - tw - 14;
+    left = Math.max(4, Math.min(left, bw - tw - 4));
+    let top = Math.max(4, Math.min(yy - th / 2, G.H - th - 4));
+    tip.style.left = left + 'px'; tip.style.top = top + 'px';
+  }
+  function hideCoTip() { coTip.classList.remove('on'); if (CO.cross) { CO.cross.style.display = 'none'; CO.dot.style.display = 'none'; } CO.focus = -1; }
+  function coPointer(e) {
+    const D = CO.files[CO.t], G = CO.geo; if (!D || !G) return;
+    const r = coSvg.getBoundingClientRect(), px = e.clientX - r.left;
+    if (px < G.mL - 4 || px > G.W - G.mR + 4) { hideCoTip(); return; }
+    const ms = G.a0 + (px - G.mL) / (G.W - G.mL - G.mR) * (G.a1 - G.a0);
+    let i = pxAt(D, ms);
+    if (i < D.pxMs.length - 1 && Math.abs(D.pxMs[i + 1] - ms) < Math.abs(D.pxMs[i] - ms)) i++;
+    // Snap to a nearby day with something on it, so a trade is easy to hit
+    const near = CO.pts.filter(p => Math.abs(G.x(D.pxMs[p]) - px) <= 6);
+    if (near.length) i = near.reduce((a, b) => Math.abs(G.x(D.pxMs[b]) - px) < Math.abs(G.x(D.pxMs[a]) - px) ? b : a);
+    showCoTip(Math.max(G.i0, Math.min(G.i1, i)));
+  }
+  coSvg.addEventListener('pointermove', coPointer);
+  coSvg.addEventListener('pointerdown', coPointer);
+  coSvg.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') hideCoTip(); });
+  coSvg.addEventListener('blur', hideCoTip);
+  coSvg.addEventListener('keydown', e => {
+    const P = CO.pts; if (!P.length) return;
+    let k = P.indexOf(CO.focus);
+    if (e.key === 'ArrowRight') k = k < 0 ? 0 : Math.min(P.length - 1, k + 1);
+    else if (e.key === 'ArrowLeft') k = k < 0 ? P.length - 1 : Math.max(0, k - 1);
+    else if (e.key === 'Home') k = 0;
+    else if (e.key === 'End') k = P.length - 1;
+    else if (e.key === 'Escape') { hideCoTip(); return; }
+    else return;
+    e.preventDefault(); showCoTip(P[k]);
+  });
+
+  function table(box, heads, rows) {
+    while (box.firstChild) box.removeChild(box.firstChild);
+    if (!rows.length) { box.appendChild(h('p', { class: 'empty' }, 'Nothing in this view.')); return; }
+    const tb = h('table'), th = h('thead'), hr = h('tr');
+    for (const c of heads) hr.appendChild(h('th', null, c));
+    th.appendChild(hr); tb.appendChild(th);
+    const body = h('tbody');
+    for (const r of rows) {
+      const tr = h('tr', r.cls ? { class: r.cls } : null);
+      r.cells.forEach((c, i) => { const td = h('td', r.num && r.num.includes(i) ? { class: 'num' } : null); if (c instanceof Node) td.appendChild(c); else td.textContent = c; tr.appendChild(td); });
+      body.appendChild(tr);
+    }
+    tb.appendChild(body); box.appendChild(tb);
+  }
+  const memBtn = m => { const b = h('button', { class: 'linkbtn' }, m.n); b.addEventListener('click', () => goMember(m)); return b; };
+
+  function renderCoTables(D, ci, tr) {
+    const name = D.n;
+    // Unusual moves, newest first, with trades in the 30 days before each
+    const yr = CO.period ? +CO.period : 0;
+    const moves = D.ab.filter(a => a.length > 4 && (!yr || iso(dayMs(a[0])).startsWith(String(yr)))).reverse();
+    document.getElementById('co-moves-note').textContent = `${N(moves.length)} ${pl(moves.length, 'day', 'days')}${yr ? ' in ' + yr : ' since 2013'} when ${name} moved at least ${D.threshold} times its usual gap from the market. "Typical" is the trades in the year before the 30 days, scaled to 30 days.${CO.ctr === 'flag' ? ' Flagged trades only.' : ''}`;
+    table(document.getElementById('co-moves'), ['Date', 'Move beyond the market', 'Trades in the 30 days before', 'Typical 30 days', 'Members who traded then'],
+      moves.map(a => {
+        const ms = dayMs(a[0]), w0 = ms - D.before * DAY, b0 = w0 - 365 * DAY;
+        const win = tr.filter(x2 => { const t = parse(x2.t.d); return t >= w0 && t < ms; });
+        const base = tr.filter(x2 => { const t = parse(x2.t.d); return t >= b0 && t < w0; }).length * D.before / 365;
+        const nb = win.filter(x2 => isBuy(x2.t)).length, ns = win.filter(x2 => isSell(x2.t)).length;
+        const db = h('button', { class: 'linkbtn' }, iso(ms));
+        db.addEventListener('click', () => { CO.period = iso(ms).slice(0, 4); perSel.value = CO.period; renderCo(true); writeURL(); const i = pxAt(D, ms); coSvg.focus(); showCoTip(i); });
+        const mems = h('span');
+        [...new Map(win.map(x2 => [x2.m.id, x2.m])).values()].forEach((m, j) => { if (j) mems.appendChild(document.createTextNode(', ')); mems.appendChild(memBtn(m)); });
+        return { cells: [db, `${sgn(a[1])} (stock ${sgn(a[2])}, S&P 500 ${sgn(a[3])})`, win.length ? `${N(win.length)}: ${N(nb)} ${pl(nb, 'purchase', 'purchases')}, ${N(ns)} ${pl(ns, 'sale', 'sales')}` : '0', base.toFixed(1), mems], num: [0, 3] };
+      }));
+    // Members who traded the company
+    const by = new Map();
+    for (const x2 of tr) {
+      const v = by.get(x2.m.id) || { m: x2.m, n: 0, b: 0, s: 0, o: 0, f: 0, d0: x2.t.d, d1: x2.t.d };
+      v.n++; if (isBuy(x2.t)) v.b++; if (isSell(x2.t)) v.s++; if (x2.t.opt) v.o++; if (x2.t.f.length) v.f++; v.d1 = x2.t.d;
+      by.set(x2.m.id, v);
+    }
+    document.getElementById('co-mem-h').textContent = `${N(by.size)} members who traded ${name}${CO.ctr === 'flag' ? ', flagged trades only' : ''}`;
+    table(document.getElementById('co-members'), ['Member', 'Trades', 'Purchases', 'Sales', 'Options', 'Flagged', 'First trade', 'Last trade'],
+      [...by.values()].sort((p, q) => q.n - p.n || (p.m.n < q.m.n ? -1 : 1)).map(v => {
+        const c = h('span'); c.appendChild(memBtn(v.m)); c.appendChild(h('div', { class: 'muted' }, v.m.label + (v.m.cur ? '' : ', former')));
+        return { cells: [c, N(v.n), N(v.b), N(v.s), N(v.o), N(v.f), v.d0, v.d1], num: [1, 2, 3, 4, 5, 6, 7], cls: v.f ? 'flagged' : '' };
+      }));
+    // Filings and events, newest first
+    const evRows = [];
+    if (CO.ev) for (const k of D.ev) evRows.push([k[0], 'Outside event', k[1], k[2], k[3]]);
+    if (CO.k8) for (const k of D.k8) evRows.push([k[0], '8-K filing', k[1], k[2], k[3]]);
+    table(document.getElementById('co-events'), ['Date', 'Kind', 'What', 'Source'],
+      evRows.filter(r => !yr || r[0].startsWith(String(yr))).sort((p, q) => p[0] < q[0] ? 1 : -1).map(r => {
+        const w = h('span'); w.appendChild(h('b', null, r[2])); if (r[3]) w.appendChild(h('div', { class: 'muted' }, r[3]));
+        let host = r[4]; try { host = new URL(r[4]).hostname.replace(/^www\./, ''); } catch (e) {}
+        return { cells: [r[0], r[1], w, h('a', { href: r[4], target: '_blank', rel: 'noopener' }, host)], num: [0] };
+      }));
+  }
+
+  function setMode(md) {
+    mode = md;
+    document.querySelector(`input[name=mode][value="${md}"]`).checked = true;
+    document.getElementById('mode-member').hidden = md !== 'member';
+    document.getElementById('mode-company').hidden = md !== 'company';
+    document.getElementById('cap-member').hidden = md !== 'member';
+    document.getElementById('cap-company').hidden = md !== 'company';
+    if (md === 'company') loadCo();
+    writeURL();
+  }
+  function goCompany(t) {
+    CO.t = t; coSel.value = t; CO.period = ''; perSel.value = '';
+    setMode('company');
+    if (!framed) window.scrollTo(0, 0); else document.getElementById('mode-company').scrollTop = 0;
+  }
+  function goMember(m) {
+    ui.q = ''; ui.state = ''; ui.ch = ''; document.getElementById('q').value = '';
+    setMode('member');
+    const s = row(m); const was = s.open; s.open = true; sync();
+    if (!was || !s.detail) { s.open = false; toggle(s, true); }
+    requestAnimationFrame(() => { if (framed) list.scrollTop = s.sec.offsetTop - list.offsetTop; else s.sec.scrollIntoView(); });
+  }
+  for (const r of document.querySelectorAll('input[name=mode]')) r.addEventListener('change', () => setMode(r.value));
+  coSel.addEventListener('change', () => { CO.t = coSel.value; hideCoTip(); loadCo(); writeURL(); });
+  perSel.addEventListener('change', () => { CO.period = perSel.value; hideCoTip(); renderCo(true); writeURL(); });
+  for (const r of document.querySelectorAll('input[name=ctr]')) r.addEventListener('change', () => { CO.ctr = r.value; hideCoTip(); renderCo(true); writeURL(); });
+  for (const k of ['mv', 'k8', 'ev']) document.getElementById('lay-' + k).addEventListener('change', e => { CO[k] = e.target.checked; hideCoTip(); renderCo(true); writeURL(); });
+  document.addEventListener('pointerdown', e => { if (!coSvg.contains(e.target)) hideCoTip(); });
 
   // ---- Start
   let toOpen = [];
@@ -793,11 +1263,20 @@ html.embed .short .overview { grid-template-columns: 1fr; }
     if (['all', 'stock', 'flag'].includes(q.get('view'))) ui.view = q.get('view');
     if (['trades', 'flag', 'late', 'name'].includes(q.get('sort'))) ui.sort = q.get('sort');
     toOpen = (q.get('open') || '').split(',').filter(Boolean);
+    if (q.get('mode') === 'company') mode = 'company';
+    if (coIdx(q.get('co')) >= 0) CO.t = q.get('co');
+    if (/^\d{4}$/.test(q.get('period') || '') && +q.get('period') >= 2013 && +q.get('period') <= +DATA.asof.slice(0, 4)) CO.period = q.get('period');
+    if (q.get('ctr') === 'flag') CO.ctr = 'flag';
+    for (const k of ['mv', 'k8', 'ev']) if (q.get(k) === '0') CO[k] = false;
   } catch (e) {}
+  coSel.value = CO.t; perSel.value = CO.period;
+  document.querySelector(`input[name=ctr][value="${CO.ctr}"]`).checked = true;
+  for (const k of ['mv', 'k8', 'ev']) document.getElementById('lay-' + k).checked = CO[k];
   for (const id of toOpen) { const m = DATA.members.find(m => m.id === id); if (m) row(m).open = true; }
   sync();
   for (const id of toOpen) { const s = rows.get(id); if (s) { s.open = false; toggle(s, true); } }
-  if (toOpen.length && rows.get(toOpen[0])) requestAnimationFrame(() => { const s = rows.get(toOpen[0]); if (framed) list.scrollTop = s.sec.offsetTop - list.offsetTop; else s.sec.scrollIntoView(); });
+  setMode(mode);
+  if (toOpen.length && rows.get(toOpen[0]) && mode === 'member') requestAnimationFrame(() => { const s = rows.get(toOpen[0]); if (framed) list.scrollTop = s.sec.offsetTop - list.offsetTop; else s.sec.scrollIntoView(); });
 
   let qt = 0;
   document.getElementById('q').addEventListener('input', e => { clearTimeout(qt); qt = setTimeout(() => { ui.q = e.target.value.trim(); ui.shown = 40; sync(); }, 150); });
@@ -833,6 +1312,7 @@ html.embed .short .overview { grid-template-columns: 1fr; }
       ov.classList.remove('short');
       const listH = document.getElementById('list').getBoundingClientRect().height;
       ov.classList.toggle('short', framed && (wrap.clientHeight < 720 || listH < 200));
+      if (mode === 'company') { const f = CO.focus; renderCo(false); if (f >= 0) showCoTip(f); return; }
       for (const s of rows.values()) { if (s.sec.isConnected) drawStrip(s); if (s.open) renderDetail(s); }
     });
   }).observe(wrap);

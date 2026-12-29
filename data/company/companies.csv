@@ -1,0 +1,2 @@
+ticker,name,cik,asset_pattern,benchmark
+NVDA,Nvidia,0001045810,nvidia|nvdia|\bnvda\b,SPY

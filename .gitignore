@@ -17,3 +17,6 @@ data/committees/legislators-historical.yaml
 
 # Scanned Senate page images, rebuilt by scripts/national/senate_paper.py
 data/national/senate_paper/
+
+# 8-K documents, rebuilt by scripts/company/fetch_8k.py
+data/company/8k_cache/

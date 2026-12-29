@@ -155,3 +155,23 @@ which J&J was the seller. GE's six Armed Services and defense spending rows
 now apply from 2013, not 2024. Flagged trades went from 5,966 to 6,023: 64
 trades gained a flag (all GE) and 7 J&J trades lost their only flag. Members
 with a flag stay at 159. Ohio flags are unchanged. `tieout.py` passes.
+
+
+## Company view, Nvidia (December 29, 2026)
+
+`tieout.py` now recomputes the company view with its own code: the trades
+matched to each company, the unusual-move days (its own market-model fit),
+the trades, purchases and sales in the 30 days before each move, and the
+count of price days and 8-K filings. All pass for Nvidia: 552 trades by 66
+members, 26 unusual moves, 3,518 price days and 142 8-K filings from 2013.
+The page computes the moves table itself; its counts for January 27, 2025
+(14 trades: 7 purchases, 7 sales; typical 5.3) and November 23, 2026 (9
+trades) match `output/company/NVDA_moves.csv`. Prices were checked as
+described in DATASETS.md (SPY against FRED's S&P 500; Nvidia has no second
+full source yet).
+The viz checker ran at 360, 600, 780 and 1100 pixels for the company view's
+default, 2025 and flagged views; its remaining warnings are text below the
+frame's bottom edge inside the scrolling panel and label overlaps it
+reports between the panel and the footer, the same kinds it reports for the
+member view.
+

@@ -8,6 +8,10 @@ Template: scripts/viz/congress.html. Theme: scripts/viz/d4tp_chart.css.
 The data is stored in the page in a compact form: each trade is a short list of numbers that
 point into shared lists of asset names, industries, filings and committee seats.
 
+The company view's data (prices, unusual moves, 8-Ks, events) is in dist/congress/company/, built
+by scripts/company/build_company.py (run it first) and loaded when a reader picks a company; the
+first company's file is also put in the page.
+
 Usage: python3 scripts/national/build_viz.py
 """
 import csv, gzip, json, os, re, sys
@@ -16,6 +20,8 @@ from datetime import date
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from flag_overlaps import congress
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "company"))
+import match
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = f"{ROOT}/output/national"
@@ -81,6 +87,11 @@ def main():
     asof = max(f["filing_date"] for f in csv.DictReader(open(f"{OUT}/filings.csv")))
     assets, secs, bases, amts = Pool(), Pool(""), Pool(""), Pool()
     docs, whys, wlists = Pool(), Pool(), Pool([])
+    # Company view: a trade in a company with its own page carries the company's position in
+    # DATA.cos and its option kind (0 shares, 1 call, 2 put, 3 option of unknown kind)
+    cos, pats, ciks, sic = match.load()
+    co_idx = {c["ticker"]: i for i, c in enumerate(cos)}
+    OPT = {"": 0, "call": 1, "put": 2, "option": 3}
     trades = defaultdict(list)
     with gzip.open(f"{OUT}/trades.csv.gz", "rt") as fh:
         for i, t in enumerate(csv.DictReader(fh)):
@@ -109,6 +120,9 @@ def main():
                 bases.add(s.get("sector_basis", "") if s.get("sector") else ""), OWN.get(t["owner"], 0),
                 docs.add(doc_ref(t["source_url"], t["filing_type"], t["filing_date"])), late,
                 wlists.add(sorted(wl)), 1 if t["on_ptr"] == "True" else 0, t.get("scan_grade", "")])
+            tk = match.company_of(t, pats, ciks, sic)
+            if tk:
+                trades[t["bioguide"]][-1] += [co_idx[tk], OPT[match.option_kind(t)]]
 
     members = []
     for b, m in mem.items():
@@ -139,7 +153,10 @@ def main():
                                      "ptr_trades_over_45_days", "years_counted", "scanned_filings_ocr", "scanned_rows_skipped", "scanned_filings_unread")},
             "com": com, "tr": sorted(trades[b])})
     data = {"asof": asof, "assets": assets.items, "secs": secs.items, "bases": bases.items, "amts": amts.items,
-            "docs": docs.items, "whys": whys.items, "wl": wlists.items, "members": members}
+            "docs": docs.items, "whys": whys.items, "wl": wlists.items, "members": members,
+            "cos": [{"t": c["ticker"], "n": c["name"]} for c in cos],
+            # The first company's file is put in the page, so the company view opens at once
+            "coPre": {cos[0]["ticker"]: json.load(open(f"{ROOT}/dist/congress/company/{cos[0]['ticker']}.json"))} if cos else {}}
     tpl = open(f"{ROOT}/scripts/viz/congress.html").read()
     css = open(f"{ROOT}/scripts/viz/d4tp_chart.css").read()
     js = json.dumps(data, separators=(",", ":"), ensure_ascii=False)
