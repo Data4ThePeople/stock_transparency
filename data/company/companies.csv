@@ -1,2 +1,4 @@
-ticker,name,cik,asset_pattern,benchmark
-NVDA,Nvidia,0001045810,nvidia|nvdia|\bnvda\b,SPY
+ticker,name,kind,cik,asset_pattern,exclude_pattern,benchmark,extras
+NVDA,Nvidia,stock,0001045810,nvidia|nvdia|\bnvda\b,,SPY,8k|events
+XOM,Exxon Mobil,stock,0000034088|0002115436,exxon|\bxom\b,,SPY,events
+XLE,Energy Select Sector SPDR Fund,etf,,\bxle\b|energy select|select sector spdr tr energy|select sector fund - energy|sector spdr energy|s&p 500 energy sector spdr,t-idn|jp morgan,SPY,events

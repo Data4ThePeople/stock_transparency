@@ -116,23 +116,25 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     cos = [c for c in csv.DictReader(open(f"{ROOT}/data/company/companies.csv")) if not sys.argv[1:] or c["ticker"] in sys.argv[1:]]
     for co in cos:
-        cik = co["cik"].zfill(10)
+        # A fund (kind "etf") files no 8-Ks; a company can file under more than one SEC number
         os.makedirs(f"{CACHE}/{co['ticker']}", exist_ok=True)
-        rows = []
-        for f in filings(cik, ua):
-            if f["form"] not in ("8-K", "8-K/A") or f["filingDate"] < "2012-01-01":
-                continue
-            items = [i for i in f["items"].split(",") if i and i != "9.01"]
-            acc = f["accessionNumber"].replace("-", "")
-            url = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{acc}/{f['primaryDocument']}"
-            cp = f"{CACHE}/{co['ticker']}/{acc}.htm"
-            if not os.path.exists(cp):
-                open(cp, "wb").write(get(url, ua)); time.sleep(0.15)
-            text = text_of(open(cp, "rb").read())
-            first = next((i for i in items if i not in ("2.02", "5.07")), items[0] if items else "")
-            rows.append({"date": f["filingDate"], "form": f["form"], "items": "|".join(items),
-                         "label": "; ".join(ITEMS.get(i, "Item " + i) for i in items) or "Exhibits only",
-                         "snippet": snippet(text, first) if first else "", "url": url})
+        rows, seen = [], set()
+        for cik in [c.zfill(10) for c in co["cik"].split("|") if c]:
+            for f in filings(cik, ua):
+                if f["form"] not in ("8-K", "8-K/A") or f["filingDate"] < "2012-01-01" or f["accessionNumber"] in seen:
+                    continue
+                seen.add(f["accessionNumber"])
+                items = [i for i in f["items"].split(",") if i and i != "9.01"]
+                acc = f["accessionNumber"].replace("-", "")
+                url = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{acc}/{f['primaryDocument']}"
+                cp = f"{CACHE}/{co['ticker']}/{acc}.htm"
+                if not os.path.exists(cp):
+                    open(cp, "wb").write(get(url, ua)); time.sleep(0.15)
+                text = text_of(open(cp, "rb").read())
+                first = next((i for i in items if i not in ("2.02", "5.07")), items[0] if items else "")
+                rows.append({"date": f["filingDate"], "form": f["form"], "items": "|".join(items),
+                             "label": "; ".join(ITEMS.get(i, "Item " + i) for i in items) or "Exhibits only",
+                             "snippet": snippet(text, first) if first else "", "url": url})
         rows.sort(key=lambda r: r["date"])
         with open(f"{OUT}/{co['ticker']}.csv", "w", newline="") as fh:
             w = csv.DictWriter(fh, fieldnames=["date", "form", "items", "label", "snippet", "url"])

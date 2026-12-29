@@ -166,7 +166,7 @@ count of price days and 8-K filings. All pass for Nvidia: 552 trades by 66
 members, 26 unusual moves, 3,518 price days and 142 8-K filings from 2013.
 The page computes the moves table itself; its counts for January 27, 2025
 (14 trades: 7 purchases, 7 sales; typical 5.3) and November 23, 2026 (9
-trades) match `output/company/NVDA_moves.csv`. Prices were checked as
+trades) match `output/company/moves.csv`. Prices were checked as
 described in DATASETS.md (SPY against FRED's S&P 500; Nvidia has no second
 full source yet).
 The viz checker ran at 360, 600, 780 and 1100 pixels for the company view's
@@ -175,3 +175,16 @@ frame's bottom edge inside the scrolling panel and label overlaps it
 reports between the panel and the footer, the same kinds it reports for the
 member view.
 
+
+## Company view, Exxon Mobil and XLE (December 29, 2026)
+
+`tieout.py` recomputes the same checks for Exxon Mobil and the energy fund
+XLE, with its own code for matching trades (company numbers, name patterns,
+fund-only matching for XLE). All pass: Exxon 195 trades and 20 unusual
+moves; XLE 204 trades and 15 unusual moves; the trades, purchases and
+sales before each move match `output/company/moves.csv`. Nvidia still
+passes. The 29 Iran events shown on both charts come from news and
+government sources linked in each row of `data/company/events/`; each date
+was checked against at least one news report. The viz checker ran at 360,
+600, 780 and 1100 pixels for Exxon 2026 and XLE 2025, with the same known
+warnings as above.

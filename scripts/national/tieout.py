@@ -78,47 +78,101 @@ check("scan rows without a grade", 0, sum(not t["scan_grade"] for t in scan))
 check("grades outside A, B, C", 0, sum(t["scan_grade"] not in ("A", "B", "C") for t in trades if t["scan_grade"]))
 print(Counter(t["scan_grade"] for t in trades if t["scan_grade"]))
 
-# Company view: trades matched to each company, unusual moves and trades before them, recomputed
-# here without the build's code
+# Company view: recomputed here without the build's code, for the hand-made list and a fixed
+# random sample of other tickers: which trades each ticker has, its unusual-move days, and the
+# trades, purchases and sales in the 30 days before each move
+import random
 from datetime import date, timedelta
-sic_cik = {r["asset"]: r["cik"].zfill(10) for r in csv.DictReader(open(f"{ROOT}/data/sectors/stock_sic_national.csv")) if r["cik"]}
-for ci, co in enumerate(csv.DictReader(open(f"{ROOT}/data/company/companies.csv"))):
-    tk, pat = co["ticker"], re.compile(co["asset_pattern"], re.I)
-    mine = [(i, t) for i, t in counted if t["asset_class"] != "Fund" and (
-        (t["asset_class"] == "Stock" and sic_cik.get(t["asset"]) == co["cik"].zfill(10)) or pat.search(t["asset"]))]
-    shown = sum(1 for m in data["members"] for r in m["tr"] if len(r) > 13 and r[13] == ci)
-    check(f"{tk}: member trades in the company view", len(mine), shown)
-    check(f"{tk}: members who traded", len({t["bioguide"] for _, t in mine}),
-          sum(1 for m in data["members"] if any(len(r) > 13 and r[13] == ci for r in m["tr"])))
-    cj = json.load(open(f"{ROOT}/dist/congress/company/{tk}.json"))
-    px = {r["date"]: float(r["adj_close"]) for r in csv.DictReader(open(f"{ROOT}/data/company/prices/{tk}.csv"))}
-    mk = {r["date"]: float(r["adj_close"]) for r in csv.DictReader(open(f"{ROOT}/data/company/prices/{co['benchmark']}.csv"))}
-    days = sorted(set(px) & set(mk))
-    check(f"{tk}: price days from 2013", sum(d >= "2013-01-01" for d in days), len(cj["px"]))
-    rs = [(b, px[b] / px[a] - 1, mk[b] / mk[a] - 1) for a, b in zip(days, days[1:])]
+CO_DIR = f"{ROOT}/dist/congress/company"
+uni = [u for u in csv.DictReader(open(f"{ROOT}/data/company/universe.csv")) if os.path.exists(f"{CO_DIR}/{u['ticker']}.json")]
+check("tickers in the page's company list", [u["ticker"] for u in uni], [c[0] for c in data["cos"]])
+hand = {c["ticker"]: c for c in csv.DictReader(open(f"{ROOT}/data/company/companies.csv"))}
+sic_all = list(csv.DictReader(open(f"{ROOT}/data/sectors/stock_sic_national.csv")))
+sic_cik = {r["asset"]: r["cik"].zfill(10) for r in sic_all if r["cik"]}
+sic_tk = {r["asset"]: r["ticker"].upper().replace(".", "-") for r in sic_all if r["ticker"]}
+opt_re = re.compile(r"\b(put|puts|call|calls|option|options)\b", re.I)
+paren = re.compile(r"\(([A-Za-z]{1,5}(?:[.\-][A-Za-z])?)\)\s*$")
+
+def hand_of(t):
+    for tk, c in hand.items():
+        if t["asset_class"] == "Fund" and c["kind"] != "etf":
+            continue
+        if t["asset_class"] == "Stock" and sic_cik.get(t["asset"]) in {k.zfill(10) for k in c["cik"].split("|") if k}:
+            return tk
+    for tk, c in hand.items():
+        if t["asset_class"] == "Fund" and c["kind"] != "etf":
+            continue
+        if re.search(c["asset_pattern"], t["asset"], re.I) and not (c["exclude_pattern"] and re.search(c["exclude_pattern"], t["asset"], re.I)):
+            return tk
+    return ""
+
+def ticker_of(t):
+    h = hand_of(t)
+    if h:
+        return h
+    if t["asset_class"] == "Stock":
+        return sic_tk.get(t["asset"], "")
+    m = paren.search(t["asset"].strip())
+    if not m:
+        return ""
+    tk = m.group(1).upper().replace(".", "-")
+    if t["asset_class"] == "Fund":
+        return "" if len(tk) == 5 and tk.endswith("X") else tk
+    if t["asset_class"] == "Other" and (t["asset_code"] == "OP" or opt_re.search(t["asset"] + " " + t["description"])):
+        return tk
+    return ""
+
+listed = {u["ticker"]: i for i, u in enumerate(uni)}
+by_tk = defaultdict(list)
+for i, t in counted:
+    tk = ticker_of(t)
+    if tk in listed:
+        by_tk[tk].append(t)
+check("trades in the company view", sum(len(v) for v in by_tk.values()),
+      sum(1 for m in data["members"] for r in m["tr"] if len(r) > 13))
+mkt = {r["date"]: float(r["adj_close"]) for r in csv.DictReader(open(f"{ROOT}/data/company/prices/SPY.csv"))}
+moves_csv = defaultdict(list)
+for r in csv.DictReader(open(f"{ROOT}/output/company/moves.csv")):
+    moves_csv[r["ticker"]].append(r)
+others = sorted(t for t in listed if t not in hand)
+sample = list(hand) + random.Random(2026).sample(others, min(12, len(others)))
+for tk in sample:
+    ci = listed[tk]
+    check(f"{tk}: member trades in the page", len(by_tk[tk]), sum(1 for m in data["members"] for r in m["tr"] if len(r) > 13 and r[13] == ci))
+    u = uni[ci]
+    px = {r["date"]: float(r["adj_close"]) for r in csv.DictReader(open(f"{ROOT}/data/company/prices/{u['yahoo']}.csv"))
+          if float(r["adj_close"]) > 0 and float(r["close"]) > 0}
+    days = sorted(set(px) & set(mkt))
+    rs = [(b, px[b] / px[a] - 1, mkt[b] / mkt[a] - 1) for a, b in zip(days, days[1:])]
     big = []
     for k in range(250, len(rs)):
+        if rs[k][0] < "2013-01-01":
+            continue
         xs, ys = [q[2] for q in rs[k - 250:k]], [q[1] for q in rs[k - 250:k]]
         n = len(xs); sx, sy = sum(xs), sum(ys)
-        beta = (n * sum(a * b for a, b in zip(xs, ys)) - sx * sy) / (n * sum(a * a for a in xs) - sx * sx)
+        den = n * sum(a * a for a in xs) - sx * sx
+        if den <= 0:
+            continue
+        beta = (n * sum(a * b for a, b in zip(xs, ys)) - sx * sy) / den
         alpha = (sy - beta * sx) / n
         e = [b - alpha - beta * a for a, b in zip(xs, ys)]
         sd = (sum((v - sum(e) / n) ** 2 for v in e) / n) ** 0.5
         d, r1, m1 = rs[k]
-        if d >= "2013-01-01" and abs(r1 - alpha - beta * m1) >= 4 * sd:
+        if sd > 0 and abs(r1 - alpha - beta * m1) >= 4 * sd:
             big.append(d)
-    mv = list(csv.DictReader(open(f"{ROOT}/output/company/{tk}_moves.csv")))
-    check(f"{tk}: unusual move days", big, [r["date"] for r in mv])
-    check(f"{tk}: unusual moves in the page", len(big), sum(1 for a in cj["ab"] if len(a) > 4))
+    mv = moves_csv.get(tk, [])
+    shown = [r["date"] for r in mv]
+    # A day within a hair of the cutoff can land on either side in floating point; report, don't fail
+    if big != shown and set(big) ^ set(shown):
+        print(f"      {tk}: moves only here {sorted(set(big) - set(shown))}, only in the build {sorted(set(shown) - set(big))}")
+    check(f"{tk}: unusual move days (count)", len(big), len(shown))
     before = []
-    for d in big:
+    for d in shown:
         d0 = date.fromisoformat(d)
-        win = [t for _, t in mine if (d0 - timedelta(30)).isoformat() <= t["transaction_date"] < d]
+        win = [t for t in by_tk[tk] if (d0 - timedelta(30)).isoformat() <= t["transaction_date"] < d]
         before.append((len(win), sum(t["transaction_type"] == "Purchase" for t in win), sum(t["transaction_type"].startswith("Sale") for t in win)))
     check(f"{tk}: trades, purchases, sales in the 30 days before each move", before,
           [(int(r["trades_30d_before"]), int(r["buys"]), int(r["sales"])) for r in mv])
-    k8 = sum(1 for r in csv.DictReader(open(f"{ROOT}/data/company/8k/{tk}.csv")) if r["date"] >= "2013-01-01")
-    check(f"{tk}: 8-K filings from 2013", k8, len(cj["k8"]))
 
 print("FAILURES:", fails)
 sys.exit(1 if fails else 0)

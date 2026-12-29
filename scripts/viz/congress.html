@@ -89,6 +89,8 @@ svg text { font-family: var(--d4-font-body); }
 .tblwrap td.num { white-space: nowrap; }
 .tblwrap tr.flagged td { background: #fdf3ea; }
 .tblwrap tr.cur td { background: var(--d4-accent-subtle); }
+input.cosearch { width: 320px; max-width: 100%; }
+[hidden] { display: none !important; }
 .yearpick { display: inline-flex; align-items: center; gap: 6px; }
 .yearpick .d4-button:disabled { color: var(--d4-text-muted); cursor: default; text-decoration: none; }
 .tblwrap .why { color: var(--d4-s7-text); font-weight: 600; }
@@ -163,7 +165,7 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
   <header class="page-only">
     <p class="d4-kicker">Members of Congress: disclosed trades and committee seats</p>
     <p class="caption" id="cap-member">Trades reported by every member of the 119th Congress while in office, January 2013 to <span id="cap-through"></span>. Pick a state or search a name, then click a member for details.</p>
-    <p class="caption" id="cap-company" hidden>A company's daily stock price with every trade members of Congress reported in it, the company's 8-K filings, outside events and unusual moves in the stock.</p>
+    <p class="caption" id="cap-company" hidden>The daily price of a stock or ETF with every trade members of Congress reported in it and the stock's unusual moves. Search a company, fund or ticker.</p>
   </header>
 
   <div class="modebar">
@@ -176,28 +178,30 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
 
   <div class="mode" id="mode-company" hidden>
     <div class="d4-controls">
-      <select class="d4-menu" id="co" aria-label="Company"></select>
+      <input class="search cosearch" id="co" type="search" list="co-list" autocomplete="off" placeholder="Search a company, ETF or ticker" aria-label="Search a company, ETF or ticker">
+      <datalist id="co-list"></datalist>
       <span class="yearpick">
         <button class="d4-button" id="yr-prev" aria-label="Previous year">‹ Previous</button>
         <select class="d4-menu" id="period" aria-label="Year shown"></select>
         <button class="d4-button" id="yr-next" aria-label="Next year">Next ›</button>
       </span>
-      <div class="d4-seg" role="radiogroup" aria-label="Which trades">
+      <div class="d4-seg" id="seg-ctr" role="radiogroup" aria-label="Which trades">
         <label><input type="radio" name="ctr" value="all" checked>All trades</label>
         <label><input type="radio" name="ctr" value="flag">Flagged</label>
       </div>
       <label class="d4-check"><input type="checkbox" id="lay-mv" checked>Unusual moves</label>
-      <label class="d4-check"><input type="checkbox" id="lay-k8" checked>8-K filings</label>
-      <label class="d4-check"><input type="checkbox" id="lay-ev" checked>Outside events</label>
+      <label class="d4-check" id="lab-k8"><input type="checkbox" id="lay-k8" checked>8-K filings</label>
+      <label class="d4-check" id="lab-ev"><input type="checkbox" id="lay-ev" checked>Outside events</label>
     </div>
     <p class="co-sum" id="co-sum">Loading…</p>
     <ul class="d4-legend legend" aria-label="Key">
       <li class="buy">▲ Purchases</li>
       <li class="sell">▼ Sales</li>
       <li class="opt">△ Hollow: options</li>
-      <li class="flag">◯ Circled: their committee oversees the company</li>
+      <li class="flag" id="leg-flag">◯ Circled: their committee oversees the company</li>
+      <li class="mv" id="leg-other">● Gray dot: an exchange or other trade type</li>
       <li class="mv">Gray band: unusual move</li>
-      <li class="ev">◆ Outside event</li>
+      <li class="ev" id="leg-ev">◆ Outside event</li>
     </ul>
     <div class="chartbox" id="co-box">
       <svg class="cochart" id="co-svg" role="img" tabindex="0" aria-labelledby="co-desc"></svg>
@@ -209,7 +213,7 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     <div class="tblwrap" id="co-moves"></div>
     <p class="sec-h" id="co-mem-h">Members who traded</p>
     <div class="tblwrap" id="co-members"></div>
-    <p class="sec-h">8-K filings and outside events</p>
+    <p class="sec-h" id="co-events-h">8-K filings and outside events</p>
     <div class="tblwrap" id="co-events"></div>
   </div>
 
@@ -828,8 +832,8 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
       if (t.ocr) a.appendChild(h('div', { class: 'muted' }, `From a scanned form, grade ${t.ocr}`));
       if (t.opt) a.appendChild(h('div', { class: 'muted' }, OPTS[t.opt][0].toUpperCase() + OPTS[t.opt].slice(1)));
       if (t.co >= 0) {
-        const b = h('button', { class: 'linkbtn colink' }, `See all trades in ${DATA.cos[t.co].n}`);
-        b.addEventListener('click', () => goCompany(DATA.cos[t.co].t));
+        const b = h('button', { class: 'linkbtn colink' }, `See all trades in ${DATA.cos[t.co][1]}`);
+        b.addEventListener('click', () => goCompany(DATA.cos[t.co][0]));
         a.appendChild(b);
       }
       row.appendChild(a);
@@ -898,7 +902,7 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
       set('mode', mode, 'member');
       for (const k of ['co', 'period', 'ctr', 'mv', 'k8', 'ev']) u.searchParams.delete(k);
       if (mode === 'company') {
-        set('co', CO.t, DATA.cos.length ? DATA.cos[0].t : ''); set('period', CO.period, LASTY); set('ctr', CO.ctr, 'all');
+        set('co', CO.t, DATA.cos.length ? DATA.cos[0][0] : ''); set('period', CO.period); set('ctr', CO.ctr, 'all');
         for (const k of ['mv', 'k8', 'ev']) if (!CO[k]) u.searchParams.set(k, '0');
       }
       history.replaceState(null, '', u);
@@ -909,15 +913,29 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
   let mode = 'member';
   // One year at a time: every year at once is too crowded to read. Opens on the latest year.
   const LASTY = DATA.asof.slice(0, 4);
-  const CO = { files: {}, t: DATA.cos.length ? DATA.cos[0].t : '', period: LASTY, ctr: 'all', mv: true, k8: true, ev: true, focus: -1, pts: [] };
+  // period '' means: pick the last year with a member trade once the company's file is in
+  const CO = { files: {}, t: DATA.cos.length ? DATA.cos[0][0] : '', period: '', y0: 2013, ctr: 'all', mv: true, k8: true, ev: true, focus: -1, pts: [] };
   const coSel = document.getElementById('co'), perSel = document.getElementById('period');
-  for (const c of DATA.cos) coSel.appendChild(h('option', { value: c.t }, `${c.n} (${c.t})`));
-  for (let y = +DATA.asof.slice(0, 4); y >= 2013; y--) perSel.appendChild(h('option', { value: String(y) }, String(y)));
+  const coList = document.getElementById('co-list');
+  const coLabel = t => { const c = DATA.cos[coIdx(t)]; return c ? `${c[1]} (${c[0]})` : ''; };
+  for (const c of DATA.cos) coList.appendChild(h('option', { value: `${c[1]} (${c[0]})` }));
+  // A typed ticker, a picked "Name (TICKER)", or the start of a name
+  function findCo(v) {
+    v = v.trim(); if (!v) return -1;
+    const m = /\(([A-Za-z0-9.\-]+)\)\s*$/.exec(v);
+    let i = m ? coIdx(m[1].toUpperCase()) : -1;
+    if (i < 0) i = coIdx(v.toUpperCase().replace('.', '-'));
+    const f = fold(v);
+    if (i < 0) i = DATA.cos.findIndex(c => fold(c[1]).startsWith(f));
+    if (i < 0) i = DATA.cos.findIndex(c => fold(c[1]).includes(f));
+    return i;
+  }
   const coSvg = document.getElementById('co-svg'), coTip = document.getElementById('co-tip'), coBox = document.getElementById('co-box');
   const dayMs = d => T0 + d * DAY;
   const usd = v => '$' + (v >= 1000 ? N(Math.round(v)) : v.toFixed(2));
   const sgn = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1) + '%';
-  const coIdx = t => DATA.cos.findIndex(c => c.t === t);
+  const CO_AT = new Map(DATA.cos.map((c, i) => [c[0], i]));
+  const coIdx = t => CO_AT.has(t) ? CO_AT.get(t) : -1;
 
   // Every member trade in a company, oldest first
   const coCache = {};
@@ -933,9 +951,18 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
   }
   const coShown = ci => coTrades(ci).filter(x => CO.ctr === 'all' || x.t.f.length);
 
+  // Prices are stored as whole numbers, each the change from the last price, on the market's days
+  const unpack = (scale, q) => { let v = 0; return q.map(x => x == null ? null : (v += x) / scale); };
+  let MKT = null;
+  function prepMarket(m) { MKT = { days: m.days, c: unpack(m.scale, m.q) }; MKT.idx = new Map(m.days.map((d, i) => [d, i])); }
+  if (DATA.coPre && DATA.coPre._market) prepMarket(DATA.coPre._market);
   function prep(t, d) {
+    d.px = [];
+    unpack(d.scale, d.q).forEach((v, i) => { if (v != null) d.px.push([MKT.days[d.s + i], v]); });
     d.pxMs = d.px.map(p => dayMs(p[0]));
+    d.ab = d.ab.map(a => [MKT.days[a[0]], a[1], a[2], a[3], a[4]]);
     d.abBy = new Map(d.ab.map(a => [a[0], a]));
+    d.k8 = d.k8 || []; d.ev = d.ev || [];
     CO.files[t] = d;
   }
   function loadCo() {
@@ -962,6 +989,14 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
       const v = [];
       for (let k = Math.floor(Math.log10(lo)) - 1; k <= Math.ceil(Math.log10(hi)); k++) for (const m of set) { const x = m * 10 ** k; if (x >= lo && x <= hi) v.push(x); }
       v.sort((a, b) => a - b);
+      if (v.length >= 3 && v.every((x, i) => !i || Math.abs(y(v[i - 1]) - y(x)) >= gap)) return v;
+    }
+    // A narrow range: round steps (1, 2, 2.5 or 5 times a power of 10), as many as fit
+    for (const want of [5, 4, 3, 2]) {
+      const raw = (hi - lo) / want, p = 10 ** Math.floor(Math.log10(raw));
+      const step = [1, 2, 2.5, 5, 10].map(m => m * p).find(st => st >= raw);
+      const v = [];
+      for (let x = Math.ceil(lo / step) * step; x <= hi; x += step) v.push(+x.toPrecision(10));
       if (v.length >= 2 && v.every((x, i) => !i || Math.abs(y(v[i - 1]) - y(x)) >= gap)) return v;
     }
     return [lo, hi];
@@ -969,14 +1004,37 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
 
   function renderCo(withTables) {
     const D = CO.files[CO.t]; if (!D) return;
-    const ci = coIdx(CO.t), all = coTrades(ci), tr = coShown(ci), name = D.n;
+    const ci = coIdx(CO.t), all = coTrades(ci), tr = coShown(ci), name = D.n, etf = D.k === 'etf';
+    // Years with prices; a new company opens on the last year with a member trade
+    if (CO.yearsFor !== CO.t) {
+      CO.yearsFor = CO.t;
+      CO.y0 = Math.max(2013, new Date(D.pxMs[0]).getUTCFullYear());
+      perSel.textContent = '';
+      for (let y = +LASTY; y >= CO.y0; y--) perSel.appendChild(h('option', { value: String(y) }, String(y)));
+    }
+    if (!CO.period || +CO.period < CO.y0 || CO.period > LASTY) CO.period = all.length ? all[all.length - 1].t.d.slice(0, 4) : LASTY;
+    if (+CO.period < CO.y0) CO.period = String(CO.y0);
+    perSel.value = CO.period; yearButtons();
+    // 8-K filings and outside events exist only for companies researched by hand
+    const hasK8 = D.k8.length > 0, hasEv = D.ev.length > 0;
+    document.getElementById('lab-k8').hidden = !hasK8; document.getElementById('lab-ev').hidden = !hasEv;
+    document.getElementById('leg-ev').hidden = !hasEv;
+    document.getElementById('leg-other').hidden = !all.some(x => !isBuy(x.t) && !isSell(x.t));
+    // Funds are never flagged
+    document.getElementById('seg-ctr').hidden = document.getElementById('leg-flag').hidden = etf;
+    if (etf && CO.ctr === 'flag') { CO.ctr = 'all'; document.querySelector('input[name=ctr][value="all"]').checked = true; }
+    document.getElementById('co-events-h').hidden = document.getElementById('co-events').hidden = !(hasK8 || hasEv);
     // Summary line
     const sum = document.getElementById('co-sum'); sum.textContent = '';
     const nMem = new Set(all.map(x => x.m.id)).size, fl = all.filter(x => x.t.f.length), nOpt = all.filter(x => x.t.opt).length;
-    sum.appendChild(h('b', null, `${N(all.length)} trades in ${name}`));
-    sum.appendChild(document.createTextNode(` by ${N(nMem)} members of Congress since 2013, ${N(nOpt)} of them options. `));
-    sum.appendChild(h('span', { class: 'fl' }, `${N(fl.length)} flagged`));
-    sum.appendChild(document.createTextNode(`, by ${N(new Set(fl.map(x => x.m.id)).size)} members. Stock price through ${fmtDate(D.through)}.`));
+    sum.appendChild(h('b', null, `${N(all.length)} ${pl(all.length, 'trade', 'trades')} in ${name}`));
+    sum.appendChild(document.createTextNode(` by ${N(nMem)} ${pl(nMem, 'member', 'members')} of Congress since 2013${nOpt ? `, ${N(nOpt)} of them options` : ''}. `));
+    if (etf) sum.appendChild(document.createTextNode('Funds are not flagged.'));
+    else {
+      sum.appendChild(h('span', { class: 'fl' }, `${N(fl.length)} flagged`));
+      sum.appendChild(document.createTextNode(`, by ${N(new Set(fl.map(x => x.m.id)).size)} ${pl(new Set(fl.map(x => x.m.id)).size, 'member', 'members')}.`));
+    }
+    sum.appendChild(document.createTextNode(` Price through ${fmtDate(D.through)}.`));
 
     // Time span shown
     const yr = CO.period ? +CO.period : 0;
@@ -992,14 +1050,16 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     const pTop = 46, pH = narrow ? 200 : 270, pBot = pTop + pH;
     const y = v => pTop + (Math.log(hi) - Math.log(v)) / (Math.log(hi) - Math.log(lo)) * pH;
     const tTop = pBot + 44, tH = 96, tMid = tTop + tH / 2;
-    const eTop = tTop + tH + 40, eH = 34, H = eTop + eH + 26;
+    const lane = (hasK8 && CO.k8) || (hasEv && CO.ev);   // the filings and events lane, when there is something to show
+    const eTop = tTop + tH + (lane ? 40 : 0), eH = lane ? 34 : 0, H = eTop + eH + 26;
     coSvg.setAttribute('viewBox', `0 0 ${W} ${H}`); coSvg.setAttribute('width', W); coSvg.setAttribute('height', H);
     while (coSvg.firstChild) coSvg.removeChild(coSvg.firstChild);
     const g = el('g', {}, coSvg);
     const title = (yy, s) => { const t = el('text', { x: 0, y: yy, class: 'ptitle' }, g); t.textContent = s; return t; };
 
     // Price lane
-    title(14, `${name} stock price${narrow ? '' : ', daily close, log scale'}`);
+    const tName = narrow && name.length > 28 ? CO.t : name;
+    title(14, `${tName} ${etf ? 'price' : 'stock price'}${narrow ? '' : ', daily close, log scale'}`);
     for (const v of logTicks(lo, hi, y, 26)) {
       el('line', { x1: mL, x2: W - mR, y1: y(v), y2: y(v), stroke: C('--d4-grid'), 'stroke-width': 1, 'shape-rendering': 'crispEdges' }, g);
       const t = el('text', { x: mL - 6, y: y(v) + 4, 'text-anchor': 'end', 'font-size': narrow ? 13 : 14, fill: C('--d4-text-muted') }, g);
@@ -1065,10 +1125,10 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     }
 
     // Filings and events lane
-    title(eTop - 12, CO.k8 && CO.ev ? '8-K filings (gray ticks) and outside events (green)' : CO.k8 ? '8-K filings' : CO.ev ? 'Outside events' : 'Filings and events: hidden');
+    if (lane) title(eTop - 12, CO.k8 && CO.ev && hasK8 && hasEv ? '8-K filings (gray ticks) and outside events (green)' : CO.k8 && hasK8 ? '8-K filings' : 'Outside events');
     const k8s = CO.k8 ? D.k8.filter(k => { const ms = parse(k[0]); return ms >= a0 && ms <= a1; }) : [];
     const evs = CO.ev ? D.ev.filter(k => { const ms = parse(k[0]); return ms >= a0 && ms <= a1; }) : [];
-    el('line', { x1: mL, x2: W - mR, y1: eTop + eH, y2: eTop + eH, stroke: C('--d4-grid'), 'stroke-width': 1 }, g);
+    if (lane) el('line', { x1: mL, x2: W - mR, y1: eTop + eH, y2: eTop + eH, stroke: C('--d4-grid'), 'stroke-width': 1 }, g);
     for (const k of k8s) { const xx = x(parse(k[0])); el('line', { x1: xx, x2: xx, y1: eTop + eH - 12, y2: eTop + eH, stroke: C('--d4-context'), 'stroke-width': 1.5 }, g); }
     for (const k of evs) { const xx = x(parse(k[0])), yy = eTop + 8; el('polygon', { points: `${xx},${yy - 6} ${xx + 6},${yy} ${xx},${yy + 6} ${xx - 6},${yy}`, fill: C('--d4-s5') }, g); }
 
@@ -1120,11 +1180,11 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     const tip = coTip; while (tip.firstChild) tip.removeChild(tip.firstChild);
     tip.appendChild(h('b', null, fmtDate(iso(ms))));
     tip.appendChild(h('div', { class: 'row' }, `Close ${usd(c)}`));
+    const mi = MKT.idx.get(D.px[i][0]);
+    const mc = mi > 0 ? (MKT.c[mi] / MKT.c[mi - 1] - 1) * 100 : null;
+    if (i > 0) tip.appendChild(h('div', { class: 'row' }, `Day's change ${sgn((c / D.px[i - 1][1] - 1) * 100)}${mc != null ? `; S&P 500 ${sgn(mc)}` : ''}`));
     const ab = D.abBy.get(D.px[i][0]);
-    if (ab) {
-      tip.appendChild(h('div', { class: 'row' }, `Day's change ${sgn(ab[2])}; S&P 500 ${sgn(ab[3])}`));
-      if (ab.length > 4 && CO.mv) tip.appendChild(h('div', { class: 'row mv' }, `Unusual move: ${sgn(ab[1])} beyond what the market explains`));
-    }
+    if (ab && CO.mv) tip.appendChild(h('div', { class: 'row mv' }, `Unusual move: ${sgn(ab[1])} beyond what the market explains`));
     const it = dayItems(D, i);
     for (const x2 of it.tr.slice(0, 6)) {
       const t = x2.t;
@@ -1246,7 +1306,7 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     writeURL();
   }
   function goCompany(t) {
-    CO.t = t; coSel.value = t; CO.period = LASTY; perSel.value = LASTY; yearButtons();
+    CO.t = t; coSel.value = coLabel(t); CO.period = '';
     setMode('company');
     if (!framed) window.scrollTo(0, 0); else document.getElementById('mode-company').scrollTop = 0;
   }
@@ -1258,14 +1318,18 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     requestAnimationFrame(() => { if (framed) list.scrollTop = s.sec.offsetTop - list.offsetTop; else s.sec.scrollIntoView(); });
   }
   for (const r of document.querySelectorAll('input[name=mode]')) r.addEventListener('change', () => setMode(r.value));
-  coSel.addEventListener('change', () => { CO.t = coSel.value; hideCoTip(); loadCo(); writeURL(); });
+  coSel.addEventListener('change', () => {
+    const i = findCo(coSel.value);
+    if (i < 0) { document.getElementById('co-sum').textContent = `No company or ETF on the list matches "${coSel.value.trim()}".`; return; }
+    CO.t = DATA.cos[i][0]; coSel.value = coLabel(CO.t); CO.period = ''; hideCoTip(); loadCo(); writeURL();
+  });
   function yearButtons() {
-    document.getElementById('yr-prev').disabled = +CO.period <= 2013;
+    document.getElementById('yr-prev').disabled = +CO.period <= CO.y0;
     document.getElementById('yr-next').disabled = CO.period >= LASTY;
   }
   function setYear(y) { CO.period = String(y); perSel.value = CO.period; yearButtons(); hideCoTip(); renderCo(true); writeURL(); }
   perSel.addEventListener('change', () => setYear(perSel.value));
-  document.getElementById('yr-prev').addEventListener('click', () => { if (+CO.period > 2013) setYear(+CO.period - 1); });
+  document.getElementById('yr-prev').addEventListener('click', () => { if (+CO.period > CO.y0) setYear(+CO.period - 1); });
   document.getElementById('yr-next').addEventListener('click', () => { if (CO.period < LASTY) setYear(+CO.period + 1); });
   for (const r of document.querySelectorAll('input[name=ctr]')) r.addEventListener('change', () => { CO.ctr = r.value; hideCoTip(); renderCo(true); writeURL(); });
   for (const k of ['mv', 'k8', 'ev']) document.getElementById('lay-' + k).addEventListener('change', e => { CO[k] = e.target.checked; hideCoTip(); renderCo(true); writeURL(); });
@@ -1287,7 +1351,7 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     if (q.get('ctr') === 'flag') CO.ctr = 'flag';
     for (const k of ['mv', 'k8', 'ev']) if (q.get(k) === '0') CO[k] = false;
   } catch (e) {}
-  coSel.value = CO.t; perSel.value = CO.period; yearButtons();
+  coSel.value = coLabel(CO.t);
   document.querySelector(`input[name=ctr][value="${CO.ctr}"]`).checked = true;
   for (const k of ['mv', 'k8', 'ev']) document.getElementById('lay-' + k).checked = CO[k];
   for (const id of toOpen) { const m = DATA.members.find(m => m.id === id); if (m) row(m).open = true; }

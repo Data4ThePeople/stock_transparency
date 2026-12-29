@@ -452,6 +452,14 @@ subcommittee names in each row cover the names used since 2013.
 - **Nvidia:** 21 events, December 2021 to December 2026; 16 high
   confidence, 5 medium. None from 2013 to 2020 was found that was about
   Nvidia alone and large enough to include.
+- **Exxon Mobil and the energy fund XLE:** the same 29 events about Iran and
+  the Iran war, February 2025 to December 2026, each with the time of day
+  where reported (before or after market hours). Three are news reports, not
+  announcements: reports of large oil futures trades placed minutes before
+  Trump's posts (March 24, 2026), and of regulators reviewing them (April 15
+  and May 7, 2026). Those reports concern oil futures traders; none names a
+  member of Congress. A wider list of oil-market and Exxon events was
+  researched but is not shown yet.
 
 # Method
 
@@ -494,10 +502,14 @@ subcommittee names in each row cover the names used since 2013.
    office. Average size and total value are ranges: the sum of the low ends
    and the sum of the high ends. A range with no top makes the result "or
    more."
-6. **Company view.** A trade is in a company when its asset name matches the
-   company's name pattern (`data/company/companies.csv`; for Nvidia, "nvidia,"
-   "nvdia" or the ticker "NVDA") or, for stock, when its SEC company number
-   is the company's (`scripts/company/match.py`). Funds are never matched.
+6. **Company view.** The page shows Nvidia, Exxon Mobil and the Energy
+   Select Sector SPDR Fund (XLE). A trade is in one of them when its asset
+   name matches the name pattern in `data/company/companies.csv` (for
+   Nvidia, "nvidia," "nvdia" or the ticker "NVDA"; for Exxon, "exxon" or
+   "XOM"; for XLE, "XLE" or the fund's name) or, for stock, when its SEC
+   company number is the company's (`scripts/company/match.py`; Exxon has
+   two). Fund trades match only a fund (XLE); XLE trades are not flagged,
+   like every fund trade.
    Options are trades with the filer's option code or the words put, call or
    option in the name or description; the kind (call, put) comes from those
    words. The view uses the same trades as the member view: in office, dated

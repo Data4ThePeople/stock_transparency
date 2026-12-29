@@ -10,7 +10,7 @@ point into shared lists of asset names, industries, filings and committee seats.
 
 The company view's data (prices, unusual moves, 8-Ks, events) is in dist/congress/company/, built
 by scripts/company/build_company.py (run it first) and loaded when a reader picks a company; the
-first company's file is also put in the page.
+market file and the first company's file are also put in the page.
 
 Usage: python3 scripts/national/build_viz.py
 """
@@ -89,8 +89,12 @@ def main():
     docs, whys, wlists = Pool(), Pool(), Pool([])
     # Company view: a trade in a company with its own page carries the company's position in
     # DATA.cos and its option kind (0 shares, 1 call, 2 put, 3 option of unknown kind)
+    # The company view lists every ticker with prices (scripts/company/build_company.py wrote a file for each)
     cos, pats, ciks, sic = match.load()
-    co_idx = {c["ticker"]: i for i, c in enumerate(cos)}
+    uni = [u for u in csv.DictReader(open(f"{ROOT}/data/company/universe.csv"))
+           if os.path.exists(f"{ROOT}/dist/congress/company/{u['ticker']}.json")]
+    co_idx = {u["ticker"]: i for i, u in enumerate(uni)}
+    co_n = defaultdict(int)
     OPT = {"": 0, "call": 1, "put": 2, "option": 3}
     trades = defaultdict(list)
     with gzip.open(f"{OUT}/trades.csv.gz", "rt") as fh:
@@ -120,9 +124,10 @@ def main():
                 bases.add(s.get("sector_basis", "") if s.get("sector") else ""), OWN.get(t["owner"], 0),
                 docs.add(doc_ref(t["source_url"], t["filing_type"], t["filing_date"])), late,
                 wlists.add(sorted(wl)), 1 if t["on_ptr"] == "True" else 0, t.get("scan_grade", "")])
-            tk = match.company_of(t, pats, ciks, sic)
-            if tk:
+            tk = match.company_of(t, pats, ciks, sic) or match.auto_ticker(t, sic).upper().replace(".", "-")
+            if tk in co_idx:
                 trades[t["bioguide"]][-1] += [co_idx[tk], OPT[match.option_kind(t)]]
+                co_n[tk] += 1
 
     members = []
     for b, m in mem.items():
@@ -154,9 +159,10 @@ def main():
             "com": com, "tr": sorted(trades[b])})
     data = {"asof": asof, "assets": assets.items, "secs": secs.items, "bases": bases.items, "amts": amts.items,
             "docs": docs.items, "whys": whys.items, "wl": wlists.items, "members": members,
-            "cos": [{"t": c["ticker"], "n": c["name"]} for c in cos],
-            # The first company's file is put in the page, so the company view opens at once
-            "coPre": {cos[0]["ticker"]: json.load(open(f"{ROOT}/dist/congress/company/{cos[0]['ticker']}.json"))} if cos else {}}
+            # Ticker, name, kind (stock or etf) and member trades, for the company search
+            "cos": [[u["ticker"], u["name"], u["kind"], co_n[u["ticker"]]] for u in uni],
+            # The market file and the first company's file are put in the page, so the company view opens at once
+            "coPre": {k: json.load(open(f"{ROOT}/dist/congress/company/{k}.json")) for k in ("_market", uni[0]["ticker"])} if uni else {}}
     tpl = open(f"{ROOT}/scripts/viz/congress.html").read()
     css = open(f"{ROOT}/scripts/viz/d4tp_chart.css").read()
     js = json.dumps(data, separators=(",", ":"), ensure_ascii=False)

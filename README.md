@@ -38,10 +38,13 @@ Run in this order:
 - `flags.py`: committee overlap flags (`output/national/overlaps.csv`).
 - `../company/fetch_prices.py`, `../company/fetch_8k.py` and
   `../company/build_company.py`: the company view. For each company in
-  `data/company/companies.csv` (Nvidia so far): daily prices, 8-K filings,
-  outside events (`data/company/events/`), unusual moves in the stock and the
-  member trades before them (`dist/congress/company/<TICKER>.json`,
-  `output/company/<TICKER>_moves.csv`).
+  `data/company/companies.csv` (Nvidia, Exxon Mobil and the energy fund XLE
+  so far): daily prices, 8-K filings (Nvidia), outside events
+  (`data/company/events/`), unusual moves in the price and the member trades
+  before them (`dist/congress/company/<TICKER>.json`,
+  `output/company/moves.csv`). `../company/universe.py` lists every stock and
+  ETF members traded (`data/company/universe.csv`) for the wider view still
+  being built.
 - `build_viz.py` and `build_still.py`: `dist/congress/index.html` and its still
   picture `dist/congress/congress-trades.png`.
 
