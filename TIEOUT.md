@@ -200,5 +200,5 @@ method (April 15, May 7; now medium) and "up to $7 billion" (now "about").
 A second fresh agent's "why" check flagged rows missing a cause or the other
 side's account. Each was researched, the source text saved and the quotes
 checked word for word; Eric accepted all 30 edits. One event was added
-(March 2, 2026: Iran declares the Strait of Hormuz closed), for 30 in all.
+(March 2, 2026: Iran declares the Strait of Hormuz closed), for 30 in all. Four more that moved oil (May 18, June 11, July 25 and August 1, 2026) were then checked the same way by a fresh agent, with source text saved, for 34. July 25 and August 1 are dated to the Saturday each became public; markets first traded on them the next Monday.
 
