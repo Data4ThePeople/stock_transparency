@@ -1420,6 +1420,7 @@ const DATA = {"asof":"2026-12-15","assets":["Telefonos de Mexico SA de CV Shares
     sum.appendChild(h('b', null, `${N(all.length)} ${pl(all.length, 'trade', 'trades')} in ${name}`));
     sum.appendChild(document.createTextNode(` by ${N(nMem)} ${pl(nMem, 'member', 'members')} of Congress since 2013${nOpt ? `, ${N(nOpt)} of them options` : ''}. `));
     if (etf) sum.appendChild(document.createTextNode('Funds are not flagged.'));
+    else if (!fl.length) sum.appendChild(document.createTextNode('None flagged.'));
     else {
       sum.appendChild(h('span', { class: 'fl' }, `${N(fl.length)} flagged`));
       sum.appendChild(document.createTextNode(`, by ${N(new Set(fl.map(x => x.m.id)).size)} ${pl(new Set(fl.map(x => x.m.id)).size, 'member', 'members')}.`));
@@ -1441,7 +1442,7 @@ const DATA = {"asof":"2026-12-15","assets":["Telefonos de Mexico SA de CV Shares
     const y = v => pTop + (Math.log(hi) - Math.log(v)) / (Math.log(hi) - Math.log(lo)) * pH;
     const tTop = pBot + 44, tH = 96, tMid = tTop + tH / 2;
     const lane = (hasK8 && CO.k8) || (hasEv && CO.ev);   // the filings and events lane, when there is something to show
-    const eTop = tTop + tH + (lane ? 40 : 0), eH = lane ? 34 : 0, H = eTop + eH + 26;
+    const eTop = tTop + tH + (lane ? 40 : 8), eH = lane ? 34 : 0, H = eTop + eH + 26;
     coSvg.setAttribute('viewBox', `0 0 ${W} ${H}`); coSvg.setAttribute('width', W); coSvg.setAttribute('height', H);
     while (coSvg.firstChild) coSvg.removeChild(coSvg.firstChild);
     const g = el('g', {}, coSvg);
@@ -1504,7 +1505,7 @@ const DATA = {"asof":"2026-12-15","assets":["Telefonos de Mexico SA de CV Shares
     }
     const maxN = Math.max(1, ...[...bins.values()].map(v => Math.max(v[0], v[1])));
     el('line', { x1: mL, x2: W - mR, y1: tMid, y2: tMid, stroke: C('--d4-grid-line') || C('--d4-text-muted'), 'stroke-width': 1, 'shape-rendering': 'crispEdges' }, g);
-    for (const [lab, yy] of [[N(maxN), tTop + 4], [N(maxN), tTop + tH]]) {
+    for (const [lab, yy] of [[N(maxN), tTop + 4], [N(maxN), tTop + tH - 6]]) {
       const t = el('text', { x: mL - 6, y: yy + 4, 'text-anchor': 'end', 'font-size': 13, fill: C('--d4-text-muted') }, g); t.textContent = lab;
     }
     for (const [b, [nb, ns]] of bins) {
@@ -1667,7 +1668,7 @@ const DATA = {"asof":"2026-12-15","assets":["Telefonos de Mexico SA de CV Shares
       v.n++; if (isBuy(x2.t)) v.b++; if (isSell(x2.t)) v.s++; if (x2.t.opt) v.o++; if (x2.t.f.length) v.f++; v.d1 = x2.t.d;
       by.set(x2.m.id, v);
     }
-    document.getElementById('co-mem-h').textContent = `${N(by.size)} members who traded ${name}${CO.ctr === 'flag' ? ', flagged trades only' : ''}`;
+    document.getElementById('co-mem-h').textContent = `${N(by.size)} ${pl(by.size, 'member', 'members')} who traded ${name}${CO.ctr === 'flag' ? ', flagged trades only' : ''}`;
     table(document.getElementById('co-members'), ['Member', 'Trades', 'Purchases', 'Sales', 'Options', 'Flagged', 'First trade', 'Last trade'],
       [...by.values()].sort((p, q) => q.n - p.n || (p.m.n < q.m.n ? -1 : 1)).map(v => {
         const c = h('span'); c.appendChild(memBtn(v.m)); c.appendChild(h('div', { class: 'muted' }, v.m.label + (v.m.cur ? '' : ', former')));
