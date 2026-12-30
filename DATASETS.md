@@ -4,6 +4,21 @@ What each source is, how we read it, and the traps. The method that combines
 them is at the end. Written December 17, 2026, after the national build; it
 describes the code as it stands in `scripts/`.
 
+## Daily update
+
+Since December 30, 2026, `scripts/daily.sh` runs every morning on Eric's
+computer (a launchd job). It downloads this year's and last year's House
+filing indexes, the member lists, new House and Senate filings, committee
+seats, the SEC's ticker list and new prices; reads new scanned filings; and
+rebuilds the page. It pushes to the live site only when `tieout.py` finds no
+differences; otherwise nothing is pushed and the day's log says why. New
+scanned filings are read by OCR only (graded as in "Scanned paper filings");
+the scans transcribed from the page images were done once, when the project
+was built. Dates and counts written in this file are from the day they were
+written; the page shows the latest filing date ("Data through"). Research
+done by hand (committee mapping for the 100 largest companies, outside
+events) is not updated by the daily run.
+
 ## House financial disclosures (Clerk of the House)
 
 **What it is.** Every financial disclosure filing by members of the House:
@@ -18,8 +33,9 @@ date and a dollar range. Annual reports list trades in Schedule B.
 `.../public_disc/ptr-pdfs/<year>/<doc_id>.pdf`, other filings at
 `.../public_disc/financial-pdfs/<year>/<doc_id>.pdf`. No login.
 
-**Version and vintage.** Indexes from 2012 through December 15, 2026, the
-latest filing date in our pull. The Clerk adds filings daily. A correction
+**Version and vintage.** Indexes from 2012 on, downloaded again each day
+(see "Daily update"); the first build ran through December 15, 2026. The
+Clerk adds filings daily. A correction
 comes as a new amendment filing; old PDFs are not replaced.
 
 **Coverage.** Members of the 119th Congress from the 50 states, including
@@ -97,7 +113,8 @@ reports may not be used for a commercial purpose other than news media
 publishing to the public. Electronic reports are HTML tables. Paper filings are
 GIF images of each page (`scripts/national/senate_paper.py`).
 
-**Version and vintage.** Searched through December 15, 2026.
+**Version and vintage.** Searched again each day (see "Daily update"); the
+first build ran through December 15, 2026.
 
 **Coverage.** Everyone who served in the Senate in the 119th Congress,
 including those who left during it (106 people), and their Senate filings
@@ -409,7 +426,8 @@ subcommittee names in each row cover the names used since 2013.
   from January 2012 (or the first day Yahoo has, if later).
 - **Where:** Yahoo Finance's public chart service, read by
   `scripts/company/fetch_prices.py` into `data/company/prices/<TICKER>.csv`.
-  Pulled December 29, 2026; the current day is dropped, since its price is
+  First pulled December 29, 2026, and downloaded again each day; tickers
+  Yahoo had no prices for are retried on Sundays. The current day is dropped, since its price is
   not final until the market closes. Only the price files for Nvidia, Exxon,
   XLE and SPY are kept in the repo; the rest (about 280 MB) are rebuilt by
   running the script again. Yahoo's dividend-adjusted prices change after

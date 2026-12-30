@@ -115,6 +115,14 @@ Run in this order:
   actions, CMS's Medicare drug price negotiation lists, and each company's
   10-K. The company list is companiesmarketcap.com, read December 18, 2026.
 
+## Daily update
+
+`scripts/daily.sh` runs every morning (launchd job
+`org.data4thepeople.stock-transparency-daily`). It fetches new filings and
+prices, reads new scanned filings (`scripts/national/scan_new.py`), rebuilds
+the page and pushes only when `scripts/national/tieout.py` passes. The log is
+in `logs/daily.log`, which is not kept in git.
+
 ## Rebuild
 
 ```bash

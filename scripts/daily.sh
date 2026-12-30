@@ -47,7 +47,7 @@ for f in legislators-current legislators-historical; do
   curl -sfL --retry 3 -o "data/committees/$f.yaml.new" "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/$f.yaml" \
     && mv "data/committees/$f.yaml.new" "data/committees/$f.yaml" || fail "member list ($f)"
 done
-rm -f data/sectors/company_tickers.json data/sectors/submissions/CIK0001045810.json data/national/senate_html/search_*.json
+rm -f data/sectors/submissions/CIK0001045810.json data/national/senate_html/search_*.json
 
 step "member roster" $PY scripts/national/roster.py
 step "House filings" $PY scripts/national/house_fetch.py
@@ -55,6 +55,7 @@ step "Senate filings" $PY scripts/national/senate_fetch.py
 step "scanned filings" $PY scripts/national/scan_new.py
 step "committee seats" $PY scripts/national/committees.py
 step "trade list" $PY scripts/national/build.py
+rm -f data/sectors/company_tickers.json   # the SEC ticker list, downloaded again by the next step
 step "SEC industries" $PY scripts/fetch_sectors.py output/national/trades.csv.gz data/sectors/stock_sic_national.csv
 step "committee flags" $PY scripts/national/flags.py
 step "company list" $PY scripts/company/universe.py
