@@ -222,5 +222,13 @@ Nvidia: text inside the scrolling panel below the frame's bottom edge, and
 overlaps it reports between that panel and the footer. The screenshots show
 each chart drawn in full.
 
-Known limit: funds that track the S&P 500 other than SPY (IVV, VOO) follow
-SPY so closely that their "unusual moves" include gaps of less than 1%.
+## Two-point floor for unusual moves (December 30, 2026)
+
+IVV and VOO, which track the S&P 500, showed 37 and 28 "unusual moves," some
+as small as 0.15 percentage points, because they follow SPY so closely.
+Eric accepted a floor: a move must also be at least 2 percentage points
+beyond the market. `tieout.py` applies the same floor in its own fit. Rerun:
+0 failures; trades in the company view 64,273 recomputed and shown; Nvidia
+26 moves, Exxon 20 and XLE 15, unchanged. Moves fell from 63,744 to 58,591;
+IVV now has none. The trading-before-moves results were rerun with the new
+moves.

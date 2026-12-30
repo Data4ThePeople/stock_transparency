@@ -383,7 +383,7 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     stock usually moves with the S&amp;P 500 (the SPY fund) over the previous
     250 trading days, and compare the day's move with that. A day is marked
     when the gap is at least 4 times the usual size of the gaps in those 250
-    days. Many unusual moves fall on the day after the company reports its
+    days and at least 2 percentage points. Many unusual moves fall on the day after the company reports its
     results. The count of trades in the 30 days before a move is compared with a
     typical 30 days: the trades in the year before that window, scaled to 30
     days. Trades before a move do not show that anyone knew about it ahead of
@@ -1261,7 +1261,7 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     // Every year's moves, so patterns across years show; the year on the chart is shaded
     const moves = D.ab.filter(a => a.length > 4).reverse();
     const nYr = moves.filter(a => iso(dayMs(a[0])).startsWith(String(yr))).length;
-    document.getElementById('co-moves-note').textContent = `${N(moves.length)} ${pl(moves.length, 'day', 'days')} since 2013 when ${name} moved at least ${D.threshold} times its usual gap from the market; ${nYr ? `the ${N(nYr)} in ${yr} ${pl(nYr, 'is', 'are')} shaded` : `none in ${yr}`}. Click a date to see it on the chart. "Typical" is the trades in the year before the 30 days, scaled to 30 days.${CO.ctr === 'flag' ? ' Flagged trades only.' : ''}`;
+    document.getElementById('co-moves-note').textContent = `${N(moves.length)} ${pl(moves.length, 'day', 'days')} since 2013 when ${name} moved at least ${D.threshold} times its usual gap from the market and at least ${D.floor || 2}% beyond it; ${nYr ? `the ${N(nYr)} in ${yr} ${pl(nYr, 'is', 'are')} shaded` : `none in ${yr}`}. Click a date to see it on the chart. "Typical" is the trades in the year before the 30 days, scaled to 30 days.${CO.ctr === 'flag' ? ' Flagged trades only.' : ''}`;
     table(document.getElementById('co-moves'), ['Date', 'Move beyond the market', 'Trades in the 30 days before', 'Typical 30 days', 'Members who traded then'],
       moves.map(a => {
         const ms = dayMs(a[0]), w0 = ms - D.before * DAY, b0 = w0 - 365 * DAY;

@@ -42,6 +42,13 @@ import match
 ROOT = match.ROOT
 D0 = date(2013, 1, 1)
 WINDOW, THRESHOLD, BEFORE, BASE = 250, 4.0, 30, 365
+# A move must also be at least 2% beyond the market: funds that track the S&P 500 follow SPY so
+# closely that a gap of a fraction of a percent can pass the 4-times test
+FLOOR = 0.02
+
+
+def is_move(o):
+    return abs(o["z"]) >= THRESHOLD and abs(o["abn"]) >= FLOOR
 PX = f"{ROOT}/data/company/prices"
 DIST = f"{ROOT}/dist/congress/company"
 
@@ -137,7 +144,7 @@ def main():
         moves = unusual_moves(prices(u["yahoo"]), spy)
         early += sum(1 for t in tr if t["transaction_date"] < px[0][0])
         for o in moves:
-            if abs(o["z"]) < THRESHOLD:
+            if not is_move(o):
                 continue
             d = date.fromisoformat(o["date"])
             w0, b0 = (d - timedelta(BEFORE)).isoformat(), (d - timedelta(BEFORE + BASE)).isoformat()
@@ -152,11 +159,11 @@ def main():
         first = pos[px[0][0]]
         by = {d: c for d, c, _ in px}
         scale, qq = pack([by.get(d) for d in cal[first:]])
-        data = {"t": tk, "n": u["name"], "k": u["kind"], "through": px[-1][0], "threshold": THRESHOLD, "before": BEFORE,
+        data = {"t": tk, "n": u["name"], "k": u["kind"], "through": px[-1][0], "threshold": THRESHOLD, "floor": round(FLOOR * 100), "before": BEFORE,
                 "s": first, "scale": scale, "q": qq,
                 # Unusual moves only: market day index, abnormal return, return, market return, z (percent)
                 "ab": [[pos[o["date"]], round(o["abn"] * 100, 2), round(o["ret"] * 100, 2), round(o["mkt"] * 100, 2), round(o["z"], 1)]
-                       for o in moves if abs(o["z"]) >= THRESHOLD and o["date"] in pos]}
+                       for o in moves if is_move(o) and o["date"] in pos]}
         ex = extras.get(tk, "")
         if "8k" in ex:
             data["k8"] = [[r["date"], r["label"], r["snippet"], r["url"]] for r in csv.DictReader(open(f"{ROOT}/data/company/8k/{tk}.csv")) if r["date"] >= "2013-01-01"]

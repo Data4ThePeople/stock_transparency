@@ -546,17 +546,20 @@ subcommittee names in each row cover the names used since 2013.
    over the previous 250 trading days predicts: a straight-line fit of the
    stock's daily return on SPY's (a market model). The difference is the
    abnormal return. A day is an unusual move when it is at least 4 times the
-   standard deviation of the differences over those 250 days. For Nvidia
+   standard deviation of the differences over those 250 days and at least 2
+   percentage points. The 2-point floor keeps out tiny gaps in funds that
+   follow the market closely: funds that track the S&P 500, such as IVV,
+   follow SPY so closely that a gap of 0.2 points can pass the first test.
+   The floor removed 5,153 of 63,744 moves, mostly in bond and S&P 500
+   funds; 145 tickers have no moves left. For Nvidia
    that gives 26 days from 2013 to December 28, 2026. For each move, the view
    counts member trades in the 30 calendar days before it and compares them
    with a typical 30 days: trades in the 365 days before that window,
    multiplied by 30/365. Trades before a move are not evidence that anyone
    knew of it: amounts are ranges, a spouse or adviser may have made the
    trade, and most trades became public weeks later. The count is a pointer
-   to look closer, not a test. SPY is the market, so it has no unusual moves.
-   Other funds that track the S&P 500 (IVV, VOO) follow SPY so
-   closely that their usual gap is tiny; their unusual moves can be gaps of
-   less than 1%.
+   to look closer, not a test. SPY is the market, so it has no unusual
+   moves.
 8. **Trading before moves, all tickers** (`scripts/company/before_moves.py`,
    not on the page). For each ticker with at least a year of prices, a
    trading day is one member trading one way (purchase or sale) on one date;

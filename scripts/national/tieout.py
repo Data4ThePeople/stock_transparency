@@ -158,7 +158,8 @@ for tk in sample:
         e = [b - alpha - beta * a for a, b in zip(xs, ys)]
         sd = (sum((v - sum(e) / n) ** 2 for v in e) / n) ** 0.5
         d, r1, m1 = rs[k]
-        if sd > 0 and abs(r1 - alpha - beta * m1) >= 4 * sd:
+        abn = abs(r1 - alpha - beta * m1)
+        if sd > 0 and abn >= 4 * sd and abn >= 0.02:
             big.append(d)
     mv = moves_csv.get(tk, [])
     shown = [r["date"] for r in mv]
