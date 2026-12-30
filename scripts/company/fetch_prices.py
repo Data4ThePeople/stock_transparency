@@ -38,10 +38,15 @@ def fetch(t):
 def main():
     """Every ticker in data/company/universe.csv, plus SPY. A file already downloaded is kept
     unless --refresh is given. Tickers Yahoo has no prices for are listed in
-    data/company/prices/_missing.csv."""
+    data/company/prices/_missing.csv. --daily (the daily update) downloads every ticker again
+    except those already on that list, which are tried once a week, on Sundays."""
     os.makedirs(OUT, exist_ok=True)
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    refresh = "--refresh" in sys.argv
+    refresh = "--refresh" in sys.argv or "--daily" in sys.argv
+    if "--daily" in sys.argv and datetime.now().weekday() != 6 and os.path.exists(f"{OUT}/_missing.csv"):
+        skip = {r["ticker"] for r in csv.DictReader(open(f"{OUT}/_missing.csv"))}
+    else:
+        skip = set()
     uni = list(csv.DictReader(open(f"{ROOT}/data/company/universe.csv")))
     want = args or ["SPY"] + [u["yahoo"] for u in uni]
     if "--reverse" in sys.argv:   # a second copy can work from the end of the list
@@ -49,6 +54,8 @@ def main():
     missing = []
     for i, t in enumerate(want):
         if not refresh and not args and os.path.exists(f"{OUT}/{t}.csv"):
+            continue
+        if t in skip:
             continue
         for k in range(4):
             try:

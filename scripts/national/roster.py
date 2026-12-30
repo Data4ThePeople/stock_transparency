@@ -14,6 +14,7 @@ Writes data/national/members.csv and data/national/house_filings.csv.
 Usage: python3 scripts/national/roster.py
 """
 import csv, io, json, os, re, sys, unicodedata, xml.etree.ElementTree as ET, zipfile
+from datetime import date
 from collections import defaultdict
 import yaml
 
@@ -91,7 +92,7 @@ def roster():
 
 
 def house_index():
-    for y in range(2012, 2027):
+    for y in range(2012, date.today().year + 1):
         z = f"{ROOT}/data/raw/{y}FD.zip"
         with zipfile.ZipFile(z) as zf:
             root = ET.parse(io.BytesIO(zf.read(f"{y}FD.xml"))).getroot()

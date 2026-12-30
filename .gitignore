@@ -24,3 +24,4 @@ data/company/8k_cache/
 # Price downloads, rebuilt by scripts/company/fetch_prices.py (NVDA, XOM, XLE and SPY stay tracked)
 data/company/prices/*
 !data/company/prices/_missing.csv
+logs/

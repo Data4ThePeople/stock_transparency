@@ -21,7 +21,7 @@ RAWDIR = f"{ROOT}/data/committees/raw"
 
 def main():
     ids = {m["bioguide"] for m in csv.DictReader(open(f"{ROOT}/data/national/members.csv"))}
-    snaps = [date(y, m, 1) for y in range(2013, 2027) for m in (1, 4, 7, 10)] + [date.today()]
+    snaps = [date(y, m, 1) for y in range(2013, date.today().year + 1) for m in (1, 4, 7, 10)] + [date.today()]
     rows = []
     for d in snaps:
         day = d.isoformat()

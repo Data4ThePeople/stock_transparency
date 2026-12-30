@@ -148,7 +148,7 @@ def norm_date(t):
         return ""
     mo, d, y = int(m.group(1)), int(m.group(2)), m.group(3)
     y = int(y) + (2000 if len(y) == 2 else 0)
-    if not (1 <= mo <= 12 and 1 <= d <= 31 and 2008 <= y <= 2027):
+    if not (1 <= mo <= 12 and 1 <= d <= 31 and 2008 <= y <= __import__('datetime').date.today().year + 1):
         return ""
     return f"{y:04d}-{mo:02d}-{d:02d}"
 
