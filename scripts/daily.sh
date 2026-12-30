@@ -47,6 +47,17 @@ for f in legislators-current legislators-historical; do
   curl -sfL --retry 3 -o "data/committees/$f.yaml.new" "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/$f.yaml" \
     && mv "data/committees/$f.yaml.new" "data/committees/$f.yaml" || fail "member list ($f)"
 done
+# The SEC ticker list: a fresh copy, kept only if the download works
+/usr/bin/python3 - <<'EOF2' || fail "SEC ticker list"
+import os, sys
+sys.path.insert(0, "scripts"); import fetch_sectors as fs; fs.load_env(fs.ROOT)
+p = "data/sectors/company_tickers.json"
+ua = f"Data4ThePeople research {fs.get_key('D4TP_CONTACT_EMAIL')}"
+if fs.get("https://www.sec.gov/files/company_tickers.json", p + ".new", ua) and os.path.getsize(p + ".new") > 100000:
+    os.replace(p + ".new", p)
+elif not os.path.exists(p):
+    sys.exit(1)
+EOF2
 rm -f data/sectors/submissions/CIK0001045810.json data/national/senate_html/search_*.json
 
 step "member roster" $PY scripts/national/roster.py
@@ -55,7 +66,6 @@ step "Senate filings" $PY scripts/national/senate_fetch.py
 step "scanned filings" $PY scripts/national/scan_new.py
 step "committee seats" $PY scripts/national/committees.py
 step "trade list" $PY scripts/national/build.py
-rm -f data/sectors/company_tickers.json   # the SEC ticker list, downloaded again by the next step
 step "SEC industries" $PY scripts/fetch_sectors.py output/national/trades.csv.gz data/sectors/stock_sic_national.csv
 step "committee flags" $PY scripts/national/flags.py
 step "company list" $PY scripts/company/universe.py
