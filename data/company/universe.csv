@@ -2,485 +2,506 @@ ticker,yahoo,name,kind,cik,trades,hand
 NVDA,NVDA,Nvidia,stock,0001045810,,1
 XOM,XOM,Exxon Mobil,stock,0000034088|0002115436,,1
 XLE,XLE,Energy Select Sector SPDR Fund,etf,,,1
-MSFT,MSFT,Microsoft Corporation,stock,0000789019,1059,0
-AAPL,AAPL,Apple Inc.,stock,0000320193,709,0
-AMZN,AMZN,"Amazon.com, Inc.",stock,0001018724,501,0
+MSFT,MSFT,Microsoft Corporation,stock,0000789019,1099,0
+AAPL,AAPL,Apple Inc.,stock,0000320193,744,0
+AMZN,AMZN,"Amazon.com, Inc.",stock,0001018724,543,0
 SPY,SPY,State Street SPDR S&P 500 ETF Trust,etf,,396,0
-VEA,VEA,Vanguard FTSE Developed Markets ETF,etf,,359,0
-IVV,IVV,iShares Core S&P 500 ETF,etf,,353,0
-UNH,UNH,UnitedHealth Group Incorporated,stock,0000731766,335,0
-GOOGL,GOOGL,Alphabet Inc. - Class A,stock,0001652044,330,0
+VEA,VEA,Vanguard FTSE Developed Markets ETF,etf,,360,0
+GOOGL,GOOGL,Alphabet Inc. - Class A,stock,0001652044,360,0
+IVV,IVV,iShares Core S&P 500 ETF,etf,,355,0
+UNH,UNH,UnitedHealth Group Incorporated,stock,0000731766,351,0
 QQQ,QQQ,"Invesco QQQ Trust, Series 1",etf,,329,0
-JPM,JPM,JP Morgan Chase & Co.,stock,0000019617,300,0
-T,T,AT&T Inc.,stock,0000732717,288,0
-BRK-B,BRK-B,Berkshire Hathaway Inc. New,stock,0001067983,280,0
+JPM,JPM,JP Morgan Chase & Co.,stock,0000019617,322,0
+T,T,AT&T Inc.,stock,0000732717,296,0
+BRK-B,BRK-B,Berkshire Hathaway Inc. New,stock,0001067983,293,0
+META,META,"Meta Platforms, Inc. - Class A",stock,0001326801,287,0
 VWO,VWO,Vanguard FTSE Emerging Markets ETF,etf,,276,0
+HD,HD,"Home Depot, Inc.",stock,0000354950,273,0
+GOOG,GOOG,Alphabet Inc. - Class C Capital Stock,stock,0001652044,271,0
 IEMG,IEMG,iShares Core MSCI Emerging Markets ETF,etf,,267,0
-HD,HD,"Home Depot, Inc.",stock,0000354950,265,0
-META,META,"Meta Platforms, Inc. - Class A",stock,0001326801,257,0
-GOOG,GOOG,Alphabet Inc. - Class C Capital Stock,stock,0001652044,246,0
-NFLX,NFLX,"Netflix, Inc.",stock,0001065280,246,0
-INTC,INTC,Intel Corporation,stock,0000050863,258,0
-CVX,CVX,Chevron Corporation,stock,0000093410,243,0
+INTC,INTC,Intel Corporation,stock,0000050863,276,0
+NFLX,NFLX,"Netflix, Inc.",stock,0001065280,259,0
+V,V,Visa Inc.,stock,0001403161,247,0
+CVX,CVX,Chevron Corporation,stock,0000093410,251,0
+DIS,DIS,Walt Disney Company,stock,0001744489,246,0
+CMCSA,CMCSA,Comcast Corporation - Class A,stock,0001166691,236,0
 IEFA,IEFA,iShares Core MSCI EAFE ETF,etf,,235,0
-V,V,Visa Inc.,stock,0001403161,234,0
+MRK,MRK,"Merck & Company, Inc.",stock,0000310158,234,0
+JNJ,JNJ,Johnson & Johnson,stock,0000200406,233,0
+VZ,VZ,Verizon Communications Inc.,stock,0000732712,231,0
 EIF,EIF,Goldman Sachs FS Treasury Instruments Fund (FTIXX),etf,,230,0
-JNJ,JNJ,Johnson & Johnson,stock,0000200406,227,0
-MRK,MRK,"Merck & Company, Inc.",stock,0000310158,225,0
-CMCSA,CMCSA,Comcast Corporation - Class A,stock,0001166691,225,0
-DIS,DIS,Walt Disney Company,stock,0001744489,224,0
+PG,PG,Procter & Gamble Company,stock,0000080424,231,0
+GE,GE,General Electric Company,stock,0000040545,224,0
+CVS,CVS,CVS Health Corporation,stock,0000064803,222,0
 VOO,VOO,Vanguard S&P 500 ETF,etf,,221,0
-PG,PG,Procter & Gamble Company,stock,0000080424,226,0
-VZ,VZ,Verizon Communications Inc.,stock,0000732712,217,0
-GE,GE,General Electric Company,stock,0000040545,216,0
-CVS,CVS,CVS Health Corporation,stock,0000064803,215,0
-IBM,IBM,International Business Machines Corporation,stock,0000051143,214,0
-PFE,PFE,"Pfizer, Inc.",stock,0000078003,209,0
-IWM,IWM,iShares Russell 2000 ETF,etf,,208,0
+PFE,PFE,"Pfizer, Inc.",stock,0000078003,219,0
+IBM,IBM,International Business Machines Corporation,stock,0000051143,219,0
+IWM,IWM,iShares Russell 2000 ETF,etf,,209,0
 BND,BND,Vanguard Total Bond Market ETF,etf,,208,0
+PEP,PEP,"Pepsico, Inc.",stock,0000077476,207,0
 VO,VO,Vanguard Mid-Cap ETF,etf,,202,0
-PEP,PEP,"Pepsico, Inc.",stock,0000077476,199,0
-C,C,"Citigroup, Inc.",stock,0000831001,194,0
+TSLA,TSLA,"Tesla, Inc.",stock,0001318605,206,0
+C,C,"Citigroup, Inc.",stock,0000831001,198,0
+AVGO,AVGO,Broadcom Inc.,stock,0001730168,199,0
+ACN,ACN,Accenture plc Class A Ordinary Shares,stock,0001467373,197,0
+SCHW,SCHW,Charles Schwab Corporation,stock,0000316709,195,0
+PYPL,PYPL,"PayPal Holdings, Inc.",stock,0001633917,217,0
+UPS,UPS,"United Parcel Service, Inc.",stock,0001090727,194,0
 IJR,IJR,iShares Core S&P Small-Cap ETF,etf,,193,0
 AGG,AGG,iShares Core U.S. Aggregate Bond ETF,etf,,192,0
-SCHW,SCHW,Charles Schwab Corporation,stock,0000316709,191,0
-UPS,UPS,"United Parcel Service, Inc.",stock,0001090727,190,0
-TSLA,TSLA,"Tesla, Inc.",stock,0001318605,194,0
-PYPL,PYPL,"PayPal Holdings, Inc.",stock,0001633917,208,0
-ACN,ACN,Accenture plc Class A Ordinary Shares,stock,0001467373,184,0
-INTU,INTU,Intuit Inc.,stock,0000896878,181,0
-AVGO,AVGO,Broadcom Inc.,stock,0001730168,182,0
-SBUX,SBUX,Starbucks Corporation,stock,0000829224,178,0
-ADBE,ADBE,Adobe Inc.,stock,0000796343,186,0
-GS,GS,"Goldman Sachs Group, Inc.",stock,0000886982,175,0
+ADBE,ADBE,Adobe Inc.,stock,0000796343,198,0
+INTU,INTU,Intuit Inc.,stock,0000896878,188,0
+CSCO,CSCO,"Cisco Systems, Inc.",stock,0000858877,186,0
+COST,COST,Costco Wholesale Corporation,stock,0000909832,182,0
+SBUX,SBUX,Starbucks Corporation,stock,0000829224,181,0
+LLY,LLY,Eli Lilly and Company,stock,0000059478,181,0
+GS,GS,"Goldman Sachs Group, Inc.",stock,0000886982,177,0
+BA,BA,Boeing Company,stock,0000012927,175,0
+KO,KO,Coca-Cola Company,stock,0000021344,177,0
+MA,MA,Mastercard Incorporated,stock,0001141391,175,0
 IWF,IWF,iShares Russell 1000 Growth ETF,etf,,173,0
-COST,COST,Costco Wholesale Corporation,stock,0000909832,172,0
-LLY,LLY,Eli Lilly and Company,stock,0000059478,171,0
 XLV,XLV,SPDR Select Sector Fund - Health Care,etf,,169,0
+ORCL,ORCL,Oracle Corporation,stock,0001341439,168,0
 VB,VB,Vanguard Small-Cap ETF,etf,,167,0
-KO,KO,Coca-Cola Company,stock,0000021344,168,0
-CSCO,CSCO,"Cisco Systems, Inc.",stock,0000858877,165,0
-MA,MA,Mastercard Incorporated,stock,0001141391,166,0
+TXN,TXN,Texas Instruments Incorporated,stock,0000097476,175,0
 VGT,VGT,Vanguard Information Tech ETF,etf,,164,0
-ORCL,ORCL,Oracle Corporation,stock,0001341439,161,0
-BA,BA,Boeing Company,stock,0000012927,161,0
-TXN,TXN,Texas Instruments Incorporated,stock,0000097476,171,0
-ABBV,ABBV,AbbVie Inc.,stock,0001551152,160,0
-TMO,TMO,Thermo Fisher Scientific Inc,stock,0000097745,158,0
-AMGN,AMGN,Amgen Inc.,stock,0000318154,157,0
-NEE,NEE,"NextEra Energy, Inc.",stock,0000753308,156,0
+ABBV,ABBV,AbbVie Inc.,stock,0001551152,165,0
+NEE,NEE,"NextEra Energy, Inc.",stock,0000753308,162,0
+TMO,TMO,Thermo Fisher Scientific Inc,stock,0000097745,161,0
+AMGN,AMGN,Amgen Inc.,stock,0000318154,158,0
+AMD,AMD,"Advanced Micro Devices, Inc.",stock,0000002488,154,0
+BSX,BSX,Boston Scientific Corporation,stock,0000885725,154,0
 VTI,VTI,Vanguard Total Stock Market ETF,etf,,152,0
+BLK,BLK,"BlackRock, Inc.",stock,0002012383,151,0
+WMT,WMT,Walmart Inc.,stock,0000104169,151,0
 IJH,IJH,iShares Core S&P Mid-Cap ETF,etf,,150,0
-BSX,BSX,Boston Scientific Corporation,stock,0000885725,149,0
-WMT,WMT,Walmart Inc.,stock,0000104169,147,0
-BLK,BLK,"BlackRock, Inc.",stock,0002012383,145,0
+QCOM,QCOM,QUALCOMM Incorporated,stock,0000804328,160,0
+ETN,ETN,"Eaton Corporation, PLC Ordinary Shares",stock,0001551182,143,0
 VNQ,VNQ,Vanguard Real Estate ETF,etf,,141,0
-QCOM,QCOM,QUALCOMM Incorporated,stock,0000804328,154,0
-AMD,AMD,"Advanced Micro Devices, Inc.",stock,0000002488,137,0
 VYM,VYM,Vanguard High Dividend Yield ETF,etf,,137,0
-FDX,FDX,FedEx Corporation,stock,0001048911,133,0
-ETN,ETN,"Eaton Corporation, PLC Ordinary Shares",stock,0001551182,133,0
+FDX,FDX,FedEx Corporation,stock,0001048911,136,0
+BMY,BMY,Bristol-Myers Squibb Company,stock,0000014272,138,0
+AXP,AXP,American Express Company,stock,0000004962,136,0
+DHR,DHR,Danaher Corporation,stock,0000313616,135,0
+WFC,WFC,Wells Fargo & Company,stock,0000072971,134,0
+LRCX,LRCX,Lam Research Corporation,stock,0000707549,134,0
+ABT,ABT,Abbott Laboratories,stock,0000001800,132,0
+UBER,UBER,"Uber Technologies, Inc.",stock,0001543151,133,0
 IAU,IAU,iShares Gold Trust,etf,,131,0
+BAC,BAC,Bank of America Corporation,stock,0000070858,130,0
+CRM,CRM,"Salesforce, Inc.",stock,0001108524,134,0
 VUG,VUG,Vanguard Growth ETF,etf,,129,0
 XLU,XLU,SPDR Select Sector Fund - Utilities,etf,,128,0
-ABT,ABT,Abbott Laboratories,stock,0000001800,126,0
+LOW,LOW,"Lowe's Companies, Inc.",stock,0000060667,128,0
+MDT,MDT,Medtronic plc. Ordinary Shares,stock,0001613103,126,0
 VTV,VTV,Vanguard Value ETF,etf,,126,0
-DHR,DHR,Danaher Corporation,stock,0000313616,125,0
-AXP,AXP,American Express Company,stock,0000004962,125,0
-BMY,BMY,Bristol-Myers Squibb Company,stock,0000014272,126,0
+LMT,LMT,Lockheed Martin Corporation,stock,0000936468,125,0
 XLY,XLY,SPDR Select Sector Fund - Consumer Discretionary,etf,,123,0
-CRM,CRM,"Salesforce, Inc.",stock,0001108524,127,0
+FB,FB,"Facebook, Inc. - Class A",stock,,127,0
+F,F,Ford Motor Company,stock,0000037996,131,0
+HON,HON,Honeywell International Inc.,stock,0000773840,121,0
 ET,ET,Energy Transfer LP Common Units,stock,0001276187,121,0
-F,F,Ford Motor Company,stock,0000037996,130,0
-WFC,WFC,Wells Fargo & Company,stock,0000072971,119,0
-HON,HON,Honeywell International Inc.,stock,0000773840,119,0
-LOW,LOW,"Lowe's Companies, Inc.",stock,0000060667,119,0
+ZTS,ZTS,Zoetis Inc. Class A,stock,0001555280,120,0
+CB,CB,Chubb Limited,stock,0000896159,119,0
+TSM,TSM,Taiwan Semiconductor Manufacturing Company Ltd.,stock,0001046179,122,0
 BNDX,BNDX,Vanguard Total International Bond ETF,etf,,119,0
-FB,FB,"Facebook, Inc. - Class A",stock,,124,0
-CB,CB,Chubb Limited,stock,0000896159,118,0
-LMT,LMT,Lockheed Martin Corporation,stock,0000936468,118,0
-UBER,UBER,"Uber Technologies, Inc.",stock,0001543151,119,0
+AMAT,AMAT,"Applied Materials, Inc.",stock,0000006951,126,0
+MU,MU,"Micron Technology, Inc.",stock,0000723125,120,0
+D,D,"Dominion Energy, Inc.",stock,0000715957,117,0
 TIP,TIP,iShares TIPS Bond ETF,etf,,117,0
-BAC,BAC,Bank of America Corporation,stock,0000070858,116,0
+UNP,UNP,Union Pacific Corporation,stock,0000100885,116,0
 XLF,XLF,SPDR Select Sector Fund - Financial,etf,,115,0
 MUB,MUB,iShares National Muni Bond ETF,etf,,114,0
-ZTS,ZTS,Zoetis Inc. Class A,stock,0001555280,114,0
-LRCX,LRCX,Lam Research Corporation,stock,0000707549,113,0
 JEPI,JEPI,JPMorgan Equity Premium Income ETF,etf,,113,0
-UNP,UNP,Union Pacific Corporation,stock,0000100885,112,0
-MDT,MDT,Medtronic plc. Ordinary Shares,stock,0001613103,112,0
-TSM,TSM,Taiwan Semiconductor Manufacturing Company Ltd.,stock,0001046179,112,0
-D,D,"Dominion Energy, Inc.",stock,0000715957,108,0
+DE,DE,Deere & Company,stock,0000315189,111,0
+TJX,TJX,"TJX Companies, Inc.",stock,0000109198,111,0
+MNST,MNST,Monster Beverage Corp,stock,0000865752,111,0
+PM,PM,Philip Morris International Inc,stock,0001413329,110,0
+BKNG,BKNG,Booking Holdings Inc.,stock,0001075531,110,0
+GILD,GILD,"Gilead Sciences, Inc.",stock,0000882095,113,0
+TGT,TGT,Target Corporation,stock,0000027419,108,0
+CAT,CAT,"Caterpillar, Inc.",stock,0000018230,109,0
 VEU,VEU,Vanguard FTSE All World Ex US ETF,etf,,108,0
-TGT,TGT,Target Corporation,stock,0000027419,107,0
-MNST,MNST,Monster Beverage Corp,stock,0000865752,107,0
-GM,GM,general Motors Company,stock,0001467858,107,0
+GM,GM,general Motors Company,stock,0001467858,108,0
 XLK,XLK,SPDR Select Sector Fund - Technology,etf,,105,0
-GILD,GILD,"Gilead Sciences, Inc.",stock,0000882095,109,0
-TJX,TJX,"TJX Companies, Inc.",stock,0000109198,104,0
-DE,DE,Deere & Company,stock,0000315189,103,0
-MU,MU,"Micron Technology, Inc.",stock,0000723125,105,0
+MCD,MCD,McDonald's Corporation,stock,0000063908,104,0
 TLT,TLT,iShares 20+ Year Treasury Bond ETF,etf,,103,0
+MO,MO,"Altria Group, Inc.",stock,0000764180,102,0
 VDC,VDC,Vanguard Consumer Staples ETF,etf,,102,0
-CAT,CAT,"Caterpillar, Inc.",stock,0000018230,103,0
 VIG,VIG,Vanguard Div Appreciation ETF,etf,,102,0
-AMAT,AMAT,"Applied Materials, Inc.",stock,0000006951,108,0
-MCD,MCD,McDonald's Corporation,stock,0000063908,100,0
+ISRG,ISRG,"Intuitive Surgical, Inc.",stock,0001035267,101,0
+MAR,MAR,Marriott International Inc,stock,0001048286,100,0
+KR,KR,Kroger Company,stock,0000056873,100,0
 BIL,BIL,SPDR Bloomberg 1-3 Month T-Bill ETF,etf,,99,0
-PM,PM,Philip Morris International Inc,stock,0001413329,98,0
-MO,MO,"Altria Group, Inc.",stock,0000764180,98,0
-KR,KR,Kroger Company,stock,0000056873,99,0
+MCK,MCK,McKesson Corporation,stock,0000927653,98,0
+BABA,BABA,Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share,stock,0001577552,115,0
 XLC,XLC,The Communication Services Select Sector SPDR Fund,etf,,97,0
-BABA,BABA,Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share,stock,0001577552,114,0
+ANET,ANET,"Arista Networks, Inc.",stock,0001596532,97,0
 FCEL,FCEL,"FuelCell Energy, Inc.",stock,0000886128,108,0
-MAR,MAR,Marriott International Inc,stock,0001048286,96,0
-ISRG,ISRG,"Intuitive Surgical, Inc.",stock,0001035267,96,0
-MCK,MCK,McKesson Corporation,stock,0000927653,95,0
+ADI,ADI,"Analog Devices, Inc.",stock,0000006281,96,0
+SPGI,SPGI,S&P Global Inc.,stock,0000064040,95,0
+PANW,PANW,"Palo Alto Networks, Inc.",stock,0001327567,97,0
 MBB,MBB,iShares MBS ETF,etf,,95,0
+NOW,NOW,"ServiceNow, Inc.",stock,0001373715,94,0
 AON,AON,Aon plc Class A Ordinary Shares,stock,0000315293,94,0
+OXY,OXY,Occidental Petroleum Corporation,stock,0000797468,116,0
+USB,USB,U.S. Bancorp,stock,0000036104,94,0
+REGN,REGN,"Regeneron Pharmaceuticals, Inc.",stock,0000872589,93,0
+COP,COP,ConocoPhillips,stock,0001163165,93,0
+DVN,DVN,Devon Energy Corporation,stock,0001090012,92,0
+PGR,PGR,Progressive Corporation,stock,0000080661,92,0
+COF,COF,Capital One Financial Corporation,stock,0000927628,93,0
 TKNO,TKNO,Alpha Teknova Inc (Stock),stock,0001850902,92,0
 PPG,PPG,"PPG Industries, Inc.",stock,0000079879,92,0
 VMBS,VMBS,Vanguard Mortgage-Backed Securities ETF,etf,,92,0
-DVN,DVN,Devon Energy Corporation,stock,0001090012,91,0
+WDAY,WDAY,"Workday, Inc. - Class A",stock,0001327811,91,0
 IWD,IWD,iShares Russell 1000 Value ETF,etf,,91,0
-OXY,OXY,Occidental Petroleum Corporation,stock,0000797468,113,0
-WDAY,WDAY,"Workday, Inc.",stock,0001327811,90,0
-REGN,REGN,"Regeneron Pharmaceuticals, Inc.",stock,0000872589,90,0
-COF,COF,Capital One Financial Corporation,stock,0000927628,91,0
+MMM,MMM,3M Company,stock,0000066740,90,0
+ASML,ASML,ASML Holding N.V. - New York Registry Shares,stock,0000937966,90,0
 GLDM,GLDM,SPDR Gold Minishares Trust,etf,,90,0
-SPGI,SPGI,S&P Global Inc.,stock,0000064040,89,0
-PGR,PGR,Progressive Corporation,stock,0000080661,88,0
-ANET,ANET,"Arista Networks, Inc.",stock,0001596532,88,0
+LIN,LIN,Linde plc - Ordinary Shares,stock,0001707925,89,0
 BSV,BSV,Vanguard Short-Term Bond ETF,etf,,88,0
-COP,COP,ConocoPhillips,stock,0001163165,88,0
-USB,USB,U.S. Bancorp,stock,0000036104,88,0
 VFH,VFH,Vanguard Financials ETF,etf,,88,0
-NOW,NOW,"ServiceNow, Inc.",stock,0001373715,87,0
-LIN,LIN,Linde plc - Ordinary Shares,stock,0001707925,87,0
-ASML,ASML,ASML Holding N.V. - New York Registry Shares,stock,0000937966,87,0
 NFG,NFG,National Fuel Gas Company,stock,0000070145,87,0
-MMM,MMM,3M Company,stock,0000066740,86,0
+NKE,NKE,"Nike, Inc.",stock,0000320187,86,0
+CI,CI,The Cigna Group,stock,0001739940,85,0
 XLP,XLP,SPDR Select Sector Fund - Consumer Staples,etf,,85,0
+GIS,GIS,"General Mills, Inc.",stock,0000040704,85,0
+GD,GD,General Dynamics Corporation,stock,0000040533,85,0
+FISV,FISV,"Fiserv, Inc.",stock,0000798354,85,0
+CAG,CAG,"ConAgra Brands, Inc.",stock,0000023217,85,0
 SLB,SLB,Schlumberger N.V.,stock,0000087347,85,0
-GIS,GIS,"General Mills, Inc.",stock,0000040704,84,0
-GD,GD,General Dynamics Corporation,stock,0000040533,84,0
-BKNG,BKNG,Booking Holdings Inc.,stock,0001075531,84,0
-ADI,ADI,"Analog Devices, Inc.",stock,0000006281,84,0
-CAG,CAG,"ConAgra Brands, Inc.",stock,0000023217,83,0
-PANW,PANW,"Palo Alto Networks, Inc.",stock,0001327567,84,0
-FIS,FIS,"Fidelity National Information Services, Inc.",stock,0001136893,82,0
+ADP,ADP,"Automatic Data Processing, Inc.",stock,0000008670,86,0
+STT,STT,State Street Corporation,stock,0000093751,84,0
+HUM,HUM,Humana Inc.,stock,0000049071,84,0
+FIS,FIS,"Fidelity National Information Services, Inc.",stock,0001136893,84,0
+SHW,SHW,Sherwin-Williams Company,stock,0000089800,83,0
+MDLZ,MDLZ,"Mondelez International, Inc. - Class A",stock,0001103982,85,0
 NSRGY,NSRGY,Nestle SA Sponsored ADR representing Registered Shares Series B,stock,,82,0
-STT,STT,State Street Corporation,stock,0000093751,81,0
-FISV,FISV,"Fiserv, Inc.",stock,0000798354,81,0
+DLTR,DLTR,"Dollar Tree, Inc.",stock,0000935703,82,0
+SO,SO,Southern Company,stock,0000092122,81,0
+CCI,CCI,Crown Castle Inc.,stock,0001051470,81,0
+NOC,NOC,Northrop Grumman Corporation,stock,0001133421,81,0
+CMG,CMG,"Chipotle Mexican Grill, Inc.",stock,0001058090,81,0
 ABCB,ABCB,Ameris Bancorp,stock,0000351569,81,0
-NKE,NKE,"Nike, Inc.",stock,0000320187,80,0
+MS,MS,Morgan Stanley,stock,0000895421,80,0
+FTNT,FTNT,"Fortinet, Inc.",stock,0001262039,80,0
 LQD,LQD,iShares iBoxx $ Investment Grade Corporate Bond ETF,etf,,80,0
 JNK,JNK,SPDR Bloomberg Barclays High Yield Bond ETF,etf,,80,0
 VCIT,VCIT,Vanguard Intermediate-Term Corporate Bond ETF,etf,,80,0
 VTEB,VTEB,Vanguard Tax-Exempt Bond ETF,etf,,80,0
 NSC,NSC,Norfolk Southern Corporation,stock,0000702165,79,0
-DLTR,DLTR,"Dollar Tree, Inc.",stock,0000935703,79,0
+KMI,KMI,"Kinder Morgan, Inc.",stock,0001506307,79,0
+TPR,TPR,"Tapestry, Inc.",stock,0001116132,79,0
+PNC,PNC,"PNC Financial Services Group, Inc.",stock,0000713676,79,0
 RSP,RSP,Invesco S&P 500 Equal Weight ETF,etf,,79,0
 NGL,NGL,NGl ENERGY PARTNERS lP Common units representing limited Partner Interests,stock,0001504461,79,0
-ADP,ADP,"Automatic Data Processing, Inc.",stock,0000008670,80,0
-SHW,SHW,Sherwin-Williams Company,stock,0000089800,78,0
-KMI,KMI,"Kinder Morgan, Inc.",stock,0001506307,78,0
+KMB,KMB,Kimberly-Clark Corporation,stock,0000055785,82,0
+GEV,GEV,GE Vernova Inc.,stock,0001996810,78,0
+DUK,DUK,Duke Energy Corporation,stock,0001326160,78,0
+WMB,WMB,"Williams Companies, Inc.",stock,0000107263,82,0
 XLI,XLI,SPDR Select Sector Fund - Industrial,etf,,78,0
-CMG,CMG,"Chipotle Mexican Grill, Inc.",stock,0001058090,78,0
-CI,CI,Cigna Corporation,stock,0001739940,77,0
-SO,SO,Southern Company,stock,0000092122,77,0
-KMB,KMB,Kimberly-Clark Corporation,stock,0000055785,81,0
-TPR,TPR,"Tapestry, Inc.",stock,0001116132,77,0
-HUM,HUM,Humana Inc.,stock,0000049071,77,0
-WMB,WMB,"Williams Companies, Inc.",stock,0000107263,81,0
+EMR,EMR,Emerson Electric Company,stock,0000032604,77,0
 THE,THE,KRAFT (THE) HEiNZ CO SHS,stock,,77,0
-CCI,CCI,Crown Castle International Corp.,stock,0001051470,76,0
+GSK,GSK,GSK plc American Depositary Shares,stock,0001131399,76,0
 DIA,DIA,SPDR Dow Jones Industrial Average ETF,etf,,76,0
-FTNT,FTNT,"Fortinet, Inc.",stock,0001262039,76,0
-DUK,DUK,Duke Energy Corporation,stock,0001326160,76,0
-EMR,EMR,Emerson Electric Company,stock,0000032604,75,0
+DG,DG,Dollar General Corporation,stock,0000029534,79,0
+OKE,OKE,"ONEOK, Inc.",stock,0001039684,76,0
+PLD,PLD,"Prologis, Inc.",stock,0001045609,75,0
+AMT,AMT,American Tower Corporation,stock,0001053507,75,0
+EL,EL,"Estee Lauder Companies, Inc.",stock,0001001250,75,0
 QYLD,QYLD,Global X NASDAQ 100 Covered Call ETF,etf,,75,0
 GOVT,GOVT,iShares U.S. Treasury Bond ETF,etf,,75,0
-NOC,NOC,Northrop Grumman Corporation,stock,0001133421,74,0
-MS,MS,Morgan Stanley,stock,0000895421,74,0
-MDLZ,MDLZ,"Mondelez International, Inc. - Class A",stock,0001103982,76,0
+BIIB,BIIB,biogen Inc.,stock,0000875045,74,0
+MELI,MELI,"MercadoLibre, Inc.",stock,0001099590,74,0
+JCI,JCI,Johnson Controls International plc Ordinary Share,stock,0000833444,73,0
+SPG,SPG,"Simon Property Group, Inc.",stock,0001063761,73,0
 GDDY,GDDY,GoDaddy Inc. Class A,stock,0001609711,73,0
-BIIB,BIIB,biogen Inc.,stock,0000875045,73,0
-EL,EL,"Estee Lauder Companies, Inc.",stock,0001001250,73,0
 NWL,NWL,Newell Brands Inc.,stock,0000814453,73,0
-DG,DG,Dollar General Corporation,stock,0000029534,76,0
-MELI,MELI,"MercadoLibre, Inc.",stock,0001099590,73,0
-OKE,OKE,"ONEOK, Inc.",stock,0001039684,73,0
 ESML,ESML,iShares ESG Aware MSCI USA Small-Cap ETF,etf,,72,0
-SPG,SPG,"Simon Property Group, Inc.",stock,0001063761,72,0
-GSK,GSK,GSK plc American Depositary Shares,stock,0001131399,71,0
-JCI,JCI,Johnson Controls International plc Ordinary Share,stock,0000833444,71,0
-PNC,PNC,"PNC Financial Services Group, Inc.",stock,0000713676,71,0
-ECL,ECL,Ecolab Inc.,stock,0000031462,71,0
+FCX,FCX,"Freeport-McMoRan, Inc.",stock,0000831259,72,0
+CME,CME,CME Group Inc. - Class A,stock,0001156375,72,0
+ECL,ECL,Ecolab Inc.,stock,0000031462,72,0
 SHY,SHY,iShares 1-3 Year Treasury Bond ETF,etf,,71,0
 IWB,IWB,iShares Russell 1000 ETF,etf,,71,0
-PLD,PLD,"Prologis, Inc.",stock,0001045609,70,0
-GEV,GEV,GE Vernova Inc.,stock,0001996810,70,0
-CME,CME,CME Group Inc. - Class A,stock,0001156375,70,0
 SHV,SHV,iShares Short Treasury Bond ETF,etf,,70,0
-ROP,ROP,"Roper Technologies, Inc.",stock,0000882835,68,0
+ROP,ROP,"Roper Technologies, Inc.",stock,0000882835,69,0
+UTX,UTX,United Technologies Corporation,stock,,68,0
+EFA,EFA,iShares MSCI EAFE ETF,etf,,68,0
 PFF,PFF,iShares Preferred and Income Securities ETF,etf,,68,0
+EOG,EOG,"EOG Resources, Inc.",stock,0000821189,68,0
+MPC,MPC,Marathon Petroleum Corporation,stock,0001510295,68,0
 PLUG,PLUG,"Plug Power, Inc.",stock,0001093691,68,0
-UTX,UTX,United Technologies Corporation,stock,,67,0
+PAYX,PAYX,"Paychex, Inc.",stock,0000723531,67,0
 AIG,AIG,"American International Group, Inc. New",stock,0000005272,67,0
-EFA,EFA,iShares MSCI EAFE ETF,etf,,67,0
+NVO,NVO,Novo Nordisk A/S,stock,0000353278,67,0
 IWP,IWP,iShares Russell Midcap Growth ETF,etf,,67,0
-SYY,SYY,Sysco Corporation,stock,0000096021,67,0
 CNH,CNH,CNH Industrial N.V.,stock,0001567094,67,0
+BDX,BDX,"Becton, Dickinson and Company",stock,0000010795,66,0
+RTX,RTX,RTX Corporation,stock,0000101829,66,0
 BX,BX,Blackstone Inc.,stock,0001393818,66,0
 ITOT,ITOT,iShares Core S&P Total U.S. Stock Market ETF,etf,,66,0
-MPC,MPC,Marathon Petroleum Corporation,stock,0001510295,66,0
 LVS,LVS,Las Vegas Sands Corp.,stock,0001300514,66,0
+TMUS,TMUS,"T-Mobile US, Inc.",stock,0001283699,65,0
+ELV,ELV,"Elevance Health, Inc.",stock,0001156039,65,0
 CL,CL,Colgate-Palmolive Company,stock,0000021665,65,0
 TLH,TLH,iShares 10-20 Year Treasury Bond ETF,etf,,65,0
+ROK,ROK,"Rockwell Automation, Inc.",stock,0001024478,65,0
 VTIP,VTIP,Vanguard Short-Term Inflation-Protected Securities,etf,,65,0
 QUAL,QUAL,iShares MSCI USA Quality Factor ETF,etf,,64,0
-FCX,FCX,"Freeport-McMoRan, Inc.",stock,0000831259,64,0
-TMUS,TMUS,"T-Mobile US, Inc.",stock,0001283699,64,0
 KHC,KHC,The Kraft Heinz Company,stock,0001637459,64,0
-NVO,NVO,Novo Nordisk A/S,stock,0000353278,64,0
+HLT,HLT,Hilton Worldwide Holdings Inc.,stock,0001585689,64,0
 IEF,IEF,iShares 7-10 Year Treasury Bond ETF,etf,,64,0
-BDX,BDX,"Becton, Dickinson and Company",stock,0000010795,63,0
 ESGD,ESGD,iShares ESG Aware MSCI EAFE ETF,etf,,63,0
 ESGU,ESGU,iShares ESG Aware MSCI USA ETF,etf,,63,0
 SCHD,SCHD,Schwab US Dividend Equity ETF,etf,,63,0
-PAYX,PAYX,"Paychex, Inc.",stock,0000723531,62,0
-RTX,RTX,RTX Corporation,stock,0000101829,62,0
-ELV,ELV,"Elevance Health, Inc.",stock,0001156039,62,0
-AMT,AMT,American Tower Corporation,stock,0001053507,62,0
+KLAC,KLAC,KLA Corporation,stock,0000319201,63,0
+BJ,BJ,"BJ's Wholesale Club Holdings, Inc.",stock,0001531152,63,0
+DD,DD,"DuPont de Nemours, Inc.",stock,0001666700,62,0
 APD,APD,"Air Products and Chemicals, Inc.",stock,0000002969,62,0
-EOG,EOG,"EOG Resources, Inc.",stock,0000821189,62,0
 ITW,ITW,Illinois Tool Works Inc.,stock,0000049826,62,0
 VHT,VHT,Vanguard Health Care ETF,etf,,62,0
-BJ,BJ,"BJ's Wholesale Club Holdings, Inc.",stock,0001531152,62,0
 BLDP,BLDP,"Ballard Power Systems, Inc. - Common Shares",stock,0001453015,62,0
+SYK,SYK,Stryker Corporation,stock,0000310764,61,0
+PH,PH,Parker-Hannifin Corporation,stock,0000076334,61,0
+PLTR,PLTR,Palantir Technologies Inc. - Class A,stock,0001321655,61,0
+MOS,MOS,Mosaic Company,stock,0001285785,61,0
+ICE,ICE,Intercontinental Exchange Inc.,stock,0001571949,61,0
+SHEL,SHEL,Shell PLC American Depositary Shares,stock,0001306965,61,0
 BWXT,BWXT,"BWX Technologies, Inc.",stock,0001486957,61,0
+CZR,CZR,"Caesars Entertainment, Inc.",stock,0001590895,61,0
 IVW,IVW,iShares S&P 500 Growth ETF,etf,,60,0
-HLT,HLT,Hilton Worldwide Holdings Inc.,stock,0001585689,60,0
+SNPS,SNPS,"Synopsys, Inc.",stock,0000883241,60,0
+NUE,NUE,Nucor Corporation,stock,0000073309,60,0
 VBR,VBR,Vanguard Small-Cap Value ETF,etf,,60,0
 SQ,SQ,"Square, Inc. Class A",stock,,60,0
 ESGV,ESGV,Vanguard ESG U.S. Stock ETF,etf,,59,0
 SCHM,SCHM,Schwab U.S. Mid Cap ETF,etf,,59,0
 DGRO,DGRO,iShares Core Dividend Growth ETF,etf,,59,0
-SYK,SYK,Stryker Corporation,stock,0000310764,59,0
-NUE,NUE,Nucor Corporation,stock,0000073309,59,0
+TDG,TDG,Transdigm Group Incorporated,stock,0001260221,59,0
+CNC,CNC,Centene Corporation,stock,0001071739,59,0
 GLD,GLD,SPDR Gold Trust,etf,,59,0
 EFV,EFV,iShares MSCI EAFE Value ETF,etf,,58,0
-PH,PH,Parker-Hannifin Corporation,stock,0000076334,58,0
-MOS,MOS,Mosaic Company,stock,0001285785,58,0
+URI,URI,"United Rentals, Inc.",stock,0001067701,58,0
+PWR,PWR,"Quanta Services, Inc.",stock,0001050915,58,0
 DXC,DXC,DXC Technology Co,stock,0001688568,58,0
-ROK,ROK,"Rockwell Automation, Inc.",stock,0001024478,58,0
+CLX,CLX,Clorox Company,stock,0000021076,65,0
 LUV,LUV,Southwest Airlines Company,stock,0000092380,58,0
 ENTG,ENTG,"Entegris, Inc.",stock,0001101302,58,0
-CZR,CZR,"Caesars Entertainment, Inc.",stock,0001590895,58,0
-DD,DD,"DuPont de Nemours, Inc.",stock,0001666700,57,0
-PLTR,PLTR,Palantir Technologies Inc. - Class A,stock,0001321655,57,0
-ICE,ICE,Intercontinental Exchange Inc.,stock,0001571949,57,0
+UL,UL,Unilever PLC,stock,0000217410,57,0
+NVS,NVS,Novartis Ag,stock,0001114448,57,0
 VOE,VOE,Vanguard Mid-Cap Value ETF,etf,,57,0
+DAL,DAL,"Delta Air Lines, Inc.",stock,0000027904,57,0
 TTD,TTD,"The Trade Desk, Inc. - Class A",stock,0001671933,57,0
 AA,AA,Alcoa Corp,stock,0001675149,63,0
 EWZ,EWZ,iShares Inc iShares MSCI Brazil ETF,etf,,57,0
-TDG,TDG,Transdigm Group Incorporated,stock,0001260221,56,0
-KLAC,KLAC,KLA Corporation,stock,0000319201,56,0
-NVS,NVS,Novartis Ag,stock,0001114448,56,0
-CNC,CNC,Centene Corporation,stock,0001071739,56,0
-CLX,CLX,Clorox Company,stock,0000021076,63,0
-URI,URI,"United Rentals, Inc.",stock,0001067701,55,0
-LYB,LYB,LyondellBasell Industries NV Ordinary Shares Class A,stock,0001489393,55,0
+LYB,LYB,LyondellBasell Industries NV Ordinary Shares Class A,stock,0001489393,56,0
+RHHBY,RHHBY,Roche Holdings AG Basel American Depositary Shares,stock,,56,0
+PCAR,PCAR,PACCAR Inc.,stock,0000075362,55,0
+ORLY,ORLY,"O'Reilly Automotive, Inc.",stock,0000898173,55,0
+KDP,KDP,Keurig Dr Pepper Inc.,stock,0001418135,55,0
+DEO,DEO,Diageo plc,stock,0000835403,55,0
 HYG,HYG,iShares iBoxx $ High Yield Corporate Bond ETF,etf,,55,0
 VSGX,VSGX,Vanguard ESG International Stock ETF,etf,,55,0
 UMBF,UMBF,UMB Financial Corporation,stock,0000101382,55,0
 SCHB,SCHB,Schwab U.S. Broad Market ETF,etf,,54,0
+CCL,CCL,Carnival Corporation,stock,0000815097,58,0
 WM,WM,"Waste Management, Inc.",stock,0000823768,54,0
 PRU,PRU,"Prudential Financial, Inc.",stock,0001137774,54,0
-UL,UL,Unilever PLC,stock,0000217410,54,0
+IR,IR,Ingersoll Rand Inc.,stock,0001699150,54,0
 AAL,AAL,"American Airlines group, Inc.",stock,0000006201,60,0
+TSN,TSN,"Tyson Foods, Inc.",stock,0000100493,54,0
 PRI,PRI,"Primerica, Inc.",stock,0001475922,54,0
-CCL,CCL,Carnival Corporation,stock,0000815097,57,0
-PCAR,PCAR,PACCAR Inc.,stock,0000075362,53,0
-DEO,DEO,Diageo plc,stock,0000835403,53,0
+CMI,CMI,Cummins Inc.,stock,0000026172,53,0
+TEL,TEL,TE Connectivity plc Ordinary Shares,stock,0001385157,53,0
+NXPI,NXPI,NXP Semiconductors N.V.,stock,0001413447,53,0
+HCA,HCA,"HCA Healthcare, Inc.",stock,0000860730,53,0
+CRWD,CRWD,"CrowdStrike Holdings, Inc. - Class A",stock,0001535527,53,0
+SYY,SYY,Sysco Corporation,stock,0002134688,53,0
 DFAX,DFAX,Dimensional World Ex U.S. Core Equity 2 ETF,etf,,53,0
+HSIC,HSIC,"Henry Schein, Inc.",stock,0001000228,53,0
 IVE,IVE,iShares S&P 500 Value ETF,etf,,52,0
 BRO,BRO,"Brown & Brown, Inc.",stock,0000079282,52,0
-SNPS,SNPS,"Synopsys, Inc.",stock,0000883241,52,0
+WAB,WAB,Westinghouse Air Brake Technologies Corporation,stock,0000943452,52,0
+TT,TT,Trane Technologies plc,stock,0001466258,52,0
+CTSH,CTSH,Cognizant Technology Solutions Corporation - Class A,stock,0001058290,52,0
 XLRE,XLRE,Real Estate Select Sector SPDR Fund,etf,,52,0
 WY,WY,Weyerhaeuser Company,stock,0000106535,52,0
-HSIC,HSIC,"Henry Schein, Inc.",stock,0001000228,52,0
 TSCO,TSCO,Tractor Supply Company,stock,0000916365,52,0
+AEP,AEP,"American Electric Power Company, Inc.",stock,0000004904,52,0
 IBB,IBB,iShares Biotechnology ETF,etf,,52,0
 WBA,WBA,"Walgreens Boots Alliance, Inc.",stock,,52,0
-TSN,TSN,"Tyson Foods, Inc.",stock,0000100493,52,0
+SWK,SWK,"Stanley Black & Decker, Inc.",stock,0000093556,52,0
 VIS,VIS,Vanguard Industrials ETF,etf,,52,0
 VDE,VDE,Vanguard Energy ETF,etf,,52,0
 DOW,DOW,Dow Chemical Company,stock,0001751788,51,0
 ESGE,ESGE,iShares ESG Aware MSCI EM ETF,etf,,51,0
 SCHF,SCHF,Schwab International Equity ETF,etf,,51,0
 PDBC,PDBC,Invesco Optimum Yield Diversified Commodity Strate,etf,,51,0
-ORLY,ORLY,"O'Reilly Automotive, Inc.",stock,0000898173,51,0
-NXPI,NXPI,NXP Semiconductors N.V.,stock,0001413447,51,0
-KDP,KDP,Keurig Dr Pepper Inc.,stock,0001418135,51,0
+MSCI,MSCI,MSCI Inc,stock,0001408198,51,0
 HSY,HSY,The Hershey Company,stock,0000047111,51,0
-RHHBY,RHHBY,Roche Holdings AG Basel American Depositary Shares,stock,,51,0
+STZ,STZ,"Constellation Brands, Inc.",stock,0000016918,52,0
 HAL,HAL,Halliburton Company,stock,0000045012,51,0
-SHEL,SHEL,Shell plc,stock,0001306965,51,0
-SWK,SWK,"Stanley Black & Decker, Inc.",stock,0000093556,51,0
-TEL,TEL,TE Connectivity Ltd. New Switzerland Registered Shares,stock,0001385157,50,0
-CRWD,CRWD,"CrowdStrike Holdings, Inc. - Class A",stock,0001535527,50,0
-DAL,DAL,"Delta Air Lines, Inc.",stock,0000027904,50,0
+IP,IP,International Paper Company,stock,0000051434,51,0
+MRVL,MRVL,"Marvell Technology, Inc.",stock,0001835632,51,0
+WDC,WDC,Western Digital Corporation,stock,0000106040,50,0
+WBD,WBD,"Warner Bros. Discovery, Inc. - Series A",stock,,50,0
+VRSK,VRSK,"Verisk Analytics, Inc.",stock,0001442145,50,0
+APH,APH,Amphenol Corporation,stock,0000820313,50,0
 DFUS,DFUS,Dimensional U.S. Equity ETF,etf,,50,0
-IP,IP,International Paper Company,stock,0000051434,50,0
+LULU,LULU,lululemon athletica inc.,stock,0001397187,50,0
 BP,BP,BP p.l.c.,stock,0000313807,50,0
+NTRS,NTRS,Northern Trust Corporation,stock,0000073124,50,0
+LPLA,LPLA,LPL Financial Holdings Inc.,stock,0001397911,50,0
 VCSH,VCSH,Vanguard Short-Term Corporate Bond ETF,etf,,50,0
 WWD,WWD,"Woodward, Inc.",stock,0000108312,50,0
 USAC,USAC,"uSA Compression Partners, lP Common units Representing limited Partner Interests",stock,0001522727,50,0
-PWR,PWR,"Quanta Services, Inc.",stock,0001050915,49,0
-STZ,STZ,"Constellation Brands, Inc.",stock,0000016918,50,0
-CTSH,CTSH,Cognizant Technology Solutions Corporation - Class A,stock,0001058290,49,0
+AZO,AZO,"AutoZone, Inc.",stock,0000866787,49,0
+GLW,GLW,Corning Incorporated,stock,0000024741,49,0
 CW,CW,Curtiss-Wright Corporation,stock,0000026324,49,0
 BURL,BURL,"Burlington Stores, Inc.",stock,0001579298,49,0
 MUR,MUR,Murphy Oil Corp,stock,0000717423,49,0
 VCR,VCR,Vanguard Consumer Discretion ETF,etf,,49,0
-CMI,CMI,Cummins Inc.,stock,0000026172,48,0
 MET,MET,"MetLife, Inc.",stock,0001099219,48,0
+LEN,LEN,Lennar Corporation Class a,stock,0000920760,48,0
 COWZ,COWZ,Pacer US Cash Cows 100 ETF,etf,,48,0
 SHM,SHM,SPDR Nuveen Bloomberg Short Term Municipal Bond ETF,etf,,48,0
 EMXC,EMXC,iShares MSCI Emerging Markets ex China ETF,etf,,48,0
-AEP,AEP,"American Electric Power Company, Inc.",stock,0000004904,48,0
 VSS,VSS,Vanguard FTSE All-Wld ex-US SmCp Idx ETF,etf,,48,0
 ARKK,ARKK,ARK Innovation ETF,etf,,51,0
-LEN,LEN,Lennar Corporation Class a,stock,0000920760,47,0
-IR,IR,Ingersoll Rand Inc.,stock,0001699150,47,0
-LULU,LULU,lululemon athletica inc.,stock,0001397187,47,0
+TRV,TRV,"The Travelers Companies, Inc.",stock,0000086312,47,0
+DELL,DELL,Dell Technologies Inc. Class C,stock,0001571996,47,0
 ALGN,ALGN,"Align Technology, Inc.",stock,0001097149,47,0
+BAX,BAX,Baxter International Inc.,stock,0000010456,47,0
+MMC,MMC,"Marsh & McLennan Companies, Inc.",stock,,47,0
+PXD,PXD,Pioneer Natural Resources Company,stock,,47,0
+PSX,PSX,Phillips 66,stock,0001534701,46,0
 USMV,USMV,iShares MSCI USA Min Vol Factor ETF,etf,,46,0
 DGX,DGX,Quest Diagnostics Incorporated,stock,0001022079,46,0
-MSCI,MSCI,MSCI Inc,stock,0001408198,46,0
-HCA,HCA,"HCA Healthcare, Inc.",stock,0000860730,46,0
+LHX,LHX,"L3Harris Technologies, Inc.",stock,0000202058,46,0
 BEN,BEN,"Franklin Resources, Inc.",stock,0000038777,46,0
-GLW,GLW,Corning Incorporated,stock,0000024741,46,0
 VNQI,VNQI,Vanguard Global ex-U.S. Real Estate ETF,etf,,46,0
+IQV,IQV,"IQVIA Holdings, Inc.",stock,0001478242,46,0
 SMH,SMH,VanEck Semiconductor ETF,etf,,46,0
-BAX,BAX,Baxter International Inc.,stock,0000010456,46,0
+CDW,CDW,CDW Corporation,stock,0001402057,46,0
 VFC,VFC,V.F. Corporation,stock,0000103379,46,0
 AM,AM,Antero Midstream Corporation,stock,0001623925,46,0
 TFSL,TFSL,TFS Financial CORP,stock,0001381668,46,0
+AJG,AJG,Arthur J. Gallagher & Co.,stock,0000354190,45,0
 MTUM,MTUM,iShares MSCI USA Momentum Factor ETF,etf,,45,0
-PSX,PSX,Phillips 66,stock,0001534701,45,0
-WAB,WAB,Westinghouse Air Brake Technologies Corporation,stock,0000943452,45,0
-VRSK,VRSK,"Verisk Analytics, Inc.",stock,0001442145,45,0
-TT,TT,Trane Technologies plc,stock,0001466258,45,0
+AMP,AMP,"ameriprise Financial, Inc.",stock,0000820027,45,0
 NDAQ,NDAQ,"Nasdaq, Inc.",stock,0001120193,45,0
-IQV,IQV,"IQVIA Holdings, Inc.",stock,0001478242,45,0
+FSLR,FSLR,"First Solar, Inc.",stock,0001274494,45,0
+DXCM,DXCM,"DexCom, Inc.",stock,0001093557,45,0
+ILMN,ILMN,"Illumina, Inc.",stock,0001110803,45,0
 PRGO,PRGO,PERRIGO Co plc,stock,0001585364,45,0
-PXD,PXD,Pioneer Natural Resources Company,stock,,45,0
-AMP,AMP,"ameriprise Financial, Inc.",stock,0000820027,44,0
-APH,APH,Amphenol Corporation,stock,0000820313,44,0
+NVT,NVT,nVent Electric plc,stock,0001720635,45,0
+VRTX,VRTX,Vertex Pharmaceuticals Incorporated,stock,0000875320,44,0
 SPOT,SPOT,Spotify Technology S.A. Ordinary Shares,stock,0001639920,44,0
+SAP,SAP,SaP SE aDS,stock,0001000184,44,0
 IWN,IWN,iShares Russell 2000 Value ETF,etf,,44,0
 VXUS,VXUS,Vanguard Total International Stock ETF,etf,,44,0
-MMC,MMC,"Marsh & McLennan Companies, Inc.",stock,,44,0
 HLI,HLI,"Houlihan Lokey, Inc. Class a",stock,0001302215,44,0
-NTRS,NTRS,Northern Trust Corporation,stock,0000073124,44,0
 EEM,EEM,iShares MSCI Emerging Markets ETF,etf,,44,0
 KTB,KTB,"Kontoor Brands, Inc.",stock,0001760965,44,0
-NVT,NVT,nVent Electric plc,stock,0001720635,44,0
+DOV,DOV,DOVER Corp,stock,0000029905,43,0
+ALB,ALB,Albemarle Corporation,stock,0000915913,43,0
+CDNS,CDNS,"Cadence Design Systems, Inc.",stock,0000813672,43,0
+HOOD,HOOD,"Robinhood Markets, Inc. - Class A",stock,0001783879,43,0
+OMC,OMC,Omnicom Group Inc.,stock,0000029989,43,0
+ADSK,ADSK,"Autodesk, Inc.",stock,0000769397,43,0
 TQQQ,TQQQ,ProShares UltraPro QQQ,etf,,43,0
-ILMN,ILMN,"Illumina, Inc.",stock,0001110803,43,0
 RF,RF,Regions Financial Corporation,stock,0001281761,43,0
 TWTR,TWTR,"Twitter, Inc.",stock,,45,0
 MINT,MINT,PIMCO Enhanced Short Maturity Active Exchange-Trad,stock,,43,0
 UTHR,UTHR,UNITED THERAPEUTICS Corp,stock,0001082554,43,0
-DOV,DOV,DOVER Corp,stock,0000029905,42,0
-AZO,AZO,"AutoZone, Inc.",stock,0000866787,42,0
-WBD,WBD,"Warner Bros. Discovery, Inc. - Series A",stock,,42,0
+VTR,VTR,"Ventas, Inc.",stock,0000740260,42,0
 CHTR,CHTR,Charter Communications Inc,stock,0001091667,42,0
 IEI,IEI,iShares 3-7 Year Treasury Bond ETF,etf,,42,0
 EWJ,EWJ,iShares MSCI Japan Index Fund,etf,,42,0
+IT,IT,"Gartner, Inc.",stock,0000749251,42,0
 CLF,CLF,Cleveland-Cliffs Inc.,stock,0000764065,106,0
 QLTY,QLTY,GMO U.S. Quality ETF,etf,,42,0
 PLXS,PLXS,Plexus Corp,stock,0000785786,42,0
 NANR,NANR,SPDR S&P North American Natural Resources ETF,etf,,42,0
-OMC,OMC,Omnicom Group Inc.,stock,0000029989,41,0
 LYV,LYV,"Live Nation Entertainment, Inc.",stock,0001335258,41,0
+KKR,KKR,KKR & Co. Inc.,stock,0001404912,41,0
 FTV,FTV,Fortive Corporation,stock,0001659166,41,0
 ALL,ALL,Allstate Corporation,stock,0000899051,41,0
-SAP,SAP,SaP SE aDS,stock,0001000184,41,0
-DXCM,DXCM,"DexCom, Inc.",stock,0001093557,41,0
-CDW,CDW,CDW Corporation,stock,0001402057,41,0
 CELG,CELG,Celgene Corporation,stock,,41,0
 CLNE,CLNE,Clean Energy Fuels Corp.,stock,0001368265,41,0
-LPLA,LPLA,LPL Financial Holdings Inc.,stock,0001397911,41,0
 EPD,EPD,Enterprise Products Partners l.P.,etf,,41,0
 VBK,VBK,Vanguard Small-Cap Growth ETF,etf,,41,0
 ARLP,ARLP,"Alliance Resource Partners, L.P. - Common Units Representing Limited Partnership Interests",stock,0001086600,41,0
 ILF,ILF,iShares Latin America 40 ETF,etf,,41,0
-AJG,AJG,Arthur J. Gallagher & Co.,stock,0000354190,40,0
 EFG,EFG,iShares MSCI EAFE Growth ETF,etf,,40,0
 IGSB,IGSB,iShares 1-5 Year Investment Grade Corporate Bond ETF,etf,,40,0
 QQQM,QQQM,Invesco NASDAQ 100 ETF,etf,,40,0
-VRTX,VRTX,Vertex Pharmaceuticals Incorporated,stock,0000875320,40,0
-HOOD,HOOD,"Robinhood Markets, Inc. - Class A",stock,0001783879,40,0
 BK,BK,The Bank of New York Mellon Corporation,stock,,40,0
 IHI,IHI,iShares U.S. Medical Devices ETF,etf,,40,0
 GSLC,GSLC,Goldman Sachs ActiveBeta U.S. Large Cap Equity ETF,etf,,40,0
-IT,IT,"Gartner, Inc.",stock,0000749251,40,0
 HOG,HOG,"Harley-Davidson, Inc.",stock,0000793952,40,0
+MLM,MLM,"Martin Marietta Materials, Inc.",stock,0000916076,40,0
+OSK,OSK,Oshkosh Corporation,stock,0000775158,40,0
 CNXN,CNXN,Pc Connection Inc,stock,0001050377,40,0
+G,G,Genpact LTD,stock,0001398659,40,0
 ARTX,ARTX,Arotech Corporation,stock,,40,0
 SCHA,SCHA,Schwab U.S. Small-Cap ETF,etf,,39,0
-ALB,ALB,Albemarle Corporation,stock,0000915913,39,0
-VTR,VTR,"Ventas, Inc.",stock,0000740260,39,0
-LHX,LHX,"L3Harris Technologies, Inc.",stock,0000202058,39,0
-FSLR,FSLR,"First Solar, Inc.",stock,0001274494,39,0
-DELL,DELL,Dell Technologies Inc. Class C,stock,0001571996,39,0
+KVUE,KVUE,Kenvue Inc.,stock,,39,0
+EW,EW,Edwards Lifesciences Corporation,stock,0001099800,39,0
+AZN,AZN,AstraZeneca PLC - American Depositary Shares,stock,0000901832,39,0
 WAT,WAT,Waters Corporation,stock,0001000697,39,0
+SHOP,SHOP,Shopify Inc. Class A Subordinate Voting Shares,stock,0001594805,39,0
 CSGP,CSGP,"CoStar Group, Inc.",stock,0001057352,39,0
 ENLC,ENLC,"Enlink Midstream, llC Common units representing limited Partner Interests",stock,,39,0
-MRVL,MRVL,"Marvell Technology, Inc.",stock,0001835632,39,0
+ULTA,ULTA,"Ulta Beauty, Inc.",stock,0001403568,39,0
+CHRW,CHRW,"C.H. Robinson Worldwide, Inc.",stock,0001043277,39,0
+VMC,VMC,Vulcan Materials Company,stock,0001396009,39,0
 MLKN,MLKN,"MillerKnoll, Inc.",stock,0000066382,39,0
 ZBH,ZBH,"Zimmer Biomet Holdings, Inc.",stock,0001136869,38,0
+YUM,YUM,"Yum! Brands, Inc.",stock,0001041061,38,0
+CSX,CSX,CSX Corporation,stock,0000277948,40,0
+APP,APP,Applovin Corporation - Class A,stock,0001751008,38,0
+AME,AME,"AMETEK, Inc.",stock,0001037868,38,0
 APTV,APTV,Aptiv PLC Ordinary Shares,stock,0001521332,38,0
 CSL,CSL,Carlisle Companies Incorporated,stock,0000790051,38,0
 DJIA,DJIA,Global X Funds Global X Dow 30 Covered Call ETF,etf,,38,0
+EXC,EXC,Exelon Corporation,stock,0001109357,38,0
 WRB,WRB,W.R. Berkley Corporation,stock,0000011544,38,0
-G,G,Genpact LTD,stock,0001398659,38,0
+PPL,PPL,PPl Corporation,stock,0000922224,38,0
+WTW,WTW,Willis Towers Watson Public Limited Company - Ordinary Shares,stock,0001140536,38,0
 VSH,VSH,"Vishay Intertechnology, Inc.",stock,0000103730,38,0
-WDC,WDC,Western digital Corporation,stock,0000106040,37,0
 PTC,PTC,PTC Inc.,stock,0000857005,37,0
-EW,EW,Edwards Lifesciences Corporation,stock,0001099800,37,0
 AER,AER,AerCap Holdings N.V.,stock,0001378789,37,0
 EMB,EMB,iShares J.P. Morgan USD Emerging Markets Bond ETF,etf,,37,0
+CEG,CEG,Constellation Energy Corporation - Common Stock When-Issued,stock,0001868275,37,0
 DVY,DVY,iShares Select Dividend ETF,etf,,37,0
+MCO,MCO,Moody's Corporation,stock,0001059556,37,0
 ESRX,ESRX,Express Scripts Holding Company,stock,,37,0
 FITB,FITB,Fifth Third Bancorp,stock,0000035527,39,0
 SF,SF,Stifel Financial Corporation,stock,0000720672,37,0
 SEDG,SEDG,"SolarEdge Technologies, Inc.",stock,0001419612,37,0
+XEL,XEL,Xcel Energy Inc.,stock,0000072903,37,0
 SHLX,SHLX,"Shell Midstream Partners, l.P. Common units representing limited Partner Interests",stock,,37,0
 FCN,FCN,"FTI Consulting, Inc.",stock,0000887936,37,0
 CPST,CPST,Capstone Turbine Corporation,stock,,37,0
+ATVI,ATVI,"Activision Blizzard, Inc",stock,,36,0
+LH,LH,Labcorp Holdings Inc.,stock,0000920148,36,0
 HPQ,HPQ,HP Inc.,stock,0000047217,37,0
-CSX,CSX,CSX Corporation,stock,0000277948,38,0
-ADSK,ADSK,"Autodesk, Inc.",stock,0000769397,36,0
+SONY,SONY,Sony Group Corporation American Depositary Shares,stock,0000313838,36,0
 SPYG,SPYG,State Street SPDR Portfolio S&P 500 Growth ETF,etf,,36,0
 AVY,AVY,Avery Dennison Corp,stock,0000008818,36,0
 XYLD,XYLD,Global X Funds Global X S&P 500 Covered Call ETF,etf,,36,0
+ROST,ROST,"Ross Stores, Inc.",stock,0000745732,36,0
+ELAN,ELAN,Elanco Animal Health Incorporated,stock,0001739104,36,0
 EZU,EZU,iShares MSCI Eurozone ETF,etf,,36,0
-PPL,PPL,PPl Corporation,stock,0000922224,36,0
 MKL,MKL,Markel Group Inc.,stock,0001096343,36,0
-OSK,OSK,Oshkosh Corporation,stock,0000775158,36,0
 NSIT,NSIT,Insight Enterprises Inc,stock,0000932696,36,0
 DSI,DSI,iShares TR MSCI KLD400 SOC,etf,,35,0
-CDNS,CDNS,"Cadence Design Systems, Inc.",stock,0000813672,35,0
-TRV,TRV,"The Travelers Companies, Inc.",stock,0000086312,35,0
-LH,LH,Labcorp Holdings Inc.,stock,0000920148,35,0
-KKR,KKR,KKR & Co. Inc.,stock,0001404912,35,0
-AME,AME,"AMETEK, Inc.",stock,0001037868,35,0
-SONY,SONY,Sony Group Corporation American Depositary Shares,stock,0000313838,35,0
+O,O,Realty Income Corporation,stock,0000726728,35,0
+KEY,KEY,KeyCorp,stock,0000091576,37,0
+HPE,HPE,Hewlett Packard Enterprise Co,stock,0001645590,35,0
+COR,COR,"Cencora, Inc.",stock,0001140859,35,0
 IYT,IYT,iShares Trust iShares U.S. Transportation ETF,etf,,35,0
 ADM,ADM,Archer-Daniels-Midland Company,stock,0000007084,35,0
 VLO,VLO,Valero Energy Corporation,stock,0001035002,35,0
@@ -488,74 +509,63 @@ VGIT,VGIT,Vanguard Intermediate-Term Treasury ETF,etf,,35,0
 GWW,GWW,"W.W. Grainger, Inc.",stock,0000277135,35,0
 VGSH,VGSH,Vanguard Short-Term Treasury ETF,etf,,35,0
 DFS,DFS,Discover Financial Services,stock,,35,0
-EXC,EXC,Exelon Corporation,stock,0001109357,35,0
-ELAN,ELAN,Elanco Animal Health Incorporated,stock,0001739104,35,0
-CHRW,CHRW,"C.H. Robinson Worldwide, Inc.",stock,0001043277,35,0
+SNAP,SNAP,Snap Inc. Class A,stock,0001564408,35,0
 NBIX,NBIX,"Neurocrine biosciences, Inc.",stock,0000914475,35,0
-WTW,WTW,Willis Towers Watson Public Limited Company - Ordinary Shares,stock,0001140536,35,0
 IUSB,IUSB,iShares Core Total USD Bond Market ETF,etf,,35,0
-XEL,XEL,Xcel Energy Inc.,stock,0000072903,35,0
-MLM,MLM,"Martin Marietta Materials, Inc.",stock,0000916076,35,0
 PBFX,PBFX,PbF logistics lP Common units representing limited partner interests,stock,,35,0
 EQH,EQH,"Equitable Holdings, Inc.",stock,0001333986,35,0
-O,O,Realty Income Corporation,stock,0000726728,34,0
+CTAS,CTAS,Cintas Corporation,stock,0000723254,34,0
 ITA,ITA,iShares U.S. Aerospace & Defense ETF,etf,,34,0
-KEY,KEY,KeyCorp,stock,0000091576,36,0
+RSG,RSG,"Republic Services, Inc.",stock,0001060391,34,0
+HWM,HWM,Howmet Aerospace Inc.,stock,0000004281,34,0
+DASH,DASH,"DoorDash, Inc.",stock,0001792789,34,0
 BHP,BHP,BHP Group Limited American Depositary Shares,stock,0000811809,34,0
 IWL,IWL,iShares Russell Top 200 ETF,etf,,34,0
 VGK,VGK,Vanguard FTSEEuropean ETF,etf,,34,0
-MCO,MCO,Moody's Corporation,stock,0001059556,34,0
-SHOP,SHOP,Shopify Inc. Class A Subordinate Voting Shares,stock,0001594805,34,0
 M,M,Macy's Inc,stock,0000794367,34,0
 CARR,CARR,Carrier Global Corporation,stock,0001783180,34,0
-ULTA,ULTA,"Ulta Beauty, Inc.",stock,0001403568,34,0
+MTB,MTB,M&T Bank Corporation,stock,0000036270,34,0
 EXAS,EXAS,Exact Sciences Corporation,stock,,34,0
 FWONK,FWONK,Liberty Media Corporation - Series C Liberty Formula One,stock,0001560385,34,0
 USIG,USIG,iShares Broad USD Investment Grade Corporate Bond ETF,etf,,34,0
 HYD,HYD,VanEck High Yield Muni ETF,etf,,34,0
-VMC,VMC,Vulcan Materials Company,stock,0001396009,34,0
-ATVI,ATVI,"Activision Blizzard, Inc",stock,,33,0
-RSG,RSG,"Republic Services, Inc.",stock,0001060391,33,0
-KVUE,KVUE,Kenvue Inc.,stock,,33,0
+TFC,TFC,Truist Financial Corporation,stock,0000092230,33,0
 HUBB,HUBB,Hubbell Inc,stock,0000048898,33,0
-HPE,HPE,Hewlett Packard Enterprise Co,stock,0001645590,33,0
-DASH,DASH,"DoorDash, Inc.",stock,0001792789,33,0
-APP,APP,Applovin Corporation - Class A,stock,0001751008,33,0
+FIX,FIX,"Comfort Systems USA, Inc.",stock,0001035983,33,0
 SOXX,SOXX,iShares Semiconductor ETF,etf,,33,0
+MDY,MDY,SPDR MidCap Trust Series I,etf,,33,0
 JPST,JPST,JPMorgan Ultra-Short Income ETF,etf,,33,0
 DHI,DHI,"D.R. Horton, Inc.",stock,0000882184,33,0
+IDXX,IDXX,"IDEXX Laboratories, Inc.",stock,0000874716,33,0
+A,A,"Agilent Technologies, Inc.",stock,0001090872,33,0
 X,X,United States Steel Corporation,stock,,62,0
 IXUS,IXUS,iShares Core MSCI Total International Stock ETF,etf,,33,0
 SSD,SSD,"Simpson Manufacturing Co., Inc.",stock,0000920371,33,0
 XBI,XBI,SPDR S&P Biotech ETF,etf,,34,0
-HWM,HWM,Howmet Aerospace Inc.,stock,0000004281,32,0
+WELL,WELL,Welltower Inc.,stock,0000766704,32,0
+STX,STX,Seagate Technology Holdings PLC - Ordinary Shares,stock,0001137789,32,0
 HAS,HAS,"Hasbro, Inc.",stock,0000046080,32,0
-FIX,FIX,"Comfort Systems USA, Inc.",stock,0001035983,32,0
-AZN,AZN,AstraZeneca PLC - American Depositary Shares,stock,0000901832,32,0
 FDN,FDN,First Trust DJ Internet Index Fund,etf,,32,0
-MDY,MDY,SPDR MidCap Trust Series I,etf,,32,0
-A,A,"Agilent Technologies, Inc.",stock,0001090872,32,0
+FANG,FANG,"Diamondback Energy, Inc.",stock,0001539838,32,0
+EFX,EFX,"Equifax, Inc.",stock,0000033185,32,0
 WEC,WEC,"WEC Energy Group, Inc.",stock,0000783325,32,0
 RPM,RPM,RPM International Inc.,stock,0000110621,32,0
-SNAP,SNAP,Snap Inc. Class A,stock,0001564408,32,0
 ENBL,ENBL,"Enable Midstream Partners, lP Common units representing limited partner interests",stock,,32,0
 URBN,URBN,Urban Outfitters Inc. (NASDAQ),stock,0000912615,32,0
 SCI,SCI,Service Corporation International,stock,0000089089,32,0
 LCTU,LCTU,BlackRock U.S. Carbon Transition Readiness ETF,etf,,31,0
-TFC,TFC,Truist Financial Corporation,stock,0000092230,31,0
+VRT,VRT,"Vertiv Holdings, LLC Class A",stock,0001674101,31,0
+CAH,CAH,"Cardinal Health, Inc.",stock,0000721371,31,0
+AFL,AFL,Aflac Incorporated,stock,0000004977,31,0
 STOCK,STOCK,BR Properties (Stock) (BRPR3),stock,,31,0
-IDXX,IDXX,"IDEXX Laboratories, Inc.",stock,0000874716,31,0
-ROST,ROST,"Ross Stores, Inc.",stock,0000745732,31,0
 CACI,CACI,"CACI International, Inc. Class A",stock,0000016058,31,0
 XRAY,XRAY,DENTSPLY SIRONA Inc.,stock,0000818479,31,0
 ALLY,ALLY,Ally Financial Inc.,stock,0000040729,31,0
 MAS,MAS,Masco Corporation,stock,0000062996,31,0
 BRX,BRX,Brixmor Property Group Inc.,stock,0001581068,31,0
 FCFS,FCFS,"FirstCash Holdings, Inc.",stock,0000840489,31,0
-CTAS,CTAS,Cintas Corporation,stock,0000723254,30,0
-YUM,YUM,"Yum! Brands, Inc.",stock,0001041061,30,0
 BBY,BBY,"Best Buy Co., Inc.",stock,0000764478,30,0
-AFL,AFL,Aflac Incorporated,stock,0000004977,30,0
+BTI,BTI,"British American Tobacco Industries, p.l.c. Common Stock ADR",stock,0001303523,30,0
 AMLP,AMLP,Alerian MLP ETF,etf,,30,0
 IDV,IDV,iShares International Select Dividend ETF,etf,,30,0
 ALXN,ALXN,"alexion Pharmaceuticals, Inc.",stock,,30,0
@@ -568,26 +578,31 @@ RAND,RAND,Rand Capital Corporation,stock,0000081955,30,0
 OIH,OIH,VanEck Vectors Oil Services ETF,etf,,30,0
 BR,BR,"Broadridge Financial Solutions, Inc.",stock,0001383312,29,0
 OEF,OEF,iShares S&P 100 ETF,etf,,29,0
+AWK,AWK,"American Water Works Company, Inc.",stock,0001410636,29,0
 SJM,SJM,The J.M. Smucker Company,stock,0000091419,29,0
-COR,COR,"Cencora, Inc.",stock,0001140859,29,0
+EBAY,EBAY,eBay Inc. (NASDAQ),stock,0001065088,29,0
+CTVA,CTVA,"Corteva, Inc.",stock,0001755672,29,0
 UBS,UBS,UBS Group AG Registered Ordinary Shares,stock,0001610520,29,0
-BTI,BTI,"British American Tobacco Industries, p.l.c. Common Stock ADR",stock,0001303523,29,0
 IWS,IWS,iShares Russell Mid-cap Value ETF,etf,,29,0
 PAVE,PAVE,Global X Funds Global X U.S. Infrastructure Development ETF,etf,,29,0
 RADI,RADI,Radius Global Infrastructure Inc.,stock,,29,0
-EFX,EFX,"Equifax, Inc.",stock,0000033185,29,0
+SRE,SRE,DBA Sempra,stock,0001032208,29,0
 HTGC,HTGC,"Hercules Capital, Inc.",stock,0001280784,29,0
-MTB,MTB,M&T Bank Corporation,stock,0000036270,29,0
 WLK,WLK,Westlake Chemical Corporation,stock,0001262823,29,0
+SSNC,SSNC,"SS&C Technologies Holdings, Inc.",stock,0001402436,29,0
+CCK,CCK,"Crown Holdings, Inc.",stock,0001219601,29,0
 MHK,MHK,"Mohawk Industries, Inc.",stock,0000851968,29,0
 ARW,ARW,"Arrow Electronics, Inc.",stock,0000007536,29,0
 CRUS,CRUS,"Cirrus Logic, Inc.",stock,0000772406,29,0
+TTWO,TTWO,"Take-Two Interactive Software, Inc.",stock,0000946581,28,0
+MSI,MSI,"Motorola Solutions, Inc.",stock,0000068505,28,0
 CBOE,CBOE,"Cboe Global Markets, Inc.",stock,0001374310,28,0
 RIO,RIO,Rio Tinto Plc,stock,0000863064,28,0
 IYW,IYW,iShares U.S. Technology ETF,etf,,28,0
 CGNX,CGNX,Cognex Corporation,stock,0000851205,28,0
 FAST,FAST,Fastenal Company,stock,0000815556,28,0
-FANG,FANG,"Diamondback Energy, Inc.",stock,0001539838,28,0
+ON,ON,ON Semiconductor Corporation,stock,0001097864,28,0
+ARE,ARE,"Alexandria Real Estate Equities, Inc.",stock,0001035443,28,0
 INCY,INCY,Incyte Corporation,stock,0000879169,28,0
 PKG,PKG,Packaging Corporation of America,stock,0000075677,28,0
 IYE,IYE,iShares U.S. Energy ETF,etf,,28,0
@@ -595,36 +610,35 @@ SUSC,SUSC,iShares ESG Aware USD Corporate Bond ETF,etf,,28,0
 ITT,ITT,ITT Inc.,stock,0000216228,28,0
 SRVR,SRVR,Pacer Benchmark & Infrastructure Real Estate ETF,etf,,28,0
 LNG,LNG,"Cheniere Energy, Inc.",stock,0000003570,28,0
+SPEM,SPEM,SPDR Index Shares Fund SPDR Portfolio Emerging Markets ETF,etf,,28,0
+EQIX,EQIX,"Equinix, Inc.",stock,0001101239,28,0
 ZBB,ZBB,ZBB Energy Corporation,stock,,28,0
 CHD,CHD,"Church & Dwight Company, Inc.",stock,0000313927,27,0
-AWK,AWK,"American Water Works Company, Inc.",stock,0001410636,27,0
 GDX,GDX,VanEck Vectors Gold Miners ETF,etf,,27,0
 VTWO,VTWO,Vanguard Russell 2000 ETF,etf,,27,0
-VRT,VRT,"Vertiv Holdings, LLC Class A",stock,0001674101,27,0
-TTWO,TTWO,"Take-Two Interactive Software, Inc.",stock,0000946581,27,0
-EBAY,EBAY,eBay Inc. (NASDAQ),stock,0001065088,27,0
-CAH,CAH,"Cardinal Health, Inc.",stock,0000721371,27,0
+CF,CF,"CF Industries Holdings, Inc.",stock,0001324404,27,0
+APO,APO,"Apollo Global Management, Inc.",stock,0001858681,27,0
+ABNB,ABNB,"Airbnb, Inc. - Class A",stock,0001559720,27,0
 IBIT,IBIT,iShares Bitcoin Trust ETF,etf,,27,0
-ARE,ARE,"Alexandria Real Estate Equities, Inc.",stock,0001035443,27,0
-SRE,SRE,DBA Sempra,stock,0001032208,27,0
 JPS,JPS,Nuveen Preferred & Income securities Fund,etf,,27,0
 MMP,MMP,Magellan Midstream Partners L.P. Limited Partnership,etf,,27,0
-CCK,CCK,"Crown Holdings, Inc.",stock,0001219601,27,0
-SPEM,SPEM,SPDR Index Shares Fund SPDR Portfolio Emerging Markets ETF,etf,,27,0
 LGIH,LGIH,"LGI Homes, Inc.",stock,0001580670,27,0
 QTWW,QTWW,"Quantum Fuel Systems Technologies Worldwide, Inc.",stock,,27,0
 EAGG,EAGG,iShares ESG Aware U.S. Aggregate Bond ETF,etf,,26,0
 PSA,PSA,Public Storage,stock,0001393311,26,0
 GPC,GPC,Genuine Parts Company,stock,0000040987,26,0
+DPZ,DPZ,Domino's Pizza Inc,stock,0001286681,26,0
 IWY,IWY,iShares Russell Top 200 Growth ETF,etf,,26,0
 S,S,Passthrough (S) Brazilian Zero Coupon,stock,0001583708,26,0
+RBLX,RBLX,Roblox Corporation Class A,stock,0001315098,28,0
 IJJ,IJJ,iShares S&P Mid-Cap 400 Value ETF,etf,,26,0
 APC,APC,Anadarko Petroleum Corporation,stock,0002080921,26,0
 AIT,AIT,"Applied Industrial Technologies, Inc.",stock,0000109563,26,0
 BWA,BWA,borgWarner Inc.,stock,0000908255,26,0
 BLL,BLL,Ball Corporation,stock,,26,0
 VAW,VAW,Vanguard Materials ETF,etf,,26,0
-SSNC,SSNC,"SS&C Technologies Holdings, Inc.",stock,0001402436,26,0
+DOX,DOX,Amdocs Limited - Ordinary Shares,stock,0001062579,26,0
+WHR,WHR,Whirlpool Corporation,stock,0000106640,26,0
 FBND,FBND,Fidelity Total Bond ETF,etf,,26,0
 MPLX,MPLX,MPlX lP Common units Representing limited Partner Interests,stock,0001552000,26,0
 NOBL,NOBL,ProShares S&P 500 Dividend Aristocrats ETF,etf,,26,0
@@ -632,13 +646,18 @@ AXTA,AXTA,Axalta Coating Systems Ltd. Common Shares,stock,0001616862,26,0
 CXO,CXO,Concho Resources Inc.,stock,,26,0
 DBI,DBI,Designer Brands Inc.,stock,0001319947,26,0
 SNV,SNV,Synovus Financial Corp.,stock,,25,0
+TDY,TDY,Teledyne Technologies Incorporated,stock,0001094285,25,0
 MCHP,MCHP,Microchip Technology Incorporated,stock,0000827054,28,0
-DPZ,DPZ,Domino's Pizza Inc,stock,0001286681,25,0
 DLR,DLR,"Digital Realty Trust, Inc.",stock,0001297996,25,0
 DRI,DRI,"Darden Restaurants, Inc.",stock,0000940944,25,0
-CTVA,CTVA,"Corteva, Inc.",stock,0001755672,25,0
+COIN,COIN,"Coinbase Global, Inc. - Class A",stock,0001679788,25,0
 EFAV,EFAV,iShares MSCI EAFE Min Vol Factor ETF,etf,,25,0
+IRM,IRM,Iron Mountain Incorporated,stock,0001020569,25,0
+KMX,KMX,CarMax Inc,stock,0001170010,25,0
 SCHX,SCHX,Schwab U.S. Large-Cap ETF,etf,,25,0
+SNOW,SNOW,Snowflake Inc. Class A,stock,0001640147,25,0
+FIVE,FIVE,"Five Below, Inc.",stock,0001177609,25,0
+COHR,COHR,Coherent Corp.,stock,0000820318,25,0
 IUSV,IUSV,iShares Core S&P U.S. Value ETF,etf,,25,0
 GDV,GDV,Gabelli Dividend & Income Trust Common Shares of Beneficial Interest,stock,0001260729,25,0
 JHMM,JHMM,John Hancock Multifactor Mid Cap ETF,etf,,25,0
@@ -646,82 +665,79 @@ EWT,EWT,iShares Inc iShares MSCI Taiwan ETF,etf,,25,0
 SSB,SSB,SouthState Corporation,stock,0000764038,24,0
 SYF,SYF,Synchrony Financial,stock,0001601712,24,0
 OTIS,OTIS,Otis Worldwide Corporation,stock,0001781335,24,0
-CF,CF,"CF Industries Holdings, Inc.",stock,0001324404,24,0
+MRSH,MRSH,Marsh,stock,0000062709,24,0
+EXPE,EXPE,"Expedia Group, Inc.",stock,0001324424,24,0
 PHG,PHG,Koninklijke Philips N.V. NY Registry Shares,stock,0000313216,24,0
 FI,FI,"Fiserv, Inc.",stock,,24,0
-KMX,KMX,CarMax Inc,stock,0001170010,24,0
-RBLX,RBLX,Roblox Corporation Class A,stock,0001315098,26,0
 DFAU,DFAU,Dimensional US Core Equity Market ETF,etf,,24,0
 HQY,HQY,"HealthEquity, Inc.",stock,0001428336,24,0
 MEDP,MEDP,"Medpace Holdings, Inc.",stock,0001668397,24,0
 TEAM,TEAM,atlassian Corporation Plc - Class a ordinary Shares,stock,0001650372,24,0
-SNOW,SNOW,Snowflake Inc. Class A,stock,0001640147,24,0
 STE,STE,STERIS plc,stock,0001757898,24,0
+IVZ,IVZ,Invesco Ltd,etf,,24,0
 FMHI,FMHI,First Trust Municipal High Income ETF,etf,,24,0
 USHY,USHY,iShares Broad USD High Yield Corporate Bond ETF,etf,,24,0
 VYMI,VYMI,Vanguard International High Dividend Yield ETF,etf,,24,0
 TFI,TFI,SPDR Nuveen Bloomberg Municipal Bond ETF,etf,,24,0
 SAIC,SAIC,Science Applications International Corporation,stock,0001571123,24,0
+FLEX,FLEX,Flex Ltd. - Ordinary Shares,stock,0000866374,24,0
 CTLT,CTLT,"Catalent, Inc.",stock,,24,0
 VOX,VOX,Vanguard Communication Services ETF,etf,,24,0
 LSXMK,LSXMK,Liberty Media Corporation - Series C Liberty SiriusXM,stock,,24,0
 WTM,WTM,"White Mountains Insurance Group, Ltd.",stock,0000776867,24,0
 BBDC,BBDC,"Barings BDC, Inc.",stock,0001379785,24,0
-WELL,WELL,Welltower Inc.,stock,0000766704,23,0
-TDY,TDY,Teledyne Technologies Incorporated,stock,0001094285,23,0
-MSI,MSI,"Motorola Solutions, Inc.",stock,0000068505,23,0
+LVMUY,LVMUY,LVMH Moet Hennessy Louis Vuitton Unsponsored American Depositary Receipt,stock,,23,0
 LDOS,LDOS,"Leidos Holdings, Inc.",stock,0001336920,23,0
+GPN,GPN,global Payments Inc.,stock,0001123360,23,0
 BUD,BUD,Anheuser-Busch Inbev SA Sponsored ADR,stock,0001668717,23,0
 IWR,IWR,iShares Russell Mid-Cap ETF,etf,,23,0
-IRM,IRM,Iron Mountain Incorporated,stock,0001020569,23,0
 CSJ,CSJ,Ishares TR Bond,etf,,23,0
 IBP,IBP,"Installed Building Products, Inc.",stock,0001580905,23,0
-ON,ON,ON Semiconductor Corporation,stock,0001097864,23,0
-IVZ,IVZ,Invesco Ltd,etf,,23,0
+MTD,MTD,"Mettler-Toledo International, Inc.",stock,0001037646,23,0
 SUB,SUB,iShares Short-Term National Muni Bond ETF,etf,,23,0
 EPAM,EPAM,"EPAM Systems, Inc.",stock,0001352010,23,0
-FIVE,FIVE,"Five Below, Inc.",stock,0001177609,23,0
 PLNT,PLNT,"Planet Fitness, Inc.",stock,0001637207,23,0
-FLEX,FLEX,Flex Ltd. - Ordinary Shares,stock,0000866374,23,0
 UNM,UNM,Unum Group,stock,0000005513,23,0
 BITB,BITB,Bitwise Bitcoin ETF,etf,,23,0
 OLP,OLP,"One liberty Properties, Inc.",stock,0000712770,23,0
-WHR,WHR,Whirlpool Corporation,stock,0000106640,23,0
 ATR,ATR,"aptargroup, Inc.",stock,0000896622,23,0
+USFD,USFD,US Foods Holding Corp.,stock,0001665918,23,0
 NBHC,NBHC,National Bank Holdings Corp,stock,0001475841,23,0
 VVV,VVV,Valvoline Inc,stock,0001674910,23,0
 MORT,MORT,VanEck Vectors Mortgage REIT Income ETF,etf,,23,0
 FIW,FIW,First Trust Water ETF,etf,,22,0
-STX,STX,Seagate Technology Holdings PLC - Ordinary Shares,stock,0001137789,22,0
-MRSH,MRSH,Marsh,stock,0000062709,22,0
-GPN,GPN,global Payments Inc.,stock,0001123360,22,0
-EXPE,EXPE,"Expedia Group, Inc.",stock,0001324424,22,0
+AKAM,AKAM,"Akamai Technologies, Inc.",stock,0001086222,22,0
+HES,HES,Hess Corporation,stock,,22,0
 PINS,PINS,"Pinterest, Inc. Class A",stock,0001506293,22,0
 HII,HII,"Huntington Ingalls Industries, Inc.",stock,0001501585,22,0
 TDOC,TDOC,"Teladoc Health, Inc.",stock,0001477449,22,0
 EQT,EQT,EQT Corporation,stock,0000033213,22,0
 EMC,EMC,EMC Corporation,stock,,22,0
 VLUE,VLUE,iShares MSCI USA Value Factor ETF,etf,,22,0
-DOX,DOX,Amdocs Limited - Ordinary Shares,stock,0001062579,22,0
+PODD,PODD,Insulet Corporation,stock,0001145197,22,0
 HUBS,HUBS,"HubSpot, Inc.",stock,0001404655,22,0
 GMED,GMED,"Globus Medical, Inc. Class A",stock,0001237831,22,0
+BE,BE,Bloom Energy Corporation Class A,stock,0001664703,24,0
 UAL,UAL,"United Airlines Holdings, Inc.",stock,0000100517,22,0
 PAA,PAA,"Plains All American Pipeline, l.P. - Common units representing limited Partner Interests",stock,0001070423,22,0
 USDP,USDP,uSd Partners lP Common units representing limited partner interest,stock,,22,0
 DXJ,DXJ,WisdomTree Japan Hedged Equity Fund,etf,,22,0
 LBRDK,LBRDK,Liberty Broadband Corporation - Class C Common Sto,stock,,22,0
-EQIX,EQIX,"Equinix, Inc.",stock,0001101239,22,0
 HDB,HDB,HDFC Bank Limited,stock,0001144967,22,0
 AAP,AAP,Advance Auto Parts Inc.,stock,0001158449,22,0
 FMAO,FMAO,"Farmers & Merchants Bancorp, Inc.",stock,0000792966,22,0
 ARUN,ARUN,"Aruba Networks, Inc.",stock,,22,0
-LVMUY,LVMUY,LVMH Moet Hennessy Louis Vuitton Unsponsored American Depositary Receipt,stock,,21,0
-AKAM,AKAM,"Akamai Technologies, Inc.",stock,0001086222,21,0
+HLN,HLN,Haleon plc American Depositary Shares,stock,0001900304,21,0
+ROL,ROL,"Rollins, Inc.",stock,0000084839,21,0
+NEM,NEM,Newmont Corporation,stock,0001164727,21,0
+SE,SE,"Sea Limited American Depositary Shares, each representing one Class A Ordinary Share",stock,0001703399,21,0
+SNY,SNY,Sanofi - American Depositary Shares,stock,0001121404,21,0
 IFNNY,IFNNY,Infineon Technologies AG,stock,0001107457,21,0
 SCHV,SCHV,Schwab U.S. Large-Cap Value ETF,etf,,21,0
 PEG,PEG,Public Service Enterprise Group Incorporated,stock,0000788784,21,0
 MAN,MAN,ManpowerGroup Inc.,stock,0000871763,21,0
 SLV,SLV,iShares Silver Trust,etf,,21,0
+SPYM,SPYM,State Street SPDR Portfolio S&P 500 ETF,etf,,21,0
 IGV,IGV,iShares Expanded Tech-Software Sector ETF,etf,,21,0
 STIP,STIP,iShares 0-5 Year TIPS Bond ETF,etf,,21,0
 BIV,BIV,Vanguard Intermediate-Term Bond ETF,etf,,21,0
@@ -729,39 +745,48 @@ SPLK,SPLK,Splunk Inc.,stock,,21,0
 SPMD,SPMD,SPDR Portfolio S&P 400 Mid Cap ETF,etf,,21,0
 DFAS,DFAS,Dimensional U.S. Small Cap ETF,etf,,21,0
 CHDN,CHDN,"Churchill Downs, Incorporated",stock,0000020212,21,0
+LW,LW,"Lamb Weston Holdings, Inc.",stock,0001679273,21,0
+MTSI,MTSI,"MACOM Technology Solutions Holdings, Inc.",stock,0001493594,21,0
+ZBRA,ZBRA,Zebra Technologies Corporation - Class A,stock,0000877212,21,0
 ARCC,ARCC,Ares Capital Corporation - Closed End Fund,etf,,21,0
+FDS,FDS,FactSet Research Systems Inc.,etf,,21,0
+CMS,CMS,CMS Energy Corporation,stock,0000811156,21,0
 CTL,CTL,"CenturyLink, Inc.",stock,,21,0
-PODD,PODD,Insulet Corporation,stock,0001145197,21,0
+ROKU,ROKU,"Roku, Inc. - Class A",stock,,21,0
 MTCH,MTCH,"Match Group, Inc.",stock,0000891103,21,0
+PCG,PCG,Pacific Gas & Electric Co.,stock,0001004980,21,0
+PAYC,PAYC,"Paycom Software, Inc.",stock,0001590955,21,0
 HYLB,HYLB,Xtrackers USD High Yield Corporate Bond ETF,etf,,21,0
 GEL,GEL,"Genesis Energy, l.P. Common units",stock,0001022321,21,0
 GTY,GTY,Getty Realty Corporation,stock,0001052752,21,0
+PHM,PHM,"Pultegroup, Inc.",stock,0000822416,21,0
 MIDD,MIDD,The Middleby Corporation,stock,0000769520,21,0
 CULP,CULP,Culp Inc,stock,0000723603,21,0
 IXN,IXN,iShares Global Tech ETF,etf,,21,0
 SUSA,SUSA,iShares MSCI USA ESG Select ETF,etf,,20,0
 FLOT,FLOT,iShares Floating Rate Bond ETF,etf,,20,0
 DFAC,DFAC,Dimensional U.S. Core Equity 2 ETF,etf,,20,0
+COO,COO,"The Cooper Companies, Inc.",stock,0000711404,20,0
+TER,TER,"Teradyne, Inc.",stock,0000097210,20,0
 EA,EA,Electronic Arts Inc.,stock,,21,0
-COIN,COIN,"Coinbase Global, Inc. - Class A",stock,0001679788,20,0
 SFTBY,SFTBY,Softbank Corp Unsponsored ADR,stock,,20,0
 CHKP,CHKP,Check Point Software Technologies Ltd. - Ordinary Shares,stock,0001015922,20,0
 IQLT,IQLT,iShares MSCI Intl Quality Factor ETF,etf,,20,0
 SCHP,SCHP,Schwab U.S. TIPS ETF,etf,,20,0
+JMBS,JMBS,Janus Henderson Mortgage-Backed Securities ETF,etf,,20,0
 FBIN,FBIN,"Fortune Brands Innovations, Inc.",stock,0001519751,20,0
-CEG,CEG,Constellation Energy Corporation,stock,0001868275,20,0
 IWO,IWO,iShares Russell 2000 Growth ETF,etf,,20,0
 CYRX,CYRX,"CryoPort, Inc.",stock,0001124524,20,0
 IGIB,IGIB,iShares 5-10 Year Investment Grade Corporate Bond ETF,etf,,20,0
 SPLG,SPLG,SPDR Portfolio S&P 500 ETF,etf,,20,0
 BAH,BAH,Booz Allen Hamilton Holding Corporation,stock,0001443646,20,0
-MTD,MTD,"Mettler-Toledo International, Inc.",stock,0001037646,20,0
+EIX,EIX,Edison International,stock,0000827052,20,0
+MKC,MKC,"McCormick & Company, Incorporated",stock,0000063754,20,0
+WCN,WCN,"Waste Connections, Inc. Common Shares",stock,0001318220,20,0
 VONG,VONG,Vanguard Russell 1000 Growth ETF,etf,,20,0
-FDS,FDS,FactSet Research Systems Inc.,etf,,20,0
-CMS,CMS,CMS Energy Corporation,stock,0000811156,20,0
 AGN,AGN,Allergan plc Ordinary Shares,stock,,20,0
 SBCF,SBCF,Seacoast banking Corporation of Florida,stock,0000730708,20,0
-PAYC,PAYC,"Paycom Software, Inc.",stock,0001590955,20,0
+TYL,TYL,"Tyler Technologies, Inc.",stock,0000860731,20,0
 SPHY,SPHY,SPDR Portfolio High Yield Bond ETF,etf,,20,0
 DGRW,DGRW,WisdomTree U.S. Quality Dividend Growth Fund,etf,,20,0
 FLS,FLS,Flowserve Corporation,stock,0000030625,20,0
@@ -769,27 +794,27 @@ DFP,DFP,Flaherty & Crumrine Dynamic Preferred and Income Fund,etf,,20,0
 ANGL,ANGL,VanEck Fallen Angel High Yield Bond ETF,etf,,20,0
 BXS,BXS,bancorpSouth bank,stock,,20,0
 CWEN-A,CWEN-A,"Clearway Energy, Inc. Class A",stock,,20,0
-PHM,PHM,"Pultegroup, Inc.",stock,0000822416,20,0
 TTSH,TTSH,"Tile Shop Holdings, Inc.",stock,0001552800,20,0
 PAHC,PAHC,Phibro Animal Health Corp,stock,0001069899,20,0
 SGBK,SGBK,Stonegate Bank,stock,,20,0
 USXF,USXF,iShares ESG Advanced MSCI USA ETF,etf,,19,0
+DDOG,DDOG,"Datadog, Inc. - Class A",stock,0001561550,19,0
 WYNN,WYNN,"Wynn Resorts, Limited",stock,0001174922,37,0
-NEM,NEM,Newmont Corporation,stock,0001164727,19,0
+SWKS,SWKS,"Skyworks Solutions, Inc.",stock,0000004127,21,0
 ESS,ESS,"Essex Property Trust, Inc.",stock,0000920522,19,0
-APO,APO,"Apollo Global Management, Inc.",stock,0001858681,19,0
-ABNB,ABNB,"Airbnb, Inc. - Class A",stock,0001559720,19,0
+CIEN,CIEN,Ciena Corporation,stock,0000936395,19,0
 AAGIY,AAGIY,"AIA Group, Ltd. Sponsored American Depository Receipt",stock,,19,0
 HSBC,HSBC,"HSBC Holdings, plc.",stock,0001089113,19,0
-JMBS,JMBS,Janus Henderson Mortgage-Backed Securities ETF,etf,,19,0
-SPYM,SPYM,State Street SPDR Portfolio S&P 500 ETF,etf,,19,0
+APG,APG,APi Group Corporation,stock,0001796209,19,0
 SPSM,SPSM,SPDR Portfolio S&P 600 Small Cap ETF,etf,,19,0
 FLIR,FLIR,"FLIR Systems, Inc.",stock,,19,0
 KAI,KAI,Kadant Inc,stock,0000886346,19,0
 JCPB,JCPB,JPMorgan Core Plus Bond ETF,etf,,19,0
 SHYG,SHYG,iShares 0-5 Year High Yield Corporate Bond ETF,etf,,19,0
-MTSI,MTSI,"MACOM Technology Solutions Holdings, Inc.",stock,0001493594,19,0
-MKC,MKC,"McCormick & Company, Incorporated",stock,0000063754,19,0
+MPWR,MPWR,"Monolithic Power Systems, Inc.",stock,0001280452,19,0
+MRNA,MRNA,"Moderna, Inc.",stock,0001682852,19,0
+RVTY,RVTY,"Revvity, Inc.",stock,0000031791,19,0
+VTRS,VTRS,Viatris Inc.,stock,0001792044,19,0
 ED,ED,"Consolidated Edison, Inc.",stock,0001047862,19,0
 CP,CP,Canadian Pacific Kansas City Limited Common Shares,stock,0000016875,19,0
 GRMN,GRMN,Garmin Ltd.,stock,0001121788,19,0
@@ -798,41 +823,45 @@ UBSI,UBSI,"United Bankshares, Inc.",stock,0000729986,19,0
 FLMB,FLMB,Franklin Municipal Green Bond ETF,etf,,19,0
 PZA,PZA,Invesco National AMT-Free Municipal Bond ETFo,etf,,19,0
 ABB,ABB,ABB Ltd,stock,,19,0
-ROKU,ROKU,"Roku, Inc. - Class A",stock,,19,0
+NGG,NGG,"National Grid Transco, PLC National Grid PLC",stock,0001004315,19,0
+FVD,FVD,First Trust VL Dividend,etf,,19,0
 DAVA,DAVA,Endava plc American depositary Shares,stock,0001656081,19,0
-BE,BE,Bloom Energy Corporation Class A,stock,0001664703,21,0
+TRGP,TRGP,"Targa Resources, Inc.",stock,0001389170,19,0
 PCY,PCY,Invesco Emerging Markets Sovereign Debt ETF,etf,,19,0
 ITM,ITM,VanEck ETF Trust VanEck Intermediate Muni ETF,etf,,19,0
 SCHO,SCHO,Schwab Short-Term U.S. Treasury ETF,etf,,19,0
 FLNG,FLNG,FLEX LNG Ltd. Ordinary Shares,stock,0001772253,19,0
 CIBR,CIBR,First Trust NASDAQ Cybersecurity ETF,etf,,19,0
+CASY,CASY,"Caseys General Stores, Inc.",stock,0000726958,19,0
 STOR,STOR,STORE Capital Corporation,stock,,19,0
 HRL,HRL,Hormel Foods Corporation,stock,0000048465,19,0
 MKTX,MKTX,"MarketAxess Holdings, Inc.",stock,0001278021,19,0
 UAA,UAA,"Under Armour, Inc. Class A",stock,0001336917,19,0
 MOAT,MOAT,VanEck Morningstar Wide Moat ETF,etf,,19,0
+KBR,KBR,"KBR, Inc.",stock,0001357615,19,0
+VST,VST,Vistra Corp.,stock,0001692819,20,0
 TRS,TRS,Trimas Corp,stock,0000842633,19,0
-HLN,HLN,Haleon plc American Depositary Shares,stock,0001900304,18,0
+VIK,VIK,Viking Holdings Ltd Ordinary Shares,stock,0001745201,19,0
 ICLN,ICLN,iShares Global Clean Energy ETF,etf,,18,0
 RDS-B,RDS-B,Royal Dutch Shell plc,stock,,18,0
-DDOG,DDOG,"Datadog, Inc. - Class A",stock,0001561550,18,0
-COO,COO,"The Cooper Companies, Inc.",stock,0000711404,18,0
-SWKS,SWKS,"Skyworks Solutions, Inc.",stock,0000004127,20,0
+SNDK,SNDK,Sandisk Corporation - Common Stock When-Issued,stock,0002023554,18,0
 RMD,RMD,ResMed Inc.,stock,0000943819,18,0
 PFG,PFG,Principal Financial Group Inc,stock,0001126328,18,0
 TAP,TAP,Molson Coors Beverage Company Class B,stock,0000024545,18,0
 VOD,VOD,Vodafone Group Plc - American Depositary Shares each representing ten Ordinary Shares,stock,0000839923,18,0
-SE,SE,"Sea Limited American Depositary Shares, each representing one Class A Ordinary Share",stock,0001703399,18,0
+VRSN,VRSN,"VeriSign, Inc.",stock,0001014473,18,0
+SIEGY,SIEGY,Siemens AG American Depositary Shares,stock,,18,0
 IYF,IYF,iShares U.S. Financial ETF,etf,,18,0
 FXO,FXO,First Trust Financials AlphaDEX,etf,,18,0
+ALNY,ALNY,"Alnylam Pharmaceuticals, Inc.",stock,0001178670,18,0
 FANUF,FANUF,Fanuc Limited Ordinary Shares,stock,0001446596,18,0
 DGS,DGS,WisdomTree Emerging Markets SmallCap,etf,,18,0
+SBAC,SBAC,SBA Communications Corporation - Class A,stock,0001034054,18,0
 ODFL,ODFL,"Old Dominion Freight Line, Inc.",stock,0000878927,18,0
-RVTY,RVTY,"Revvity, Inc.",stock,0000031791,18,0
 TFX,TFX,Teleflex Incorporated,stock,0000096943,18,0
-VTRS,VTRS,Viatris Inc.,stock,0001792044,18,0
-ZBRA,ZBRA,Zebra Technologies Corporation - Class A,stock,0000877212,18,0
+ES,ES,Eversource Energy,stock,0000072741,18,0
 K,K,Kellogg Company,stock,,18,0
+KEYS,KEYS,Keysight Technologies Inc.,stock,0001601046,18,0
 IFF,IFF,"International Flavors & Fragrances, Inc.",stock,0000051253,18,0
 TWX,TWX,Time Warner Inc. New,stock,,18,0
 FLR,FLR,Fluor Corporation,stock,0001124198,18,0
@@ -845,8 +874,6 @@ PPBI,PPBI,Pacific Premier bancorp Inc,stock,,18,0
 CMA,CMA,Comerica Incorporated,stock,,18,0
 J,J,Jacobs Solutions Inc.,stock,0000052988,18,0
 AVTR,AVTR,"avantor, Inc.",stock,0001722482,18,0
-TRGP,TRGP,"Targa Resources, Inc.",stock,0001389170,18,0
-TYL,TYL,"Tyler Technologies, Inc.",stock,0000860731,18,0
 IUSG,IUSG,iShares Core S&P U.S. Growth ETF,etf,,18,0
 HEDJ,HEDJ,WisdomTree Europe Hedged Equity Fund,etf,,18,0
 VFLO,VFLO,VictoryShares Free Cash Flow ETF,etf,,18,0
@@ -855,49 +882,46 @@ SCHZ,SCHZ,Schwab US Aggregate Bond ETF,etf,,18,0
 SPH,SPH,"Suburban Propane Partners, l.P.",stock,0001005210,18,0
 R,R,"Ryder System, Inc.",stock,0000085961,18,0
 IBDP,IBDP,iShares iBonds Dec 2024 Term Corporate ETF,etf,,18,0
-OGN,OGN,Organon & Co.,stock,0001821825,18,0
 JLL,JLL,Jones Lang LaSalle Incorporated,stock,0001037976,18,0
-KBR,KBR,"KBR, Inc.",stock,0001357615,18,0
 CASH,CASH,Charles Schwab,etf,,18,0
-VIK,VIK,Viking Holdings Ltd Ordinary Shares,stock,0001745201,18,0
 APAGF,APAGF,Apco Oil and Gas International Inc. - Ordinary Shares,stock,,18,0
 OAIM,OAIM,Unified Series Trust OneAscent International Equity ETF,etf,,18,0
 EMN,EMN,Eastman Chemical Company,stock,0000915389,17,0
 SCHE,SCHE,Schwab Emerging Markets Equity ETF,etf,,17,0
-ROL,ROL,"Rollins, Inc.",stock,0000084839,17,0
-TER,TER,"Teradyne, Inc.",stock,0000097210,17,0
 L,L,Loews Corporation,stock,0000060086,17,0
 HIG,HIG,"Hartford Financial Services Group, Inc.",stock,0000874766,17,0
-VRSN,VRSN,"VeriSign, Inc.",stock,0001014473,17,0
+GEHC,GEHC,GE HealthCare Technologies Inc.,stock,0001932393,17,0
+CCEP,CCEP,Coca-Cola Europacific Partners plc - Ordinary Shares,stock,0001650107,17,0
 DTE,DTE,Dte Energy Company,stock,0000936340,17,0
-HES,HES,Hess Corporation,stock,,17,0
+GIGB,GIGB,Goldman Sachs Access Investment Grade Corporate Bo,etf,,17,0
 FTGC,FTGC,First Trust Global Tactical Commodity Strategy Fund,etf,,17,0
-APG,APG,APi Group Corporation,stock,0001796209,17,0
 XLG,XLG,Invesco S&P 500 Top 50 ETF,etf,,17,0
 DAIUF,DAIUF,Daifuku Co Ltd ordinary Shares,stock,0001762831,17,0
 IYG,IYG,iShares U.S. Financial Services ETF,etf,,17,0
 TCEHY,TCEHY,Tencent Holdings Limited Unsponsored ADR Representing B Shares,stock,,17,0
-LW,LW,"Lamb Weston Holdings, Inc.",stock,0001679273,17,0
-MRNA,MRNA,"Moderna, Inc.",stock,0001682852,17,0
-ES,ES,Eversource Energy,stock,0000072741,17,0
-KEYS,KEYS,Keysight Technologies Inc.,stock,0001601046,17,0
+TWLO,TWLO,Twilio Inc. Class A,stock,0001447669,17,0
+OKTA,OKTA,"Okta, Inc. - Class A",stock,0001660134,17,0
+RTN,RTN,Raytheon Company,stock,,17,0
 PII,PII,Polaris Inc.,stock,0000931015,17,0
+ANTM,ANTM,"Anthem, Inc.",stock,,17,0
 IXC,IXC,iShares Global Energy ETF,etf,,17,0
 CGDV,CGDV,Capital Group Dividend Value ETF - Share class,etf,,17,0
-FVD,FVD,First Trust VL Dividend,etf,,17,0
 SRPT,SRPT,"Sarepta Therapeutics, Inc.",stock,0000873303,17,0
 HMN,HMN,Horace Mann Educators Corporation,stock,0000850141,17,0
-COHR,COHR,Coherent Corp.,stock,0000820318,17,0
+CVNA,CVNA,Carvana Co. Class A,stock,0001690820,17,0
 W,W,Wayfair Inc. Class A,stock,0001616707,17,0
+SPCX,SPCX,Space Exploration Technologies Corp. - Class A,stock,0001181412,17,0
 IYR,IYR,iShares U.S. Real Estate ETF,etf,,17,0
 VGR,VGR,Vector Group Ltd.,stock,,17,0
 CVI,CVI,CVR Energy Inc.,stock,0001376139,17,0
 SKYY,SKYY,First Trust Cloud Computing ETF,etf,,17,0
+RJF,RJF,"Raymond James Financial, Inc.",stock,0000720005,17,0
 TRIP,TRIP,"TripAdvisor, Inc.",stock,0001526520,17,0
 AWF,AWF,AllianceBernstein Global High Income Fund,etf,,17,0
 DFIV,DFIV,Dimensional International Value ETF,etf,,17,0
 MSM,MSM,Msc Industrial Direct Co Inc,stock,0001003078,17,0
 HY,HY,"Hyster-Yale, Inc. Class A common stock",stock,0001173514,17,0
+PNR,PNR,Pentair plc. Ordinary Share,stock,0000077360,16,0
 DMXF,DMXF,iShares ESG Advanced MSCI EAFE ETF,etf,,16,0
 PPA,PPA,Invesco Aerospace & Defense ETF,etf,,16,0
 EME,EME,"EMCOR Group, Inc.",stock,0000105634,16,0
@@ -906,22 +930,19 @@ TM,TM,Toyota Motor Corporation,stock,0001094517,16,0
 NTDOY,NTDOY,Nintendo Co Ltd ADR,stock,,16,0
 FANUY,FANUY,Fanuc Corporation Unsponsored ADR,stock,,16,0
 DASTY,DASTY,"dassault Systemes, S.a. american depositary Shares",stock,,16,0
-CCEP,CCEP,Coca-Cola European Partners plc Ordinary Shares,stock,0001650107,16,0
-GIGB,GIGB,Goldman Sachs Access Investment Grade Corporate Bo,etf,,16,0
 FLJP,FLJP,Franklin FTSE Japan ETF,etf,,16,0
 EDIT,EDIT,"Editas Medicine, Inc.",stock,0001650664,16,0
 SLYG,SLYG,State Street SPDR S&P 600 Small Cap Growth ETF,etf,,16,0
 APPF,APPF,"AppFolio, Inc. - Class A",stock,0001433195,16,0
 PFGC,PFGC,Performance Food Group Company,stock,0001618673,16,0
-SBAC,SBAC,SBA Communications Corporation - Class A,stock,0001034054,16,0
 CRDO,CRDO,Credo Technology Group Holding Ltd - Ordinary Shares,stock,0001807794,16,0
 NU,NU,Nu Holdings Ltd. Class A Ordinary Shares,stock,0001691493,17,0
-EIX,EIX,Edison International,stock,0000827052,16,0
+VEEV,VEEV,Veeva Systems Inc. Class A,stock,0001393052,17,0
 LBTYA,LBTYA,Liberty Global PLC Class C,stock,0001570585,16,0
 ABC,ABC,amerisourcebergen Corporation,stock,,16,0
 ADC,ADC,Agree Realty Corporation,stock,0000917251,16,0
 PX,PX,"Praxair, Inc.",stock,,16,0
-RTN,RTN,Raytheon Company,stock,,16,0
+CFR,CFR,"Cullen/Frost Bankers, Inc.",stock,0000039263,16,0
 DWDP,DWDP,DowDuPont Inc.,stock,,16,0
 VTEI,VTEI,Vanguard Tax-Managed Funds Vanguard Intermediate-Term Tax-Exempt Bond ETF,etf,,16,0
 MFC,MFC,Manulife Financial Corporation,stock,0001086888,16,0
@@ -931,100 +952,107 @@ SKY,SKY,Skyline Champion Corporation,stock,0000090896,16,0
 WRK,WRK,Westrock Company,stock,,16,0
 PRIM,PRIM,Primoris Services Corporation,stock,0001361538,16,0
 LNC,LNC,Lincoln National Corporation,stock,0000059558,16,0
+LUMN,LUMN,"Lumen Technologies, Inc.",stock,0000018926,16,0
 CHX,CHX,ChampionX Corporation,stock,,16,0
-CVNA,CVNA,Carvana Co. Class A,stock,0001690820,16,0
+VLTO,VLTO,Veralto Corp,stock,0001967680,16,0
+IBKR,IBKR,"Interactive Brokers Group, Inc. - Class A",stock,0001381197,16,0
 ARKG,ARKG,ARK Genomic Revolution ETF,etf,,16,0
 BIDU,BIDU,Baidu ADR,stock,0001329099,16,0
+CLS,CLS,"Celestica, Inc.",stock,0001030894,16,0
 EWU,EWU,iShares MSCI United Kingdom ETF,etf,,16,0
 DLPH,DLPH,Delphi Automotive plc Ordinary Shares,stock,,16,0
 SSYS,SSYS,"Stratasys, Ltd.",stock,0001517396,24,0
-CASY,CASY,"Caseys General Stores, Inc.",stock,0000726958,16,0
 FNDX,FNDX,Schwab Fundamental U.S. Large Company ETF,etf,,16,0
 XNGSY,XNGSY,ENN Energy Holdings Ltd Unsponsored ADR,stock,,16,0
 GLP,GLP,Global Partners lP Global Partners lP Common units representing limited Partner Interests,stock,0001323468,16,0
 DBC,DBC,Invesco DB Commodity Index Tracking Fund,etf,,16,0
-USFD,USFD,US Foods Holding Corp.,stock,0001665918,16,0
+BF-B,BF-B,Brown Forman Inc Class B,stock,0000014693,16,0
 IAI,IAI,iShares U.S. Broker-Dealers & Securities Exchanges ETF,etf,,16,0
 CTS,CTS,CTS cORP,stock,0000026058,16,0
 XHR,XHR,"Xenia Hotels & Resorts, Inc.",stock,0001616000,16,0
 NACP,NACP,Impact Shares Trust I Impact Shares NAACP Minority Empowerment ETF,etf,,16,0
 SUP,SUP,"Superior Industries International, Inc.",stock,,16,0
+VICI,VICI,VICI Properties Inc.,stock,0001705696,15,0
+INVH,INVH,Invitation Homes Inc.,stock,0001687229,15,0
 HOLX,HOLX,"Hologic, Inc.",stock,,15,0
-GEHC,GEHC,GE HealthCare Technologies Inc.,stock,0001932393,15,0
-CIEN,CIEN,Ciena Corporation,stock,0000936395,15,0
-SNY,SNY,Sanofi - American Depositary Shares,stock,0001121404,15,0
 BBVA,BBVA,banco bilbao Vizcaya argentaria S.a.,stock,0000842180,15,0
+BKR,BKR,Baker Hughes Company,stock,0001701605,15,0
 HST,HST,Host Hotels,stock,0001070750,15,0
+CMBS,CMBS,iShares CMBS Bond ETF,etf,,15,0
 FNDF,FNDF,Schwab Fundamental International Equity ETF,etf,,15,0
 ENB,ENB,Enbridge Inc,stock,0000895728,15,0
 TRNO,TRNO,Terreno Realty Corporation,stock,0001476150,15,0
 DFAT,DFAT,Dimensional U.S. Targeted Value ETF,etf,,15,0
 TOTL,TOTL,SPDR DoubleLine Total Return Tactical ETF,etf,,15,0
 GVI,GVI,iShares Intermediate Government/Credit Bond ETF,etf,,15,0
-MPWR,MPWR,"Monolithic Power Systems, Inc.",stock,0001280452,15,0
+NET,NET,"Cloudflare, Inc. Class A",stock,0001477333,15,0
+AOS,AOS,A.O. Smith Corporation,stock,0000091142,15,0
 TECH,TECH,Bio-Techne Corp,stock,,15,0
 LNT,LNT,Alliant Energy Corporation,stock,0000352541,15,0
-WCN,WCN,"Waste Connections, Inc. Common Shares",stock,0001318220,15,0
-CFR,CFR,"Cullen/Frost Bankers, Inc.",stock,0000039263,15,0
 VGLT,VGLT,Vanguard Long-Term Treasury ETF,etf,,15,0
 VV,VV,Vanguard Large-Cap ETF,etf,,15,0
-ANTM,ANTM,"Anthem, Inc.",stock,,15,0
 TROW,TROW,"T. Rowe Price Group, Inc.",stock,0001113169,15,0
 VOT,VOT,Vanguard Mid-Cap Growth Index Fund ETF Shares,etf,,15,0
 XYL,XYL,Xylem Inc. Common Stock New,stock,0001524472,15,0
 XLNX,XLNX,"Xilinx, Inc.",stock,,15,0
 SITE,SITE,"Siteone Landscape Supply, Inc.",stock,0001650729,15,0
+AMG,AMG,"affiliated Managers Group, Inc.",stock,0001004434,15,0
 VCYT,VCYT,"Veracyte, Inc.",stock,0001384101,15,0
 FLT,FLT,"FleetCor Technologies, Inc.",stock,,15,0
+PVH,PVH,PVH Corp.,stock,0000078239,15,0
 VIAV,VIAV,Viavi Solutions Inc.,stock,0000912093,15,0
-LUMN,LUMN,"Lumen Technologies, Inc.",stock,0000018926,15,0
-PCG,PCG,Pacific Gas & Electric Co.,stock,0001004980,15,0
 ARMK,ARMK,Aramark,stock,0001584509,15,0
 MDB,MDB,"MongoDB, Inc. - Class A",stock,0001441816,15,0
-VLTO,VLTO,Veralto Corp,stock,0001967680,15,0
+FN,FN,Fabrinet Ordinary Shares,stock,0001408710,15,0
+ENPH,ENPH,"Enphase Energy, Inc.",stock,0001463101,15,0
 SPDW,SPDW,SPDR Portfolio Developed World ex-US ETF,etf,,15,0
 LKQ,LKQ,LKQ Corporation,stock,0001065696,15,0
 UTF,UTF,"Cohen & Steers Infrastructure Fund, Inc",etf,,15,0
 IJS,IJS,iShares S&P Small-Cap 600 Value ETF,etf,,15,0
 ORI,ORI,Old Republic International Corporation,stock,0000074260,15,0
 PBA,PBA,Pembina Pipeline Corp. Ordinary Shares,stock,0001546066,15,0
-BEP,BEP,Brookfield Renewable Partners L.P. Limited Partnership Units,stock,0001533232,15,0
+BEP,BEP,Brookfield Renewable Partners L.P. Limited Partnership Units,stock,0002154631,15,0
 CDK,CDK,"CDK Global, Inc.",stock,,15,0
 FE,FE,FirstEnergy Corp.,stock,0001031296,15,0
 BIO,BIO,"Bio-Rad Laboratories, Inc. Class A",stock,0000012208,15,0
 SIVB,SIVB,SVB Financial Group,stock,,15,0
 GLOP,GLOP,Gaslog Partners lP Common units representing limited partnership interests,stock,,15,0
 SRLP,SRLP,Sprague Resources lP Common units representing limited Partner Interests,stock,,15,0
-BF-B,BF-B,Brown Forman Inc Class B,stock,0000014693,15,0
+RH,RH,RH,stock,0001528849,15,0
+NTR,NTR,Nutrien Ltd.,stock,0001725964,15,0
 DFSV,DFSV,Dimensional US Small Cap Value ETF,etf,,15,0
 TYG,TYG,Tortoise Energy Infrastructure Corporation,stock,0001268533,15,0
+CBRE,CBRE,CBRE Group Inc Common Stock Class A,stock,0001138118,15,0
 VMW,VMW,"Vmware, Inc. Common stock, Class A",stock,,15,0
+CPAY,CPAY,"Corpay, Inc.",stock,0001175454,15,0
 PMFG,PMFG,"PMFG, Inc.",stock,,15,0
 VIOV,VIOV,Vanguard S&P Small-Cap 600 Value ETF,etf,,15,0
 SSBK,SSBK,"Southern States Bancshares, Inc.",stock,,15,0
-PNR,PNR,Pentair plc. Ordinary Share,stock,0000077360,14,0
+FERG,FERG,Ferguson Enterprises Inc.,stock,0002011641,14,0
 SCHY,SCHY,Schwab International Dividend Equity ETF,etf,,14,0
 FPE,FPE,First Trust Preferred Securities and Income ETF ETF,etf,,14,0
 FLTR,FLTR,VanEck IG Floating Rate ETF Trading under the new,etf,,14,0
-VICI,VICI,VICI Properties Inc.,stock,0001705696,14,0
 RCL,RCL,Royal Caribbean Cruises Ltd.,stock,0000884887,14,0
-INVH,INVH,Invitation Homes Inc.,stock,0001687229,14,0
+GEN,GEN,Gen Digital Inc.,stock,0000849399,14,0
+FOXA,FOXA,Fox Corporation - Class A,stock,0001754301,14,0
+EXPD,EXPD,"Expeditors International of Washington, Inc.",stock,0000746515,14,0
+AMCR,AMCR,Amcor plc Ordinary Shares,stock,0001748790,14,0
 SNN,SNN,"Smith & Nephew SNATS, Inc.",stock,0000845982,14,0
 HMC,HMC,"Honda Motor Company, Ltd.",stock,0000715153,14,0
-BKR,BKR,Baker Hughes Company,stock,0001701605,14,0
-CMBS,CMBS,iShares CMBS Bond ETF,etf,,14,0
 QSR,QSR,Restaurant Brands International Inc. Common Shares,stock,0001618756,14,0
+ARES,ARES,Ares Management Corporation Class A,stock,0001176948,14,0
 MGK,MGK,Vanguard Mega Cap Growth ETF,etf,,14,0
 DBEF,DBEF,Xtrackers MSCI EAFE Hedged Equity ETF,etf,,14,0
 BOND,BOND,PIMCO Active Bond Exchange-Traded Fund Exchange-Traded Fund,etf,,14,0
 MRO,MRO,Marathon Oil Corporation,stock,,19,0
 BBCA,BBCA,JPMorgan BetaBuilders Canada ETF,etf,,14,0
 NTES,NTES,"NetEase, Inc. - American Depositary Shares, each representing 5 ordinary shares",stock,0001110646,14,0
+CELH,CELH,"Celsius Holdings, Inc.",stock,0001341766,14,0
 CLH,CLH,"Clean Harbors, Inc.",stock,0000822818,14,0
+DECK,DECK,Deckers Outdoor Corporation,stock,0000910521,14,0
 GPK,GPK,graphic Packaging Holding Company,stock,0001408075,14,0
-AOS,AOS,A.O. Smith Corporation,stock,0000091142,14,0
-TWLO,TWLO,Twilio Inc. Class A,stock,0001447669,14,0
-VEEV,VEEV,Veeva Systems Inc. Class A,stock,0001393052,15,0
+EXR,EXR,Extra Space Storage Inc,stock,0001289490,14,0
+AEE,AEE,Ameren Corporation,stock,0001002910,14,0
 CERN,CERN,Cerner Corporation,stock,,14,0
 DIVO,DIVO,Amplify ETF,etf,,14,0
 FLMI,FLMI,Franklin Dynamic Municipal Bond ETF,etf,,14,0
@@ -1036,15 +1064,16 @@ PHR,PHR,"Phreesia, Inc.",stock,0001412408,14,0
 INTA,INTA,"Intapp, Inc.",stock,0001565687,14,0
 RBC,RBC,RBC Bearings Incorporated,stock,0001324948,14,0
 TXRH,TXRH,"Texas Roadhouse, Inc.",stock,0001289460,14,0
+SFM,SFM,"Sprouts Farmers Market, Inc.",stock,0001575515,14,0
 DT,DT,"Dynatrace, Inc.",stock,0001773383,14,0
 CG,CG,The Carlyle group Inc.,stock,0001527166,14,0
 FTR,FTR,Frontier Communications Corporation,stock,,14,0
 SIRE,SIRE,Sisecam Resources LP Common Units representing limited partner interests,stock,,14,0
 TKR,TKR,Timken Company,stock,0000098362,14,0
+WSO,WSO,"Watsco, Inc.",stock,0000105016,14,0
 SCHG,SCHG,Schwab U.S. Large-Cap Growth ETF,etf,,14,0
 CEQP,CEQP,Crestwood Equity Partners lP,stock,,14,0
 GMLP,GMLP,Golar lNG Partners lP - Common units Representing limited Partnership,stock,,14,0
-RJF,RJF,"Raymond James Financial, Inc.",stock,0000720005,14,0
 AHCO,AHCO,AdaptHealth Corp. - Class A,stock,0001725255,14,0
 FLL,FLL,"Full House Resorts, Inc.",stock,0000891482,14,0
 CNM,CNM,"Core & Main, Inc. Class A",stock,0001856525,14,0
@@ -1053,16 +1082,14 @@ SGI,SGI,Somnigroup International Inc.,stock,0001206264,14,0
 MWA,MWA,"Mueller Water Products, Inc.",stock,0001350593,14,0
 SFES,SFES,Safeguard Scientifics Inc,stock,0000086115,14,0
 PFFD,PFFD,Global X U.S. Preferred ETF,etf,,14,0
-CPAY,CPAY,"Corpay, Inc.",stock,0001175454,14,0
 LTH,LTH,"Life Time Group Holdings, Inc.",stock,0001869198,14,0
 IBD,IBD,Inspire Corporate Bond IMPa,etf,,14,0
 CTRL,CTRL,Control4 Corporation,stock,,14,0
 DYNF,DYNF,iShares U.S. Equity Factor Rotation Active ETF,etf,,13,0
 PGX,PGX,Invesco Preferred ETF,etf,,13,0
 TXT,TXT,Textron Inc.,stock,0000217346,13,0
+LITE,LITE,Lumentum Holdings Inc.,stock,0001633978,13,0
 FICO,FICO,Fair Isaac Corporation,stock,0000814547,13,0
-AMCR,AMCR,Amcor plc Ordinary Shares,stock,0001748790,13,0
-SIEGY,SIEGY,Siemens AG American Depositary Shares,stock,,13,0
 SSDOY,SSDOY,Shiseido Co Ltd Ord American Depositary Shares,stock,,13,0
 LRLCY,LRLCY,L'Oreal Co. American Depositary Shares,stock,,13,0
 FXL,FXL,First Trust Technology AlphaDEX,etf,,13,0
@@ -1070,15 +1097,12 @@ KRE,KRE,SPDR S&P Regional Banking ETF,etf,,13,0
 NTAP,NTAP,"Netapp, Inc.",stock,0001002047,13,0
 FRC,FRC,First Republic Bank (stock),stock,,13,0
 STLN,STLN,"Starling Oncology, Inc.",stock,0001799191,13,0
-ALNY,ALNY,"Alnylam Pharmaceuticals, Inc.",stock,0001178670,13,0
 GH,GH,"guardant Health, Inc.",stock,0001576280,13,0
 SPYV,SPYV,State Street SPDR Portfolio S&P 500 Value ETF,etf,,13,0
 CALF,CALF,Pacer US Small Cap Cash Cows ETF,etf,,13,0
 ITB,ITB,iShares U.S. Home Construction ETF,etf,,13,0
-DECK,DECK,Deckers Outdoor Corporation,stock,0000910521,13,0
 CNP,CNP,"CenterPoint Energy, Inc",stock,0001130310,13,0
-OKTA,OKTA,"Okta, Inc. - Class A",stock,0001660134,13,0
-AEE,AEE,Ameren Corporation,stock,0001002910,13,0
+WST,WST,"West Pharmaceutical Services, Inc.",stock,0000105770,13,0
 CVET,CVET,"Covetrus, Inc.",stock,,13,0
 JKHY,JKHY,"Jack Henry & Associates, Inc.",stock,0000779152,13,0
 WU,WU,Western Union Company,stock,0001365135,13,0
@@ -1092,15 +1116,14 @@ FSK,FSK,FS KKR Capital Corp.,stock,0001422183,13,0
 FNDE,FNDE,Schwab Fundamental Emerging Markets Equity ETF,etf,,13,0
 ATRC,ATRC,"atriCure, Inc.",stock,0001323885,13,0
 ICUI,ICUI,"ICU Medical, Inc.",stock,0000883984,13,0
-AMG,AMG,"affiliated Managers Group, Inc.",stock,0001004434,13,0
 RHP,RHP,"Ryman Hospitality Properties, Inc.",stock,0001040829,13,0
 QDEL,QDEL,Quidel Corporation,stock,0001906324,13,0
 AMTD,AMTD,TD ameritrade Holding Corporation,stock,0001769731,13,0
+NHI,NHI,"National Health Investors, Inc.",stock,0000877860,13,0
 HAE,HAE,Haemonetics Corporation,stock,0000313143,13,0
 OCFC,OCFC,OceanFirst Financial Corp.,stock,0001004702,13,0
 MGY,MGY,Magnolia Oil & Gas Corporation Class A,stock,0001698990,13,0
 APA,APA,Apache Corporation,stock,0001841666,13,0
-FN,FN,Fabrinet Ordinary Shares,stock,0001408710,13,0
 ETR,ETR,Entergy Corporation,stock,0000065984,13,0
 RGLD,RGLD,"Royal Gold, Inc.",stock,0000085535,13,0
 SPHQ,SPHQ,Invesco S&P 500 Quality ETF,etf,,13,0
@@ -1109,7 +1132,7 @@ PTEN,PTEN,"Patterson-UTI Energy, Inc.",stock,0000889900,13,0
 NBLX,NBLX,"Noble Midstream Partners lP - Common units, Representing limited Partner Interests",stock,,13,0
 NS,NS,Nustar Energy l.P. Common units,stock,,13,0
 IYY,IYY,iShares Dow Jones U.S. ETF,etf,,13,0
-VST,VST,Vistra Corp.,stock,0001692819,14,0
+IMO,IMO,Imperial Oil Limited,stock,0000049938,13,0
 WPC,WPC,W. P. Carey Inc. REIT,stock,0001025378,13,0
 WSM,WSM,"Williams-Sonoma, Inc.",stock,0000719955,13,0
 XPO,XPO,"XPo Logistics, Inc.",stock,0001166003,13,0
@@ -1120,41 +1143,39 @@ OACP,OACP,Unified Series Trust OneAscent Core Plus Bond ETF,etf,,13,0
 HBAN,HBAN,Huntington Bancshares Incorporated,stock,0000049196,12,0
 BBT,BBT,BB&T Corporation,stock,0001108134,12,0
 SNA,SNA,Snap-On Incorporated,stock,0000091440,12,0
-FOXA,FOXA,Fox Corporation - Class A,stock,0001754301,12,0
-EXPD,EXPD,"Expeditors International of Washington, Inc.",stock,0000746515,12,0
+CPRT,CPRT,"Copart, Inc.",stock,0000900075,12,0
 SSMXY,SSMXY,Sysmex Corporation Unsponsored ADR,stock,,12,0
 NOK,NOK,Nokia Corporation Sponsored American Depositary Shares,stock,0000924613,14,0
+EADSY,EADSY,Airbus SE,stock,,12,0
 ALC,ALC,Alcon Inc. Ordinary Shares,stock,0001167379,12,0
 FTCS,FTCS,First Trust Capital Strength ETF,etf,,12,0
+GEM,GEM,Goldman Sachs ActiveBeta Emerging Markets Equity E,etf,,12,0
 TBLL,TBLL,Invesco Short Term Treasury ETF,etf,,12,0
 AVUV,AVUV,Avantis U.S. Small Cap Value ETF,etf,,12,0
+GNRC,GNRC,Generac Holdlings Inc.,stock,0001474735,12,0
 DISH,DISH,DISH Network Corporation,stock,,12,0
 PTON,PTON,"Peloton Interactive, Inc.",stock,0001639825,12,0
 RDVY,RDVY,First Trust Rising Dividend Achievers ETF,etf,,12,0
 AVDV,AVDV,Avantis International Small Cap Value ETF,etf,,12,0
 NULG,NULG,Nuveen ESG Large-Cap Growth ETF,etf,,12,0
 IGLB,IGLB,iShares 10 Year Investment Grade Corporate Bond E,etf,,12,0
-NET,NET,"Cloudflare, Inc. Class A",stock,0001477333,12,0
-EXR,EXR,Extra Space Storage Inc,stock,0001289490,12,0
-WST,WST,"West Pharmaceutical Services, Inc.",stock,0000105770,12,0
 CRL,CRL,"Charles River Laboratories International, Inc.",stock,0001100682,12,0
 IEX,IEX,IDEX Corporation,stock,0000832101,12,0
 TOT,TOT,Total S.A.,stock,,12,0
+AYI,AYI,Acuity Brands Inc,stock,0001144215,12,0
 SDOG,SDOG,ALPS Sector Dividend Dogs ETF,etf,,12,0
 FHN,FHN,First Horizon National Corporation,stock,0000036966,12,0
 PXF,PXF,Invesco RAFI Developed Markets ex-U.S. ETF,etf,,12,0
 MAT,MAT,"Mattel, Inc.",stock,0000063276,12,0
 NYCB,NYCB,"New York Community Bancorp, Inc.",stock,,12,0
-NGG,NGG,"National Grid Transco, PLC National Grid PLC",stock,0001004315,12,0
 HASI,HASI,"Hannon Armstrong Sustainable Infrastructure Capital, Inc.",stock,0001561894,12,0
 ADS,ADS,Alliance Data Systems Corporation,stock,,12,0
 HELE,HELE,Helen of Troy Limited,stock,0000916789,12,0
 STAG,STAG,"Stag Industrial, Inc.",stock,0001479094,12,0
-PVH,PVH,PVH Corp.,stock,0000078239,12,0
-NHI,NHI,"National Health Investors, Inc.",stock,0000877860,12,0
+HRB,HRB,"H&R Block, Inc.",stock,0000012659,12,0
 CHRD,CHRD,Chord Energy Corporation,stock,0001486159,12,0
+AEIS,AEIS,"Advanced Energy Industries, Inc.",stock,0000927003,12,0
 FSV,FSV,FirstService Corporation - Common Shares,stock,0001637810,12,0
-SFM,SFM,"Sprouts Farmers Market, Inc.",stock,0001575515,12,0
 SUNE,SUNE,"SunEdison, Inc.",stock,0000022701,12,0
 PEGI,PEGI,Pattern Energy Group Inc. - Class A,stock,,12,0
 REZI,REZI,"Resideo Technologies, Inc.",stock,0001740332,12,0
@@ -1165,21 +1186,20 @@ IEUR,IEUR,iShares Core MSCI Europe ETF,etf,,12,0
 NI,NI,NiSource Inc,stock,0001111711,12,0
 TYC,TYC,Tyco International plc,stock,,12,0
 STI,STI,"SunTrust Banks, Inc.",stock,0001881551,12,0
-WSO,WSO,"Watsco, Inc.",stock,0000105016,12,0
 VNT,VNT,Vontier Corporation,stock,0001786842,12,0
 ISTB,ISTB,iShares Core 1-5 Year USD Bond ETF,etf,,12,0
 TEX,TEX,Terex Corporation,stock,0000097216,12,0
-ENPH,ENPH,"Enphase Energy, Inc.",stock,0001463101,12,0
+BNTX,BNTX,BioNTech SE - American Depositary Shares,stock,0001776985,12,0
 CAPL,CAPL,CrossAmerica Partners lP Common units representing limited partner interests,stock,0001538849,12,0
-RH,RH,RH,stock,0001528849,12,0
 BATRK,BATRK,Liberty Media Corporation - Series C Liberty Brave,stock,0001958140,12,0
 YYY,YYY,Amplify High Income ETF,etf,,12,0
 CLNC,CLNC,"Colony Credit Real Estate, Inc. Class a",stock,,12,0
 DRE,DRE,Duke Realty Corporation,stock,,12,0
-NTR,NTR,Nutrien Ltd.,stock,0001725964,12,0
 TOL,TOL,"Toll Brothers, Inc.",stock,0000794170,12,0
 BBJP,BBJP,JPMorgan BetaBuilders Japan ETF,etf,,12,0
 ARKF,ARKF,ARK Fintech Innovation ETF,etf,,12,0
+MTZ,MTZ,"MasTec, Inc.",stock,0000015615,12,0
+TRU,TRU,TransUnion,stock,0001552033,12,0
 SABR,SABR,Sabre Corporation,stock,0001597033,12,0
 VPL,VPL,Vanguard FTSE Pacific ETF,etf,,12,0
 CNXC,CNXC,Concentrix Corp,stock,0001803599,12,0
@@ -1187,8 +1207,6 @@ BSTT,BSTT,"Blackstone Real Estate Income Trust, Inc.",stock,0001662972,12,0
 OALC,OALC,Unified Series Trust OneAscent Large Cap Core ETF,etf,,12,0
 HUMA,HUMA,"Humacyte, Inc.",stock,0001818382,12,0
 BXP,BXP,"BXP, Inc.",stock,0001037540,11,0
-SNDK,SNDK,Sandisk Corporation,stock,0002023554,11,0
-LITE,LITE,Lumentum Holdings Inc.,stock,0001633978,11,0
 KIM,KIM,Kimco Realty Corporation,stock,0000879101,11,0
 SGIOY,SGIOY,Shionogi & Co Ltd Unsponsored ADR,stock,,11,0
 SAFRY,SAFRY,Safran S.a. unsponsored aDR,stock,,11,0
@@ -1196,7 +1214,7 @@ NICE,NICE,NICE Ltd - American Depositary Shares each representing one Ordinary S
 GMAB,GMAB,Genmab A/S - American Depositary Shares,stock,0001434265,11,0
 CHGCY,CHGCY,Chugai Pharmaceutical Ltd Unsponsored ADR,stock,,11,0
 SAN,SAN,"Banco Santander, S.A. Sponsored ADR",stock,0000891478,11,0
-GEM,GEM,Goldman Sachs ActiveBeta Emerging Markets Equity E,etf,,11,0
+NRG,NRG,"NRG Energy, Inc.",stock,0001013871,11,0
 SMCI,SMCI,"Super Micro Computer, Inc.",stock,0001375365,11,0
 GBDC,GBDC,"golub Capital bDC, Inc.",etf,,11,0
 SPMB,SPMB,SPDR Portfolio Mortgage Backed Bond ETF,etf,,11,0
@@ -1204,8 +1222,6 @@ DUHP,DUHP,Dimensional ETF Trust Dimensional US High Profitab,etf,,11,0
 EUFN,EUFN,iShares MSCI Europe Financials ETF,etf,,11,0
 TLK,TLK,"PT Telekomunikasi Indonesia, Tbk",stock,0001001807,11,0
 BERY,BERY,"Berry global group, Inc.",stock,,11,0
-CELH,CELH,"Celsius Holdings, Inc.",stock,0001341766,11,0
-GNRC,GNRC,Generac Holdlings Inc.,stock,0001474735,11,0
 HUN,HUN,Huntsman Corporation,stock,0001307954,11,0
 RHT,RHT,"Red Hat, Inc.",stock,,11,0
 IVOO,IVOO,Vanguard S&P Mid-Cap 400 ETF,etf,,11,0
@@ -1218,9 +1234,11 @@ LB,LB,LandBridge Company LLC Class A Shares Representing Limited Liability Compa
 IART,IART,Integra LifeSciences Holdings Corporation,stock,0000917520,11,0
 SLGN,SLGN,Silgan Holdings Inc.,stock,0000849869,11,0
 HALO,HALO,"Halozyme Therapeutics, Inc.",stock,0001159036,11,0
+BMRN,BMRN,bioMarin Pharmaceutical Inc.,stock,0001048477,11,0
+STRL,STRL,"Sterling Infrastructure, Inc.",stock,0000874238,11,0
+INSM,INSM,Insmed Incorporated,stock,0001104506,11,0
 FSS,FSS,Federal Signal Corporation,stock,0000277509,11,0
 FCNCA,FCNCA,"First Citizens BancShares, Inc. - Class A",stock,0000798941,11,0
-IBKR,IBKR,"Interactive Brokers Group, Inc. - Class A",stock,0001381197,11,0
 SPIB,SPIB,SPDR Portfolio Intermediate Term Corporate Bond ETF,etf,,11,0
 VWOB,VWOB,Vanguard Emerging Markets Government Bond ETF,etf,,11,0
 VOTE,VOTE,TCW Transform 500 ETF,etf,,11,0
@@ -1243,8 +1261,10 @@ ICLR,ICLR,ICON plc - Ordinary Shares,stock,0001060955,11,0
 IVLU,IVLU,iShares MSCI Intl Value Factor ETF,etf,,11,0
 RPV,RPV,Invesco S&P 500 Pure Value ETF,etf,,11,0
 WH,WH,"Wyndham Hotels & Resorts, Inc.",stock,0001722684,11,0
+SEIC,SEIC,SEI Investments Company,stock,0000350894,11,0
+AR,AR,Antero Resources Corporation,stock,0001433270,11,0
+EVRG,EVRG,"Evergy, Inc.",stock,0001711269,11,0
 ILCB,ILCB,iShares Morningstar U.S. Equity ETF,etf,,11,0
-MTZ,MTZ,"MasTec, Inc.",stock,0000015615,11,0
 MGA,MGA,"Magna International, Inc.",stock,0000749098,11,0
 BCE,BCE,"BCE, Inc.",stock,0000718940,11,0
 CTXS,CTXS,"Citrix Systems, Inc.",stock,,11,0
@@ -1253,6 +1273,7 @@ BLDR,BLDR,"Builders FirstSource, Inc.",stock,0001316835,11,0
 AIZ,AIZ,"Assurant, Inc.",stock,0001267238,11,0
 IGM,IGM,iShares Expanded Tech Sector ETF,etf,,11,0
 ALRS,ALRS,Alerus Financial Corp,stock,0000903419,11,0
+MUSA,MUSA,Murphy USA Inc.,stock,0001573516,11,0
 LRN,LRN,"Stride, Inc.",stock,0001157408,11,0
 IJT,IJT,iShares S&P Small-Cap 600 Growth ETF,etf,,11,0
 HDV,HDV,iShares Core High Dividend ETF,etf,,11,0
@@ -1264,9 +1285,10 @@ LCTD,LCTD,BlackRock World ex U.S. Carbon Transition Readiness ETF,etf,,10,0
 FDL,FDL,First Trust Morningstar ETF,etf,,10,0
 DVA,DVA,DaVita Inc.,stock,0000927066,12,0
 CPB,CPB,The Campbell's Company,stock,0000016732,10,0
-CPRT,CPRT,"Copart, Inc.",stock,0000900075,10,0
+DOC,DOC,"Healthpeak Properties, Inc.",stock,0000765880,10,0
 AXON,AXON,"Axon Enterprise, Inc.",stock,0001069183,10,0
 DBSDY,DBSDY,Dbs Group Holdings Ltd Ord American Depositary Shares,stock,,10,0
+BAYRY,BAYRY,Bayer Aktiengesellschaft American Depositary Shares,stock,,10,0
 AGZ,AGZ,iShares Agency Bond ETF,etf,,10,0
 EMLP,EMLP,First Trust North American Energy Infrastructure Fund,etf,,10,0
 SCZ,SCZ,iShares MSCI EAFE Small-Cap ETF,etf,,10,0
@@ -1281,10 +1303,10 @@ CINF,CINF,Cincinnati Financial Corporation,stock,0000020286,10,0
 VALE,VALE,VALE S.A. American Depositary Shares Each Representing one common share,stock,0000917851,10,0
 MOH,MOH,Molina Healthcare Inc,stock,0001179929,10,0
 PCTY,PCTY,Paylocity Holding Corporation,stock,0001591698,10,0
+WSC,WSC,WillScot Holdings Corporation - Class A,stock,0001647088,10,0
 RNWK,RNWK,RealNetworks Inc. (NASDAQ),stock,,10,0
 SPLV,SPLV,Invesco s&P 500 Low Volatility ETF,etf,,10,0
 FNF,FNF,"FNF Group of Fidelity National Financial, Inc.",stock,0001331875,10,0
-AYI,AYI,Acuity Brands Inc,stock,0001144215,10,0
 FLQM,FLQM,Franklin U.S. Mid Cap Multifactor Index ETF,etf,,10,0
 RWO,RWO,SPDR Dow Jones Global Real Estate,etf,,10,0
 CENT,CENT,Central Garden & Pet Company,stock,0000887733,10,0
@@ -1293,17 +1315,17 @@ MAC,MAC,Macerich Company,stock,0000912242,10,0
 NOVT,NOVT,Novanta Inc. - Common Shares,stock,0001076930,10,0
 ALGT,ALGT,Allegiant Travel Company,stock,0001362468,10,0
 KSS,KSS,Kohl's Corporation,stock,0000885639,10,0
+LAD,LAD,"Lithia Motors, Inc.",stock,0001023128,10,0
 ABMD,ABMD,"abIoMEd, Inc.",stock,,10,0
 RPD,RPD,"Rapid7, Inc.",stock,0001560327,10,0
 NCLH,NCLH,Norwegian Cruise Line Holdings Ltd. Ordinary Shares,stock,0001513761,10,0
-BMRN,BMRN,bioMarin Pharmaceutical Inc.,stock,0001048477,10,0
-STRL,STRL,"Sterling Infrastructure, Inc.",stock,0000874238,10,0
+SUPN,SUPN,"Supernus Pharmaceuticals, Inc.",stock,0001625297,10,0
+BOOT,BOOT,"Boot Barn Holdings, Inc.",stock,0001610250,10,0
 DAY,DAY,"Dayforce, Inc.",stock,,10,0
-INSM,INSM,Insmed Incorporated,stock,0001104506,10,0
 BBIO,BBIO,"BridgeBio Pharma, Inc.",stock,0001743881,10,0
 SARO,SARO,"StandardAero, Inc.",stock,0002025410,10,0
+AZTA,AZTA,"Azenta, Inc.",stock,0000933974,10,0
 CTRA,CTRA,Coterra Energy Inc.,stock,,10,0
-AEIS,AEIS,"Advanced Energy Industries, Inc.",stock,0000927003,10,0
 TRMB,TRMB,Trimble Inc.,stock,0000864749,10,0
 ALGM,ALGM,"Allegro MicroSystems, Inc.",stock,0000866291,10,0
 RHI,RHI,Robert Half International Inc.,stock,0000315213,10,0
@@ -1320,14 +1342,16 @@ SJT,SJT,San Juan Basin Royalty Trust,stock,0000319655,10,0
 FUTY,FUTY,Fidelity MSCI Utilities Index ETF,etf,,10,0
 VXX,VXX,iPath Series B S&P 500 VIX Short-Term Futures ETN,stock,0000312070,10,0
 CNI,CNI,Canadian National Railway Company,stock,0000016868,10,0
+CNQ,CNQ,Canadian Natural Resources Limited,stock,0001017413,10,0
 RAI,RAI,Reynolds American Inc,stock,,10,0
 USFR,USFR,WisdomTree Floating Rate Treasury Fund,etf,,10,0
 TTC,TTC,Toro Company,stock,0000737758,10,0
+HEI-A,HEI-A,Heico Corporation,stock,0000046619,10,0
 FMX,FMX,Fomento Economico Mexicano S.A.B. de C.V.,stock,0001061736,10,0
 SGEN,SGEN,Seagen Inc.,stock,,10,0
 Z,Z,"Zillow Group, Inc. - Class C Capital Stock",stock,0001617640,10,0
 ETSY,ETSY,"Etsy, Inc.",stock,0001370637,10,0
-BNTX,BNTX,BioNTech SE - American Depositary Shares,stock,0001776985,10,0
+AFRM,AFRM,"Affirm Holdings, Inc. - Class A",stock,0001820953,10,0
 WAL,WAL,Western Alliance Bancorporation,stock,0001212545,10,0
 GAP,GAP,"Gap, Inc.",stock,0000039911,10,0
 VUSB,VUSB,Vanguard Ultra-Short Bond ETF,etf,,10,0
@@ -1338,22 +1362,17 @@ KBE,KBE,SPDR S&P Bank ETF,etf,,10,0
 ACI,ACI,"Albertsons Companies, Inc. Class A",stock,0001646972,10,0
 CWI,CWI,State Street SPDR MSCI ACWI ex-US ETF,etf,,10,0
 GNMA,GNMA,iShares GNMA Bond ETF,etf,,10,0
-CBRE,CBRE,CBRE group Inc Common Stock Class a,stock,0001138118,10,0
 EHC,EHC,Encompass Health Corporation,stock,0000785161,10,0
 FEYE,FEYE,"FireEye, Inc.",stock,,10,0
 TRN,TRN,"Trinity Industries, Inc.",stock,0000099780,10,0
 NFRA,NFRA,FlexShares STOXX Global Broad Infrastructure Index,etf,,10,0
-MUSA,MUSA,Murphy USA Inc.,stock,0001573516,10,0
 CSA,CSA,VictoryShares US Small Cap Volatility Wtd ETF,etf,,10,0
 ATRO,ATRO,Astronics Corporation,stock,0000008063,10,0
 ECOM,ECOM,ChannelAdvisor Corporation,stock,,30,0
 WSTL,WSTL,"Westell Technologies, Inc. - Class a",stock,,10,0
-FERG,FERG,Ferguson Enterprises Inc.,stock,0002011641,9,0
 IBTH,IBTH,iShares iBonds Dec 2027 Term Treasury ETF,etf,,9,0
 ATO,ATO,Atmos Energy Corporation,stock,0000731802,9,0
 LMBS,LMBS,First Trust Low Duration Opportunities ETF,etf,,9,0
-DOC,DOC,"Healthpeak Properties, Inc.",stock,0000765880,9,0
-GEN,GEN,Gen Digital Inc.,stock,0000849399,9,0
 STLA,STLA,Stellantis N.V. Common Shares,stock,0001605484,9,0
 NWG,NWG,"NatWest Group plc American Depositary Shares,",stock,0000844150,9,0
 LYG,LYG,Lloyds Banking Group Plc American Depositary Shares,stock,0001160106,9,0
@@ -1362,15 +1381,14 @@ AIQUY,AIQUY,L'air Liquide ord american depositary Shares,stock,,9,0
 ING,ING,"ING Group, N.V.",stock,0001039765,9,0
 ERIC,ERIC,Ericsson - American Depositary Shares each representing 1 underlying Class B share,stock,0000717826,9,0
 BNPQY,BNPQY,BNP Paribas American Depositary Shares,stock,,9,0
-BAYRY,BAYRY,Bayer Aktiengesellschaft American Depositary Shares,stock,,9,0
 BCS,BCS,Barclays PLC,stock,0000312069,9,0
 ATLKY,ATLKY,Atlas Copco Ab Sponsored ADR repstg Class A,stock,,9,0
-NRG,NRG,"NRg Energy, Inc.",stock,0001013871,9,0
-ARES,ARES,Ares Management Corporation Class A,stock,0001176948,9,0
+AES,AES,The AES Corporation,stock,,9,0
 SPAB,SPAB,SPDR Portfolio Aggregate Bond ETF,etf,,9,0
 LIT,LIT,Global X Lithium & Battery Tech ETF,etf,,9,0
 DBX,DBX,"Dropbox, Inc. - Class A",stock,0001467623,9,0
 ZM,ZM,"Zoom Communications, Inc. - Class A",stock,0001585521,9,0
+RDDT,RDDT,"Reddit, Inc. Class A",stock,0001713445,9,0
 NWSA,NWSA,News Corporation - Class A,stock,0001564708,9,0
 BGS,BGS,"B&G Foods, Inc. B&G Foods, Inc.",stock,0001278027,9,0
 AGCO,AGCO,AGCO Corporation,stock,0000880266,9,0
@@ -1381,23 +1399,20 @@ SEE,SEE,Sealed Air Corporation,stock,,9,0
 SKX,SKX,"Skechers u.S.A., Inc.",stock,,9,0
 COTY,COTY,Coty Inc. Class A,stock,0001024305,9,0
 SYNH,SYNH,"Syneos Health, Inc. - Class A",stock,,9,0
-LAD,LAD,"Lithia Motors, Inc.",stock,0001023128,9,0
-HRB,HRB,"H&R Block, Inc.",stock,0000012659,9,0
 VNO,VNO,Vornado Realty Trust,stock,0000899689,9,0
-SUPN,SUPN,"Supernus Pharmaceuticals, Inc.",stock,0001625297,9,0
-BOOT,BOOT,"Boot Barn Holdings, Inc.",stock,0001610250,9,0
+DSGX,DSGX,The Descartes Systems Group Inc.,stock,0001050140,9,0
 EPAC,EPAC,Enerpac Tool Group Corp.,stock,0000006955,9,0
 SMTC,SMTC,Semtech Corporation,stock,0000088941,9,0
-AZTA,AZTA,"Azenta, Inc.",stock,0000933974,9,0
 CCJ,CCJ,Cameco Corporation,stock,0001009001,11,0
+UFPI,UFPI,"UFP Industries, Inc.",stock,0000912767,9,0
 IRT,IRT,"Independence Realty Trust, Inc.",stock,0001466085,9,0
 MSTR,MSTR,MicroStrategy Incorporated - Class A,stock,0001050446,9,0
+LAMR,LAMR,Lamar Advertising Company - Class A,stock,0001090425,9,0
 SPTL,SPTL,State Street SPDR Portfolio Long Term Treasury ETF,etf,,9,0
 WFM,WFM,"Whole Foods Market, Inc.",stock,,9,0
 FIV,FIV,First Trust Senior Floating Rate 2022 Target Term Fund Common Shares of Beneficial Interest,etf,,9,0
 ONEQ,ONEQ,Fidelity Nasdaq Composite Index ETF,etf,,9,0
 EEMV,EEMV,iShares MSCI Emerging Markets Min Vol Factor ETF,etf,,9,0
-CLS,CLS,"Celestica, Inc.",stock,0001030894,9,0
 DCP,DCP,"dCP Midstream, lP Common units",stock,,9,0
 CPXWF,CPXWF,Capital Power Corp. Ordinary Shares,stock,0002071911,9,0
 ALLE,ALLE,Allegion plc Ordinary Shares,stock,0001579241,9,0
@@ -1407,20 +1422,26 @@ COLD,COLD,Americold Realty Trust Common Shares,stock,0001455863,9,0
 ILCG,ILCG,iShares Morningstar Large-Cap Growth ETF,etf,,9,0
 VONV,VONV,Vanguard Russell 1000 Value ETF,etf,,9,0
 IBDO,IBDO,iShares iBonds Dec 2023 Term Corporate ETF,etf,,9,0
+LYFT,LYFT,"Lyft, Inc. - Class A",stock,0001759509,9,0
 WTRG,WTRG,"Essential Utilities, Inc.",stock,0000078128,9,0
+EWBC,EWBC,"East West Bancorp, Inc.",stock,0001069157,9,0
 SR,SR,Spire Inc.,stock,0001126956,9,0
 VUZI,VUZI,Vuzix Corporation,stock,0001463972,9,0
 MTBC,MTBC,"CareCloud, Inc.",stock,,9,0
+MASI,MASI,Masimo Corporation,stock,,9,0
+FQVLF,FQVLF,First Quantum Minerals Ltd. Ordinary Shares,stock,,9,0
 HELO,HELO,JPMorgan Hedged Equity Laddered Overlay ETF,etf,,9,0
 CGGR,CGGR,Capital Group Growth ETF,etf,,9,0
 THC,THC,Tenet Healthcare Corporation,stock,0000070318,9,0
 BALL,BALL,Ball Corporation,stock,0000009389,9,0
 JKE,JKE,iShares Morningstar Large-Cap Growth ETF,etf,,9,0
 ZG,ZG,"Zillow Group, Inc.",stock,0001617640,9,0
-TRU,TRU,TransUnion,stock,0001552033,9,0
 FMC,FMC,FMC Corporation,stock,0000037785,9,0
 EUSB,EUSB,iShares ESG Advanced Universal USD Bond ETF,etf,,9,0
+PDD,PDD,PDD Holdings Inc. - American Depositary Shares,stock,0001737806,9,0
 AWI,AWI,Armstrong World Industries Inc,stock,0000007431,9,0
+EQNR,EQNR,Equinor ASA,stock,0001140625,9,0
+DKS,DKS,Dick's Sporting Goods Inc,stock,0001089063,9,0
 HOMB,HOMB,"Home BancShares, Inc.",stock,0001331520,9,0
 VRTS,VRTS,"Virtus Investment Partners, Inc.",stock,0000883237,9,0
 NIO,NIO,"NIO Inc. American depositary shares, each representing one Class A ordinary share",stock,0001736541,9,0
@@ -1443,19 +1464,22 @@ RACE,RACE,Ferrari N.V. Common Shares,stock,0001648416,8,0
 FFIV,FFIV,"F5, Inc.",stock,0001048695,8,0
 UNICY,UNICY,Unicharm Corp Sponsored ADR,stock,,8,0
 RELX,RELX,RELX PLC PLC American Depositary Shares,stock,0000929869,8,0
+RBGLY,RBGLY,Reckitt Benckiser Plc Sponsored ADR,stock,0001420798,8,0
 LZAGY,LZAGY,Lonza Group ag Zuerich Unsponsored adR,stock,,8,0
-EADSY,EADSY,Airbus SE,stock,,8,0
 ADDYY,ADDYY,adidas AG Sponsored ADR,stock,,8,0
 DTEGY,DTEGY,Deutsche Telekom AG,stock,0000946770,8,0
 ASAZY,ASAZY,Assa Abloy AB Unsponsored ADR,stock,,8,0
 AIRR,AIRR,First Trust RBA American Industrial Renaissance ETF,etf,,8,0
 FCOM,FCOM,Fidelity MSCI Communication Services Index ETF,etf,,8,0
 GBIL,GBIL,Goldman Sachs Access Treasury 0-1 Year ETF,etf,,8,0
+TPYP,TPYP,Tortoise North American Pipeline Fund,etf,,8,0
+HYBB,HYBB,iShares BB Rated Corporate Bond ETF,etf,,8,0
 RGC,RGC,Regal Entertainment Group Class A,stock,0001829667,8,0
 NYSE,NYSE,Welltower Inc stock,stock,,8,0
 JD,JD,"JD.com, Inc. - American Depositary Shares",stock,0001549802,8,0
 OA,OA,"Orbital ATK, Inc.",stock,,8,0
 RRC,RRC,Range Resources Corporation,stock,0000315852,8,0
+LVMHF,LVMHF,LVMH Moet Hennessy Louis Vuitton Ordinary Shares,stock,,8,0
 PASO,PASO,Patient Access Solutions Inc.,stock,,8,0
 ICF,ICF,iShares Cohen & Steers REIT ETF,etf,,8,0
 DFNM,DFNM,Dimensional ETF Trust Dimensional National Municip,etf,,8,0
@@ -1484,15 +1508,18 @@ TCOM,TCOM,Trip.com Group Limited - American Depositary Shares,stock,0001269238,8
 CRY,CRY,"CryoLife, Inc.",stock,,8,0
 BHF,BHF,"Brighthouse Financial, Inc.",stock,0001685040,8,0
 CFG,CFG,"Citizens Financial Group, Inc.",stock,0000759944,8,0
+IPG,IPG,"Interpublic Group of Companies, Inc.",stock,,8,0
 JEF,JEF,Jefferies Financial Group Inc.,stock,0000096223,8,0
 MTX,MTX,Minerals Technologies Inc.,stock,0000891014,8,0
 AGIO,AGIO,"Agios Pharmaceuticals, Inc.",stock,0001439222,8,0
+CBZ,CBZ,"CBIZ, Inc.",stock,,8,0
 ITCI,ITCI,Intra-Cellular Therapies Inc.,stock,,8,0
+UTZ,UTZ,Utz Brands Inc Class A,stock,,8,0
+PCVX,PCVX,"Vaxcyte, Inc.",stock,0001649094,8,0
 CVLT,CVLT,"Commvault Systems, Inc.",stock,0001169561,8,0
 AORT,AORT,"Artivion, Inc.",stock,0000784199,8,0
-UFPI,UFPI,"UFP Industries, Inc.",stock,0000912767,8,0
 SNDR,SNDR,"Schneider National, Inc.",stock,0001692063,8,0
-LAMR,LAMR,Lamar Advertising Company - Class A,stock,0001090425,8,0
+YETI,YETI,"YETI Holdings, Inc.",stock,0001670592,8,0
 PVAL,PVAL,Putnam Focused Large Cap Value ETF,etf,,8,0
 TW,TW,Tradeweb Markets Inc. - Class A,stock,0001758730,8,0
 DVMT,DVMT,Dell Technologies Inc. Class V,stock,,8,0
@@ -1510,13 +1537,14 @@ PBF,PBF,PbF Energy Inc. Class A,stock,0001534504,8,0
 KAR,KAR,"KaR auction Services, Inc",stock,,8,0
 HPP,HPP,"Hudson Pacific Properties, Inc.",stock,0001482512,8,0
 QQQJ,QQQJ,Invesco NASDAQ Next Gen 100 ETF,etf,,8,0
-LYFT,LYFT,"Lyft, Inc. - Class A",stock,0001759509,8,0
-AFRM,AFRM,"Affirm Holdings, Inc. - Class A",stock,0001820953,8,0
 TWKS,TWKS,"Thoughtworks Holding, Inc.",stock,,8,0
-EWBC,EWBC,"East West Bancorp, Inc.",stock,0001069157,8,0
+NTRA,NTRA,"Natera, Inc.",stock,0001604821,8,0
+XYZ,XYZ,"Block, Inc. Class A Common Stock,",stock,0001512673,8,0
 YUMC,YUMC,"Yum China Holdings, Inc.",stock,0001673358,8,0
 VSAT,VSAT,"ViaSat, Inc.",stock,0000797721,8,0
 AIO,AIO,Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest,etf,,8,0
+RRX,RRX,Regal Rexnord Corporation,stock,0000082811,8,0
+CNSWF,CNSWF,Constellation Software Inc Common Shares,stock,,8,0
 MLPX,MLPX,Global X FDS MLP & Energy Infrastructure ETF,etf,,8,0
 RPG,RPG,Invesco S&P 500 Pure Growth ETF,etf,,8,0
 FIXD,FIXD,First Trust TCW Opportunistic Fixed Income ETF,etf,,8,0
@@ -1528,14 +1556,10 @@ WCC,WCC,"WESCO International, Inc.",stock,0000929008,8,0
 DEL,DEL,A.O.SMITHCORP(DEL)CMN,stock,,8,0
 GT,GT,The goodyear Tire & Rubber Company,stock,0000042582,8,0
 OC,OC,Owens Corning Inc Common Stock New,stock,0001370946,8,0
-SEIC,SEIC,SEI Investments Company,stock,0000350894,8,0
-AR,AR,Antero Resources Corporation,stock,0001433270,8,0
 COMM,COMM,"CommScope Holding Company, Inc.",stock,,8,0
 PULS,PULS,PGIM Ultra Short Bond ETF,etf,,8,0
 NXST,NXST,"Nexstar Media group, Inc. - Class a",stock,0001142417,8,0
 SUSB,SUSB,iShares ESG Aware 1-5 Year USD Corporate Bond ETF,etf,,8,0
-PDD,PDD,PDD Holdings Inc. - American Depositary Shares,stock,0001737806,8,0
-DKS,DKS,Dick's Sporting Goods Inc,stock,0001089063,8,0
 BBRE,BBRE,JPMorgan BetaBuilders MSCI U.S. REIT ETF,etf,,8,0
 CCOR,CCOR,Core Alternative ETF,etf,,8,0
 REX,REX,REX AMERICAN RESOURCES Corp,stock,0000744187,8,0
@@ -1565,16 +1589,13 @@ ACGL,ACGL,Arch Capital Group Ltd.,stock,0000947484,7,0
 TTNDY,TTNDY,Techtronic Industries Company Ltd American Depositary Shares,stock,,7,0
 SGAPY,SGAPY,Singapore Telecommunications Limited,stock,,7,0
 SBGSY,SBGSY,Schneider Electric SE Unsponsored ADR,stock,,7,0
+PRNDY,PRNDY,Pernod Ricard SA Sponsored ADR,stock,,7,0
 MRAAY,MRAAY,Murata Manufacturing Co Ltd Unsponsored ADR,stock,,7,0
 ADYEY,ADYEY,Adyen ADR,stock,,7,0
 HKXCY,HKXCY,Hong Kong Exchanges & Clearing Ltd Unsponsored ADR,stock,,7,0
 FMS,FMS,Fresenius Medical Care AG,stock,0001333141,7,0
 DSCSY,DSCSY,Disco Corporation Unsponsored ADR,stock,,7,0
-AES,AES,The AES Corporation,stock,,7,0
-TPYP,TPYP,Tortoise North American Pipeline ETF,etf,,7,0
 TFLO,TFLO,iShares Treasury Floating Rate Bond ETF,etf,,7,0
-HYBB,HYBB,iShares BB Rated Corporate Bond ETF,etf,,7,0
-LVMHF,LVMHF,LVMH Moet Hennessy Louis Vuitton Ordinary Shares,stock,,7,0
 IXJ,IXJ,iShares Global Healthcare ETF,etf,,7,0
 SLYV,SLYV,State Street SPDR S&P 600 Small Cap Value ETF,etf,,7,0
 BBHY,BBHY,JPMorgan BetaBuilders USD High Yield Corporate Bond ETF,etf,,7,0
@@ -1583,7 +1604,6 @@ HDUS,HDUS,Hartford Disciplined US Equity ETF,etf,,7,0
 INFY,INFY,Infosys Limited American Depositary Shares,stock,0001067491,7,0
 WMS,WMS,"Advanced Drainage Systems, Inc.",stock,0001604028,7,0
 NVR,NVR,"Nvr Inc, Stock",stock,0000906163,7,0
-RDDT,RDDT,"Reddit, Inc. Class A",stock,0001713445,7,0
 ALV,ALV,"Autoliv, Inc. (NYSE)",stock,0001034670,7,0
 CR,CR,Crane Co.,stock,0001944013,7,0
 HFC,HFC,HollyFrontier Corporation,stock,,7,0
@@ -1606,22 +1626,18 @@ SLG,SLG,SL Green Realty Corp,stock,0001040971,7,0
 CATY,CATY,Cathay General bancorp,stock,0000861842,7,0
 SERV,SERV,"ServiceMaster global Holdings, Inc.",stock,0001832483,7,0
 CENTA,CENTA,Central Garden & Pet Company - Class a Common Stock Nonvoting,stock,0000887733,7,0
-DSGX,DSGX,The Descartes Systems Group Inc.,stock,0001050140,7,0
 USPH,USPH,"U.S. Physical Therapy, Inc.",stock,0000885978,7,0
 TNDM,TNDM,"Tandem Diabetes Care, Inc.",stock,0001438133,7,0
-CBZ,CBZ,"CBIZ, Inc.",stock,,7,0
-PCVX,PCVX,"Vaxcyte, Inc.",stock,0001649094,7,0
 CDRE,CDRE,"Cadre Holdings, Inc.",stock,0001860543,7,0
 GTLS,GTLS,"Chart Industries, Inc.",stock,,7,0
+BABAF,BABAF,Alibaba Group Holding Ltd,stock,0001577552,7,0
 CSW,CSW,"CSW Industrials, Inc.",stock,0001624794,7,0
 ERIE,ERIE,Erie Indemnity Company - Class A,stock,0000922621,7,0
 MTDR,MTDR,Matador Resources Company,stock,0001520006,7,0
 TPH,TPH,"Tri Pointe Homes, Inc.",stock,,7,0
 GIL,GIL,"Gildan Activewear, Inc. Class A Sub. Vot.",stock,0001061894,7,0
-SPCX,SPCX,Space Exploration Technologies Corp. - Class A,stock,0001181412,7,0
 BRCM,BRCM,Broadcom Corporation - Class A,stock,,7,0
 MSB,MSB,Mesabi Trust,stock,0000065172,7,0
-YETI,YETI,"YETI Holdings, Inc.",stock,0001670592,7,0
 CHE,CHE,Chemed Corp,stock,0000019584,7,0
 XRX,XRX,Xerox Corporation,stock,0001770450,7,0
 BMI,BMI,"Badger Meter, Inc.",stock,0000009092,7,0
@@ -1630,8 +1646,9 @@ POT,POT,Potash Corporation of Saskatchewan Inc.,stock,,7,0
 FEI,FEI,First Trust MLP and Energy Income Fund Common Shares of Beneficial Interest,etf,,7,0
 TSI,TSI,TCW strategic Income Fund,etf,,7,0
 QLD,QLD,ProShares Ultra QQQ,etf,,7,0
+SPR,SPR,"Spirit Aerosystems Holdings, Inc.",stock,,7,0
 UVV,UVV,Universal Corporation,stock,0000102037,7,0
-AHT,AHT,ashford Hospitality Trust Inc,stock,0001232582,7,0
+AHT,AHT,ashford Hospitality Trust Inc,stock,,7,0
 BPL,BPL,Buckeye Partners L.P.,etf,,7,0
 PSXP,PSXP,Phillips 66 Partners lP Common units representing limited partner interest in the Partnership,stock,,7,0
 EEV,EEV,ProShares UltraShort MSCI Emerging Markets,etf,,7,0
@@ -1639,17 +1656,15 @@ STJ,STJ,"St. Jude Medical, Inc.",stock,,7,0
 IPGP,IPGP,IPG Photonics Corporation,stock,0001111928,7,0
 UNFI,UNFI,"United Natural Foods, Inc.",stock,0001020859,7,0
 LEA,LEA,Lear Corporation,stock,0000842162,7,0
+POR,POR,Portland General Electric Co,stock,0000784977,7,0
 IMCG,IMCG,iShares Morningstar Mid-Cap Growth ETF,etf,,7,0
 IBDQ,IBDQ,iShares iBonds Dec 2025 Term Corporate ETF,etf,,7,0
-HEI-A,HEI-A,Heico Corporation,stock,0000046619,7,0
 PEJ,PEJ,Invesco Dynamic Leisure and Entertainment ETF,etf,,7,0
 PYCR,PYCR,"Paycor HCM, Inc.",stock,,7,0
 XP,XP,XP Inc. - Class A,stock,0001787425,7,0
 VBTX,VBTX,"Veritex Holdings, Inc.",stock,,7,0
 FOXF,FOXF,Fox Factory Holding Corp.,stock,0001424929,7,0
 HSHCY,HSHCY,HAIER SMART HOME U/ADR,stock,,7,0
-NTRA,NTRA,"Natera, Inc.",stock,0001604821,7,0
-XYZ,XYZ,"Block, Inc. Class A Common Stock,",stock,0001512673,7,0
 MMLP,MMLP,Martin Midstream Partners l.P. - Common units Representing limited Partnership Interests,stock,0001176334,7,0
 SMLP,SMLP,"Summit Midstream Partners, lP Common units Representing limited Partner Interests",stock,,7,0
 BKEP,BKEP,"blueknight Energy Partners l.P., l.l.C. - Common units representing limited Partner Interests",stock,,7,0
@@ -1658,12 +1673,12 @@ EQR,EQR,Equity Residential Common Shares of Beneficial Interest,stock,,7,0
 JAZZ,JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,stock,0001232524,7,0
 KRG,KRG,Kite Realty Group Trust,stock,0001286043,7,0
 PRGS,PRGS,Progress Software Corporation,stock,0000876167,7,0
-MASI,MASI,Masimo Corporation,stock,,7,0
+HONA,HONA,Honeywell Aerospace Inc.,stock,0002089271,7,0
+OGE,OGE,OGE Energy Corp,stock,0001021635,7,0
 SCHR,SCHR,Schwab Intermediate-Term U.S. Treasury ETF,etf,,7,0
 PKB,PKB,PowerShares Dynamic Build & Construction,etf,,7,0
 ALK,ALK,"Alaska Air Group, Inc.",stock,0000766421,7,0
 KN,KN,Knowles Corp,stock,0001587523,7,0
-EVRG,EVRG,"Evergy, Inc.",stock,0001711269,7,0
 RWJ,RWJ,Smallcap Revenue ETF Oppenheimer,etf,,7,0
 REET,REET,iShares Trust iShares Global REIT ETF,etf,,7,0
 MF,MF,American Bond Fund of America,etf,,7,0
@@ -1674,6 +1689,7 @@ RGEN,RGEN,Repligen Corporation,stock,0000730272,7,0
 CMDY,CMDY,iShares Bloomberg Roll Select Commodity Strategy E,etf,,7,0
 BLV,BLV,Vanguard Long-Term Bond ETF,etf,,7,0
 SDC,SDC,"smileDirectClub, Inc.",stock,,7,0
+GFS,GFS,GlobalFoundries Inc. - Ordinary Share,stock,0001709048,7,0
 FNDA,FNDA,Schwab Fundamental U.S. Small Company ETF,etf,,7,0
 DNUT,DNUT,"Krispy Kreme, Inc.",stock,0001857154,7,0
 FLRN,FLRN,SPDR Bloomberg Barclays Investment Grade Floating,etf,,7,0
@@ -1689,6 +1705,7 @@ EPP,EPP,iShares MSCI Pacific Ex-Japan Index Fund,etf,,7,0
 ONLN,ONLN,ProShares Online Retail ETF,etf,,7,0
 NEAR,NEAR,iShares Short Duration Bond Active ETF,etf,,7,0
 IDNA,IDNA,Ishares Genomics Immunology and Healthcare ETF,etf,,7,0
+OVV,OVV,Ovintiv Inc.,stock,0001792580,6,0
 DINO,DINO,HF Sinclair Corporation,stock,0001915657,6,0
 TSS,TSS,"Total System Services, Inc.",stock,,6,0
 IBTJ,IBTJ,iShares iBonds Dec 2029 Term Treasury ETF,etf,,6,0
@@ -1698,23 +1715,26 @@ UHS,UHS,"Universal Health Services, Inc.",stock,0000352915,6,0
 MGM,MGM,MGM Resorts International,stock,0000789570,6,0
 GL,GL,Globe Life Inc.,stock,0000320335,6,0
 PSTG,PSTG,"Pure Storage, Inc. Class A",stock,,6,0
+CPT,CPT,Camden Property Trust,stock,0000906345,6,0
 ZURVY,ZURVY,Zurich Insurance Group Limited Sponsored American Depositary Shares,stock,,6,0
 TKOMY,TKOMY,"Tokio Marine Holdings, Inc. Sponsored ADR",stock,0001169486,6,0
 TAK,TAK,Takeda Pharmaceutical Company Limited American Depositary Shares,stock,0001395064,6,0
 STM,STM,STMicroelectronics N.V.,stock,0000932787,6,0
 SONVY,SONVY,Sonova Holding AG Unsponsored AdR,stock,,6,0
 SGSOY,SGSOY,SGS Sa adR,stock,,6,0
-PRNDY,PRNDY,Pernod Ricard SA Sponsored ADR,stock,,6,0
 NVZMY,NVZMY,Novozymes a/S Unsponsored american depositary Receipt,stock,,6,0
 MGDDY,MGDDY,Michelin Compagnie Generale des Etablissements Michelin Unsponsored ADR representing Nom Shares,stock,,6,0
 KMTUY,KMTUY,Komatsu Ltd ord american depositary Shares,stock,,6,0
 PPRUY,PPRUY,Kering Unsponsored ADR,stock,,6,0
 JAPAY,JAPAY,Japan Tobacco Unsponsored American Depository Receipt,stock,,6,0
 IHG,IHG,Intercontinental Hotels Group American Depositary Shares,stock,0000858446,6,0
+ESLOY,ESLOY,Essilor International SA ADR,stock,,6,0
 DSDVY,DSDVY,DSV A/S Unsponsored ADR,stock,,6,0
+DB,DB,Deutsche Bank AG,stock,0001159508,6,0
 CSLLY,CSLLY,Csl Ltd SPoNSoREd adR,stock,0001274152,6,0
 CLPBY,CLPBY,Coloplast AS Sponsored ADR,stock,,6,0
 CABGY,CABGY,Carlsberg aS Sponsored aDR Representing Class B Shares,stock,,6,0
+CGEMY,CGEMY,Cap Gemini SA American Depositary Shares,stock,,6,0
 AHKSY,AHKSY,Asahi Kasei Corporation,stock,,6,0
 AMADY,AMADY,Amadeus IT Holding SA Unsponsored American depository Shares,stock,,6,0
 KBWP,KBWP,Invesco KBW Property & Casualty Insurance ETF,etf,,6,0
@@ -1728,7 +1748,6 @@ DFIC,DFIC,Dimensional International Core Equity 2 ETF,etf,,6,0
 JIVE,JIVE,JPMorgan International Value ETF,etf,,6,0
 GBOOY,GBOOY,"Grupo Financiero Banorte, S.A.B. De C.V Sponsored ADR",stock,,6,0
 HEI,HEI,Heico Corporation,stock,0000046619,6,0
-WSC,WSC,WillScot Mobile Mini Holdings Corp. - Class A,stock,0001647088,6,0
 TMK,TMK,Torchmark Corporation,stock,,6,0
 WEX,WEX,WEX Inc. common stock,stock,0001309108,6,0
 VIGI,VIGI,Vanguard International Dividend Appreciation ETF,etf,,6,0
@@ -1741,6 +1760,7 @@ IHE,IHE,iShares US Pharmaceuticals,etf,,6,0
 QDF,QDF,FlexShares Quality Dividend Index Fund,etf,,6,0
 TAN,TAN,Invesco Solar ETF,etf,,6,0
 BRK-A,BRK-A,Berkshire Hathaway Inc.,stock,0001067983,6,0
+RIVN,RIVN,"Rivian Automotive, Inc. - Class A",stock,0001874178,6,0
 POWI,POWI,"Power Integrations, Inc.",stock,0000833640,6,0
 WCG,WCG,"Wellcare Health Plans, Inc.",stock,,6,0
 ROLL,ROLL,RbC bearings Incorporated,stock,,6,0
@@ -1750,6 +1770,7 @@ SLAB,SLAB,"Silicon Laboratories, Inc.",stock,0001038074,6,0
 CBS,CBS,CBS Corporation Class B,stock,,6,0
 WDFC,WDFC,Wd-40 Company,stock,0000105132,6,0
 EBSB,EBSB,"Meridian bancorp, Inc.",stock,,6,0
+CPRI,CPRI,Capri Holdings Limited Ordinary Shares,stock,0001530721,6,0
 DISCA,DISCA,"discovery, Inc. - Series A",stock,,6,0
 INFO,INFO,IHS Markit Ltd. Common Shares,stock,,6,0
 EXLS,EXLS,"ExlService Holdings, Inc.",stock,0001297989,6,0
@@ -1762,17 +1783,18 @@ TCTZF,TCTZF,Tencent Holdings Limited Ordinary Shares,stock,,6,0
 CRNX,CRNX,"Crinetics Pharmaceuticals, Inc.",stock,,6,0
 SWTX,SWTX,"SpringWorks Therapeutics, Inc. - common stock",stock,,6,0
 COCO,COCO,"The Vita Coco Company, Inc.",stock,0001482981,6,0
-UTZ,UTZ,Utz Brands Inc Class A,stock,,6,0
 RNMBF,RNMBF,Rheinmetall Ag Ordinary Shares,stock,,6,0
 FLYW,FLYW,Flywire Corporation - Voting,stock,0001580560,6,0
+NEO,NEO,"NeoGenomics, Inc.",stock,0001077183,6,0
 XIACF,XIACF,Xiaomi Corporation/Adr,stock,0001748830,6,0
 HESAF,HESAF,Hermes Intl S A Ordinary Shares,stock,0001436949,6,0
 THR,THR,"Thermon Group Holdings, Inc.",stock,,6,0
 MHVYF,MHVYF,Mitsubishi Heavy Industries Ltd Ordinary Shares,stock,,6,0
 BWIN,BWIN,"The Baldwin Insurance Group, Inc. - Class A",stock,0001781755,6,0
-BABAF,BABAF,Alibaba Group Holding Ltd,stock,0001577552,6,0
+CYTK,CYTK,"Cytokinetics, Incorporated",stock,0001061983,6,0
 ARQT,ARQT,"Arcutis Biotherapeutics, Inc. - Common stock",stock,0001787306,6,0
 NSA,NSA,National Storage Affiliates Trust Common Shares of Beneficial Interest,stock,,6,0
+BNS,BNS,Bank Nova Scotia Halifax Pfd 3 Ordinary Shares,stock,0000009631,6,0
 URTH,URTH,Ishares MSCI World Index Fund,etf,,6,0
 BC,BC,Brunswick Corporation,stock,0000014930,6,0
 CCC,CCC,Clarivate Plc Ordinary Shares,stock,0001818201,6,0
@@ -1797,20 +1819,23 @@ SDRL,SDRL,Seadrill Limited Ordinary Shares,etf,,6,0
 PNNT,PNNT,PennantPark Investment Corporation - common stock,stock,0001383414,6,0
 PBI,PBI,Pitney Bowes Inc.,stock,0000078814,6,0
 FET,FET,"Forum Energy Technologies, Inc.",stock,0001401257,6,0
+SPB,SPB,"Spectrum Brands Holdings, Inc.",stock,0000109177,6,0
 NYLD-A,NYLD-A,"NRG Yield, Inc. Class A",stock,,6,0
 ETP,ETP,"Energy Transfer Partners, L.P. ENERGY TRANSFER PARNTERS",etf,,6,0
 VIASP,VIASP,"Via Renewables, Inc. - 8.75% Series A Fixed-to-Floating Rate Cumulative Redeemable Perpetual Preferred Stock",stock,,6,0
 RSPT,RSPT,Invesco S&P 500 Equal Weight Technology ETF,etf,,6,0
 ACWX,ACWX,iShares MSCI ACWI ex U.S. ETF,etf,,6,0
 IBDR,IBDR,iShares iBonds Dec 2026 Term Corporate ETF,etf,,6,0
+DKNG,DKNG,draftKings Inc. - Class A,stock,0001883685,6,0
 LO,LO,"Lorillard, Inc",stock,,6,0
 AGNC,AGNC,American Capital Agency Corp.,stock,0001423689,6,0
-CNQ,CNQ,Canadian Natural Resources Limited,stock,0001017413,6,0
 SON,SON,Sonoco Products Company,stock,0000091767,6,0
 HAIN,HAIN,"The Hain Celestial Group, Inc.",stock,0000910406,6,0
 UI,UI,Ubiquiti Inc.,stock,0001511737,6,0
 CARG,CARG,"CarGurus, Inc. - Class A",stock,0001494259,6,0
+EAT,EAT,"Brinker International, Inc.",stock,0000703351,6,0
 XCEM,XCEM,Columbia EM Core ex-China ETF,etf,,6,0
+OGN,OGN,Organon & Co.,stock,,6,0
 QLTA,QLTA,iShares Aaa - A Rated Corporate Bond ETF,etf,,6,0
 HQL,HQL,TeklaLife Sciences Investors,stock,0000884121,6,0
 PCLN,PCLN,The Priceline Group Inc.,stock,,6,0
@@ -1818,10 +1843,12 @@ WP,WP,"Worldpay, Inc. Class a",stock,,6,0
 DNTUY,DNTUY,Dentsu Inc Tokyo Unsponsored ADR,stock,,6,0
 SMFKY,SMFKY,Smurfit Kappa Group Plc American Depositary Shares,stock,,6,0
 NOV,NOV,NOV Inc.,stock,0001021860,6,0
+UGI,UGI,UGI Corporation,stock,0000884614,6,0
 MUFG,MUFG,"Mitsubishi UFJ Financial Group, Inc.",stock,0000067088,6,0
 CWK,CWK,Cushman & Wakefield plc Ordinary Shares,stock,0001628369,6,0
 PK,PK,Park Hotels & Resorts Inc.,stock,0001617406,6,0
 PARA,PARA,Paramount Global - Class B,stock,0001826011,8,0
+CRH,CRH,CRH PLC Ordinary Shares,stock,0000849395,6,0
 HHC,HHC,Howard Hughes Corporation,stock,,6,0
 RL,RL,Ralph Lauren Corporation (NYSE),stock,0001037038,6,0
 IWC,IWC,iShares Micro-Cap ETF,etf,,6,0
@@ -1843,13 +1870,13 @@ HDS,HDS,"HD Supply Holdings, Inc.",stock,,6,0
 CHNG,CHNG,Change Healthcare Inc.,stock,,6,0
 ACIW,ACIW,"ACI Worldwide, Inc.",stock,0000935036,6,0
 AQUA,AQUA,Evoqua Water Technologies Corp.,stock,,6,0
+NLOK,NLOK,NortonLifeLock Inc.,stock,,6,0
 HRI,HRI,Herc Holdings Inc.,stock,0001364479,6,0
 RLGY,RLGY,Realogy Holdings Corp.,stock,,6,0
 CHGG,CHGG,"Chegg, Inc.",stock,0001364954,6,0
 FGDL,FGDL,Franklin Responsibly Sourced Gold ETF,etf,,6,0
 FXR,FXR,First Trust Industrials AlphaDEX,etf,,6,0
 CGXU,CGXU,Capital Intl Focus Equity ETF,etf,,6,0
-EQNR,EQNR,Equinor ASA,stock,0001140625,6,0
 ELS,ELS,"Equity Lifestyle Properties, Inc.",stock,0000895417,6,0
 GGG,GGG,Graco Inc.,stock,0000042888,6,0
 MKSI,MKSI,MKS Inc.,stock,0001049502,6,0
@@ -1858,6 +1885,7 @@ MFA,MFA,"Mfa Financial, Inc.",stock,0001055160,6,0
 PAG,PAG,"Penske Automotive Group, Inc.",stock,0001019849,6,0
 CYBR,CYBR,CyberArk Software Ltd. - Ordinary Shares,stock,,6,0
 PRMB,PRMB,Primo Brands Corporation Cl A,stock,0002042694,6,0
+CRS,CRS,Carpenter Technology Corporation,stock,0000017843,6,0
 AMTX,AMTX,"Aemetis, Inc",stock,0000738214,6,0
 PDN,PDN,Invesco RAFI Developed Markets ex-U.S. Small-Mid ETF,etf,,6,0
 TPX,TPX,"Tempur Sealy International, Inc.",stock,,6,0
@@ -1885,22 +1913,21 @@ AMPS,AMPS,iShares Utilities Bond ETF,etf,,6,0
 BAB,BAB,Invesco Taxable Municipal Bond ETF,etf,,5,0
 FTSD,FTSD,Franklin Short Duration U.S. Government ETF,etf,,5,0
 GTO,GTO,Invesco Total Return Bond ETF,etf,,5,0
+STLD,STLD,"Steel Dynamics, Inc.",stock,0001022671,5,0
 REG,REG,Regency Centers Corporation,stock,0000910606,5,0
 ACM,ACM,aECoM,stock,0000868857,5,0
 TOELY,TOELY,Tokyo Electron Ltd Unsponsored ADR,stock,,5,0
+UCBJY,UCBJY,UCB Unsponsored ADR,stock,,5,0
 SVNLY,SVNLY,Svenska Handelsbanken Unsponsored ADR representing A Shares,stock,,5,0
 SCGLY,SCGLY,Societe Generale France Sponsored ADR,stock,,5,0
 SHECY,SHECY,Shin-Etsu Chemical Co Ltd Unsponsored ADR,stock,,5,0
 SMNNY,SMNNY,Shimano Inc Unsponsored ADR,stock,,5,0
 SAXPY,SAXPY,Sampo OYJ Unsponsored ADR representing A shares,stock,,5,0
 RYAAY,RYAAY,Ryanair Holdings plc,stock,0001038683,5,0
-RBGLY,RBGLY,Reckitt Benckiser Group plc,stock,0001420798,5,0
 NMR,NMR,Nomura Holdings Inc ADR American Depositary Shares,stock,0001163653,5,0
 MURGY,MURGY,Muenchener Re Group AG Unsponsored ADR,stock,,5,0
 HOCPY,HOCPY,Hoya Corp Sponsored ADR,stock,,5,0
 GVDNY,GVDNY,Givaudan SA Unsponsored ADR,stock,,5,0
-ESLOY,ESLOY,Essilor International SA ADR,stock,,5,0
-DB,DB,Deutsche Bank AG,stock,0001159508,5,0
 CJPRY,CJPRY,Central Japan Railway Co Unsponsored ADR,stock,,5,0
 BAESY,BAESY,BAE SYSTEMS plc Sponsored ADR,stock,0000895564,5,0
 ARGX,ARGX,argenx SE - American Depositary Shares,stock,0001697862,5,0
@@ -1916,11 +1943,13 @@ MANH,MANH,"Manhattan Associates, Inc.",stock,0001056696,5,0
 ZS,ZS,"Zscaler, Inc.",stock,0001713683,5,0
 NDSN,NDSN,Nordson Corporation,stock,0000072331,5,0
 GWRE,GWRE,"Guidewire Software, Inc.",stock,0001528396,5,0
+CBT,CBT,Cabot Corporation (NYSE),stock,0000016040,5,0
 CLNY,CLNY,"Colony Capital, Inc.",stock,,5,0
 EPR,EPR,EPR Properties,stock,0001045450,5,0
 HRS,HRS,Harris Corporation,stock,,5,0
 LECO,LECO,Lincoln Electric Holdings Inc. (NASDAQ),stock,0000059527,5,0
 SCG,SCG,SCANA Corporation,stock,,5,0
+NWS,NWS,News Corporation - Class b,stock,0001564708,5,0
 YHOO,YHOO,Yahoo! Inc. (NASDAQ),stock,,5,0
 LBTYK,LBTYK,Liberty Global plc (NASDAQ),stock,0001570585,5,0
 TD,TD,Toronto Dominion Bank,stock,0000947263,5,0
@@ -1939,11 +1968,8 @@ WLP,WLP,"WellPoint, Inc.",stock,,5,0
 SYPR,SYPR,"Sypris Solutions, Inc.",stock,0000864240,5,0
 DIN,DIN,"Dine Brands global, Inc.",stock,0000049754,5,0
 JPUS,JPUS,JPMorgan Diversified Return U.S. Equity ETF,etf,,5,0
-RIVN,RIVN,"Rivian Automotive, Inc. - Class A",stock,0001874178,5,0
 VC,VC,Visteon Corporation,stock,0001111335,5,0
 CMD,CMD,Cantel Medical Corp.,stock,,5,0
-CPRI,CPRI,Capri Holdings Limited Ordinary Shares,stock,0001530721,5,0
-IPG,IPG,"Interpublic Group of Companies, Inc.",stock,,5,0
 GBCI,GBCI,"Glacier Bancorp, Inc.",stock,0000868671,5,0
 IDA,IDA,"IDACORP, Inc.",stock,0001057877,5,0
 PRAA,PRAA,"PRA Group, Inc.",stock,0001185348,5,0
@@ -1952,19 +1978,17 @@ HLIO,HLIO,"Helios Technologies, Inc.",stock,0001024795,5,0
 CRNC,CRNC,Cerence Inc.,stock,0001768267,5,0
 PAR,PAR,PAR Technology Corporation,stock,0000708821,5,0
 FNA,FNA,"Paragon 28, Inc.",stock,,5,0
-NEO,NEO,"NeoGenomics, Inc.",stock,0001077183,5,0
 FWRG,FWRG,"First Watch Restaurant Group, Inc.",stock,0001789940,5,0
 RARE,RARE,Ultragenyx Pharmaceutical Inc.,stock,0001515673,5,0
 AJINF,AJINF,"Ajinomoto Company, Inc. Ordinary Shares",stock,,5,0
 AVAV,AVAV,"AeroVironment, Inc.",stock,0001368622,5,0
 INDA,INDA,Ishares MSCI India ETF,etf,,5,0
-CYTK,CYTK,"Cytokinetics, Incorporated",stock,0001061983,5,0
 AZSEY,AZSEY,Allianz SE ADS,stock,,5,0
 BCRX,BCRX,"BioCryst Pharmaceuticals, Inc.",stock,0000882796,5,0
 PSKY,PSKY,Paramount Skydance Corporation - Class B,stock,,5,0
 ST,ST,Sensata Technologies Holding plc Ordinary Shares,stock,0001477294,5,0
 MTN,MTN,"Vail Resorts, Inc.",stock,0000812011,5,0
-BNS,BNS,Bank Nova Scotia Halifax Pfd 3 Ordinary Shares,stock,0000009631,5,0
+COMP,COMP,"Compass, Inc. Class A",stock,0001563190,5,0
 MBGL,MBGL,Mobility Global Inc.,stock,0002090312,5,0
 DES,DES,WisdomTree small Cap Dividend,etf,,5,0
 RAVN,RAVN,"Raven Industries, Inc.",stock,,5,0
@@ -1981,7 +2005,6 @@ ILPT,ILPT,Industrial logistics Properties Trust - Common Shares of Beneficial In
 AEG,AEG,AEgON N.V.,stock,0000769218,5,0
 NEWT,NEWT,Newtek Business Services Corp.,stock,0001587987,5,0
 BCC,BCC,"Boise Cascade, L.L.C.",stock,0001328581,5,0
-DKNG,DKNG,draftKings Inc. - Class A,stock,0001883685,5,0
 ZROZ,ZROZ,PIMCO 25 Year Zero Coupon U.S. Treasury Index Exchange-Traded Fund,etf,,5,0
 PAY,PAY,"Verifone Systems, Inc.",stock,0001841156,5,0
 CNK,CNK,"Cinemark Holdings Inc Cinemark Holdings, Inc.",stock,0001385280,5,0
@@ -1999,7 +2022,6 @@ CNDT,CNDT,Conduent Incorporated,stock,0001677703,5,0
 DORM,DORM,"Dorman Products, Inc.",stock,0000868780,5,0
 NUVA,NUVA,"NuVasive, Inc.",stock,,5,0
 FHB,FHB,"First Hawaiian, Inc.",stock,0000036377,5,0
-EAT,EAT,"Brinker International, Inc.",stock,0000703351,5,0
 ISCF,ISCF,iShares International Small-Cap Equity Factor ETF,etf,,5,0
 BINC,BINC,iShares Flexible Income Active ETF,etf,,5,0
 DFAE,DFAE,Dimensional Emerging Core Equity Market ETF,etf,,5,0
@@ -2017,7 +2039,6 @@ CCXI,CCXI,"ChemoCentryx, Inc.",stock,,5,0
 AMZA,AMZA,InfraCap MlP ETF,etf,,5,0
 LCID,LCID,"Lucid Group, Inc.",stock,0001811210,5,0
 RGA,RGA,"Reinsurance Group of America, Incorporated",stock,0000898174,5,0
-UGI,UGI,UGI Corporation,stock,0000884614,5,0
 GO,GO,grocery outlet Holding Corp.,stock,0001771515,5,0
 JBGS,JBGS,JBG SMITH Properties Common Shares,stock,0001689796,5,0
 VAC,VAC,Marriott Vacations Worldwide Corporation,stock,0001524358,5,0
@@ -2033,24 +2054,28 @@ LBRDA,LBRDA,Liberty Broadband Corporation - Class A Common Sto,stock,,5,0
 TWO,TWO,Two Harbors Investment Corp,stock,,5,0
 HYS,HYS,PIMCO 0-5 Year High Yield Corporate Bond Index Exc,etf,,5,0
 FTSM,FTSM,First Trust Enhanced short Maturity ETF,etf,,5,0
+KNX,KNX,Knight-Swift Transportation Holdings Inc.,stock,0001492691,5,0
 AGR,AGR,"Avangrid, Inc.",stock,,5,0
 VOYA,VOYA,"Voya Financial, Inc.",stock,0001535929,5,0
+ANT,ANT,"Anthropic, PBC - Class A",stock,0002130357,5,0
 IPAC,IPAC,iShares Core MSCI Pacific ETF,etf,,5,0
 RS,RS,"Reliance, Inc.",stock,0000861884,5,0
 RIF,RIF,International Developed Markets,etf,,5,0
+ECHO,ECHO,EchoStar CORP,stock,0001415404,5,0
 PAGP,PAGP,"Plains GP Holdings, L.P. - Class A Shares representing limited partner interests",stock,0001581990,5,0
+ESAB,ESAB,ESAB Corporation,stock,0001877322,5,0
 TOLZ,TOLZ,ProShares DJ Brookfield Global Infrastructure ETF,etf,,5,0
 HRC,HRC,Hill-Rom Holdings Inc,stock,,5,0
 ENV,ENV,"Envestnet, Inc",stock,,5,0
-NLOK,NLOK,NortonLifeLock Inc.,stock,,5,0
 GFL,GFL,"gFL Environmental Inc. Subordinate voting shares, no par value",stock,0001780232,5,0
 FOUR,FOUR,"Shift4 Payments, Inc. Class A",stock,0001794669,5,0
 LESL,LESL,"Leslie's, Inc.",stock,,5,0
 TNL,TNL,Travel Leisure Co.,stock,0001361658,5,0
+AZPN,AZPN,"Aspen Technology, Inc.",stock,,5,0
 FXH,FXH,First Trust Health Care alphaDEX,etf,,5,0
 LI,LI,Li Auto Inc. - American Depositary Shares,stock,0001791706,5,0
+ROIV,ROIV,Roivant Sciences Ltd. - Common Shares,stock,0001635088,5,0
 EXPO,EXPO,"Exponent, Inc.",stock,0000851520,5,0
-OGE,OGE,OGE Energy Corp,stock,0001021635,5,0
 BUG,BUG,Global X Cybersecurity ETF,etf,,5,0
 WSBC,WSBC,"WesBanco, Inc.",stock,0000203596,5,0
 EXP,EXP,Eagle Materials Inc,stock,0000918646,5,0
@@ -2077,11 +2102,9 @@ VNM,VNM,Vaneck Vectors TR Vietnam ETF,etf,,5,0
 RWX,RWX,SPDR Dow Jones International RelEst ETF,etf,,5,0
 DABS,DABS,DoubleLine Asset-Backed Securities ETF,etf,,4,0
 BOTZ,BOTZ,Global X Robotics & Artificial Intelligence ETF,etf,,4,0
-STLD,STLD,"Steel Dynamics, Inc.",stock,0001022671,4,0
 VCISY,VCISY,Vinci SA ADR,stock,,4,0
 UOVEY,UOVEY,United Overseas Bk Singapore American Depositary Shares,stock,,4,0
 UNCRY,UNCRY,Unicredit SPA Unsponsored ADR,stock,,4,0
-UCBJY,UCBJY,UCB Unsponsored ADR,stock,,4,0
 TEVA,TEVA,Teva Pharmaceutical Industries Limited,stock,0000818686,4,0
 TRUMY,TRUMY,Terumo Corp Unsponsored ADR,stock,,4,0
 SYIEY,SYIEY,Symrise Ag Unsponsored ADR,stock,,4,0
@@ -2089,6 +2112,7 @@ SMFG,SMFG,Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Sh
 SMGZY,SMGZY,Smiths group Plc Sponsored ADR,stock,,4,0
 SVNDY,SVNDY,Seven & I Holdings Co Ltd Unsponsored ADR,stock,,4,0
 KKPNY,KKPNY,Royal KPN N.V. Sponsored ADR,stock,,4,0
+RYCEY,RYCEY,Rolls Royce Holdings plc Sponsored ADR,stock,,4,0
 RTO,RTO,Rentokil Initial plc American Depositary Shares,stock,0000930157,4,0
 QABSY,QABSY,Qantas Airways Ltd,stock,,4,0
 OTSKY,OTSKY,"Otsuka Holdings Co. Ltd, Tokyo Unsponsored ADR",stock,,4,0
@@ -2097,21 +2121,22 @@ NRILY,NRILY,Nomura Resh Inst Ltd ADR,stock,,4,0
 NNGRY,NNGRY,NN Group NV Unsponsored ADR,stock,,4,0
 MSADY,MSADY,"MS&AD Insurance Group Holdings, Inc. Unsponsored ADR",stock,,4,0
 MNDY,MNDY,monday.com Ltd. - Ordinary Shares,stock,0001845338,4,0
-MSLOY,MSLOY,Mitsui Osk Lines Ltd Unsponsored ADR,stock,,4,0
+MSLOY,MSLOY,Mitsui Osk Lines Ltd Unsponsored ADR,stock,0001447112,4,0
 MITEY,MITEY,Mitsubishi Estate Co Ltd American Depositary Shares,stock,,4,0
 KNBWY,KNBWY,"Kirin Holdings Company, Limited Sponsored ADR",stock,,4,0
 KDDIY,KDDIY,KDDI Corporation Unsponsored ADR,stock,,4,0
 ISNPY,ISNPY,Intesa Sanpaolo S.P.A. Sponsored ADR,stock,,4,0
 HTHIY,HTHIY,"Hitachi, Ltd. American Depositary Shares",stock,0000047710,4,0
 HXGBY,HXGBY,Hexagon AB American Depositary Shares,stock,,4,0
+GLNCY,GLNCY,Glencore plc Unsponsored ADR,stock,,4,0
 DNBBY,DNBBY,DNB BK ASA Sponsored ADR,stock,,4,0
+DHLGY,DHLGY,Deutsche Post AG Sponsored ADR,stock,,4,0
 DANOY,DANOY,Danone Sponsored ADR,stock,,4,0
 DKILY,DKILY,Daikin Inds Ltd Unsponsored ADR,stock,,4,0
 CRARY,CRARY,Credit Agricole SA Unsponsored ADR,stock,,4,0
 CFRUY,CFRUY,Compagnie Financiere Richemont AG ADR,stock,,4,0
 CODYY,CODYY,Compagnie de Saint Gobain Unsponsored ADR,stock,,4,0
 CRZBY,CRZBY,Commerzbank Junge Shs American Depositary Shares,stock,,4,0
-CGEMY,CGEMY,Cap Gemini SA American Depositary Shares,stock,,4,0
 BHKLY,BHKLY,BOC Hong Kong,stock,,4,0
 ALPMY,ALPMY,Astellas Pharma Inc Unsponsored ADR,stock,,4,0
 RHS,RHS,Invesco S&P 500 Equal Weight Consumer Staples ETF,etf,,4,0
@@ -2119,6 +2144,7 @@ IYC,IYC,iShares U.S. Consumer Discretionary ETF,etf,,4,0
 LITP,LITP,Sprott Lithium Miners ETF,etf,,4,0
 EIPI,EIPI,First Trust Exchange-Traded Fund VIII FT Energy In,etf,,4,0
 INDIA,INDIA,"More Company: More  (Ebene, Muritius (India)) Description:  Grocery Chain",stock,,4,0
+SG,SG,"Sweetgreen, Inc.",stock,0001477815,4,0
 OLO,OLO,Olo Inc. (Stock),stock,,4,0
 TIC,TIC,TIC Solutions Inc (Stock),stock,0002032966,4,0
 SSO,SSO,Ultra S&P500 ETF,etf,,4,0
@@ -2135,14 +2161,14 @@ MOTI,MOTI,VanEck Morningstar International Moat ETF,etf,,4,0
 ASX,ASX,"ASE Technology Holding Co., Ltd. American Depositary Shares",stock,0001122411,4,0
 CX,CX,"Cemex, S.A.b. de C.V. Sponsored ADR",stock,0001076378,4,0
 AVUS,AVUS,Avantis U.S. Equity ETF,etf,,4,0
+ANSS,ANSS,"ANSYS, Inc.",stock,,4,0
 ALAB,ALAB,"Astera Labs, Inc.",stock,0001736297,4,0
-CBT,CBT,Cabot Corporation (NYSE),stock,0000016040,4,0
+ESTC,ESTC,Elastic N.V. Ordinary Shares,stock,0001707753,4,0
 HNI,HNI,HNI Corp. (NYSE),stock,0000048287,4,0
 MXIM,MXIM,"Maxim Integrated Products, Inc. (NASDAQ)",stock,,4,0
 MGRC,MGRC,McGrath Rentcorp (NASDAQ),stock,0000752714,4,0
 PWE,PWE,Penn West Petroleum Ltd. (NYSE),stock,,4,0
 TAL,TAL,"TAL International Group, Inc. (NYSE)",stock,0001499620,4,0
-NWS,NWS,News Corporation - Class b,stock,0001564708,4,0
 HOT,HOT,Starwood Hotels & Resorts Worldwide Inc. (NYSE),stock,,4,0
 UMPQ,UMPQ,Umpqua Holdings Corporation,stock,,4,0
 SRCL,SRCL,"Stericycle, Inc. (NASDAQ)",stock,,4,0
@@ -2183,6 +2209,7 @@ QTS,QTS,"QTS Realty Trust, Inc. Class A",stock,,4,0
 CCMP,CCMP,Cabot Microelectronics Corporation,stock,,4,0
 SHYF,SHYF,"The Shyft Group, Inc.",stock,,4,0
 SPHR,SPHR,Sphere Entertainment Co. Class A,stock,0001795250,4,0
+ALKT,ALKT,"Alkami Technology, Inc.",stock,0001529274,4,0
 DTM,DTM,"DT Midstream, Inc.",stock,0001842022,4,0
 ZION,ZION,Zions Bancorporation N.A.,stock,0000109380,4,0
 NTDOF,NTDOF,NINTENDO CO LTD ORD,stock,,4,0
@@ -2192,6 +2219,7 @@ COLB,COLB,"Columbia Banking System, Inc.",stock,0000887343,4,0
 SKWD,SKWD,"Skyward Specialty Insurance Group, Inc.",stock,0001519449,4,0
 SBGSF,SBGSF,Schneider Electric Sa Ordinary Shares,stock,,4,0
 TKO,TKO,"TKO Group Holdings, Inc. Class A",stock,0001973266,4,0
+SHAK,SHAK,"Shake Shack, Inc. Class A",stock,0001620533,4,0
 DCO,DCO,Ducommun Incorporated,stock,0000030305,4,0
 TOELF,TOELF,Tokyo Electron Ltd Ordinary Shares,stock,,4,0
 ARCH,ARCH,"Arch Resources, Inc. Class A",stock,,4,0
@@ -2216,7 +2244,6 @@ ORCC,ORCC,Owl Rock Capital Corporation,stock,,4,0
 DOCU,DOCU,"DocuSign, Inc.",stock,0001261333,4,0
 PIKE,PIKE,Pike Corporation,stock,,4,0
 BWX,BWX,SPDR Barclays Intl Treasury Bd,etf,,4,0
-SPB,SPB,"spectrum Brands Holdings, Inc.",stock,0000109177,4,0
 RYH,RYH,Guggenheim s&P 500 Equal Weight Healthcare ETF,etf,,4,0
 APTS,APTS,"Preferred Apartment Communities, Inc.",stock,,4,0
 SCU,SCU,"Sculptor Capital Management, Inc. Class A",stock,,4,0
@@ -2235,7 +2262,6 @@ RVT,RVT,"Royce Value Trust, Inc.",etf,,4,0
 PDCE,PDCE,"PDC Energy, Inc.",stock,,4,0
 SUI,SUI,"Sun Communities, Inc.",stock,0000912593,4,0
 BLUE,BLUE,"bluebird bio, Inc.",stock,,4,0
-POR,POR,Portland General Electric Co,stock,0000784977,4,0
 GXO,GXO,"GXO Logistics, Inc.",stock,0001852244,4,0
 MUNI,MUNI,PIMCO Intermediate Municipal Bond Active Exchange-Traded Fund,etf,,4,0
 ISCG,ISCG,iShares Morningstar Small-Cap Growth ETF,etf,,4,0
@@ -2254,6 +2280,7 @@ ALG,ALG,"Alamo Group, Inc.",stock,0000897077,4,0
 PAGS,PAGS,PagSeguro digital ltd. Class A Common Shares,stock,0001712807,4,0
 ORMP,ORMP,Oramed Pharmaceuticals Inc.,stock,0001176309,4,0
 WJRYY,WJRYY,West Japan Railway Co Unsponsored ADR,stock,,4,0
+JHX,JHX,James Hardie Industries plc American Depositary Shares,stock,0001159152,4,0
 BILL,BILL,"BILL Holdings, Inc.",stock,0001786352,4,0
 SBNY,SBNY,Signature Bank,stock,,4,0
 YOU,YOU,"Clear Secure, Inc. Class A",stock,0001856314,4,0
@@ -2262,24 +2289,22 @@ BGNE,BGNE,"BeiGene, Ltd. - American Depositary Shares",stock,,4,0
 ENLAY,ENLAY,Enel Societa Per Azioni Unsponsored ADR,stock,,4,0
 IBDRY,IBDRY,Iberdrola Sa Sponsored ADR,stock,,4,0
 FNOV,FNOV,FT CBOE Vest U.S. Equity Buffer ETF November,etf,,4,0
+PNFP,PNFP,"Pinnacle Financial Partners, Inc.",stock,0002082866,4,0
 GNTX,GNTX,Gentex Corporation,stock,0000355811,4,0
 NOG,NOG,"Northern Oil and Gas, Inc. (AMEX)",stock,0001104485,4,0
 PCH,PCH,PotlatchDeltic Corporation,stock,,4,0
 PSP,PSP,Invesco Global Listed Private Equity ETF,etf,,4,0
 RING,RING,iShares MSCI Global Gold Miners ETF,etf,,4,0
-HONA,HONA,Honeywell Aerospace Inc.,stock,0002089271,4,0
-CNSWF,CNSWF,CONSTELLATION SFTWRE INC,stock,,4,0
+SN,SN,"SharkNinja, Inc. Ordinary Shares",stock,0001957132,4,0
 DFGR,DFGR,Dimensional ETF Trust Dimensional Global Real Estate ETF,etf,,4,0
 KEMQ,KEMQ,KraneShares Emerging Markets Consumer Technology Index ETF,etf,,4,0
 QRVO,QRVO,"Qorvo, Inc.",stock,,4,0
-ECHO,ECHO,EchoStar CORP,stock,0001415404,4,0
 SMG,SMG,Scotts Miracle-gro Company,stock,0000825542,4,0
 ENR,ENR,"Energizer Holdings, Inc.",stock,0001632790,4,0
 JKD,JKD,iShares Morningstar Large-Cap ETF,etf,,4,0
 KOMP,KOMP,SPDR Kensho & New Economies Composite ETF,etf,,4,0
 AIQ,AIQ,Global X Artificial Intelligence & Technology ETF,etf,,4,0
 LLYVK,LLYVK,Liberty Media Corporation - Series C Liberty Live,stock,0002078416,4,0
-ESAB,ESAB,ESAB Corporation,stock,0001877322,4,0
 LPT,LPT,Liberty Property Trust,etf,,4,0
 FENI,FENI,Fidelity Enhanced International ETF,etf,,4,0
 GCGMF,GCGMF,great Canadian gaming Corp ordinary Shares,stock,,4,0
@@ -2287,14 +2312,12 @@ AZEK,AZEK,The AZEK Company Inc. Class A,stock,,4,0
 SVC,SVC,Service Properties Trust - Shares of Beneficial Interest,stock,0000945394,4,0
 LTD,LTD,"L Brands, Inc.",stock,,4,0
 CNTY,CNTY,"Century Casinos, Inc.",stock,0000911147,4,0
-AZPN,AZPN,"Aspen Technology, Inc.",stock,,4,0
 EWG,EWG,iShares MSCI Germany,etf,,4,0
 DFEV,DFEV,Dimensional Emerging Markets Value ETF,etf,,4,0
 CGDG,CGDG,Capital Group Dividend Growers ETF,etf,,4,0
 BCO,BCO,Brinks Company,stock,0000078890,4,0
 GFI,GFI,Gold Fields Limited American Depositary Shares,stock,0001172724,4,0
 DUOL,DUOL,"Duolingo, Inc. - Class A",stock,0001562088,4,0
-ROIV,ROIV,Roivant Sciences Ltd. - Common Shares,stock,0001635088,4,0
 TMHC,TMHC,Taylor Morrison Home Corporation,stock,,4,0
 WSFS,WSFS,WSFS Financial Corporation,stock,0000828944,4,0
 DLB,DLB,Dolby Laboratories,stock,0001308547,4,0
@@ -2305,16 +2328,18 @@ MGPI,MGPI,"MGP Ingredients, Inc.",stock,,4,0
 INDS,INDS,Pacer Benchmark Industrial Real Estate SCTR ETF,etf,,4,0
 NGS,NGS,Natural Gas Services Group Inc,stock,0001084991,4,0
 RGS,RGS,Regis Corp,stock,0000716643,4,0
+MMS,MMS,"Maximus, Inc.",stock,0001032220,4,0
 CPF,CPF,Central Pacific Financial Corp,stock,0000701347,4,0
 EGP,EGP,Eastgroup Properties Inc,stock,0000049600,4,0
 MSA,MSA,MSA Safety Inc,stock,0000066570,4,0
+ATI,ATI,ATI Inc.,stock,0001018963,4,0
 FRPT,FRPT,"Freshpet, Inc.",stock,0001611647,4,0
-CRS,CRS,Carpenter Technology Corporation,stock,0000017843,4,0
 JNUG,JNUG,Direxion Daily Junior gold Miners Index Bull 3X shares,etf,,4,0
 CLSN,CLSN,Celsion Corporation,stock,,4,0
 FTA,FTA,First Trust Large Cap Value alphaDEX Fund,etf,,4,0
 PSNL,PSNL,"Personalis, Inc.",stock,,4,0
 COKE,COKE,"Coca-Cola Consolidated, Inc.",stock,0000317540,4,0
+ANF,ANF,Abercrombie & Fitch Company,stock,0001018840,4,0
 ESE,ESE,ESCO Technologies Inc.,stock,0000866706,4,0
 ASHGY,ASHGY,ASHTED GRP PLC S/ADR,stock,,4,0
 GNPX,GNPX,"Genprex, Inc.",stock,0001595248,4,0
@@ -2368,13 +2393,11 @@ SPYB,SPYB,SPDR S&P 500 Buyback ETF,etf,,3,0
 BG,BG,Bunge Limited Bunge Limited,stock,0001996862,3,0
 POOL,POOL,Pool Corporation,stock,0000945841,3,0
 FRT,FRT,Federal Realty Investment Trust,stock,0000034903,3,0
-CPT,CPT,Camden Property Trust,stock,0000906345,3,0
 TRYIY,TRYIY,Toray Industries Inc ADR,stock,,3,0
 TELNY,TELNY,Telenor ASA American Depositary Shares,stock,0001126113,3,0
 SCMWY,SCMWY,Swisscom AG Sponsored ADR,stock,0001069336,3,0
 SWDBY,SWDBY,Swedbank AB Sponsored ADR,stock,,3,0
 SOUHY,SOUHY,South32 Ltd Sponsored ADR,stock,,3,0
-RYCEY,RYCEY,Rolls Royce Holdings plc Sponsored ADR,stock,,3,0
 RNMBY,RNMBY,Rheinmetall AG ADR,stock,,3,0
 PUK,PUK,Prudential plc ADR United Kingdom,stock,0001116578,3,0
 OLCLY,OLCLY,Oriental Land Co Ltd Unsponsored ADR,stock,,3,0
@@ -2398,7 +2421,6 @@ FSUGY,FSUGY,Fortescue Metal Group Ltd American Depositary Shares,stock,,3,0
 FRCOY,FRCOY,Fast Retailing Co Ltd Unsponsored ADR,stock,,3,0
 EVVTY,EVVTY,Evolution AB Unsponsored ADR,stock,,3,0
 EBKDY,EBKDY,Erste Group Bank AG Sponsored ADR,stock,,3,0
-DHLGY,DHLGY,Deutsche Post AG Sponsored ADR,stock,,3,0
 DBOEY,DBOEY,Deutsche Boerse ADR,stock,,3,0
 DWAHY,DWAHY,Daiwa House Ind Ltd American Depositary Shares,stock,,3,0
 DIFTY,DIFTY,daito Trust Construction Co Lt Sponsored adR,stock,,3,0
@@ -2420,10 +2442,11 @@ AAXJ,AAXJ,iShares MSCI All Country Asia ex Japan ETF,etf,,3,0
 URNM,URNM,Sprott Uranium Miners ETF,etf,,3,0
 XTWO,XTWO,BondBloxx Bloomberg Two Year Target Duration US Treasury ETF,etf,,3,0
 XFIV,XFIV,BondBloxx Bloomberg Five Year Target Duration US Treasury ETF,etf,,3,0
-SG,SG,"Sweetgreen, Inc.",stock,0001477815,3,0
 SERA,SERA,SeraPrognosticsInc-A(STOCK),stock,0001534969,3,0
 VOOG,VOOG,Vanguard S&P 500 Growth ETF,etf,,3,0
 PXH,PXH,Invesco FTSE RAFI Emerging Markets ETF,etf,,3,0
+FTAI,FTAI,FTAI Aviation Ltd.,stock,0001590364,3,0
+IAG,IAG,Iamgold Corporation Ordinary Shares,stock,0001203464,3,0
 FVRR,FVRR,"Fiverr International Ltd. Ordinary Shares, no par value",stock,0001762301,3,0
 PCN,PCN,Pimco Corporate & Income Strategy Fund,etf,,3,0
 BALI,BALI,iShares U.S. Large Cap Premium Income Active ETF,etf,,3,0
@@ -2433,10 +2456,8 @@ JPMB,JPMB,JPMorgan USD Emerging Markets Sovereign Bond ETF,etf,,3,0
 DDWM,DDWM,WisdomTree Dynamic International Equity Fund,etf,,3,0
 DCOR,DCOR,Dimensional US Core Equity 1 ETF,etf,,3,0
 AAON,AAON,"AAON, Inc.",stock,0000824142,3,0
-ANSS,ANSS,"ANSYS, Inc.",stock,,3,0
 SAIA,SAIA,"Saia, Inc.",stock,0001177702,3,0
 TPL,TPL,Texas Pacific Land Corporation,stock,0001811074,3,0
-ESTC,ESTC,Elastic N.V. Ordinary Shares,stock,0001707753,3,0
 GTLB,GTLB,GitLab Inc. - Class A,stock,0001653482,3,0
 FMO,FMO,Fiduciary/Claymore MLP Opportun (NYSE),etf,,3,0
 PCP,PCP,Precision Castparts Corp. (NYSE),stock,,3,0
@@ -2488,7 +2509,6 @@ HLMN,HLMN,Hillman Solutions Corp.,stock,0001822492,3,0
 BCLYF,BCLYF,Barclays Plc Ord Ordinary Shares,stock,0000312069,3,0
 INFL,INFL,Horizon Kinetics Inflation Beneficiaries ETF,etf,,3,0
 ARIS,ARIS,"Aris Water Solutions, Inc. Class A",stock,0001964504,3,0
-ALKT,ALKT,"Alkami Technology, Inc.",stock,0001529274,3,0
 SEI,SEI,"Solaris Energy Infrastructure, Inc. Class A",stock,0001697500,3,0
 SMEGF,SMEGF,Siemens Energy Ag/Adr,stock,0001830056,3,0
 GPOR,GPOR,Gulfport Energy Corporation Common Shares,stock,0000874499,3,0
@@ -2497,11 +2517,13 @@ UNCFF,UNCFF,UNICREDITO SPA ORD NEW,stock,,3,0
 EWS,EWS,iShares MSCI Singapore ETF,etf,,3,0
 LGN,LGN,Legence Corp. - Class A Common stock,stock,0002052568,3,0
 FBK,FBK,FB Financial Corporation,stock,0001649749,3,0
-SHAK,SHAK,"Shake Shack, Inc. Class A",stock,0001620533,3,0
 PWP,PWP,Perella Weinberg Partners - Class A,stock,0001777835,3,0
 DBRG,DBRG,"DigitalBridge Group, Inc.",stock,,3,0
 BNPQF,BNPQF,BNP Paribas Ordinary Shares,stock,,3,0
 SFTBF,SFTBF,Softbank Corp Ordinary Shares,stock,0001065521,3,0
+CECO,CECO,CECO Environmental Corp.,stock,0000003197,3,0
+MOG-A,MOG-A,Moog Inc. Class A,stock,0000067887,3,0
+SKHY,SKHY,SK hynix Inc. - American Depositary Shares,stock,0002120882,3,0
 MYRG,MYRG,"MYR Group, Inc.",stock,0000700923,3,0
 SSNI,SSNI,"Silver Spring Networks, Inc.",stock,,3,0
 SWN,SWN,Southwestern Energy Company,stock,,3,0
@@ -2512,7 +2534,6 @@ LDP,LDP,"Cohen & Steers Limited Duration Preferred and Income Fund, Inc.",etf,,3
 IHIT,IHIT,Invesco High Income 2023 Target Term Fund Common Shares of Beneficial Interest,etf,,3,0
 HPT,HPT,Hospitality Properties Trust - Shares of Beneficial Interest,stock,,3,0
 PTY,PTY,Pimco Corporate & Income OPP F,etf,,3,0
-SPR,SPR,"Spirit Aerosystems Holdings, Inc.",stock,,3,0
 MEMP,MEMP,Memorial Production Partners LP - Common Units,etf,,3,0
 NRP,NRP,Natural Resource Partners LP Limited Partnership,etf,,3,0
 MATX,MATX,"Matson, Inc.",stock,0000003453,3,0
@@ -2546,6 +2567,7 @@ BUFR,BUFR,FT Vest Laddered Buffer ETF,etf,,3,0
 BSCP,BSCP,Invesco BulletShares 2025 Corporate Bond ETF,etf,,3,0
 CLOA,CLOA,iShares AAA CLO Active ETF,etf,,3,0
 BPAQF,BPAQF,BP PLC Ordinary Shares,stock,0000313807,3,0
+GVA,GVA,Granite Construction Incorporated,stock,0000861459,3,0
 SHPG,SHPG,"Shire plc - american Depositary Shares, each representing three Ordinary Shares",stock,,3,0
 TMSNY,TMSNY,Temenos Group aG SPoNSoREd adR,stock,,3,0
 LOGM,LOGM,"LogMein, Inc.",stock,,3,0
@@ -2562,7 +2584,6 @@ PENN,PENN,"Penn National Gaming, Inc.",stock,0000921738,3,0
 AJINY,AJINY,"Ajinomoto Company, Inc. American Depositary Shares",stock,,3,0
 SOMMY,SOMMY,Sumitomo Chemical Co Ltd Unsponsored ADR,stock,,3,0
 STBFY,STBFY,Suntory Beverage & Food Ltd American Depositary Shares,stock,,3,0
-JHX,JHX,James Hardie Industries plc American Depositary Shares,stock,0001159152,3,0
 SKLTY,SKLTY,Seek Ltd Unsponsored ADR,stock,,3,0
 TOTDY,TOTDY,Toto Ltd Ord American Depositary Shares,stock,,3,0
 ATUS,ATUS,"Altice USA, Inc. Class A",stock,,3,0
@@ -2577,7 +2598,6 @@ PECO,PECO,"Phillips Edison & Company, Inc.",stock,0001476204,3,0
 VIOG,VIOG,S&P Smallcap 600 Growth Vanguard,etf,,3,0
 VRM,VRM,"Vroom, Inc.",stock,0001580864,3,0
 RNR,RNR,RenaissanceRe Holdings Ltd.,stock,0000913144,3,0
-PNFP,PNFP,"Pinnacle Financial Partners, Inc.",stock,0002082866,3,0
 ADNT,ADNT,Adient plc Ordinary Shares,stock,0001670541,3,0
 VNR,VNR,Vanguard Natural Resources LLC - Common Units,etf,,3,0
 KMP,KMP,"Kinder Morgan Energy Partners, L.P. (NYSE)",etf,,3,0
@@ -2604,6 +2624,7 @@ OZK,OZK,Bank Ozk,stock,0001569650,3,0
 MSGN,MSGN,MSG Networks Inc.,stock,,3,0
 VTWG,VTWG,Vanguard Russell 2000 Growth Index Fund ETF Shares,etf,,3,0
 LSXMA,LSXMA,Liberty Media Corporation - Series A Liberty SiriusXM,stock,,3,0
+TOST,TOST,"Toast, Inc. Class A",stock,0001650164,3,0
 XSMO,XSMO,Invesco S&P SmallCap Momentum ETF,etf,,3,0
 WTV,WTV,WisdomTree U.S. Value Fund,etf,,3,0
 FMBA,FMBA,Farmers & Merchants Bancorp Inc,stock,,3,0
@@ -2635,6 +2656,7 @@ VNOM,VNOM,"Viper Energy, Inc. - Class A",stock,0002074176,3,0
 FUN,FUN,Six Flags Entertainment Corporation Common Stock New,stock,0001999001,3,0
 SATS,SATS,EchoStar Corporation - Common stock,stock,0001920406,3,0
 DBE,DBE,Invesco DB Energy Fund,etf,,3,0
+BNY,BNY,Bank of New York Mellon Corp,stock,0001390777,3,0
 HAYW,HAYW,"Hayward Holdings, Inc.",stock,0001834622,3,0
 ALH,ALH,Alliance Laundry Holdings Inc.,stock,0001317685,3,0
 RAX,RAX,"Rackspace Hosting, Inc",stock,,3,0
@@ -2645,7 +2667,11 @@ AMKR,AMKR,"Amkor Technology, Inc.",stock,0001047127,3,0
 FTC,FTC,First Trust Large Cap Growth AlphaDEX Fund,etf,,3,0
 AUY,AUY,Yamana gold Inc. ordinary Shares,stock,,3,0
 CORP,CORP,Pimco Investment Grade Corporate Bond Index Exchange-Traded Fund,etf,,3,0
+OTEX,OTEX,Open Text Corporation - Common Shares,stock,0001002638,3,0
+CROX,CROX,"Crocs, Inc.",stock,0001334036,3,0
+AS,AS,"Amer Sports, Inc. Ordinary Shares",stock,0001988894,3,0
 AEO,AEO,"American Eagle Outfitters, Inc.",stock,0000919012,3,0
+ALSN,ALSN,"Allison Transmission Holdings, Inc.",stock,0001411207,3,0
 GLDW,GLDW,SPDR Long Dollar Gold Trust,etf,,3,0
 IMCB,IMCB,iShares Morningstar Mid-Cap ETF,etf,,3,0
 XSVM,XSVM,Invesco S&P SmallCap Value with Momentum ETF,etf,,3,0
@@ -2725,7 +2751,6 @@ ASIX,ASIX,AdvanSix Inc.,stock,0001673985,3,0
 ROAD,ROAD,"Construction Partners, Inc.",stock,0001718227,3,0
 REXR,REXR,"Rexford Industrial Realty, Inc.",stock,0001571283,3,0
 PNQI,PNQI,Invesco Nasdaq Internet ETF,etf,,3,0
-OVV,OVV,Ovintiv Inc.,stock,0001792580,2,0
 ACAS,ACAS,"American Capital, Ltd.",stock,,2,0
 CAE,CAE,CAE Inc. Ordinary shares,stock,0001173382,2,0
 FEM,FEM,First Trust Emerging Markets AlphaDEX Fund,etf,,2,0
@@ -2772,6 +2797,7 @@ LSRCY,LSRCY,Lasertec Corporation ADR,stock,,2,0
 KHNGY,KHNGY,Kuehne & Nagel International AG ADR,stock,,2,0
 ADRNY,ADRNY,Koninklijke Ahold Delhaize NV Sponsored ADR,stock,,2,0
 KNRRY,KNRRY,Knorr-Bremse Unsponsored ADR,stock,,2,0
+KXIAY,KXIAY,Kioxia Holdings Corporation ADR,stock,0002053383,2,0
 KGFHY,KGFHY,Kingfisher plc Sponsored ADR,stock,,2,0
 JRONY,JRONY,Jeronimo Martins SGPS SA ADR,stock,,2,0
 JSAIY,JSAIY,J. Sainsbury plc Sponsored ADR,stock,,2,0
@@ -2785,9 +2811,9 @@ HCMLY,HCMLY,Holcim Ltd Sponsored ADR,stock,,2,0
 AMKBY,AMKBY,A P Mollar-Maersk,stock,,2,0
 HENOY,HENOY,Henkel AG & Company KGAA PFD Sponsored ADR,stock,,2,0
 HVRRY,HVRRY,Hannover Rueck SE Sponsored ADR,stock,,2,0
-GLNCY,GLNCY,Glencore plc Unsponsored ADR,stock,,2,0
 GBERY,GBERY,Geberit AG ADR,stock,,2,0
 FUJIY,FUJIY,Fuji Film Holding Corporation ADR,stock,,2,0
+FSNUY,FSNUY,Fresenius SE & Company Sponsored ADR,stock,0000904868,2,0
 DRPRY,DRPRY,Dr. Ing. h.c. F. Porsche AG Unsponsored ADR,stock,,2,0
 DNZOY,DNZOY,Denso Corporation ADR,stock,,2,0
 DSNKY,DSNKY,Daiichi Sankyo Co Ltd Sponsored ADR,stock,,2,0
@@ -2815,6 +2841,7 @@ VOOV,VOOV,Vanguard S&P 500 Value Index Fund - ETF Shares,etf,,2,0
 CVRX,CVRX,Cvrx Inc (Stock),stock,0001235912,2,0
 EBND,EBND,SPDR Bloomberg Emerging Markets Local Bond ETF,etf,,2,0
 FIP,FIP,FTAI Infrastructure Inc.,stock,0001899883,2,0
+HZN,HZN,Horizon global Corporation Common Shares,stock,0001130464,2,0
 BBN,BBN,BlackRock Taxable Municipal Bond Trust Common Shares of Beneficial Interest,stock,0001493683,2,0
 KTF,KTF,DWS Municipal Income Trust,stock,,2,0
 EVTR,EVTR,Eaton Vance Total Return Bond ETF,etf,,2,0
@@ -2881,17 +2908,17 @@ RAL,RAL,Ralliant Corporation,stock,0002041385,2,0
 IBDSF,IBDSF,Iberdrola SA Bilbao Ordinary Shares,stock,,2,0
 DBSDF,DBSDF,Dbs Group Holdings Ltd Ord Ordinary Shares,stock,,2,0
 SW,SW,Smurfit WestRock plc Ordinary Shares,stock,0002005951,2,0
+FINMF,FINMF,LEONARDO SPA ORD,stock,,2,0
 FOX,FOX,Fox Corporation - Class B,stock,0001754301,2,0
 SNEJF,SNEJF,Sony Group Corp,stock,0000313838,2,0
 GEHCV,GEHCV,GE HealthCare Technologies Inc.,stock,,2,0
 INDB,INDB,Independent Bank Corp.,stock,0000776901,2,0
-CECO,CECO,CECO Environmental Corp.,stock,0000003197,2,0
-COMP,COMP,"Compass, Inc. Class A",stock,0001563190,2,0
 SAIL,SAIL,"SailPoint, Inc.",stock,0002030781,2,0
 ALKS,ALKS,Alkermes plc - Ordinary Shares,stock,0001520262,2,0
 PRAX,PRAX,"Praxis Precision Medicines, Inc.",stock,0001689548,2,0
-MOG-A,MOG-A,Moog Inc. Class A,stock,0000067887,2,0
+WUXIF,WUXIF,WUXI APPTEC CO REG SHS H,stock,,2,0
 BHE,BHE,"Benchmark Electronics, Inc.",stock,0000863436,2,0
+MRAAF,MRAAF,Murata Manufacturing Ordinary Shares,stock,0001450468,2,0
 DEFA,DEFA,iShares Adaptive Currency Hedged MSCI EAFE ETF,etf,,2,0
 HFXI,HFXI,NYLI FTSE International Equity Currency Neutral ETF,etf,,2,0
 XYLG,XYLG,Global X S&P 500 Covered Call & Growth ETF,etf,,2,0
@@ -2980,7 +3007,6 @@ HR,HR,Healthcare Realty Trust Incorporated,etf,,2,0
 DOOR,DOOR,Masonite International Corporation Ordinary Shares,stock,,2,0
 VBF,VBF,Invesco Bond Fund,etf,,2,0
 BKT,BKT,"Blackrock Income Trust, Inc.",etf,,2,0
-GVA,GVA,Granite Construction Incorporated,stock,0000861459,2,0
 TKGBY,TKGBY,Turkiye Garanti Bankasi a S american Depositary Shares,stock,,2,0
 CEB,CEB,CEB Inc.,stock,,2,0
 CLC,CLC,CLaRCOR Inc.,stock,,2,0
@@ -3027,9 +3053,9 @@ IIPR,IIPR,"Innovative Industrial Properties, Inc.",stock,0001677576,2,0
 OLPX,OLPX,"Olaplex Holdings, Inc.",stock,,2,0
 RNG,RNG,"Ringcentral, Inc. Class A",stock,0001384905,2,0
 VAL,VAL,Valaris Limited Common Shares,stock,,2,0
-CRH,CRH,CRH PLC American Depositary Shares,stock,0000849395,2,0
 SSEZY,SSEZY,SSE Plc Sponsored ADR,stock,,2,0
 CLVT,CLVT,Clarivate Plc Ordinary Shares,stock,0001764046,2,0
+IOT,IOT,Samsara Inc. Class A,stock,0001642896,2,0
 QRTEA,QRTEA,"Qurate Retail, Inc.",stock,,2,0
 FWONA,FWONA,Liberty Media Corporation - Series A Liberty Formu,stock,0001560385,2,0
 BATRA,BATRA,Liberty Media Corporation - Series A Liberty Brave,stock,0001958140,2,0
@@ -3050,10 +3076,7 @@ ASXC,ASXC,"Asensus Surgical, Inc.",stock,,2,0
 ARCB,ARCB,ArcBest Corporation,stock,0000894405,2,0
 CCLD,CCLD,"CareCloud, Inc.",stock,0001582982,2,0
 BYLD,BYLD,iShares Yield Optimized Bond ETF,etf,,2,0
-RRX,RRX,Regal Rexnord Corporation,stock,0000082811,2,0
-IMO,IMO,Imperial Oil Limited,stock,0000049938,2,0
-KNX,KNX,Knight-Swift Transportation Holdings Inc.,stock,0001492691,2,0
-FQVLF,FQVLF,FIRST QUANTUM MINERALS,stock,,2,0
+BOKF,BOKF,BOK Financial Corporation,stock,0000875357,2,0
 COWG,COWG,Pacer US Large Cap Cash Cows Growth Leaders ETF,etf,,2,0
 WLL,WLL,"Whiting Petroleum Corporation (WLL) * Asset class details available at the bottom of this form. For the complete list of asset type abbreviations, please visit",stock,,2,0
 OMCL,OMCL,"Omnicell, Inc.",stock,0000926326,2,0
@@ -3071,6 +3094,7 @@ NON-VTG,NON-VTG,EATONVANCECORP(NON-VTG)CMN,stock,,2,0
 BRKR,BRKR,Bruker Corporation,stock,0001109354,2,0
 MSG,MSG,The Madison Square Garden Company Class A,stock,,2,0
 LLYVA,LLYVA,Liberty Media Corporation - Series A Liberty Live,stock,0002078416,2,0
+TLN,TLN,Talen Energy Corporation,stock,0001622536,2,0
 CMPO,CMPO,"CompoSecure, Inc. - Class A",stock,,2,0
 GPT,GPT,Gramercy Property Trust,stock,,2,0
 HTA,HTA,"Healthcare Trust of America, Inc. Class A",stock,,2,0
@@ -3093,6 +3117,7 @@ CCXX,CCXX,"Churchill Capital Corp III Class A common stock, par value $0.0001 pe
 VVNT,VVNT,"Vivint Smart Home, Inc.",stock,,2,0
 JOE,JOE,St. Joe Company,stock,0000745308,2,0
 CWH,CWH,"Camping World Holdings, Inc. Class A Commom Stock",stock,0001669779,2,0
+VSCO,VSCO,Victorias Secret & Co.,stock,,2,0
 ESI,ESI,Element Solutions Inc.,stock,0001590714,2,0
 EVUS,EVUS,iShares ESG Aware MSCI USA Value ETF,etf,,2,0
 ICON,ICON,Icon Energy Corp. - Common stock,stock,0001995574,2,0
@@ -3130,8 +3155,6 @@ CART,CART,Maplebear Inc.,stock,0001579091,2,0
 CON,CON,"Concentra Group Holdings Parent, Inc.",stock,0002014596,2,0
 JPHF,JPHF,JPMorgan Diversified Alternative ETF,etf,,2,0
 XSHQ,XSHQ,Invesco S&P SmallCap Quality ETF,etf,,2,0
-BNY,BNY,Bank of New York Mellon Corp,stock,0001390777,2,0
-MMS,MMS,"Maximus, Inc.",stock,0001032220,2,0
 DLX,DLX,Deluxe Corp,stock,0000027996,2,0
 PLUS,PLUS,Eplus Inc,stock,0001022408,2,0
 TRTN-PA,TRTN-PA,Triton International Ltd Ordinary Shares,stock,0001660734,2,0
@@ -3167,11 +3190,17 @@ BEEM,BEEM,Beam global,stock,0001398805,2,0
 IPWR,IPWR,Ideal Power Inc.,stock,0001507957,2,0
 ESGC,ESGC,Eros STX global Corporation A Ordinary Shares,stock,,2,0
 BECN,BECN,"Beacon Roofing Supply, Inc.",stock,,2,0
-AS,AS,"Amer Sports, Inc. Ordinary Shares",stock,0001988894,2,0
+CVE,CVE,Cenovus Energy Inc,stock,0001475260,2,0
 BYDDY,BYDDY,BYD CO LTD UNSP/ADR,stock,,2,0
-GFS,GFS,GlobalFoundries Inc. - Ordinary Share,stock,0001709048,2,0
-ANF,ANF,Abercrombie & Fitch Company,stock,0001018840,2,0
-ALSN,ALSN,"Allison Transmission Holdings, Inc.",stock,0001411207,2,0
+WERN,WERN,"Werner Enterprises, Inc.",stock,0000793074,2,0
+WMG,WMG,Warner Music Group Corp. - Class A,stock,0001319161,2,0
+LEVI,LEVI,Levi Strauss & Co Class A,stock,0000094845,2,0
+MDLN,MDLN,Medline Inc. - Class A common stock,stock,0002046386,2,0
+CVBF,CVBF,CVB Financial Corporation,stock,0000354647,2,0
+NXT,NXT,Nextpower Inc.,stock,0001852131,2,0
+LEG,LEG,"Leggett & Platt, Incorporated",stock,,2,0
+U,U,Unity Software Inc.,stock,0001810806,2,0
+FPS,FPS,"Forgent Power Solutions, Inc. Class A",stock,0002080126,2,0
 NYMX,NYMX,Nymox Pharmaceutical Corporation,stock,,2,0
 SMBS,SMBS,Schwab Mortgage-Backed Securities ETF,etf,,2,0
 DJT,DJT,Trump Media & Technology Group Corp.,stock,0001849635,2,0
@@ -3269,7 +3298,6 @@ LMST,LMST,"Limestone Bancorp, Inc.",stock,,2,0
 EVT,EVT,Eaton Vance Tax Advantaged Dividend Income Fund Co,etf,,2,0
 TREX,TREX,"Trex Company, Inc.",stock,0001069878,2,0
 DQ,DQ,"DAQO New Energy Corp. American Depositary Shares,",stock,0001477641,2,0
-CROX,CROX,"Crocs, Inc.",stock,0001334036,2,0
 PAM,PAM,Pampa Energia S.A. Pampa Energia S.A.,stock,0001469395,2,0
 NLR,NLR,VanEck Uranium and Nuclear ETF,etf,,2,0
 SBLK,SBLK,Star Bulk Carriers Corp. - Common Shares,stock,0001386716,2,0
@@ -3389,7 +3417,6 @@ LDSCY,LDSCY,Land Secs Group plc ADR,stock,,1,0
 KYOCY,KYOCY,Kyocera Corporation ADR Japan,stock,,1,0
 KBGGY,KBGGY,Kongsberg Gruppen ASA ADR,stock,0001535759,1,0
 KNYJY,KNYJY,Kone Oyj ADR,stock,,1,0
-KXIAY,KXIAY,Kioxia Holdings Corporation ADR,stock,0002053383,1,0
 KWHIY,KWHIY,Kawaski Heavy Industries Sponsored ADR,stock,,1,0
 KAOOY,KAOOY,Kao Corporation Unsponsored ADR,stock,,1,0
 JBAXY,JBAXY,Julius Baer Group Ltd ADR,stock,,1,0
@@ -3406,7 +3433,6 @@ HNNMY,HNNMY,Hennes & Mauritz AB ADR,stock,,1,0
 HDLMY,HDLMY,Heidelbergcement AG ADR Sponsored,stock,,1,0
 HALMY,HALMY,Halma plc Unsponsored ADR,stock,,1,0
 GALDY,GALDY,Galderma Group AG Sponsored ADR,stock,0002021390,1,0
-FSNUY,FSNUY,Fresenius SE & Company Sponsored ADR,stock,0000904868,1,0
 EXPGY,EXPGY,Experian plc Sponsored ADR,stock,,1,0
 EPOAY,EPOAY,Epiroc Aktiebolag Class A Sponsored ADR,stock,,1,0
 ESLT,ESLT,Elbit Systems Ltd. - Ordinary Shares,stock,0001027664,1,0
@@ -3439,10 +3465,7 @@ ATIS,ATIS,Attis Industries Inc. common stock,stock,,1,0
 SGOL,SGOL,abrdn Physical Gold Shares ETF,etf,,1,0
 USCL,USCL,iShares Climate Conscious & Transition MSCI USA ETF,etf,,1,0
 EAOR,EAOR,iShares ESG Aware Growth Allocation ETF,etf,,1,0
-FTAI,FTAI,FTAI Aviation Ltd.,stock,0001590364,1,0
-IAG,IAG,Iamgold Corporation Ordinary Shares,stock,0001203464,1,0
 WTSHF,WTSHF,WESTSHORE TERM INVST CP,stock,,1,0
-HZN,HZN,Horizon global Corporation Common Shares,stock,0001130464,1,0
 AAIGF,AAIGF,"AIA group, Ltd. Ordinary Shares",stock,,1,0
 AXHE,AXHE,iShares MSCI ACWI ex US Healthcare ETF,etf,,1,0
 AXTE,AXTE,iShares MSCI ACWI ex US Telecommunication Services ETF,etf,,1,0
@@ -3559,15 +3582,14 @@ SMFNF,SMFNF,Sumitomo Mitsui Financial Group Inc Ordinary Shares,stock,0001022837
 DSKYF,DSKYF,Daiichi Sankyo Co Ltd Ordinary Shares,stock,,1,0
 BYDDF,BYDDF,BYD Company Ltd H Shares,stock,0001445162,1,0
 PAAS,PAAS,Pan American Silver Corp.,stock,0000771992,1,0
-FINMF,FINMF,LEONARDO SPA ORD,stock,,1,0
 MIAX,MIAX,"Miami International Holdings, Inc.",stock,0001438472,1,0
 THLEF,THLEF,Thales Ordinary Shares,stock,,1,0
 AGX,AGX,"Argan, Inc.",stock,0000100591,1,0
-SKHY,SKHY,SK hynix Inc. - American Depositary Shares,stock,0002120882,1,0
-WUXIF,WUXIF,WUXI APPTEC CO REG SHS H,stock,,1,0
 OXM,OXM,"Oxford Industries, Inc.",stock,0000075288,1,0
-MRAAF,MRAAF,Murata Manufacturing Ordinary Shares,stock,0001450468,1,0
 MICR,MICR,"Micron Solutions, Inc.",stock,,1,0
+CHGCF,CHGCF,Chugai Pharmaceutical Co Ltd Ordinary Shares,stock,,1,0
+SKYD,SKYD,Skydance Corporation Class B,stock,0002041610,1,0
+PBT,PBT,"PBT Land and Minerals, Inc. Class A",stock,0002142855,1,0
 WSML,WSML,iShares MSCI World Small-Cap ETF,etf,,1,0
 LMNX,LMNX,Luminex Corporation,stock,,1,0
 NMA,NMA,"Nuveen Municipal Advantage Fund, Inc.",etf,,1,0
@@ -3795,7 +3817,6 @@ RWT,RWT,"Redwood Trust, Inc.",stock,0000930236,1,0
 RLAY,RLAY,"Relay Therapeutics, Inc.",stock,0001812364,1,0
 ROIC,ROIC,Retail Opportunity Investments Corp.,stock,,1,0
 RLJ,RLJ,RLJ Lodging Trust Common Shares of Beneficial Interest $0.01 par value,stock,0001511337,1,0
-IOT,IOT,Samsara Inc. Class A,stock,0001642896,1,0
 BFS,BFS,"Saul Centers, Inc.",stock,0000907254,1,0
 SGH,SGH,"SMART Global Holdings, Inc. - Ordinary Shares",stock,,1,0
 INN,INN,"Summit Hotel Properties, Inc.",stock,0001497645,1,0
@@ -3852,7 +3873,7 @@ GTN,GTN,"gray Television, Inc.",stock,0000043196,1,0
 HRTX,HRTX,"Heron Therapeutics, Inc.",stock,0000818033,1,0
 MCS,MCS,Marcus Corporation,stock,0000062234,1,0
 QCRH,QCRH,"QCR Holdings, Inc.",stock,0000906465,1,0
-SN,SN,"SharkNinja, Inc. Ordinary Shares",stock,0001957132,1,0
+JDVL,JDVL,John Hancock Disciplined Value Select ETF,etf,,1,0
 CBSI,CBSI,"Central Bancshares, Inc. New",stock,,1,0
 VONE,VONE,Vanguard Russell 1000 ETF,etf,,1,0
 ORA,ORA,"Ormat Technologies, Inc.",stock,0001296445,1,0
@@ -3890,7 +3911,6 @@ SNRE,SNRE,Sunrise Communications AG - American Depositary Shares representing Cl
 BEEX,BEEX,The Beehive ETF,etf,,1,0
 MAGN,MAGN,Magnera Corporation,stock,0000041719,1,0
 SNREY,SNREY,SUNRISE COMMS AG ADR A,stock,,1,0
-TOST,TOST,"Toast, Inc. Class A",stock,0001650164,1,0
 SCTY,SCTY,SolarCity Corporation,stock,,1,0
 AAXI,AAXI,iShares MSCI All Country Asia Ex Japan ETF,etf,,1,0
 MDNDF,MDNDF,Mcdonalds Company Ltd Tokyo Ordinary Shares,stock,,1,0
@@ -3909,7 +3929,6 @@ MPLN,MPLN,MultiPlan Corporation Class A,stock,,1,0
 WAIR,WAIR,"Wesco Aircraft Holdings, Inc.",stock,,1,0
 ALYF,ALYF,Ally Financial Inc.,stock,,1,0
 BHI,BHI,Baker Hughes Incorporated,stock,,1,0
-VSCO,VSCO,Victorias Secret & Co.,stock,,1,0
 BBWI,BBWI,"Bath & Body Works, Inc.",stock,0000701985,1,0
 DSEY,DSEY,"Diversey Holdings, Ltd. - Ordinary Shares",stock,,1,0
 GDEN,GDEN,"Golden Entertainment, Inc.",stock,,1,0
@@ -3939,7 +3958,6 @@ OLN,OLN,Olin Corporation,stock,0000074303,1,0
 BCD,BCD,abrdn Bloomberg All Commodity Longer Dated Strategy K-1 Free ETF,etf,,1,0
 INTT,INTT,Intest Corp,stock,0001036262,1,0
 P,P,"Everpure, Inc.",stock,0001474432,1,0
-ATI,ATI,Ati Inc,stock,0001018963,1,0
 TSEM,TSEM,Tower Semiconductor Ltd,stock,0000928876,1,0
 PSF,PSF,Cohen & Steers Preferred Fund,etf,,1,0
 PREF,PREF,Principal Spectrum Preferred Securities ETF,etf,,1,0
@@ -3977,19 +3995,40 @@ FDEV,FDEV,Fidelity Emerging Markets Multifactor ETF,etf,,1,0
 DMRC,DMRC,Digimarc Corporation,stock,0002119322,1,0
 BIP,BIP,Brookfield Infrastructure Partners lP limited Partnership units,stock,0002155396,1,0
 FISI,FISI,"Financial Institutions, Inc.",stock,0000862831,1,0
-OTEX,OTEX,Open Text Corporation - Common Shares,stock,0001002638,1,0
+RDN,RDN,Radian Group Inc.,stock,0000890926,1,0
+GE-V,GE-V,General Electric Company Common Stock When-Issued,stock,,1,0
+KOS,KOS,Kosmos Energy Ltd. Common Shares,stock,0001509991,1,0
 SPGS,SPGS,"Simon Property Group Acquisition Holdings, Inc. Class A",stock,,1,0
+BF-A,BF-A,Brown Forman Inc Class A,stock,0000014693,1,0
 BLD,BLD,TopBuild Corp.,stock,,1,0
 CAMX,CAMX,Cambiar Aggressive Value ETF,etf,,1,0
 AFCL,AFCL,Amcor Financial Corp,stock,,1,0
-WERN,WERN,"Werner Enterprises, Inc.",stock,0000793074,1,0
 WING,WING,Wingstop Inc.,stock,0001636222,1,0
+CNSWY,CNSWY,CONSTELLATION SFTWRE ADR,stock,,1,0
+GPGI,GPGI,"GPGI, Inc. Class A",stock,0001823144,1,0
+RKT,RKT,"Rocket Companies, Inc. Class A",stock,0001805284,1,0
+RUSHA,RUSHA,"Rush Enterprises, Inc. - Class A",stock,0001012019,1,0
+RMBS,RMBS,"Rambus, Inc.",stock,0000917273,1,0
+TVTX,TVTX,"Travere Therapeutics, Inc.",stock,0001438533,1,0
+VSXY,VSXY,Victorias Secret & Co.,stock,0001856437,1,0
+SNX,SNX,TD SYNNEX Corporation,stock,0001177394,1,0
+CBRS,CBRS,Cerebras Systems Inc. - Class A,stock,0002021728,1,0
+DAVE,DAVE,Dave Inc. - Class A,stock,0001841408,1,0
+FDXF,FDXF,"FedEx Freight Holding Company, Inc.",stock,0002082247,1,0
+CDE,CDE,"Coeur Mining, Inc.",stock,0000215466,1,0
+SATSV,SATSV,EchoStar Corporation - Ex- distribution When Issued Class A,stock,,1,0
+BHGE,BHGE,"Baker Hughes, a GE company Class A",stock,,1,0
+SANM,SANM,Sanmina Corporation,stock,0000897723,1,0
+CAVA,CAVA,"CAVA Group, Inc.",stock,0001639438,1,0
+RVMD,RVMD,"Revolution Medicines, Inc.",stock,0001628171,1,0
+VYLR,VYLR,Vylor Inc.,stock,0002128626,1,0
 PJAN,PJAN,Innovator US Equity Power Buffer ETF,etf,,1,0
 GLAS,GLAS,Trimer Capital Partners I LP,etf,,1,0
 INTF,INTF,iShares International Equity Factor ETF,etf,,1,0
 SPIP,SPIP,SPDR Portfolio TIPS ETF,etf,,1,0
 FNDC,FNDC,Schwab Fundamental International Small Equity ETF,etf,,1,0
 SIG,SIG,Signet Jewelers Limited Common Shares,stock,0000832988,1,0
+SVBT,SVBT,SVB&T CORP,stock,,1,0
 SCMY,SCMY,Yieldmax SMCI Optn Inc Strg ETF,etf,,1,0
 AMZY,AMZY,YieldMax AMZN Option Income Strategy ETF,etf,,1,0
 SMIG,SMIG,Bahl & Gaynor Small/Mid Cap Income Growth ETF,etf,,1,0
@@ -4002,6 +4041,7 @@ ETOR,ETOR,eToro Group Ltd. - Class A Common Shares,stock,0001493318,1,0
 RUM,RUM,Rumble Inc,stock,0001830081,1,0
 BREW,BREW,"Craft Brew Alliance, Inc.",stock,,1,0
 IVOV,IVOV,Vanguard S&P Mid-Cap 400 Value ETF,etf,,1,0
+VMRK,VMRK,Vivmark Residential Common Shares of Beneficial Interest,stock,0000906107,1,0
 EWY,EWY,iShares MSCI South Korea Capped Index Fund,etf,,1,0
 IGN,IGN,iShares S&P North American Technology Networking Index Fund,etf,,1,0
 UHALB,UHALB,Amerco - Series N Non-Voting,stock,,1,0
@@ -4016,7 +4056,6 @@ FSFR,FSFR,Fifth Street Senior Floating Ra (NASDAQ),stock,,1,0
 ETG,ETG,Eaton Vance Tax-Advantaged Glob (NYSE),stock,0001270523,1,0
 HTD,HTD,John Hancock Tax Advantaged Div (NYSE),stock,0001260041,1,0
 SLY,SLY,SPDR S&P 600 Small Cap ETF (NYSEArca) Description:  ETF,etf,,1,0
-LEG,LEG,Leggett & Platt Inc,stock,,1,0
 SLQD,SLQD,iShares 0-5 Year Investment Grade Corporate Bond ETF,etf,,1,0
 USLM,USLM,"United States Lime & Minerals, Inc.",stock,0000082020,1,0
 MUNIZ,MUNIZ,ISI Managed Muni Fund,etf,,1,0
@@ -4038,7 +4077,6 @@ PGJ,PGJ,Invesco Golden Dragon China ETF,etf,,1,0
 GNOM,GNOM,Global X Genomics & Biotechnology ETF,etf,,1,0
 BETZ,BETZ,Roundhill Sports Betting & iGaming ETF,etf,,1,0
 BJK,BJK,VanEck Gaming ETF,etf,,1,0
-U,U,Unity Software Inc.,stock,0001810806,1,0
 MOON,MOON,Direxion Moonshot Innovators ETF,etf,,1,0
 SKM,SKM,"Sk Telecom Ltd ADR, Stock",stock,0001015650,1,0
 WIP,WIP,SPDR FTSE International Government Inflation-Protected Bond ETF,etf,,1,0
@@ -4067,7 +4105,6 @@ TMFG,TMFG,Motley Fool Global Opportunities ETF,etf,,1,0
 ASG,ASG,"Liberty All-Star Growth Fund, Inc.",etf,,1,0
 USA,USA,Liberty All-Star Equity Fund,etf,,1,0
 SUSQ,SUSQ,Susquehanna Bancshrs Inc.,stock,,1,0
-TLN,TLN,Talen Energy Corporation,stock,0001622536,1,0
 AESE,AESE,"Allied Esports Entertainment, Inc.",stock,,1,0
 AGAE,AGAE,Allied Gaming & Entertainment Inc.,stock,,1,0
 NVST,NVST,Envista Holdings Corporation,stock,0001757073,1,0

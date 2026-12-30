@@ -501,6 +501,7 @@ ATBT INC. CMN,,,,,,
 ATETINC CMN,,,,,,
 ATHENEHOLDINGLTO.CMN CLASSA,,,,,,
 ATI INC,ATI,0001018963,ATI INC,3317,Steel Pipe & Tubes,name
+ATI Inc. Common Stock (ATI),ATI,0001018963,ATI INC,3317,Steel Pipe & Tubes,ticker
 ATKORE INC COM,,0001666138,Atkore Inc.,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",historical name
 ATKTINC.CMN,,,,,,
 ATLAS COPCO AB A S/ADR (ATLKY),ATLKY,,,,,
@@ -666,6 +667,7 @@ Affiliated Managers Group AMG,,,,,,
 Affiliated Managers Group Inc. (AMG),AMG,0001004434,"AFFILIATED MANAGERS GROUP, INC.",6282,Investment Advice,ticker
 Affiliated Managers Group Inc. (NYSE) (AMG),AMG,0001004434,"AFFILIATED MANAGERS GROUP, INC.",6282,Investment Advice,ticker
 "Affiliated Managers Group, Inc. (AMG)",AMG,0001004434,"AFFILIATED MANAGERS GROUP, INC.",6282,Investment Advice,ticker
+"Affiliated Managers Group, Inc. Common Stock (AMG)",AMG,0001004434,"AFFILIATED MANAGERS GROUP, INC.",6282,Investment Advice,ticker
 "Affirm Holdings, Inc. - Class A (AFRM)",AFRM,0001820953,"Affirm Holdings, Inc.",6141,Personal Credit Institutions,ticker
 "Affirm Holdings, Inc. - Class A Common Stock (AFRM)",AFRM,0001820953,"Affirm Holdings, Inc.",6141,Personal Credit Institutions,ticker
 Aflac Inc (AFL),AFL,0000004977,AFLAC INC,6321,Accident & Health Insurance,ticker
@@ -874,6 +876,7 @@ American Capital Agency Corp. (AGNC),AGNC,0001423689,AGNC Investment Corp.,6798,
 "American Eagle Outfitters, Inc. Common Stock (AEO)",AEO,0000919012,AMERICAN EAGLE OUTFITTERS INC,5651,Retail-Family Clothing Stores,ticker
 "American Electric Power Co., Inc. (NYSE) (AEP)",AEP,0000004904,AMERICAN ELECTRIC POWER CO INC,4911,Electric Services,ticker
 "American Electric Power Company, Inc. (AEP)",AEP,0000004904,AMERICAN ELECTRIC POWER CO INC,4911,Electric Services,ticker
+"American Electric Power Company, Inc. - Common Stock (AEP)",AEP,0000004904,AMERICAN ELECTRIC POWER CO INC,4911,Electric Services,ticker
 American Express CO,AXP,0000004962,AMERICAN EXPRESS CO,6199,Finance Services,name
 "American Express Co, Stock",AXP,0000004962,AMERICAN EXPRESS CO,6199,Finance Services,name
 American Express Company (AXP),AXP,0000004962,AMERICAN EXPRESS CO,6199,Finance Services,ticker
@@ -963,6 +966,7 @@ Antero Midstream Corporation (AM),AM,0001623925,Antero Midstream Corp,4922,Natur
 Antero Resources Corporation Common Stock (AR),AR,0001433270,ANTERO RESOURCES Corp,1311,Crude Petroleum & Natural Gas,ticker
 "Anthem, Inc.",,0001156039,"Elevance Health, Inc.",6324,Hospital & Medical Service Plans,historical name
 "Anthem, Inc. (ANTM)",ANTM,0001156039,"Elevance Health, Inc.",6324,Hospital & Medical Service Plans,historical name
+"Anthropic, PBC - Class A Common Stock (ANT)",ANT,0002130357,"Anthropic, PBC",7372,Services-Prepackaged Software,ticker
 Aon plc (AON),AON,0000315293,Aon plc,6411,"Insurance Agents, Brokers & Service",ticker
 Aon plc Class A Ordinary Shares (AON),AON,0000315293,Aon plc,6411,"Insurance Agents, Brokers & Service",ticker
 Aon plc Class A Ordinary Shares (Ireland) (AON),AON,0000315293,Aon plc,6411,"Insurance Agents, Brokers & Service",ticker
@@ -1064,7 +1068,7 @@ Asahi Kasei Corporation (AHKSY),AHKSY,0001446531,Asahi Kasei Corp,8880,American 
 Asbury Automotive Group Inc Common Stock (ABG),ABG,0001144980,ASBURY AUTOMOTIVE GROUP INC,5500,Retail-Auto Dealers & Gasoline Stations,ticker
 Ascendis Pharma A/S - American Depositary Shares (ASND),ASND,0001612042,Ascendis Pharma A/S,2834,Pharmaceutical Preparations,ticker
 "Asensus Surgical, Inc. (ASXC)",ASXC,0000876378,"ASENSUS SURGICAL, INC.",3841,Surgical & Medical Instruments & Apparatus,historical name
-Ashford Hospitality Trust Inc (AHT),AHT,0001232582,ASHFORD HOSPITALITY TRUST INC,6798,Real Estate Investment Trusts,ticker
+Ashford Hospitality Trust Inc (AHT),AHT,0001232582,ASHFORD HOSPITALITY TRUST INC,6798,Real Estate Investment Trusts,name
 Ashtead Group Plc Unsponsored ADR (ASHTY),ASHTY,,,,,
 Asics Corp Unsponsored ADR (ASCCY),ASCCY,,,,,
 Aspen Insurance Holdings Ltd [Ahl/Pc] (AHL-C),AHL-C,0001267395,ASPEN INSURANCE HOLDINGS LTD,6331,"Fire, Marine & Casualty Insurance",name
@@ -1209,6 +1213,7 @@ BAXTERJNTERNATIONALINCCMN,,,,,,
 BAXTERNTERNATIONALINCCMN,,,,,,
 BAXTERNTERNATIONALMNCCMN,,,,,,
 BAXTERNTERNATONALINCCMN,,,,,,
+BAYER AG S/ADR (BAYRY),BAYRY,,,,,
 BAYER AG SPON ADR,,,,,,
 BAYER AG-SPONSORED,,,,,,
 BAYER AG-SPONSORED ADR,,,,,,
@@ -1309,6 +1314,7 @@ BOEING COMPANY CMN,BA,0000012927,BOEING CO,3721,Aircraft,name without spaces
 BOEING COMPANYCMN,BA,0000012927,BOEING CO,3721,Aircraft,name without spaces
 BOEINGCOMPANYCMN,BA,0000012927,BOEING CO,3721,Aircraft,name without spaces
 BOENG INT,,,,,,
+BOK Financial Corporation - Common Stock (BOKF),BOKF,0000875357,BOK FINANCIAL CORP,6021,National Commercial Banks,ticker
 BOMARINPHARMACEUTICALINC.CMN,,,,,,
 BOOKING HLDGS INC,,,,,,
 BOOKING HOLDINGS INC CMN,BKNG,0001075531,Booking Holdings Inc.,4700,Transportation Services,name without spaces
@@ -1400,6 +1406,7 @@ Baker Hughes Company Class A (BKR),BKR,0001701605,Baker Hughes Co,3533,Oil & Gas
 Baker Hughes Inc,BKR,0001701605,Baker Hughes Co,3533,Oil & Gas Field Machinery & Equipment,name
 Baker Hughes Inc.,BKR,0001701605,Baker Hughes Co,3533,Oil & Gas Field Machinery & Equipment,name
 Baker Hughes Incorporated (BHI),BHI,,,,,
+"Baker Hughes, a GE company Class A (BHGE)",BHGE,0001701605,Baker Hughes Co,3533,Oil & Gas Field Machinery & Equipment,historical name
 Balchem Corp. (NASDAQ) (BCPC),BCPC,0000009326,BALCHEM CORP,2800,Chemicals & Allied Products,ticker
 Balchem Corporation - Common Stock (BCPC),BCPC,0000009326,BALCHEM CORP,2800,Chemicals & Allied Products,ticker
 Ball Corporation (BALL),BALL,0000009389,BALL Corp,3411,Metal Cans,ticker
@@ -1540,6 +1547,7 @@ BioAmber Inc. (BIOA),BIOA,0001709941,"BioAge Labs, Inc.",2834,Pharmaceutical Pre
 "BioCryst Pharmaceuticals, Inc. (BCRX)",BCRX,0000882796,BIOCRYST PHARMACEUTICALS INC,2836,"Biological Products, (No Diagnostic Substances)",ticker
 "BioCryst Pharmaceuticals, Inc. - Common Stock (BCRX)",BCRX,0000882796,BIOCRYST PHARMACEUTICALS INC,2836,"Biological Products, (No Diagnostic Substances)",ticker
 BioMarin Pharmaceutical Inc. (BMRN),BMRN,0001048477,BIOMARIN PHARMACEUTICAL INC,2834,Pharmaceutical Preparations,ticker
+BioMarin Pharmaceutical Inc. - Common Stock (BMRN),BMRN,0001048477,BIOMARIN PHARMACEUTICAL INC,2834,Pharmaceutical Preparations,ticker
 BioMed Realty Trust Inc. (NYSE) (BMR),BMR,0001899005,Beamr Imaging Ltd.,7372,Services-Prepackaged Software,ticker
 BioNTech SE - American Depositary Shares (BNTX),BNTX,0001776985,BioNTech SE,2836,"Biological Products, (No Diagnostic Substances)",ticker
 Biogen Idec Inc,,0000875045,BIOGEN INC.,2836,"Biological Products, (No Diagnostic Substances)",historical name
@@ -1632,6 +1640,7 @@ Brenntag Se Unsponsored ADR (BNTGY),BNTGY,,,,,
 "Bridger Technologies, Inc.",,,,,,
 Bridgestone Corp Ord (BRDCY),BRDCY,,,,,
 Bridgestone Corporation Ltd ADR Japan (BRDCY),BRDCY,,,,,
+Bright Horizon Energy Corporation Common Stock (HZN),HZN,0001130464,Bright Horizon Energy Corp,4911,Electric Services,ticker
 Bright Horizons Family Solutions Inc. (BFAM),BFAM,0001437578,BRIGHT HORIZONS FAMILY SOLUTIONS INC.,8351,Services-Child Day Care Services,ticker
 Bright Horizons Family Solutions Inc. (BFaM),BFAM,0001437578,BRIGHT HORIZONS FAMILY SOLUTIONS INC.,8351,Services-Child Day Care Services,ticker
 "Brighthouse Financial, Inc. (BHF)",BHF,0001685040,"Brighthouse Financial, Inc.",6311,Life Insurance,ticker
@@ -1672,9 +1681,9 @@ Broadcom Ltd (AVGO),AVGO,0001730168,Broadcom Inc.,3674,Semiconductors & Related 
 Brookfield Asset Management Inc. (BAM),BAM,0001937926,Brookfield Asset Management Ltd.,6282,Investment Advice,ticker
 Brookfield Infrastructure Partners lP limited Partnership units (BIP),BIP,0002155396,Brookfield Infrastructure Partners Inc.,4923,Natural Gas Transmisison & Distribution,ticker
 Brookfield Renewable Corporation Class A Subordinate Voting Shares (BEPC),BEPC,0001791863,Brookfield Renewable Corp,4911,Electric Services,ticker
-Brookfield Renewable Partners L.P. (BEP),BEP,0001533232,Brookfield Renewable Partners L.P.,4911,Electric Services,ticker
-Brookfield Renewable Partners L.P. Limited Partnership Units (BEP),BEP,0001533232,Brookfield Renewable Partners L.P.,4911,Electric Services,ticker
-Brookfield Renewable Partners l.P. (BEP),BEP,0001533232,Brookfield Renewable Partners L.P.,4911,Electric Services,ticker
+Brookfield Renewable Partners L.P. (BEP),BEP,0002154631,Brookfield Renewable Partners Inc.,4911,Electric Services,ticker
+Brookfield Renewable Partners L.P. Limited Partnership Units (BEP),BEP,0002154631,Brookfield Renewable Partners Inc.,4911,Electric Services,ticker
+Brookfield Renewable Partners l.P. (BEP),BEP,0002154631,Brookfield Renewable Partners Inc.,4911,Electric Services,ticker
 "Brookline Bancorp, Inc. - Common Stock (BRKL)",BRKL,0001049782,BROOKLINE BANCORP INC,6035,"Savings Institution, Federally Chartered",historical name
 "Brooks Automation, Inc. (BRKS)",BRKS,0000933974,"Azenta, Inc.",3559,"Special Industry Machinery, NEC",historical name
 "Brown & Brown, Inc. (BRO)",BRO,0000079282,"BROWN & BROWN, INC.",6411,"Insurance Agents, Brokers & Service",ticker
@@ -1683,6 +1692,7 @@ Brookfield Renewable Partners l.P. (BEP),BEP,0001533232,Brookfield Renewable Par
 Brown Capital Management Sm Co,,,,,,
 "Brown Forman Corp CL B, Stock",BF-B,0000014693,BROWN FORMAN CORP,2080,Beverages,name
 "Brown Forman Corp., Stock",BF-B,0000014693,BROWN FORMAN CORP,2080,Beverages,name
+Brown Forman Inc Class A Common Stock (BF.A),BF-A,0000014693,BROWN FORMAN CORP,2080,Beverages,ticker
 Brown Forman Inc Class B Common Stock (BF.B),BF-B,0000014693,BROWN FORMAN CORP,2080,Beverages,ticker
 Brown-Forman Corp Class B,BF-B,0000014693,BROWN FORMAN CORP,2080,Beverages,name
 Bruker Corporation - Common Stock (BRKR),BRKR,0001109354,BRUKER CORP,3826,Laboratory Analytical Instruments,ticker
@@ -1792,6 +1802,7 @@ CATERPILLARINCDELAWARE}CMN,,,,,,
 CATERPILLARINC[DELAWARE)CMN,,,,,,
 CATERPILLARINC[DELAWARE}CMN,,,,,,
 CATERPILLARINC{OELAWARE}CMN,,,,,,
+"CAVA Group, Inc. Common Stock (CAVA)",CAVA,0001639438,"CAVA GROUP, INC.",5812,Retail-Eating  Places,ticker
 CAVCO INDS INC DELCOM,,,,,,
 "CAVCO INDUSTRIES, INC.",CVCO,0000278166,"CAVCO INDUSTRIES, INC.",2451,Mobile Homes,name
 CB-Chubb Limited,,,,,,
@@ -1804,6 +1815,7 @@ CB-Chubb Limited,,,,,,
 "CBOEGLOBALMARKETS,INCCMN",CBOE,0001374310,"Cboe Global Markets, Inc.",6200,"Security & Commodity Brokers, Dealers, Exchanges & Services",name without spaces
 "CBRE GROUP, INC. CMN CLASS A",CBRE,0001138118,"CBRE GROUP, INC.",6500,Real Estate,name without spaces
 "CBRE GROUP,INC.CMN",CBRE,0001138118,"CBRE GROUP, INC.",6500,Real Estate,name without spaces
+CBRE Group Inc Common Stock Class A (CBRE),CBRE,0001138118,"CBRE GROUP, INC.",6500,Real Estate,ticker
 "CBRE Group, Inc. (NYSE) (CBG)",CBG,0001138118,"CBRE GROUP, INC.",6500,Real Estate,name
 CBRE group Inc Common Stock Class A (CBRE),CBRE,0001138118,"CBRE GROUP, INC.",6500,Real Estate,ticker
 CBRE group Inc Common Stock Class a (CBRE),CBRE,0001138118,"CBRE GROUP, INC.",6500,Real Estate,ticker
@@ -2029,6 +2041,7 @@ CONSTELLATION BRANDS INC CMN CLASS A,STZ,0000016918,"CONSTELLATION BRANDS, INC."
 CONSTELLATION BRANDS INC CMN CLASSA,STZ,0000016918,"CONSTELLATION BRANDS, INC.",2080,Beverages,name without spaces
 CONSTELLATION BRANDSINC CMN CLASSA,STZ,0000016918,"CONSTELLATION BRANDS, INC.",2080,Beverages,name without spaces
 CONSTELLATION BRANDSINCCMN CLASSA,STZ,0000016918,"CONSTELLATION BRANDS, INC.",2080,Beverages,name without spaces
+CONSTELLATION SFTWRE ADR (CNSWY),CNSWY,,,,,
 CONSTELLATION SFTWRE INC (CNSWF),CNSWF,,,,,
 CONSTELLATIONBRANDSINCCMN CLASSA,STZ,0000016918,"CONSTELLATION BRANDS, INC.",2080,Beverages,name without spaces
 CONSTELLATIONBRANDSINCCMNCLASSA,STZ,0000016918,"CONSTELLATION BRANDS, INC.",2080,Beverages,name without spaces
@@ -2105,6 +2118,7 @@ CTS.CORP,CTS,0000026058,CTS CORP,3672,Printed Circuit Boards,name
 CULP INC,CULP,0000723603,CULP INC,2211,"Broadwoven Fabric Mills, Cotton",name
 CUMBERLAND CNTY N C LTD,,,,,,
 CURTISS WRIGHT CORP,CW,0000026324,CURTISS WRIGHT CORP,3590,Misc Industrial & Commercial Machinery & Equipment,name
+CVB Financial Corporation - Common Stock (CVBF),CVBF,0000354647,CVB FINANCIAL CORP,6022,State Commercial Banks,ticker
 CVG (Exchanged) SNX (Received),,,,,,
 CVR Energy Inc. (CVI),CVI,0001376139,CVR ENERGY INC,2911,Petroleum Refining,ticker
 CVS,CVS,0000064803,CVS HEALTH Corp,5912,Retail-Drug Stores and Proprietary Stores,name
@@ -2142,6 +2156,7 @@ Ca Inc. (Ca),CA,0000356028,"CA, INC.",7372,Services-Prepackaged Software,histori
 Cablevision Systems Corporation Class A (CVC),CVC,0000784681,CSC HOLDINGS LLC,4841,Cable & Other Pay Television Services,historical name
 Cabot Corporation (CbT),CBT,0000016040,CABOT CORP,2890,Miscellaneous Chemical Products,ticker
 Cabot Corporation (NYSE) (CBT),CBT,0000016040,CABOT CORP,2890,Miscellaneous Chemical Products,ticker
+Cabot Corporation Common Stock (CBT),CBT,0000016040,CABOT CORP,2890,Miscellaneous Chemical Products,ticker
 Cabot Microelectronics Corporation,,0001102934,"CMC Materials, Inc.",3674,Semiconductors & Related Devices,historical name
 Cabot Microelectronics Corporation (CCMP),CCMP,0001102934,"CMC Materials, Inc.",3674,Semiconductors & Related Devices,historical name
 Cabot Oil & Gas Corporation (COG),COG,0000858470,Coterra Energy Inc.,1311,Crude Petroleum & Natural Gas,historical name
@@ -2318,6 +2333,7 @@ Celsius Holdings Inc (CELH),CELH,0001341766,"Celsius Holdings, Inc.",2086,Bottle
 "Cemex, S.A.b. de C.V. Sponsored ADR (CX)",CX,0001076378,CEMEX SAB DE CV,3241,"Cement, Hydraulic",ticker
 "Cencora, Inc.",COR,0001140859,"Cencora, Inc.",5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries",name
 "Cencora, Inc. Common Stock (COR)",COR,0001140859,"Cencora, Inc.",5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries",ticker
+Cenovus Energy Inc Common Stock (CVE),CVE,0001475260,CENOVUS ENERGY INC.,1311,Crude Petroleum & Natural Gas,ticker
 Centene Corporation (CNC),CNC,0001071739,CENTENE CORP,6324,Hospital & Medical Service Plans,ticker
 Centene Corporation Common Stock (CNC),CNC,0001071739,CENTENE CORP,6324,Hospital & Medical Service Plans,ticker
 "Centennial Resource Development, Inc.",,0001658566,Permian Resources Corp,1311,Crude Petroleum & Natural Gas,historical name
@@ -2340,6 +2356,7 @@ Central Psciflc Financimi Corp.,,,,,,
 "CenturyLink, Inc. (NYSE) (CTL)",CTL,0000018926,"Lumen Technologies, Inc.",4813,Telephone Communications (No Radiotelephone),historical name
 "CenturyLink, Inc. d/b/a Lumen Technologies, Inc. (LUMN)",LUMN,0000018926,"Lumen Technologies, Inc.",4813,Telephone Communications (No Radiotelephone),ticker
 Cerdtronlcs PLC,,,,,,
+Cerebras Systems Inc. - Class A Common Stock (CBRS),CBRS,0002021728,Cerebras Systems Inc.,3674,Semiconductors & Related Devices,ticker
 Cerence Inc. (CRNC),CRNC,0001768267,Cerence Inc.,7372,Services-Prepackaged Software,ticker
 Ceridian HCM Holding Inc. (CdAY),CDAY,0001725057,"Dayforce, Inc.",7372,Services-Prepackaged Software,historical name
 "Cerlisie Companles, Inc.",,,,,,
@@ -2428,6 +2445,7 @@ Chubb Ltd,CB,0000896159,Chubb Ltd,6331,"Fire, Marine & Casualty Insurance",name
 Chubb Ltd (CB),CB,0000896159,Chubb Ltd,6331,"Fire, Marine & Casualty Insurance",ticker
 Chubb limited (CB),CB,0000896159,Chubb Ltd,6331,"Fire, Marine & Casualty Insurance",ticker
 Chubb limited (Cb),CB,0000896159,Chubb Ltd,6331,"Fire, Marine & Casualty Insurance",ticker
+Chugai Pharmaceutical Co Ltd Ordinary Shares (CHGCF),CHGCF,,,,,
 Chugai Pharmaceutical Ltd DDR (CHGCY),CHGCY,,,,,
 Chugai Pharmaceutical Ltd Unsponsored ADR (CHGCY),CHGCY,,,,,
 Chugai Pharmaceutical Ltd Unsponsored adR (CHGCY),CHGCY,,,,,
@@ -2541,6 +2559,7 @@ Coca-Cola European Partners plc Ordinary Shares (CCEP),CCEP,0001650107,COCA-COLA
 Coca-Cola HBC AG ADR (CCHGY),CCHGY,0001558633,Coca-Cola HBC AG,2086,Bottled & Canned Soft Drinks & Carbonated Waters,historical name
 Cochlear Ltd ADR (CHEOY),CHEOY,,,,,
 Cochlear Ord Plc A$ 0.10 Par Unsponsored ADR (CHEOY),CHEOY,,,,,
+"Coeur Mining, Inc. Common Stock (CDE)",CDE,0000215466,"Coeur Mining, Inc.",1040,Gold and Silver Ores,ticker
 "Cogentix Medical, Inc. (CGNT)",CGNT,0001824814,Cognyte Software Ltd.,7372,Services-Prepackaged Software,ticker
 Cognex Corporation (CGNX),CGNX,0000851205,COGNEX CORP,3823,"Industrial Instruments For Measurement, Display, and Control",ticker
 Cognex Corporation (CgNX),CGNX,0000851205,COGNEX CORP,3823,"Industrial Instruments For Measurement, Display, and Control",ticker
@@ -2673,6 +2692,7 @@ Constellation Energy Corporation (CEG),CEG,0001868275,Constellation Energy Corp,
 Constellation Energy Corporation - Common Stock (CEG),CEG,0001868275,Constellation Energy Corp,4911,Electric Services,ticker
 Constellation Energy Corporation - Common Stock When- Issued (CEG),CEG,0001868275,Constellation Energy Corp,4911,Electric Services,ticker
 Constellation Energy Corporation - Common Stock When-Issued (CEG),CEG,0001868275,Constellation Energy Corp,4911,Electric Services,ticker
+Constellation Software Inc Common Shares (CNSWF),CNSWF,0001113678,CONSTELLATION SOFTWARE INC,7372,Services-Prepackaged Software,historical name
 "Constellation brands, Inc. (STZ)",STZ,0000016918,"CONSTELLATION BRANDS, INC.",2080,Beverages,ticker
 "Construction Partners, Inc. - Common Stock (ROAD)",ROAD,0001718227,"Construction Partners, Inc.",1600,Heavy Construction Other Than Bldg Const - Contractors,ticker
 "Continental Building Products, Inc.",,0001592480,"Continental Building Products, Inc.",3270,"Concrete, Gypsum & Plaster Products",historical name
@@ -3064,6 +3084,7 @@ Darling Ingredients Inc. (DAR),DAR,0000916540,DARLING INGREDIENTS INC.,2070,Fats
 Dassault Systems SA Sponsored ADR (DASTY),DASTY,,,,,
 "Datadog, Inc. - Class A (DDOG)",DDOG,0001561550,"Datadog, Inc.",7372,Services-Prepackaged Software,ticker
 "Datadog, Inc. - Class A Common Stock (DDOG)",DDOG,0001561550,"Datadog, Inc.",7372,Services-Prepackaged Software,ticker
+Dave Inc. - Class A Common Stock (DAVE),DAVE,0001841408,Dave Inc./DE,6199,Finance Services,ticker
 Davita Healthcare Partners Inc.,,0000927066,DAVITA INC.,8090,"Services-Misc Health & Allied Services, NEC",historical name
 "Dayforce, Inc. Common Stock (DAY)",DAY,0001725057,"Dayforce, Inc.",7372,Services-Prepackaged Software,historical name
 Dbs Group Holdings Ltd Ord American Depositary Shares (DBSDY),DBSDY,,,,,
@@ -3424,6 +3445,7 @@ ESCO Technologies Inc. Common Stock (ESE),ESE,0000866706,ESCO TECHNOLOGIES INC,3
 "ESSENTIAL PROPERTIES REALTY TRUST, INC.",EPRT,0001728951,"ESSENTIAL PROPERTIES REALTY TRUST, INC.",6798,Real Estate Investment Trusts,name
 ESSEX PROPERTY TRUSTINC CMN,ESS,0000920522,"ESSEX PROPERTY TRUST, INC.",6798,Real Estate Investment Trusts,name without spaces
 ESSEXPROPERTYTRUSTINCCMN,ESS,0000920522,"ESSEX PROPERTY TRUST, INC.",6798,Real Estate Investment Trusts,name without spaces
+ESSILOR LXTTCA UNSP/ADR (ESLOY),ESLOY,,,,,
 ESTEE LAUDER CO INC CL A,,,,,,
 ESTEE LAUDER COMPANIES INC,EL,0001001250,ESTEE LAUDER COMPANIES INC,2844,"Perfumes, Cosmetics & Other Toilet Preparations",name
 ESTEELAUDERCO INCCLA(EL),EL,0001001250,ESTEE LAUDER COMPANIES INC,2844,"Perfumes, Cosmetics & Other Toilet Preparations",ticker
@@ -3483,6 +3505,7 @@ Eagle Materials Inc Common Stock (EXP),EXP,0000918646,EAGLE MATERIALS INC,3241,"
 "Earth Aid, Inc.",,,,,,
 East Japan Railway Co ADR (EJPRY),EJPRY,,,,,
 "East West Bancorp, Inc. (EWBC)",EWBC,0001069157,EAST WEST BANCORP INC,6022,State Commercial Banks,ticker
+"East West Bancorp, Inc. - Common Stock (EWBC)",EWBC,0001069157,EAST WEST BANCORP INC,6022,State Commercial Banks,ticker
 "East West bancorp, Inc. (EWbC)",EWBC,0001069157,EAST WEST BANCORP INC,6022,State Commercial Banks,ticker
 Eastern Co. (fn 1),EML,0000031107,EASTERN CO,3420,"Cutlery, Handtools & General Hardware",name
 Eastern Company (EML),EML,0000031107,EASTERN CO,3420,"Cutlery, Handtools & General Hardware",ticker
@@ -3507,7 +3530,9 @@ Ebara Corporation ADR (EBCOY),EBCOY,0000354518,EBARA CORP /ADR/,8880,American De
 Ebay Inc,EBAY,0001065088,EBAY INC,7389,"Services-Business Services, NEC",name
 Ebay Inc (EBAY),EBAY,0001065088,EBAY INC,7389,"Services-Business Services, NEC",ticker
 EchoStar CORP,ECHO,0001415404,EchoStar CORP,4899,"Communications Services, NEC",name
+EchoStar Corporation - Common stock (ECHO),ECHO,0001415404,EchoStar CORP,4899,"Communications Services, NEC",ticker
 EchoStar Corporation - Common stock (SATS),SATS,0001920406,"Strive, Inc.",6199,Finance Services,ticker
+EchoStar Corporation - Ex- distribution When Issued Class A (SATSV),SATSV,,,,,
 Ecolab Inc (ECL),ECL,0000031462,ECOLAB INC.,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",ticker
 Ecolab Inc Com,ECL,0000031462,ECOLAB INC.,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",name
 Ecolab Inc. (ECL),ECL,0000031462,ECOLAB INC.,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",ticker
@@ -3680,6 +3705,7 @@ Evercore Partners Inc. (NYSE) (EVR),EVR,0001360901,Evercore Inc.,6282,Investment
 "Everest Group, Ltd. Common Stock (EG)",EG,0001095073,"EVEREST GROUP, LTD.",6331,"Fire, Marine & Casualty Insurance",ticker
 "Evergy, Inc. (EVRG)",EVRG,0001711269,"Evergy, Inc.",4931,Electric & Other Services Combined,ticker
 "Evergy, Inc. (EVRg)",EVRG,0001711269,"Evergy, Inc.",4931,Electric & Other Services Combined,ticker
+"Evergy, Inc. - Common Stock (EVRG)",EVRG,0001711269,"Evergy, Inc.",4931,Electric & Other Services Combined,ticker
 "Everpure, Inc. Class A (PSTG)",PSTG,0001474432,"Everpure, Inc.",3572,Computer Storage Devices,name
 Eversource Energy (ES),ES,0000072741,EVERSOURCE ENERGY,4911,Electric Services,ticker
 "Evertec, Inc. Common Stock (EVTC)",EVTC,0001559865,"EVERTEC, Inc.",7374,Services-Computer Processing & Data Preparation,ticker
@@ -3696,6 +3722,7 @@ Exelis Inc. Common Stock New (XLS),XLS,0001524471,Exelis Inc.,3669,"Communicatio
 Exelon Corp,EXC,0001109357,EXELON CORP,4931,Electric & Other Services Combined,name
 Exelon Corp.,EXC,0001109357,EXELON CORP,4931,Electric & Other Services Combined,name
 Exelon Corporation (EXC),EXC,0001109357,EXELON CORP,4931,Electric & Other Services Combined,ticker
+Exelon Corporation - Common Stock (EXC),EXC,0001109357,EXELON CORP,4931,Electric & Other Services Combined,ticker
 "ExlService Holdings, Inc. (EXLS)",EXLS,0001297989,"ExlService Holdings, Inc.",7389,"Services-Business Services, NEC",ticker
 "ExlService Holdings, Inc. - Common Stock (EXLS)",EXLS,0001297989,"ExlService Holdings, Inc.",7389,"Services-Business Services, NEC",ticker
 "Exo Labs, Inc.",,,,,,
@@ -3928,6 +3955,7 @@ FedEx Corporation (FDX),FDX,0001048911,FEDEX CORP,4513,Air Courier Services,tick
 FedEx Corporation (FdX),FDX,0001048911,FEDEX CORP,4513,Air Courier Services,ticker
 FedEx Corporation (NYSE) (FDX),FDX,0001048911,FEDEX CORP,4513,Air Courier Services,ticker
 FedEx Corporation Common Stock (FDX),FDX,0001048911,FEDEX CORP,4513,Air Courier Services,ticker
+"FedEx Freight Holding Company, Inc. Common Stock (FDXF)",FDXF,0002082247,"FedEx Freight Holding Company, Inc.",4513,Air Courier Services,ticker
 Federal National Mortgage Association (FNMA),FNMA,0000310522,FEDERAL NATIONAL MORTGAGE ASSOCIATION FANNIE MAE,6111,Federal & Federally-Sponsored Credit Agencies,ticker
 Federal Realty Investment Trust (FRT),FRT,0000034903,FEDERAL REALTY INVESTMENT TRUST,6798,Real Estate Investment Trusts,ticker
 Federal Realty Investment Trust Common Stock (FRT),FRT,0000034903,FEDERAL REALTY INVESTMENT TRUST,6798,Real Estate Investment Trusts,ticker
@@ -3974,6 +4002,7 @@ First Horizon National Corporation (FHN),FHN,0000036966,FIRST HORIZON CORP,6021,
 "First Industrial Realty Trust, Inc. Common Stock (FR)",FR,0000921825,FIRST INDUSTRIAL REALTY TRUST INC,6798,Real Estate Investment Trusts,ticker
 First Midwest Bancorp Inc. (NASDAQ) (FMBI),FMBI,0000702325,FIRST MIDWEST BANCORP INC,6021,National Commercial Banks,historical name
 First NBC Bank Holding Company (FNBC),FNBC,0001496631,Golden Mountain Financial Corp,6022,State Commercial Banks,historical name
+First Quantum Minerals Ltd. Ordinary Shares (FQVLF),FQVLF,0001071265,FIRST QUANTUM MINERALS LTD,1000,Metal Mining,historical name
 First Republic Bank (stock) (FRC),FRC,,,,,
 First Solar,FSLR,0001274494,"FIRST SOLAR, INC.",3674,Semiconductors & Related Devices,name
 First Solar Inc,FSLR,0001274494,"FIRST SOLAR, INC.",3674,Semiconductors & Related Devices,name
@@ -4039,6 +4068,7 @@ Ford Motor Co. (F),F,0000037996,FORD MOTOR CO,3711,Motor Vehicles & Passenger Ca
 Ford Motor Co. (NYSE) (F),F,0000037996,FORD MOTOR CO,3711,Motor Vehicles & Passenger Car Bodies,ticker
 Ford Motor Company (F),F,0000037996,FORD MOTOR CO,3711,Motor Vehicles & Passenger Car Bodies,ticker
 Ford Motor Company Common Stock (F),F,0000037996,FORD MOTOR CO,3711,Motor Vehicles & Passenger Car Bodies,ticker
+"Forgent Power Solutions, Inc. Class A Common Stock (FPS)",FPS,0002080126,"Forgent Power Solutions, Inc.",3620,Electrical Industrial Apparatus,ticker
 Fortescue Metal Group Ltd American Depositary Shares (FSUGY),FSUGY,,,,,
 Fortescue Metals Group Ltd Sponsored ADR (FSUGY),FSUGY,,,,,
 "Fortinet Inc, Stock",FTNT,0001262039,"Fortinet, Inc.",3577,"Computer Peripheral Equipment, NEC",name
@@ -4084,6 +4114,7 @@ Freeport-McMoRan Inc. (NYSE) (FCX),FCX,0000831259,FREEPORT-MCMORAN INC,1000,Meta
 Fresenius Medical Care AG,FMS,0001333141,Fresenius Medical Care AG,8090,"Services-Misc Health & Allied Services, NEC",name
 Fresenius Medical Care AG (FMS),FMS,0001333141,Fresenius Medical Care AG,8090,"Services-Misc Health & Allied Services, NEC",ticker
 Fresenius Medical Care aG (FMS),FMS,0001333141,Fresenius Medical Care AG,8090,"Services-Misc Health & Allied Services, NEC",ticker
+Fresenius SE & Co KGaA Sponsored American Depository Receipt (FSNUY),FSNUY,0000904868,Fresenius SE & Co. KGaA,3841,Surgical & Medical Instruments & Apparatus,ticker
 Fresenius SE & Company Sponsored ADR (FSNUY),FSNUY,0000904868,Fresenius SE & Co. KGaA,3841,Surgical & Medical Instruments & Apparatus,ticker
 Fresh Market Inc. (TFM),TFM,0001489979,"Fresh Market, Inc.",5411,Retail-Grocery Stores,historical name
 "Freshpet, Inc. - Common Stock (FRPT)",FRPT,0001611647,"Freshpet, Inc.",2040,Grain Mill Products,ticker
@@ -4172,6 +4203,7 @@ GHEAD SCIENCES CMN,,,,,,
 GILD,,,,,,
 GILEAD SCIENCES INC STOCK,GILD,0000882095,"GILEAD SCIENCES, INC.",2836,"Biological Products, (No Diagnostic Substances)",name
 "GILEAD SCIENCES, INC.",GILD,0000882095,"GILEAD SCIENCES, INC.",2836,"Biological Products, (No Diagnostic Substances)",name
+GLENCORE PLC UNSP/ADR (GLNCY),GLNCY,,,,,
 GLO&AL PMTS INC GEORGIA,,,,,,
 GLOBAL PAYMENTS INC,GPN,0001123360,GLOBAL PAYMENTS INC,7389,"Services-Business Services, NEC",name
 GLOBAL PMTS INC,,,,,,
@@ -4186,6 +4218,7 @@ GOI Liherty lnc Class A,,,,,,
 GOLDMAN SACHS GROUP INC,GS,0000886982,GOLDMAN SACHS GROUP INC,6211,"Security Brokers, Dealers & Flotation Companies",name
 GOOGL - Alphabet Inc. - Class A Common Stock,,,,,,
 GOOGL - Alphabet Inc. - Class C Capital Stock,,,,,,
+"GPGI, Inc. Class A Common Stock (GPGI)",GPGI,0001823144,"GPGI, Inc.",6199,Finance Services,ticker
 GPRO,,,,,,
 GRAPHIC PACKAGING HEDGCO CMN,,,,,,
 GRAPHIC PACKAGING HLDGCO CMN,,,,,,
@@ -4257,6 +4290,7 @@ General Electric Company (NYSE) (GE),GE,0000040545,GENERAL ELECTRIC CO,3600,Elec
 General Electric Company Cap Corp 4.65%,,,,,,
 General Electric Company Common Stock (Exchanged) GE HealthCare Technologies Inc. - Common Stock (Received) (GE GEHC),,,,,,
 General Electric Company Common Stock (GE),GE,0000040545,GENERAL ELECTRIC CO,3600,Electronic & Other Electrical Equipment (No Computer Equip),ticker
+General Electric Company Common Stock When-Issued (GE.V),GE-V,,,,,
 "General Mills, Inc. (GIS)",GIS,0000040704,GENERAL MILLS INC,2040,Grain Mill Products,ticker
 "General Mills, Inc. (GIs)",GIS,0000040704,GENERAL MILLS INC,2040,Grain Mill Products,ticker
 "General Mills, Inc. (NYSE) (GIS)",GIS,0000040704,GENERAL MILLS INC,2040,Grain Mill Products,ticker
@@ -4264,12 +4298,14 @@ General Electric Company Common Stock (GE),GE,0000040545,GENERAL ELECTRIC CO,360
 General Motors Co,GM,0001467858,General Motors Co,3711,Motor Vehicles & Passenger Car Bodies,name
 General Motors Company (GM),GM,0001467858,General Motors Co,3711,Motor Vehicles & Passenger Car Bodies,ticker
 General Motors Company (NYSE) (GM),GM,0001467858,General Motors Co,3711,Motor Vehicles & Passenger Car Bodies,ticker
+General Motors Company - Common Stock (GM),GM,0001467858,General Motors Co,3711,Motor Vehicles & Passenger Car Bodies,ticker
 General Motors Company Common Stock (GM),GM,0001467858,General Motors Co,3711,Motor Vehicles & Passenger Car Bodies,ticker
 General dynamics Corporation (Gd),GD,0000040533,GENERAL DYNAMICS CORP,3730,Ship & Boat Building & Repairing,ticker
 "Genesis Energy, l.P. Common units (GEl)",GEL,0001022321,GENESIS ENERGY LP,4610,Pipe Lines (No Natural Gas),ticker
 Genmab A/S - American Depositary Shares (GMAB),GMAB,0001434265,GENMAB A/S,2834,Pharmaceutical Preparations,ticker
 Genmab A/S American Depositary Shares (GMXAY),GMXAY,,,,,
 Genpact LTD,G,0001398659,Genpact LTD,8742,Services-Management Consulting Services,name
+Genpact Limited Common Stock (G),G,0001398659,Genpact LTD,8742,Services-Management Consulting Services,ticker
 "Genprex, Inc. - Common Stock (GNPX)",GNPX,0001595248,"Genprex, Inc.",2834,Pharmaceutical Preparations,ticker
 Gentex Corporation (GNTX),GNTX,0000355811,GENTEX CORP,3714,Motor Vehicle Parts & Accessories,ticker
 Gentex Corporation - Common Stock (GNTX),GNTX,0000355811,GENTEX CORP,3714,Motor Vehicle Parts & Accessories,ticker
@@ -4374,6 +4410,7 @@ Gramercy Property Trust (GPT),GPT,0001287701,Gramercy Property Trust Inc.,6798,R
 "Grand Canyon Education, Inc. (LoPE)",LOPE,0001434588,"Grand Canyon Education, Inc.",8200,Services-Educational Services,ticker
 "Grand Canyon Education, Inc. - Common Stock (LOPE)",LOPE,0001434588,"Grand Canyon Education, Inc.",8200,Services-Educational Services,ticker
 Granite Construction Incorporated (GVA),GVA,0000861459,GRANITE CONSTRUCTION INC,1600,Heavy Construction Other Than Bldg Const - Contractors,ticker
+Granite Construction Incorporated Common Stock (GVA),GVA,0000861459,GRANITE CONSTRUCTION INC,1600,Heavy Construction Other Than Bldg Const - Contractors,ticker
 Graphic Packaging Holding Company (GPK),GPK,0001408075,GRAPHIC PACKAGING HOLDING CO,2650,Paperboard Containers & Boxes,ticker
 Greek Organisation of Football Prognostics SA Unsponsored ADR (GOFPY),GOFPY,,,,,
 Green Plains Partners LP - Common Units (GPP),GPP,,,,,
@@ -4654,6 +4691,7 @@ Hess Corp (HES),HES,0000004447,HESS CORP,2911,Petroleum Refining,historical name
 Hess Corporation,,0000004447,HESS CORP,2911,Petroleum Refining,historical name
 Hess Corporation (HES),HES,0000004447,HESS CORP,2911,Petroleum Refining,historical name
 Hess Corporation (HEs),HES,0000004447,HESS CORP,2911,Petroleum Refining,historical name
+Hess Corporation Common Stock (HES),HES,0000004447,HESS CORP,2911,Petroleum Refining,historical name
 Hess Midstream Partners lP Common units Representing limited Partner Interests (HEsM),HESM,0001789832,Hess Midstream LP,1311,Crude Petroleum & Natural Gas,ticker
 Hewlett Packard Enterprise Co,HPE,0001645590,Hewlett Packard Enterprise Co,3570,Computer & office Equipment,name
 Hewlett Packard Enterprise Company (HPE),HPE,0001645590,Hewlett Packard Enterprise Co,3570,Computer & office Equipment,ticker
@@ -4675,6 +4713,7 @@ Hilltop Holdings Inc. (HTH),HTH,0001265131,Hilltop Holdings Inc.,6022,State Comm
 Hilton Worldwide Holdings Inc.,HLT,0001585689,Hilton Worldwide Holdings Inc.,7011,Hotels & Motels,name
 Hilton Worldwide Holdings Inc. (HLT),HLT,0001585689,Hilton Worldwide Holdings Inc.,7011,Hotels & Motels,ticker
 Hilton Worldwide Holdings Inc. (HlT),HLT,0001585689,Hilton Worldwide Holdings Inc.,7011,Hotels & Motels,ticker
+Hilton Worldwide Holdings Inc. - Common Stock (HLT),HLT,0001585689,Hilton Worldwide Holdings Inc.,7011,Hotels & Motels,ticker
 Hilton Worldwide Holdings Inc. Common Stock (HLT),HLT,0001585689,Hilton Worldwide Holdings Inc.,7011,Hotels & Motels,ticker
 "Himax Technologies, Inc. - American depositary shares, each of which represents two ordinary shares. (HIMX)",HIMX,0001342338,"Himax Technologies, Inc.",3674,Semiconductors & Related Devices,ticker
 "Hims & Hers Health, Inc. Class A Common Stock (HIMS)",HIMS,0001773751,"Hims & Hers Health, Inc.",8011,Services-Offices & Clinics of  Doctors of  Medicine,ticker
@@ -5035,6 +5074,7 @@ Intel Corporation (NASDAQ) (INTC),INTC,0000050863,INTEL CORP,3674,Semiconductors
 Intel Corporation - Common Stock (INTC),INTC,0000050863,INTEL CORP,3674,Semiconductors & Related Devices,ticker
 "Intellia Therapeutics, Inc. (NTLA)",NTLA,0001652130,"Intellia Therapeutics, Inc.",2835,In Vitro & In Vivo Diagnostic Substances,ticker
 Inter BDR (Stock) (INBR32),STOCK,,,,,
+"Inter Co DR2 - Stock - Sao Paulo, Brazil",,,,,,
 "Interactive Brokers Group, Inc. - Class A Common Stock (IBKR)",IBKR,0001381197,"Interactive Brokers Group, Inc.",6211,"Security Brokers, Dealers & Flotation Companies",ticker
 "Interactive Brokers group, Inc. - Class a",IBKR,0001381197,"Interactive Brokers Group, Inc.",6211,"Security Brokers, Dealers & Flotation Companies",name
 "Interactive Brokers group, Inc. - Class a (IBKR)",IBKR,0001381197,"Interactive Brokers Group, Inc.",6211,"Security Brokers, Dealers & Flotation Companies",ticker
@@ -5201,6 +5241,7 @@ Jacobs Engineering group Inc. (J),J,0000052988,JACOBS SOLUTIONS INC.,1600,Heavy 
 Jacobs Solutions Inc. (J),J,0000052988,JACOBS SOLUTIONS INC.,1600,Heavy Construction Other Than Bldg Const - Contractors,ticker
 Jacobs Solutions Inc. Common Stock (J),J,0000052988,JACOBS SOLUTIONS INC.,1600,Heavy Construction Other Than Bldg Const - Contractors,ticker
 James Hardie Industries plc American Depositary Shares (JHX),JHX,0001159152,James Hardie Industries plc,3272,"Concrete Products, Except Block & Brick",ticker
+James Hardie Industries plc. Ordinary Shares (JHX),JHX,0001159152,James Hardie Industries plc,3272,"Concrete Products, Except Block & Brick",ticker
 "Janus Capital Group, Inc. Cmn Stk (JNS)",JNS,,,,,
 Janus Detroit Str Tr Henderson Mtg (JMBS),JMBS,,,,,
 Japan Airlines Ltd Unsponsored ADR (JAPSY),JAPSY,,,,,
@@ -5261,6 +5302,7 @@ KBC group NV unsponsored aDR (KBCSY),KBCSY,,,,,
 KBR,KBR,0001357615,"KBR, INC.",1600,Heavy Construction Other Than Bldg Const - Contractors,name
 KBR Inc.,KBR,0001357615,"KBR, INC.",1600,Heavy Construction Other Than Bldg Const - Contractors,name
 "KBR, Inc.",KBR,0001357615,"KBR, INC.",1600,Heavy Construction Other Than Bldg Const - Contractors,name
+"KBR, Inc. Common Stock (KBR)",KBR,0001357615,"KBR, INC.",1600,Heavy Construction Other Than Bldg Const - Contractors,ticker
 "KBR, inc.",KBR,0001357615,"KBR, INC.",1600,Heavy Construction Other Than Bldg Const - Contractors,name
 "KBr, Inc.",KBR,0001357615,"KBR, INC.",1600,Heavy Construction Other Than Bldg Const - Contractors,name
 KDDI Corporation ADR (KDDIY),KDDIY,0001106215,KDDI CORP,,,name
@@ -5299,6 +5341,7 @@ KINDERMORGANINCCMNCLASSP,KMI,0001506307,"KINDER MORGAN, INC.",4922,Natural Gas T
 KING CO WA SCH DT#411,,,,,,
 KING CO WA SD#407,,,,,,
 KING CO WA SD#410,,,,,,
+KIOXIA HLDGS CORP U/ADR (KXIAY),KXIAY,0002053383,Kioxia Holdings Corporation/ADR,,,ticker
 KKR & Co. Inc. (KKR),KKR,0001404912,KKR & Co. Inc.,6282,Investment Advice,ticker
 KKR & Co. Inc. Common Stock (KKR),KKR,0001404912,KKR & Co. Inc.,6282,Investment Advice,ticker
 KLA Corporation (KLAC),KLAC,0000319201,KLA CORP,3827,Optical Instruments & Lenses,ticker
@@ -5429,6 +5472,7 @@ Koninklijke Philips NV Sponsored ADR (PHG),PHG,0000313216,KONINKLIJKE PHILIPS NV
 "Kontoor Brands, Inc.",KTB,0001760965,"Kontoor Brands, Inc.",2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",name
 "Kontoor Brands, Inc. (KTB)",KTB,0001760965,"Kontoor Brands, Inc.",2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",ticker
 Kose Corp (KOSCF),KOSCF,0001668501,Kose Corporation/ADR,,,ticker
+Kosmos Energy Ltd. Common Shares (KOS),KOS,0001509991,Kosmos Energy Ltd.,1311,Crude Petroleum & Natural Gas,ticker
 "Kraft Foods Group, Inc. (KRFT)",KRFT,0001545158,"Kraft Foods Group, Inc.",2000,Food and Kindred Products,historical name
 "Kraft Foods Group, Inc. (NASDAQ) (KRFT)",KRFT,0001545158,"Kraft Foods Group, Inc.",2000,Food and Kindred Products,historical name
 Kraft Heinz Co,KHC,0001637459,Kraft Heinz Co,2030,"Canned, Frozen & Preservd Fruit, Veg & Food Specialties",name
@@ -5672,6 +5716,7 @@ Legal & General Group plc Sponsored ADR (LGGNY),LGGNY,,,,,
 Legence Corp. - Class A Common stock (LGN),LGN,0002052568,Legence Corp.,1700,Construction - Special Trade Contractors,ticker
 Legg Mason BW Global Income Opp (NYSE) (BWG),BWG,0001504545,BrandywineGLOBAL-Global Income Opportunities Fund Inc,,,ticker
 Leggett & Platt Inc (LEG),LEG,0000058492,LEGGETT & PLATT INC,2510,Household Furniture,historical name
+"Leggett & Platt, Incorporated Common Stock (LEG)",LEG,,,,,
 Legrand SA Unsponsored ADR (LGRDY),LGRDY,,,,,
 "Leidos Holdings, Inc. (LDOS)",LDOS,0001336920,"Leidos Holdings, Inc.",7373,Services-Computer Integrated Systems Design,ticker
 "Leidos Holdings, Inc. Common Stock (LDOS)",LDOS,0001336920,"Leidos Holdings, Inc.",7373,Services-Computer Integrated Systems Design,ticker
@@ -5691,6 +5736,7 @@ Lenovo Group Ltd Sponsored ADR (LNVGY),LNVGY,,,,,
 Leonardo SPA ADR (FINMY),FINMY,,,,,
 "Leslie's, Inc. (LESL)",LESL,0001821806,"Leslie's, Inc.",5990,"Retail-Retail Stores, NEC",name
 "Level 3 Communications, Inc. (Exchanged) CenturyLink, Inc. (Received) (LVLT CTL)",,,,,,
+Levi Strauss & Co Class A Common Stock (LEVI),LEVI,0000094845,LEVI STRAUSS & CO,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,ticker
 LhC group - common stock (LhCg),LHCG,0001303313,"LHC Group, Inc",8082,Services-Home Health Care Services,historical name
 Li Auto Inc. - American Depositary Shares (LI),LI,0001791706,Li Auto Inc.,3711,Motor Vehicles & Passenger Car Bodies,ticker
 LiLiY Eli& Co,,,,,,
@@ -5823,6 +5869,7 @@ Lululemon Athletica Inc. (NASDAQ) (LULU),LULU,0001397187,lululemon athletica inc
 "Lumber Liquidators Holdings, Inc. (NYSE) (LL)",LL,0001396033,"LL Flooring Holdings, Inc.",5211,Retail-Lumber & Other Building Materials Dealers,historical name
 "Lumen Technologies, Inc.",LUMN,0000018926,"Lumen Technologies, Inc.",4813,Telephone Communications (No Radiotelephone),name
 "Lumen Technologies, Inc. (LUMN)",LUMN,0000018926,"Lumen Technologies, Inc.",4813,Telephone Communications (No Radiotelephone),ticker
+"Lumen Technologies, Inc. - Common Stock (LUMN)",LUMN,0000018926,"Lumen Technologies, Inc.",4813,Telephone Communications (No Radiotelephone),ticker
 LumenPulse Inc (CDA),CDA,,,,,
 Lumenpulse Inc (BLM7FC2),,,,,,
 Lumenpulse Inc (CDA),CDA,,,,,
@@ -6246,6 +6293,7 @@ Mattress Firm Holding Corp. (NASDAQ) (MFRM),MFRM,0001419852,MATTRESS FIRM HOLDIN
 Maxar Technologies Inc. (MAXR),MAXR,0001121142,Maxar Technologies Inc.,3663,Radio & Tv Broadcasting & Communications Equipment,historical name
 "Maxim Integrated Products, Inc. (MXIM)",MXIM,0000743316,MAXIM INTEGRATED PRODUCTS INC,3674,Semiconductors & Related Devices,historical name
 "Maxim Integrated Products, Inc. (NASDAQ) (MXIM)",MXIM,0000743316,MAXIM INTEGRATED PRODUCTS INC,3674,Semiconductors & Related Devices,historical name
+"Maximus, Inc. Common Stock (MMS)",MMS,0001032220,"MAXIMUS, INC.",7389,"Services-Business Services, NEC",ticker
 "Maxwell Technologies, Inc. (MXWL)",MXWL,0000319815,MAXWELL TECHNOLOGIES INC,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",historical name
 Maya Capital Co-Invest I - KOVI B (Non-public stock),,,,,,
 Mazda Motor Corp Unsponsored ADR (MZDAY),MZDAY,,,,,
@@ -6281,6 +6329,7 @@ Mediobanca - Banca Di Credito Finanziario SPA Unsponsored ADR (MDIBY),MDIBY,,,,,
 Meditronic Inc,,,,,,
 Medley Capital Corporation (MCC),MCC,,,,,
 Medley Capital Corporation Comm (NYSE) (MCC),MCC,,,,,
+Medline Inc. - Class A common stock (MDLN),MDLN,0002046386,Medline Inc.,3841,Surgical & Medical Instruments & Apparatus,ticker
 "Medpace Holdings, Inc. (MEDP)",MEDP,0001668397,"Medpace Holdings, Inc.",8731,Services-Commercial Physical & Biological Research,ticker
 "Medpace Holdings, Inc. (MEdP)",MEDP,0001668397,"Medpace Holdings, Inc.",8731,Services-Commercial Physical & Biological Research,ticker
 "Medpace Holdings, Inc. - Common Stock (MEDP)",MEDP,0001668397,"Medpace Holdings, Inc.",8731,Services-Commercial Physical & Biological Research,ticker
@@ -6398,7 +6447,7 @@ Mitsubishi UFJ Financial Group Inc Ordinary Shares (MBFJF),MBFJF,0000067088,MITS
 Mitsui & Co Ltd ADR Japan (MITSY),MITSY,,,,,
 Mitsui Fudosan Co Ltd ADR (MTSFY),MTSFY,,,,,
 Mitsui Fudosan Co Ltd Unsponsored ADR (MTSFY),MTSFY,,,,,
-Mitsui Osk Lines Ltd Unsponsored ADR (MSLOY),MSLOY,,,,,
+Mitsui Osk Lines Ltd Unsponsored ADR (MSLOY),MSLOY,0001447112,Mitsui OSK Lines Ltd,,,ticker
 "Mizuho Financial Group, Inc. Sponosred ADR (Japan) (MFG)",MFG,0001335730,MIZUHO FINANCIAL GROUP INC,6021,National Commercial Banks,ticker
 "Mizuho Financial Group, Inc. Sponosred ADR (MFG)",MFG,0001335730,MIZUHO FINANCIAL GROUP INC,6021,National Commercial Banks,ticker
 Mngd Port Ser Tortoise Nram Pi (TPYP),TPYP,,,,,
@@ -6486,6 +6535,7 @@ Murata Manufacturing Co ltd unsponsored aDR (MRaaY),MRAAY,,,,,
 "Murata Manufacturing Co., Ltd. (MRAAY)",MRAAY,0001450468,"Murata Manufacturing Co., Ltd./ADR",,,name
 Murata Manufacturing Ordinary Shares (MRAAF),MRAAF,0001450468,"Murata Manufacturing Co., Ltd./ADR",,,ticker
 Murphy USA Inc.,MUSA,0001573516,Murphy USA Inc.,5500,Retail-Auto Dealers & Gasoline Stations,name
+Murphy USA Inc. Common Stock (MUSA),MUSA,0001573516,Murphy USA Inc.,5500,Retail-Auto Dealers & Gasoline Stations,ticker
 "Myers Industries, Inc. (MYE)",MYE,0000069488,MYERS INDUSTRIES INC,3089,"Plastics Products, NEC",ticker
 Mylan N.V. (MYL),MYL,0001623613,Mylan II B.V.,2834,Pharmaceutical Preparations,historical name
 "Mylan, Inc. (NASDAQ) (MYL)",MYL,0000069499,MYLAN INC.,2834,Pharmaceutical Preparations,historical name
@@ -6843,6 +6893,7 @@ Nexstar Broadcasting Group Inc,,0001142417,"NEXSTAR MEDIA GROUP, INC.",4833,Tele
 "NextEra Energy, Inc. Common Stock (NEE)",NEE,0000753308,NEXTERA ENERGY INC,4911,Electric Services,ticker
 Nextera Energy (NEE),NEE,0000753308,NEXTERA ENERGY INC,4911,Electric Services,ticker
 "Nextera Energy Inc, Stock",NEE,0000753308,NEXTERA ENERGY INC,4911,Electric Services,name
+Nextpower Inc. - Common Stock (NXT),NXT,0001852131,Nextpower Inc.,3674,Semiconductors & Related Devices,ticker
 Ngl ENERgY PARTNERs lP Common units representing limited Partner Interests (Ngl),NGL,0001504461,NGL Energy Partners LP,4922,Natural Gas Transmission,ticker
 NiSource Inc (NI),NI,0001111711,NISOURCE INC.,4931,Electric & Other Services Combined,ticker
 NiSource Inc Common Stock (NI),NI,0001111711,NISOURCE INC.,4931,Electric & Other Services Combined,ticker
@@ -7115,9 +7166,9 @@ Orange Sponsored ADR (ORANY),ORANY,0001038143,ORANGE,4813,Telephone Communicatio
 Orbotech Ltd,,0000749037,ORBOTECH LTD,3823,"Industrial Instruments For Measurement, Display, and Control",historical name
 Orbotech Ltd. - Ordinary Shares (ORBK),ORBK,0000749037,ORBOTECH LTD,3823,"Industrial Instruments For Measurement, Display, and Control",historical name
 Orchids Paper Products Company (TIS),TIS,,,,,
-Organon & Co.,OGN,0001821825,Organon & Co.,2834,Pharmaceutical Preparations,name
-Organon & Co. (OGN),OGN,0001821825,Organon & Co.,2834,Pharmaceutical Preparations,ticker
-Organon & Co. Common Stock (OGN),OGN,0001821825,Organon & Co.,2834,Pharmaceutical Preparations,ticker
+Organon & Co.,,0001821825,Organon & Co.,2834,Pharmaceutical Preparations,historical name
+Organon & Co. (OGN),OGN,0001821825,Organon & Co.,2834,Pharmaceutical Preparations,historical name
+Organon & Co. Common Stock (OGN),OGN,0001821825,Organon & Co.,2834,Pharmaceutical Preparations,historical name
 Oriental Land Co Ltd Unsponsored ADR (OLCLY),OLCLY,,,,,
 Origin Energy Ltd Ordinary Shares (OGFGF),OGFGF,0000845033,ORIGIN ENERGY LTD,3272,"Concrete Products, Except Block & Brick",historical name
 Origin Energy ltd Ordinary Shares (OgFgF),OGFGF,0000845033,ORIGIN ENERGY LTD,3272,"Concrete Products, Except Block & Brick",historical name
@@ -7195,6 +7246,7 @@ PAYPALHOLDINGSINCCMN,PYPL,0001633917,"PayPal Holdings, Inc.",7389,"Services-Busi
 "PAYPALHOLDNGS,IMC.CMN",,,,,,
 PAYTHEON COMPANY CMN,,,,,,
 PBF Energy Inc. Class A (PBF),PBF,0001534504,PBF Energy Inc.,2911,Petroleum Refining,ticker
+"PBT Land and Minerals, Inc. Class A Common Stock (PBT)",PBT,0002142855,"PBT Land & Minerals, Inc.",6792,Oil Royalty Traders,ticker
 PC CONNECTION INC,CNXN,0001050377,PC CONNECTION INC,5045,Wholesale-Computers & Peripheral Equipment & Software,name
 PC TranstatfSpeedstac Holding Company Lst Llen T.,,,,,,
 "PDC Energy, Inc. (PDCE)",PDCE,0000077877,"PDC ENERGY, INC.",1311,Crude Petroleum & Natural Gas,historical name
@@ -7617,6 +7669,7 @@ Ping An Insurance Co Ltd Shares H (PIAIF),PIAIF,,,,,
 Ping an Insurance (PNGaY),PNGAY,,,,,
 "Pinnacle Financial Partners, Inc. (PNFP)",PNFP,0002082866,"Pinnacle Financial Partners, Inc.",6021,National Commercial Banks,ticker
 "Pinnacle Financial Partners, Inc. - Common Stock (PNFP)",PNFP,0002082866,"Pinnacle Financial Partners, Inc.",6021,National Commercial Banks,ticker
+"Pinnacle Financial Partners, Inc. Common stock (PNFP)",PNFP,0002082866,"Pinnacle Financial Partners, Inc.",6021,National Commercial Banks,ticker
 Pinnacle West Capital Corp                              /Ta,,,,,,
 Pinterest Inc (stock) (PINS),PINS,0001506293,"PINTEREST, INC.",7370,"Services-Computer Programming, Data Processing, Etc.",ticker
 "Pinterest, Inc. Class A",PINS,0001506293,"PINTEREST, INC.",7370,"Services-Computer Programming, Data Processing, Etc.",name
@@ -7652,6 +7705,7 @@ Pool Corporation - Common Stock (POOL),POOL,0000945841,POOL CORP,5090,Wholesale-
 "Popeyes Louisiana Kitchen, Inc. (NASDAQ) (PLKI)",PLKI,0001041379,"POPEYES LOUISIANA KITCHEN, INC.",5812,Retail-Eating  Places,historical name
 "Porter Bancorp, Inc. (PBIB) * Asset class details available at the bottom of this form.",PBIB,,,,,
 Portland General Electric Co (POR),POR,0000784977,PORTLAND GENERAL ELECTRIC CO /OR/,4911,Electric Services,ticker
+Portland General Electric Co Common Stock (POR),POR,0000784977,PORTLAND GENERAL ELECTRIC CO /OR/,4911,Electric Services,ticker
 Potash,,0000855931,POTASH CORP OF SASKATCHEWAN INC,2870,Agricultural Chemicals,historical name
 Potash Corp Of Saskatchewan Inc,,0000855931,POTASH CORP OF SASKATCHEWAN INC,2870,Agricultural Chemicals,historical name
 Potash Corp of Saskatchewan Inc POT,,,,,,
@@ -7974,12 +8028,14 @@ RYDER SYSTEM INC,R,0000085961,RYDER SYSTEM INC,7510,Services-Auto Rental & Leasi
 RYDERSYSTEMINCCMN,R,0000085961,RYDER SYSTEM INC,7510,Services-Auto Rental & Leasing (No Drivers),name without spaces
 "Rackspace Hosting, Inc (RAX)",RAX,0001107694,"RACKSPACE HOSTING, INC.",7370,"Services-Computer Programming, Data Processing, Etc.",historical name
 "Rackspace Technology, Inc. (RXT)",RXT,0001810019,"Rackspace Technology, Inc.",7370,"Services-Computer Programming, Data Processing, Etc.",ticker
+Radian Group Inc. Common Stock (RDN),RDN,0000890926,RADIAN GROUP INC,6351,Surety Insurance,ticker
 Radius Global Infrastructure Inc (Stock)(RADI),RADI,0001810739,"Radius Global Infrastructure, Inc.",6519,"Lessors of  Real Property, NEC",historical name
 Radius Global Infrastructure Inc.(RADI),RADI,0001810739,"Radius Global Infrastructure, Inc.",6519,"Lessors of  Real Property, NEC",historical name
 Rallanoe Stoa &Auminum Co,,,,,,
 Ralliant Corporation Common Stock (RAL),RAL,0002041385,Ralliant Corp,3823,"Industrial Instruments For Measurement, Display, and Control",ticker
 Ralph Lauren Corporation (NYSE) (RL),RL,0001037038,RALPH LAUREN CORP,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",ticker
 Ralph Lauren Corporation (RL),RL,0001037038,RALPH LAUREN CORP,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",ticker
+"Rambus, Inc. - Common Stock (RMBS)",RMBS,0000917273,RAMBUS INC,3674,Semiconductors & Related Devices,ticker
 Rand Capital Corporation (RAND),RAND,0000081955,RAND CAPITAL CORP,,,ticker
 Rand Capital Corporation - Common Stock (RaND),RAND,0000081955,RAND CAPITAL CORP,,,ticker
 Randstad Holdings NV Unsponsored ADR (RANJY),RANJY,,,,,
@@ -8076,6 +8132,7 @@ Restaurant Brands International Inc. (QSR),QSR,0001618756,Restaurant Brands Inte
 Restaurant Brands International Inc. Common Shares (QSR),QSR,0001618756,Restaurant Brands International Inc.,5812,Retail-Eating  Places,ticker
 Retail Opportunity Investments Corp. (ROIC),ROIC,0001407623,RETAIL OPPORTUNITY INVESTMENTS CORP,6798,Real Estate Investment Trusts,historical name
 "Revolution Lighting Technologies, Inc. (RVLT)",RVLT,0000917523,"Revolution Lighting Technologies, Inc.",3640,Electric Lighting & Wiring Equipment,historical name
+"Revolution Medicines, Inc. - Common Stock (RVMD)",RVMD,0001628171,"Revolution Medicines, Inc.",2836,"Biological Products, (No Diagnostic Substances)",ticker
 "Revolve Group, Inc. Class A (RVLV)",RVLV,0001746618,"Revolve Group, Inc.",5961,Retail-Catalog & Mail-Order Houses,ticker
 "Revvity, Inc. Common Stock (RVTY)",RVTY,0000031791,"REVVITY, INC.",3826,Laboratory Analytical Instruments,ticker
 "Rexford Industrial Realty, Inc. (REXR) * asset class details available at the bottom of this form. For the complete list of asset type abbreviations, please visit",REXR,0001571283,"Rexford Industrial Realty, Inc.",6798,Real Estate Investment Trusts,ticker
@@ -8149,6 +8206,7 @@ Roche Holdings Ltd Sponsored ADR (RHHBY),RHHBY,,,,,
 Roche Holdings aG Basel american Depositary Shares (RHHBY),RHHBY,,,,,
 Roche Holdings aG basel american depositary Shares (RHHbY),RHHBY,,,,,
 Roche Holdings ag Basel american Depositary Shares (RHHBY),RHHBY,,,,,
+"Rocket Companies, Inc. Class A Common Stock (RKT)",RKT,0001805284,"Rocket Companies, Inc.",6162,Mortgage Bankers & Loan Correspondents,ticker
 "Rockwell Automation, Inc. (ROK)",ROK,0001024478,"ROCKWELL AUTOMATION, INC",3829,"Measuring & Controlling Devices, NEC",ticker
 "Rockwell Automation, Inc. Common Stock (ROK)",ROK,0001024478,"ROCKWELL AUTOMATION, INC",3829,"Measuring & Controlling Devices, NEC",ticker
 Rockwell Collins Inc Com,,0001137411,ROCKWELL COLLINS INC,3728,"Aircraft Parts & Auxiliary Equipment, NEC",historical name
@@ -8206,6 +8264,7 @@ Royce Value Trust Inc,,,,,,
 "Royce Value Trust, Inc. (RVT)",RVT,0000804116,"ROYCE SMALL-CAP TRUST, INC.",,,ticker
 Rtx Corp (RTX),RTX,0000101829,RTX Corp,3724,Aircraft Engines & Engine Parts,ticker
 Rumble Inc (RUM),RUM,0001830081,RUM Group Inc.,7370,"Services-Computer Programming, Data Processing, Etc.",ticker
+"Rush Enterprises, Inc. - Class A Common Stock (RUSHA)",RUSHA,0001012019,RUSH ENTERPRISES INC TX,5500,Retail-Auto Dealers & Gasoline Stations,ticker
 "Rush Enterprises, Inc. - Class B Common Stock (RUSHB)",RUSHB,0001012019,RUSH ENTERPRISES INC TX,5500,Retail-Auto Dealers & Gasoline Stations,ticker
 Ryanair Holdings plc (NASDAQ) (RYAAY),RYAAY,0001038683,RYANAIR HOLDINGS PLC,4512,"Air Transportation, Scheduled",ticker
 Ryanair Holdings plc (RYAAY),RYAAY,0001038683,RYANAIR HOLDINGS PLC,4512,"Air Transportation, Scheduled",ticker
@@ -8476,6 +8535,7 @@ SV8FINANCIALGROUPCMN,,,,,,
 SVB Financial Group (SIVB),SIVB,0000719739,SVB FINANCIAL GROUP,6022,State Commercial Banks,historical name
 SVB Financial Group - Common Stock (SIVB),SIVB,0000719739,SVB FINANCIAL GROUP,6022,State Commercial Banks,historical name
 SVB Financial group (SIVB),SIVB,0000719739,SVB FINANCIAL GROUP,6022,State Commercial Banks,historical name
+SVB&T CORP (SVBT),SVBT,0000806853,SVB&T CORP /NEW,6022,State Commercial Banks,historical name
 SVa FINANCIAL GROUP CMN,,,,,,
 SVb Financial Group (SIVb),SIVB,0000719739,SVB FINANCIAL GROUP,6022,State Commercial Banks,historical name
 SWARTZ CREEK MICH CMNTY,,,,,,
@@ -8492,12 +8552,12 @@ SYNOPSYSINCCMN,SNPS,0000883241,SYNOPSYS INC,7372,Services-Prepackaged Software,n
 SYNOVUS FINL CORP SUB NT,,,,,,
 SYNQPSYS INC,,,,,,
 SYSCG CORPORATIONCMN,,,,,,
-SYSCO Corporation,SYY,0000096021,SYSCO CORP,5140,Wholesale-Groceries & Related Products,name
-SYSCOCORPORATION CMN,SYY,0000096021,SYSCO CORP,5140,Wholesale-Groceries & Related Products,name without spaces
-SYSCOCORPORATIONCMN,SYY,0000096021,SYSCO CORP,5140,Wholesale-Groceries & Related Products,name without spaces
-SYSCo Corporation,SYY,0000096021,SYSCO CORP,5140,Wholesale-Groceries & Related Products,name
+SYSCO Corporation,,0000096021,SYSCO CORP,5140,Wholesale-Groceries & Related Products,historical name
+SYSCOCORPORATION CMN,,0000096021,SYSCO CORP,5140,Wholesale-Groceries & Related Products,historical name
+SYSCOCORPORATIONCMN,,0000096021,SYSCO CORP,5140,Wholesale-Groceries & Related Products,historical name
+SYSCo Corporation,,0000096021,SYSCO CORP,5140,Wholesale-Groceries & Related Products,historical name
 SYSMEX CORP UNSP/ASDR (SSMXY),SSMXY,,,,,
-SYScO Corporation,SYY,0000096021,SYSCO CORP,5140,Wholesale-Groceries & Related Products,name
+SYScO Corporation,,0000096021,SYSCO CORP,5140,Wholesale-Groceries & Related Products,historical name
 SYWOLSSOUUTONSLC CMN,,,,,,
 SYnaPSYS INC,,,,,,
 SaP SE aDS (SaP),SAP,0001000184,SAP SE,7372,Services-Prepackaged Software,ticker
@@ -8528,6 +8588,7 @@ Sampo OYJ ADR (SAXPY),SAXPY,0001436778,Sampo OYJ,,,name
 Sampo OYJ Unsponsored ADR representing A shares (SAXPY),SAXPY,,,,,
 Sampo OYJ unsponsored aDR representing a shares (SaXPY),SAXPY,,,,,
 Samsara Inc. Class A (IOT),IOT,0001642896,Samsara Inc.,7373,Services-Computer Integrated Systems Design,ticker
+Samsara Inc. Class A Common Stock (IOT),IOT,0001642896,Samsara Inc.,7373,Services-Computer Integrated Systems Design,ticker
 San Juan Basin Royalty Trust (SJT),SJT,0000319655,SAN JUAN BASIN ROYALTY TRUST,6792,Oil Royalty Traders,ticker
 Sandisk Corporation - Common Stock (SNDK),SNDK,0002023554,Sandisk Corp,3572,Computer Storage Devices,ticker
 Sandisk Corporation - Common Stock When-Issued (SNDK),SNDK,0002023554,Sandisk Corp,3572,Computer Storage Devices,ticker
@@ -8535,6 +8596,7 @@ Sandoz Group AG Sponsored ADR (SDZNY),SDZNY,,,,,
 Sandvik A B Sponsored ADR (SDVKY),SDVKY,,,,,
 Sandvik AB Sponsored ADR (SDVKY),SDVKY,,,,,
 Sanlam Ltd Sponsored ADR (SLLDY),SLLDY,,,,,
+Sanmina Corporation - Common Stock (SANM),SANM,0000897723,SANMINA CORP,3672,Printed Circuit Boards,ticker
 Sanofi (SNY),SNY,0001121404,Sanofi,2834,Pharmaceutical Preparations,ticker
 Sanofi - American Depositary Shares (SNY),SNY,0001121404,Sanofi,2834,Pharmaceutical Preparations,ticker
 Sanofi ADR (SNY),SNY,0001121404,Sanofi,2834,Pharmaceutical Preparations,ticker
@@ -8711,6 +8773,7 @@ Skechers LSA inc,,,,,,
 "Skechers U.S.A., Inc. Common Stock (SKX)",SKX,0001065837,SKECHERS USA INC,3140,"Footwear, (No Rubber)",historical name
 "Skechers u.S.A., Inc.",,0001065837,SKECHERS USA INC,3140,"Footwear, (No Rubber)",historical name
 "Skechers u.S.A., Inc. (SKX)",SKX,0001065837,SKECHERS USA INC,3140,"Footwear, (No Rubber)",historical name
+Skydance Corporation Class B Common Stock (SKYD),SKYD,0002041610,Skydance Corp,4833,Television Broadcasting Stations,ticker
 Skyhawk Therapeutics Inc,,,,,,
 Skyline Champion Corporation (SKY),SKY,0000090896,"Champion Homes, Inc.",2451,Mobile Homes,ticker
 Skyline Champion Corporation Common Stock (SKY),SKY,0000090896,"Champion Homes, Inc.",2451,Mobile Homes,ticker
@@ -8861,6 +8924,7 @@ Standard Chartered plc ADR (SCBFY),SCBFY,,,,,
 "StandardAero, Inc. Common Stock (SARO)",SARO,0002025410,"StandardAero, Inc.",3724,Aircraft Engines & Engine Parts,ticker
 Stanley Black & Decker Inc (SWK),SWK,0000093556,"STANLEY BLACK & DECKER, INC.",3420,"Cutlery, Handtools & General Hardware",ticker
 "Stanley Black & Decker, Inc. (SWK)",SWK,0000093556,"STANLEY BLACK & DECKER, INC.",3420,"Cutlery, Handtools & General Hardware",ticker
+"Stanley Black & Decker, Inc. Common Stock (SWK)",SWK,0000093556,"STANLEY BLACK & DECKER, INC.",3420,"Cutlery, Handtools & General Hardware",ticker
 "Stanley black & Decker, Inc. (SWK)",SWK,0000093556,"STANLEY BLACK & DECKER, INC.",3420,"Cutlery, Handtools & General Hardware",ticker
 "Stanley black & decker, Inc. (SWK)",SWK,0000093556,"STANLEY BLACK & DECKER, INC.",3420,"Cutlery, Handtools & General Hardware",ticker
 "Staples Inc, Stock",,0000791519,STAPLES INC,5940,Retail-Miscellaneous Shopping Goods Stores,historical name
@@ -8954,6 +9018,7 @@ SuperValu Inc. (SVU),SVU,0000095521,SUPERVALU INC,5141,"Wholesale-Groceries, Gen
 "Superior Industries International, Inc. Common Stock (SUP)",SUP,0000095552,SUPERIOR INDUSTRIES INTERNATIONAL INC,3714,Motor Vehicle Parts & Accessories,historical name
 "Supernus Pharmaceuticals, Inc. (SUPN)",SUPN,0001625297,"Supernus, Inc.",2834,Pharmaceutical Preparations,ticker
 "Supernus Pharmaceuticals, Inc. - Common Stock (SUPN)",SUPN,0001625297,"Supernus, Inc.",2834,Pharmaceutical Preparations,ticker
+"Supernus, Inc. - Common Stock (SUPN)",SUPN,0001625297,"Supernus, Inc.",2834,Pharmaceutical Preparations,ticker
 "Surgical Information Sciences Company: Surgical Information Sciences  (Alpharetta, CA) Description:  Health Management Systems",,,,,,
 Susquehanna Bancshrs Inc. (SUSQ),SUSQ,,,,,
 Suzuki Motor Corp Unsponsored ADR (SZKMY),SZKMY,,,,,
@@ -8968,6 +9033,7 @@ Swedbank AB Sponsored ADR (SWDBY),SWDBY,,,,,
 Sweetgreen Inc (Stock) (SG) [closed short position],SG,0001477815,"Sweetgreen, Inc.",5812,Retail-Eating  Places,ticker
 Sweetgreen Inc (Stock) (SG) [open short position],SG,0001477815,"Sweetgreen, Inc.",5812,Retail-Eating  Places,ticker
 "Sweetgreen, Inc.",SG,0001477815,"Sweetgreen, Inc.",5812,Retail-Eating  Places,name
+"Sweetgreen, Inc. Class A Common Stock (SG)",SG,0001477815,"Sweetgreen, Inc.",5812,Retail-Eating  Places,ticker
 Swire Pacific Ltd Sponsored ADR (SWRAY),SWRAY,,,,,
 Swire Pacific Ltd Sponsored ADR representing 1 Class A Share (SWRAY),SWRAY,,,,,
 Swiss Re Ltd Sponsored ADR (SSREY),SSREY,,,,,
@@ -8989,8 +9055,9 @@ Synovus Financial Corp. (SNV),SNV,0000018349,SYNOVUS FINANCIAL CORP,6021,Nationa
 Synovus Financial Corp. Common Stock (SNV),SNV,0000018349,SYNOVUS FINANCIAL CORP,6021,National Commercial Banks,historical name
 "Sypris Solutions, Inc. (SYPR)",SYPR,0000864240,SYPRIS SOLUTIONS INC,3823,"Industrial Instruments For Measurement, Display, and Control",ticker
 "Sypris Solutions, Inc. (SYPR) * Asset class details available at the bottom of this form. For the complete list of asset type abbreviations, please visit",SYPR,0000864240,SYPRIS SOLUTIONS INC,3823,"Industrial Instruments For Measurement, Display, and Control",ticker
-Sysco Corporation (SYY),SYY,0000096021,SYSCO CORP,5140,Wholesale-Groceries & Related Products,ticker
-Sysco Corporation Common Stock (SYY),SYY,0000096021,SYSCO CORP,5140,Wholesale-Groceries & Related Products,ticker
+Sysco Corporation (SYY),SYY,0002134688,Sysco Holdings Corp,5140,Wholesale-Groceries & Related Products,ticker
+Sysco Corporation Common Stock (SYY),SYY,0002134688,Sysco Holdings Corp,5140,Wholesale-Groceries & Related Products,ticker
+Sysco Holdings Corporation Common Stock (SYY),SYY,0002134688,Sysco Holdings Corp,5140,Wholesale-Groceries & Related Products,ticker
 Sysmex Corporation Unsponsored ADR (SSMXY),SSMXY,,,,,
 Sysmex Corporation Unsponsored adR (SSMXY),SSMXY,,,,,
 T J X COS Inc.,,,,,,
@@ -9041,6 +9108,7 @@ TCF Financial Corporation - Common Stock (Exchanged) Huntington Bancshares Incor
 TCPIPEUNES.LPXCMN,,,,,,
 TCW Emerging Markets Local Inc I,,,,,,
 TD Ameritrade Holding Corporation (AMTD),AMTD,0001769731,AMTD IDEA GROUP,6199,Finance Services,ticker
+TD SYNNEX Corporation Common Stock (SNX),SNX,0001177394,TD SYNNEX CORP,5045,Wholesale-Computers & Peripheral Equipment & Software,ticker
 TD ameritrade Holding Corporation (aMTD),AMTD,0001769731,AMTD IDEA GROUP,6199,Finance Services,ticker
 TDAMERFTRADEHOLDINGCORPCMN,,,,,,
 TDAMERITRADEHOLDING CORPCMN,,0001173431,TD AMERITRADE HOLDING CORP,6211,"Security Brokers, Dealers & Flotation Companies",historical name
@@ -9430,6 +9498,7 @@ The Allstate Corporation (NYSE) (ALL),ALL,0000899051,ALLSTATE CORP,6331,"Fire, M
 The Bank of New York Mellon Corporation (BK),BK,0001390777,Bank of New York Mellon Corp,6022,State Commercial Banks,name
 The Bank of New York Mellon Corporation Common Sto (BK),BK,,,,,
 The Bank of New York Mellon Corporation Common Stock (BK),BK,0001390777,Bank of New York Mellon Corp,6022,State Commercial Banks,name
+The Bank of New York Mellon Corporation Common Stock (BNY),BNY,0001390777,Bank of New York Mellon Corp,6022,State Commercial Banks,ticker
 The Beauty Health Company - Class A Common Stock (SKIN),SKIN,0001818093,SkinHealth Systems Inc.,3841,Surgical & Medical Instruments & Apparatus,ticker
 The Blackstone Group Inc. Class A (BX),BX,0001393818,Blackstone Inc.,6282,Investment Advice,ticker
 The Blackstone Group Inc. Class a (BX),BX,0001393818,Blackstone Inc.,6282,Investment Advice,ticker
@@ -9603,6 +9672,7 @@ Trane Technologies plc (TT),TT,0001466258,Trane Technologies plc,3822,Auto Contr
 TransCanada Corp,,0001232384,TC ENERGY CORP,4922,Natural Gas Transmission,historical name
 "TransEnterix, Inc. (TRXC)",TRXC,0000876378,"ASENSUS SURGICAL, INC.",3841,Surgical & Medical Instruments & Apparatus,historical name
 TransUnion (TRU),TRU,0001552033,TransUnion,7320,"Services-Consumer Credit Reporting, Collection Agencies",ticker
+TransUnion Common Stock (TRU),TRU,0001552033,TransUnion,7320,"Services-Consumer Credit Reporting, Collection Agencies",ticker
 "Transcat, Inc. (TRNS)",TRNS,0000099302,TRANSCAT INC,3825,Instruments For Meas & Testing of  Electricity & Elec Signals,ticker
 Transdigm Group Incorporated (TDG),TDG,0001260221,TransDigm Group INC,3728,"Aircraft Parts & Auxiliary Equipment, NEC",ticker
 Transdigm Group Incorporated Common Stock (TDG),TDG,0001260221,TransDigm Group INC,3728,"Aircraft Parts & Auxiliary Equipment, NEC",ticker
@@ -9622,6 +9692,7 @@ Transunion (TRu),TRU,0001552033,TransUnion,7320,"Services-Consumer Credit Report
 Travel Leisure Co. Common Stock (TNL),TNL,0001361658,Travel & Leisure Co.,7011,Hotels & Motels,ticker
 "TravelCenters of america LLC - 8.25% Senior Notes due 2028 (TaNNI) * asset class details available at the bottom of this form. For the complete list of asset type abbreviations, please visit",TANNI,,,,,
 TravelCenters of america llC 8.25% Senior Notes due 2028 (TaNN),TANN,,,,,
+"Travere Therapeutics, Inc. - Common Stock (TVTX)",TVTX,0001438533,"Travere Therapeutics, Inc.",2834,Pharmaceutical Preparations,ticker
 "Treehouse Foods, Inc. (NYSE) (THS)",THS,0001320695,"TreeHouse Foods, Inc.",2030,"Canned, Frozen & Preservd Fruit, Veg & Food Specialties",historical name
 Trend Micro Incorporated American Depositary Shares (TMICY),TMICY,,,,,
 "Trex Company, Inc. Common Stock (TREX)",TREX,0001069878,TREX CO INC,2400,Lumber & Wood Products (No Furniture),ticker
@@ -9730,6 +9801,7 @@ UDR INC CMN,UDR,0000074208,"UDR, Inc.",6798,Real Estate Investment Trusts,name w
 "UFP Industries, Inc. - Common Stock (UFPI)",UFPI,0000912767,UFP INDUSTRIES INC,2421,"Sawmills & Planting Mills, General",ticker
 UGI CORPORATION [HOLDING CO} CMN,,,,,,
 UGI Corporation (UGI),UGI,0000884614,UGI CORP /PA/,4932,Gas & Other Services Combined,ticker
+UGI Corporation Common Stock (UGI),UGI,0000884614,UGI CORP /PA/,4932,Gas & Other Services Combined,ticker
 UGICORPORATION(HOLDENGCO)CMN,,,,,,
 UGICORPORATION{HOLDINGCO}CMN,,,,,,
 UIBERTYBROADBANDCORPCMNCIASSA,,,,,,
@@ -9891,6 +9963,7 @@ Unicredit SPA Unsponsored ADR (UNCRY),UNCRY,,,,,
 Unilever N.V. (UN),UN,0000110390,UNILEVER N V,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",historical name
 Unilever NV (UN),UN,0000110390,UNILEVER N V,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",historical name
 Unilever PLC (UL),UL,0000217410,UNILEVER PLC,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",ticker
+Unilever PLC American Depositary Shares (UL),UL,0000217410,UNILEVER PLC,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",ticker
 Unilever PLC Common Stock (UL),UL,0000217410,UNILEVER PLC,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",ticker
 Unilever Plc ADR (UL),UL,0000217410,UNILEVER PLC,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",ticker
 Unilever plc (NYSE) (UL),UL,0000217410,UNILEVER PLC,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",ticker
@@ -9948,6 +10021,7 @@ UnitedHealth group Incorporated Common Stock (UNH),UNH,0000731766,UNITEDHEALTH G
 Unitedhealth Group Inc (UNH),UNH,0000731766,UNITEDHEALTH GROUP INC,6324,Hospital & Medical Service Plans,ticker
 "Unitedhealth Group Inc, Stock",UNH,0000731766,UNITEDHEALTH GROUP INC,6324,Hospital & Medical Service Plans,name
 Unity Software Inc. (U),U,0001810806,Unity Software Inc.,7372,Services-Prepackaged Software,ticker
+Unity Software Inc. Common Stock (U),U,0001810806,Unity Software Inc.,7372,Services-Prepackaged Software,ticker
 Univar Solutions Inc. (UNVR),UNVR,0001494319,Univar Solutions Inc.,5160,Wholesale-Chemicals & Allied Products,historical name
 Universal Corporation (UVV),UVV,0000102037,UNIVERSAL CORP /VA/,5150,Wholesale-Farm Product Raw Materials,ticker
 "Universal Health Services, Inc. (UHID)",UHID,0000352915,UNIVERSAL HEALTH SERVICES INC,8062,"Services-General Medical & Surgical Hospitals, NEC",name
@@ -10204,6 +10278,8 @@ Viavi Solutions Inc. (VIAV),VIAV,0000912093,VIAVI SOLUTIONS INC.,3674,Semiconduc
 Viavi Solutions Inc. - Common Stock (VIAV),VIAV,0000912093,VIAVI SOLUTIONS INC.,3674,Semiconductors & Related Devices,ticker
 Vicor Corporation - Common Stock (VICR),VICR,0000751978,VICOR CORP,3679,"Electronic Components, NEC",ticker
 Victorias Secret & Co. (VSCO),VSCO,0001856437,Victoria's Secret & Co.,5621,Retail-Women's Clothing Stores,name
+Victorias Secret & Co. Common Stock (VSCO),VSCO,0001856437,Victoria's Secret & Co.,5621,Retail-Women's Clothing Stores,name
+Victorias Secret & Co. Common Stock (VSXY),VSXY,0001856437,Victoria's Secret & Co.,5621,Retail-Women's Clothing Stores,ticker
 "Victory Capital Holdings, Inc. - Common Stock (VCTR)",VCTR,0001570827,"Victory Capital Holdings, Inc.",6282,Investment Advice,ticker
 Victory Small Co. Opportunity-A,,,,,,
 "ViewRay, Inc. (VRaY)",VRAY,0001597313,"ViewRay, Inc.",3845,Electromedical & Electrotherapeutic Apparatus,historical name
@@ -10233,6 +10309,7 @@ Vistra Energy Corp. (VST),VST,0001692819,Vistra Corp.,4911,Electric Services,tic
 "Vitesse Energy, Inc. Common Stock (VTS)",VTS,0001944558,"Vitesse Energy, Inc.",1311,Crude Petroleum & Natural Gas,ticker
 "Vivint Smart Home, Inc. (VVNT)",VVNT,0001713952,"Vivint Smart Home, Inc.",7381,"Services-Detective, Guard & Armored Car Services",historical name
 "Vivint Solar, Inc. (VSLR)",VSLR,0001607716,"Vivint Solar, Inc.",3433,"Heating Equipment, Except Electric & Warm Air Furnaces",historical name
+Vivmark Residential Common Shares of Beneficial Interest (VMRK),VMRK,0000906107,VIVMARK RESIDENTIAL,6798,Real Estate Investment Trusts,ticker
 Vizu Corporation Preferred Stock,,,,,,
 "VlaSat, Inc.",,,,,,
 VlacamCBS Inc,,,,,,
@@ -10267,6 +10344,7 @@ Vulcan Matis Co Com,,,,,,
 Vulcan Matls Co Com,,,,,,
 Vuzix Corporation (VUZI),VUZI,0001463972,Vuzix Corp,3663,Radio & Tv Broadcasting & Communications Equipment,ticker
 Vuzix Corporation (VuZI),VUZI,0001463972,Vuzix Corp,3663,Radio & Tv Broadcasting & Communications Equipment,ticker
+Vylor Inc. Common Stock (VYLR),VYLR,0002128626,Vylor Inc.,0100,Agricultural Production-Crops,ticker
 W. P. Carey Inc. (NYSE) (WPC),WPC,0001025378,W. P. Carey Inc.,6798,Real Estate Investment Trusts,ticker
 W. P. Carey Inc. (WPC),WPC,0001025378,W. P. Carey Inc.,6798,Real Estate Investment Trusts,ticker
 W. P. Carey Inc. REIT (WPC),WPC,0001025378,W. P. Carey Inc.,6798,Real Estate Investment Trusts,ticker
@@ -10501,6 +10579,7 @@ Walter Investment Management Corp.,,0001040719,DITECH HOLDING Corp,6162,Mortgage
 "Warner Bros. Discovery, Inc. - Series A (WBD)",WBD,0001437107,"Warner Bros. Discovery, Inc.",4841,Cable & Other Pay Television Services,historical name
 "Warner Bros. Discovery, Inc. - Series A Common Sto (WBD)",WBD,,,,,
 "Warner Bros. Discovery, Inc. - Series A Common Stock (WBD)",WBD,0001437107,"Warner Bros. Discovery, Inc.",4841,Cable & Other Pay Television Services,historical name
+Warner Music Group Corp. - Class A Common Stock (WMG),WMG,0001319161,Warner Music Group Corp.,7900,Services-Amusement & Recreation Services,ticker
 "WarnerMedia Spinco (Exchanged) Warner Bros. Discovery, Inc. - Series A Common Sto (Received) (-- WBD)",,,,,,
 Washington Federal Inc,,0000936528,WAFD INC,6021,National Commercial Banks,historical name
 Washington Prime Group Inc. (WPG),WPG,0001594686,WASHINGTON PRIME GROUP INC.,6798,Real Estate Investment Trusts,historical name
@@ -10970,7 +11049,7 @@ arthur J. gallagher & Co. (aJg),AJG,0000354190,Arthur J. Gallagher & Co.,6411,"I
 asahi Group Holdings Ltd Ordinary Shares (aSBRF),ASBRF,,,,,
 asahi Kaisai Corporation american Depositary Shares (aHKSY),AHKSY,,,,,
 ascendis Pharma a/S - american Depositary Shares (aSND),ASND,0001612042,Ascendis Pharma A/S,2834,Pharmaceutical Preparations,ticker
-ashford Hospitality Trust Inc (aHT),AHT,0001232582,ASHFORD HOSPITALITY TRUST INC,6798,Real Estate Investment Trusts,ticker
+ashford Hospitality Trust Inc (aHT),AHT,0001232582,ASHFORD HOSPITALITY TRUST INC,6798,Real Estate Investment Trusts,name
 aspen Pharmacare Holdings plc Unsponsored adR (aPNHY),APNHY,,,,,
 "aspen aerogels, Inc. (aSPN)",ASPN,0001145986,ASPEN AEROGELS INC,5030,Wholesale-Lumber & Other Construction Materials,ticker
 assa abloy aB unsponsored aDR (aSaZY),ASAZY,,,,,
@@ -11059,7 +11138,7 @@ broadcom Inc. (AVgO),AVGO,0001730168,Broadcom Inc.,3674,Semiconductors & Related
 broadcom Inc. (aVGo),AVGO,0001730168,Broadcom Inc.,3674,Semiconductors & Related Devices,ticker
 "broadridge Financial Solutions, Inc. (bR)",BR,0001383312,"BROADRIDGE FINANCIAL SOLUTIONS, INC.",7389,"Services-Business Services, NEC",ticker
 "broadridge Financial solutions, Inc. (bR)",BR,0001383312,"BROADRIDGE FINANCIAL SOLUTIONS, INC.",7389,"Services-Business Services, NEC",ticker
-brookfield Renewable Partners l.P. (bEP),BEP,0001533232,Brookfield Renewable Partners L.P.,4911,Electric Services,ticker
+brookfield Renewable Partners l.P. (bEP),BEP,0002154631,Brookfield Renewable Partners Inc.,4911,Electric Services,ticker
 "brooks Automation, Inc. (bRKS)",BRKS,0000933974,"Azenta, Inc.",3559,"Special Industry Machinery, NEC",historical name
 "burlington Stores, Inc. (buRL)",BURL,0001579298,"Burlington Stores, Inc.",5311,Retail-Department Stores,ticker
 chevron,CVX,0000093410,CHEVRON CORP,2911,Petroleum Refining,name
@@ -11236,7 +11315,7 @@ suncor Energy Inc. (su),SU,0000311337,SUNCOR ENERGY INC,2911,Petroleum Refining,
 superValu Inc. (sVU),SVU,0000095521,SUPERVALU INC,5141,"Wholesale-Groceries, General Line",historical name
 synovus Financial Corp. (sNV),SNV,0000018349,SYNOVUS FINANCIAL CORP,6021,National Commercial Banks,historical name
 "synovus Financial Corp. (sNV) * Asset class details available at the bottom of this form. For the complete list of asset type abbreviations, please visit",SNV,,,,,
-sysco Corporation (sYY),SYY,0000096021,SYSCO CORP,5140,Wholesale-Groceries & Related Products,ticker
+sysco Corporation (sYY),SYY,0002134688,Sysco Holdings Corp,5140,Wholesale-Groceries & Related Products,ticker
 "tnalght Enberprises, Inc.",,,,,,
 tw telecom inc. - Class A (TWTC),TWTC,0001057758,tw telecom inc.,4813,Telephone Communications (No Radiotelephone),historical name
 u.S. Bancorp (uSB),USB,0000036104,US BANCORP \DE\,6021,National Commercial Banks,ticker
