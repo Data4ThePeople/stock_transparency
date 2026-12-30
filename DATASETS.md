@@ -404,12 +404,21 @@ subcommittee names in each row cover the names used since 2013.
 
 ## Stock prices (Yahoo Finance)
 
-- **What:** daily closing prices for each company in the company view and
-  for SPY, a fund that tracks the S&P 500, from January 2012.
+- **What:** daily closing prices for every stock and ETF in
+  `data/company/universe.csv` and for SPY, a fund that tracks the S&P 500,
+  from January 2012 (or the first day Yahoo has, if later).
 - **Where:** Yahoo Finance's public chart service, read by
   `scripts/company/fetch_prices.py` into `data/company/prices/<TICKER>.csv`.
   Pulled December 29, 2026; the current day is dropped, since its price is
-  not final until the market closes.
+  not final until the market closes. Only the price files for Nvidia, Exxon,
+  XLE and SPY are kept in the repo; the rest (about 280 MB) are rebuilt by
+  running the script again. Yahoo's dividend-adjusted prices change after
+  each new dividend, so a later download can give slightly different daily
+  returns.
+- **Coverage:** Yahoo had no prices for 890 of the 4,229 tickers
+  (`data/company/prices/_missing.csv`), covering 4,723 trades. Most are
+  companies that were bought, merged or taken private, foreign shares sold
+  only over the counter, and tickers filers typed wrong.
 - **Fields:** `close` is adjusted for stock splits, the price a reader sees
   on a stock chart; `adj_close` is also adjusted for dividends and is used
   for daily returns.
@@ -420,11 +429,12 @@ subcommittee names in each row cover the names used since 2013.
   closing prices are set at slightly different moments. Nvidia's own prices
   have no second full source yet: Stooq and Nasdaq block scripted downloads.
   Its 17.0% drop on January 27, 2025 matches the drop given in news reports
-  of that day.
+  of that day. No other ticker's prices were checked against a second
+  source.
 
 ## Company filings (SEC 8-K)
 
-- **What:** each company's 8-K reports, which companies file within four
+- **What:** Nvidia's 8-K reports (no other company's yet), which companies file within four
   business days of events they judge important to investors: results,
   executive changes, major agreements, shareholder votes and other events.
 - **Where:** the company's SEC filing index (data.sec.gov submissions) and
@@ -507,8 +517,20 @@ subcommittee names in each row cover the names used since 2013.
    office. Average size and total value are ranges: the sum of the low ends
    and the sum of the high ends. A range with no top makes the result "or
    more."
-6. **Company view.** The page shows Nvidia, Exxon Mobil and the Energy
-   Select Sector SPDR Fund (XLE). A trade is in one of them when its asset
+6. **Company view.** The page shows every stock and ETF members traded that
+   has prices: 3,199 of them (2,209 stocks and 990 ETFs). Nvidia, Exxon Mobil
+   and the Energy Select Sector SPDR Fund (XLE) are matched by hand, and only
+   they have 8-K filings or outside events. Every other trade gets a ticker
+   from `scripts/company/universe.py`: a stock from its SEC match (as in step
+   4), and an ETF or a stock option from a ticker in parentheses at the end of
+   its name. Five-letter tickers ending in X are mutual funds and are left
+   out. An option counts only if its stock is on the list. Trades with no
+   ticker (most bonds, mutual funds and other assets) are not in the view. A
+   ticker is shown when it has at least 60 days of prices and at least one
+   member trade inside them; 140 tickers with 733 trades fail that test
+   (`output/company/skipped.csv`). 248 trades are dated before a ticker's
+   first price: they count in the tables but have no price to sit on in the
+   chart. For the three hand-matched names, a trade is in one when its asset
    name matches the name pattern in `data/company/companies.csv` (for
    Nvidia, "nvidia," "nvdia" or the ticker "NVDA"; for Exxon, "exxon" or
    "XOM"; for XLE, "XLE" or the fund's name) or, for stock, when its SEC
@@ -531,4 +553,20 @@ subcommittee names in each row cover the names used since 2013.
    multiplied by 30/365. Trades before a move are not evidence that anyone
    knew of it: amounts are ranges, a spouse or adviser may have made the
    trade, and most trades became public weeks later. The count is a pointer
-   to look closer, not a test.
+   to look closer, not a test. SPY is the market, so it has no unusual moves.
+   Other funds that track the S&P 500 (IVV, VOO) follow SPY so
+   closely that their usual gap is tiny; their unusual moves can be gaps of
+   less than 1%.
+8. **Trading before moves, all tickers** (`scripts/company/before_moves.py`,
+   not on the page). For each ticker with at least a year of prices, a
+   trading day is one member trading one way (purchase or sale) on one date;
+   exchanges are left out. The days counted run from 2014 (or a year after
+   the first price) to the last price. The share of those days that fall in
+   the 30 days before any unusual move gives the expected number of trading
+   days before moves; the result compares that with the actual number. A
+   trading day "matches" when a purchase comes before a rise or a sale before
+   a fall, judged against the first move after it. Results are in
+   `output/company/before_moves_by_ticker.csv` (one row per ticker) and
+   `before_moves_top.csv` (single moves with the most members trading in the
+   30 days before). With about 3,000 tickers tested, some will look unusual
+   by chance alone.

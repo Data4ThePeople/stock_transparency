@@ -1,0 +1,501 @@
+ticker,name,date,move_beyond_market_pct,trading_days,members,matching_direction,member_names
+MSFT,Microsoft Corporation,2025-05-01,7.0,18,14,10,"Bruce Westerman; Dan Newhouse; Gilbert Ray Cisneros, Jr.; Harriet M. Hageman; Jefferson Shreve; John Boozman; Jonathan L. Jackson; Josh Gottheimer; Julie Johnson; Katie Boyd Britt; Lucy McBath; Robert P. Bresnahan, Jr.; Tommy Tuberville; Tony Wied"
+AAPL,Apple Inc.,2025-05-02,-5.6,16,14,8,"Bruce Westerman; Dan Newhouse; Harriet M. Hageman; Jefferson Shreve; Josh Gottheimer; Julia Letlow; Julie Johnson; Katie Boyd Britt; Lucy McBath; Marjorie Taylor Greene; Robert P. Bresnahan, Jr.; Sheldon Whitehouse; Terri A. Sewell; Tommy Tuberville"
+MSFT,Microsoft Corporation,2020-03-13,4.3,21,13,13,"Bill Cassidy; David Kustoff; Donald S. Beyer, Jr.; John H. Rutherford; John R. Curtis; Josh Gottheimer; Michael T. McCaul; Mikie Sherrill; Nancy Pelosi; Ro Khanna; Roger Marshall; Shelley Moore Capito; Suzan K. DelBene"
+UNH,UnitedHealth Group Incorporated,2025-05-15,-10.8,15,11,7,"Bruce Westerman; David J. Taylor; Gilbert Ray Cisneros, Jr.; Jefferson Shreve; John Boozman; Julia Letlow; Katie Boyd Britt; Lucy McBath; Marjorie Taylor Greene; Michael T. McCaul; Val T. Hoyle"
+UNH,UnitedHealth Group Incorporated,2025-04-17,-22.5,12,11,4,"Dan Newhouse; Gilbert Ray Cisneros, Jr.; Greg Landsman; Jefferson Shreve; John Boozman; John J. McGuire III; Julie Johnson; Katie Boyd Britt; Lucy McBath; Robert P. Bresnahan, Jr.; Val T. Hoyle"
+UNH,UnitedHealth Group Incorporated,2025-05-13,-17.8,14,9,6,"Bruce Westerman; Gilbert Ray Cisneros, Jr.; Jefferson Shreve; John Boozman; Julia Letlow; Katie Boyd Britt; Lucy McBath; Michael T. McCaul; Val T. Hoyle"
+NVDA,Nvidia,2025-01-27,-13.3,13,9,6,Ashley Moody; James Comer; John Boozman; Josh Gottheimer; Lucy McBath; Marjorie Taylor Greene; Nancy Pelosi; Sheldon Whitehouse; Val T. Hoyle
+MSFT,Microsoft Corporation,2025-01-30,-6.8,12,9,9,"Gilbert Ray Cisneros, Jr.; James Comer; Josh Gottheimer; Lucy McBath; Michael T. McCaul; Robert P. Bresnahan, Jr.; Shelley Moore Capito; Tommy Tuberville; Val T. Hoyle"
+MSFT,Microsoft Corporation,2025-01-22,3.5,11,9,3,"James Comer; Josh Gottheimer; Lucy McBath; Marjorie Taylor Greene; Michael T. McCaul; Robert P. Bresnahan, Jr.; Shelley Moore Capito; Tommy Tuberville; Val T. Hoyle"
+GOOGL,Alphabet Inc. - Class A,2025-05-07,-7.7,10,9,9,"Bruce Westerman; Dan Newhouse; Jonathan L. Jackson; Lucy McBath; Michael T. McCaul; Robert P. Bresnahan, Jr.; Shelley Moore Capito; Tommy Tuberville; Val T. Hoyle"
+META,"Meta Platforms, Inc. - Class A",2025-07-31,11.7,11,8,8,"Angus S. King, Jr.; Cleo Fields; Julia Letlow; Lisa C. McClain; Lucy McBath; Michael T. McCaul; Ritchie Torres; Shelley Moore Capito"
+LLY,Eli Lilly and Company,2025-05-01,-12.2,9,8,6,"Bruce Westerman; Dan Newhouse; Harriet M. Hageman; Jonathan L. Jackson; Josh Gottheimer; Julie Johnson; Robert P. Bresnahan, Jr.; Tommy Tuberville"
+VOO,Vanguard S&P 500 ETF,2025-04-07,-0.2,8,8,3,John Kennedy; Kathy Castor; Madeleine Dean; Max L. Miller; Ron Wyden; Scott H. Peters; Shri Thanedar; Teresa Leger Fernandez
+VOO,Vanguard S&P 500 ETF,2025-04-09,-1.2,8,8,3,John Kennedy; Kathy Castor; Madeleine Dean; Max L. Miller; Ron Wyden; Scott H. Peters; Shri Thanedar; Teresa Leger Fernandez
+VOO,Vanguard S&P 500 ETF,2025-04-10,0.8,8,8,5,John Kennedy; Kathy Castor; Madeleine Dean; Max L. Miller; Ron Wyden; Scott H. Peters; Shri Thanedar; Teresa Leger Fernandez
+JNJ,Johnson & Johnson,2025-04-01,-7.6,8,8,4,"Bruce Westerman; George Whitesides; Gilbert Ray Cisneros, Jr.; Jefferson Shreve; Josh Gottheimer; Lloyd Doggett; Lucy McBath; Sheri Biggs"
+UNH,UnitedHealth Group Incorporated,2025-08-15,12.3,12,7,6,"Gilbert Ray Cisneros, Jr.; Julie Johnson; Lisa C. McClain; Lucy McBath; Marjorie Taylor Greene; Markwayne Mullin; Tim Moore"
+TXN,Texas Instruments Incorporated,2025-04-11,-8.2,11,7,5,"George Whitesides; Jared Moskowitz; Jefferson Shreve; Josh Gottheimer; Markwayne Mullin; Robert P. Bresnahan, Jr.; Sheri Biggs"
+VOO,Vanguard S&P 500 ETF,2025-04-03,0.1,10,7,4,John Kennedy; Kathy Castor; Madeleine Dean; Ron Wyden; Scott H. Peters; Shri Thanedar; Teresa Leger Fernandez
+MSFT,Microsoft Corporation,2025-07-31,4.3,9,7,6,"Angus S. King, Jr.; Cleo Fields; Julie Johnson; Lisa C. McClain; Michael T. McCaul; Ritchie Torres; Shelley Moore Capito"
+AAPL,Apple Inc.,2019-01-03,-7.0,9,7,4,Bill Cassidy; Jerry Moran; Josh Gottheimer; Ro Khanna; Robert J. Wittman; Sheldon Whitehouse; Thomas R. Suozzi
+AMZN,"Amazon.com, Inc.",2020-03-18,5.4,8,7,7,"Dan Crenshaw; David Kustoff; Donald S. Beyer, Jr.; John R. Curtis; Josh Gottheimer; Mikie Sherrill; Ro Khanna"
+NVDA,Nvidia,2026-11-09,-8.7,8,7,5,"Daniel Meuser; Gilbert Ray Cisneros, Jr.; Harriet M. Hageman; Jonathan L. Jackson; Maria Elvira Salazar; Michael A. Rulli; Rand Paul"
+AMZN,"Amazon.com, Inc.",2020-03-16,4.2,7,7,6,"Dan Crenshaw; David Kustoff; Donald S. Beyer, Jr.; John R. Curtis; Josh Gottheimer; Mikie Sherrill; Ro Khanna"
+MSFT,Microsoft Corporation,2026-06-26,6.5,7,7,2,"Cleo Fields; Gilbert Ray Cisneros, Jr.; Jared Moskowitz; Matt Van Epps; Michael A. Rulli; Michael T. McCaul; Thomas H. Kean, Jr."
+PEP,"Pepsico, Inc.",2025-04-24,-5.1,7,7,3,"Bruce Westerman; Dan Newhouse; Harriet M. Hageman; Jared Moskowitz; Jefferson Shreve; Julie Johnson; Robert P. Bresnahan, Jr."
+ANET,"Arista Networks, Inc.",2025-04-09,-13.3,7,7,4,"Byron Donalds; Greg Landsman; Jefferson Shreve; Julie Johnson; Lisa C. McClain; Lucy McBath; Robert P. Bresnahan, Jr."
+PYPL,"PayPal Holdings, Inc.",2021-11-09,-9.8,11,6,10,John W. Hickenlooper; Josh Gottheimer; Kim Schrier; Pat Fallon; Rick W. Allen; Thomas R. Suozzi
+GOOGL,Alphabet Inc. - Class A,2025-02-05,-7.8,8,6,2,Harriet M. Hageman; Lucy McBath; Michael T. McCaul; Nancy Pelosi; Rick Larsen; Val T. Hoyle
+AMZN,"Amazon.com, Inc.",2025-08-01,-6.1,8,6,3,Cleo Fields; Lisa C. McClain; Lucy McBath; Michael A. Rulli; Michael T. McCaul; Val T. Hoyle
+NVDA,Nvidia,2026-11-23,22.6,8,6,4,Daniel Meuser; John J. McGuire III; Jonathan L. Jackson; Maria Elvira Salazar; Michael A. Rulli; Rand Paul
+INTU,Intuit Inc.,2025-02-26,12.7,8,6,1,"Jefferson Shreve; Julie Johnson; Lisa C. McClain; Lucy McBath; Robert P. Bresnahan, Jr.; Val T. Hoyle"
+VOO,Vanguard S&P 500 ETF,2024-12-23,0.1,7,6,5,Joe Courtney; Kathy Castor; Maria Elvira Salazar; Morgan McGarvey; Ron Wyden; Stephanie I. Bice
+HON,Honeywell International Inc.,2025-04-29,4.9,7,6,1,"Dan Newhouse; Jared Moskowitz; Jefferson Shreve; Julie Johnson; Robert P. Bresnahan, Jr.; Sheldon Whitehouse"
+NOW,"ServiceNow, Inc.",2025-04-24,12.7,6,6,2,Bruce Westerman; Dan Newhouse; Dwight Evans; Jefferson Shreve; Lucy McBath; Val T. Hoyle
+JNJ,Johnson & Johnson,2025-04-04,-5.4,6,6,4,"George Whitesides; Gilbert Ray Cisneros, Jr.; Jefferson Shreve; Josh Gottheimer; Julie Johnson; Sheri Biggs"
+BRK-B,Berkshire Hathaway Inc. New,2020-03-26,-3.9,6,6,4,"Dwight Evans; Gilbert Ray Cisneros, Jr.; Jerry Moran; Kathy Castor; Michael T. McCaul; Zoe Lofgren"
+AMZN,"Amazon.com, Inc.",2020-01-31,9.7,8,5,6,"Donald S. Beyer, Jr.; Michael T. McCaul; Mikie Sherrill; Nancy Pelosi; Ro Khanna"
+AMZN,"Amazon.com, Inc.",2025-10-31,9.2,8,5,5,"Gilbert Ray Cisneros, Jr.; Julia Letlow; Lisa C. McClain; Marjorie Taylor Greene; Michael T. McCaul"
+AAPL,Apple Inc.,2020-07-31,9.4,8,5,4,"Adam B. Schiff; Donald S. Beyer, Jr.; Josh Gottheimer; Lloyd Smucker; Ron Wyden"
+T,AT&T Inc.,2020-03-19,-5.5,7,5,5,"Bill Cassidy; Dwight Evans; Gilbert Ray Cisneros, Jr.; Michael Guest; Ro Khanna"
+T,AT&T Inc.,2020-03-20,-5.2,7,5,5,"Bill Cassidy; Dwight Evans; Gilbert Ray Cisneros, Jr.; Michael Guest; Ro Khanna"
+JNJ,Johnson & Johnson,2025-01-27,4.1,7,5,4,"Gilbert Ray Cisneros, Jr.; Josh Gottheimer; Kevin Hern; Lucy McBath; Marjorie Taylor Greene"
+MSFT,Microsoft Corporation,2024-10-31,-3.8,7,5,3,Josh Gottheimer; Julia Letlow; Marjorie Taylor Greene; Tommy Tuberville; Val T. Hoyle
+V,Visa Inc.,2025-04-04,-4.4,6,5,4,Bruce Westerman; George Whitesides; Greg Landsman; Josh Gottheimer; Michael T. McCaul
+IWM,iShares Russell 2000 ETF,2025-04-09,-3.3,6,5,2,Josh Gottheimer; Neal P. Dunn; Peter Welch; Scott H. Peters; Ted Budd
+IVV,iShares Core S&P 500 ETF,2024-12-23,0.1,6,5,6,Adam B. Schiff; John Kennedy; John R. Curtis; Josh Gottheimer; Lisa C. McClain
+AMZN,"Amazon.com, Inc.",2020-03-23,5.0,6,5,6,Dan Crenshaw; David Kustoff; John R. Curtis; Josh Gottheimer; Ro Khanna
+AMZN,"Amazon.com, Inc.",2020-03-24,-5.0,6,5,0,Dan Crenshaw; David Kustoff; John R. Curtis; Josh Gottheimer; Ro Khanna
+AMZN,"Amazon.com, Inc.",2024-11-01,5.6,6,5,4,Dwight Evans; Greg Landsman; Julia Letlow; Val T. Hoyle; William R. Keating
+GOOG,Alphabet Inc. - Class C Capital Stock,2025-05-07,-7.9,6,5,3,"Josh Gottheimer; Julie Johnson; Katie Boyd Britt; Marjorie Taylor Greene; Robert P. Bresnahan, Jr."
+IWF,iShares Russell 1000 Growth ETF,2025-04-09,-1.7,6,5,1,Josh Gottheimer; Mike Haridopolos; Scott H. Peters; Thom Tillis; Tim Kaine
+AAPL,Apple Inc.,2018-11-02,-6.0,6,5,3,Christopher A. Coons; Gary J. Palmer; Pete Sessions; Ro Khanna; Thomas R. Suozzi
+AAPL,Apple Inc.,2020-04-17,-4.7,6,5,1,James Comer; John R. Curtis; Josh Gottheimer; Katherine M. Clark; Zoe Lofgren
+VEA,Vanguard FTSE Developed Markets ETF,2025-04-04,-2.5,5,5,0,Julie Johnson; Mark R. Warner; Mike Carey; Scott H. Peters; Virginia Foxx
+AVGO,Broadcom Inc.,2025-01-27,-13.9,5,5,3,James Comer; Julie Johnson; Lisa C. McClain; Lucy McBath; Ritchie Torres
+IEFA,iShares Core MSCI EAFE ETF,2020-03-25,2.4,5,5,3,"Gilbert Ray Cisneros, Jr.; Josh Harder; Josh Hawley; Michael R. Turner; Mikie Sherrill"
+AMZN,"Amazon.com, Inc.",2020-04-13,6.8,5,5,4,"Gilbert Ray Cisneros, Jr.; John R. Curtis; Josh Gottheimer; Kevin Hern; Ron Wyden"
+MRK,"Merck & Company, Inc.",2025-02-04,-9.1,5,5,4,"Byron Donalds; Gilbert Ray Cisneros, Jr.; Jared Moskowitz; Josh Gottheimer; Julie Johnson"
+DIS,Walt Disney Company,2025-04-03,-6.1,5,5,5,George Whitesides; Greg Landsman; Jefferson Shreve; Julie Johnson; Lucy McBath
+WMT,Walmart Inc.,2020-03-12,-3.9,5,5,3,Bill Cassidy; Mikie Sherrill; Rick W. Allen; Ro Khanna; Thomas R. Suozzi
+NVDA,Nvidia,2026-04-30,-6.5,5,5,3,"Daniel Meuser; Gilbert Ray Cisneros, Jr.; Harriet M. Hageman; John J. McGuire III; Lizzie Fletcher"
+HD,"Home Depot, Inc.",2025-11-18,-5.4,5,5,2,David J. Taylor; Julie Johnson; Kevin Hern; Marjorie Taylor Greene; Richard McCormick
+AAPL,Apple Inc.,2019-05-01,6.0,5,5,0,"Gilbert Ray Cisneros, Jr.; Josh Gottheimer; Lloyd Smucker; Ro Khanna; Robert J. Wittman"
+SYY,Sysco Corporation,2020-03-30,-12.0,5,5,3,"Gilbert Ray Cisneros, Jr.; Joe Courtney; John R. Curtis; Michael T. McCaul; Zoe Lofgren"
+LLY,Eli Lilly and Company,2025-04-17,14.2,5,5,0,"Dan Newhouse; Josh Gottheimer; Julie Johnson; Robert P. Bresnahan, Jr.; Tommy Tuberville"
+VWO,Vanguard FTSE Emerging Markets ETF,2022-03-16,6.4,7,4,7,Josh Harder; Mark R. Warner; Markwayne Mullin; Mike Rounds
+VEA,Vanguard FTSE Developed Markets ETF,2020-03-20,3.0,6,4,2,"Bradley Scott Schneider; Frank Pallone, Jr.; Josh Harder; Lizzie Fletcher"
+VEA,Vanguard FTSE Developed Markets ETF,2020-03-25,2.3,6,4,2,"Bradley Scott Schneider; Frank Pallone, Jr.; Josh Harder; Lizzie Fletcher"
+IJH,iShares Core S&P Mid-Cap ETF,2020-03-19,4.0,6,4,1,"Bradley Scott Schneider; Frank Pallone, Jr.; Lisa Blunt Rochester; Peter Welch"
+AMZN,"Amazon.com, Inc.",2018-10-26,-5.6,6,4,1,Nancy Pelosi; Pete Sessions; Ro Khanna; Susan M. Collins
+AMZN,"Amazon.com, Inc.",2018-10-29,-5.7,6,4,1,Nancy Pelosi; Pete Sessions; Ro Khanna; Susan M. Collins
+WMT,Walmart Inc.,2025-11-20,7.4,6,4,3,"Gilbert Ray Cisneros, Jr.; Julie Johnson; Lisa C. McClain; Richard McCormick"
+ITOT,iShares Core S&P Total U.S. Stock Market ETF,2025-04-09,-1.1,6,4,0,"Frank Pallone, Jr.; Jonathan L. Jackson; Julie Johnson; Shri Thanedar"
+ITOT,iShares Core S&P Total U.S. Stock Market ETF,2025-04-10,0.7,6,4,6,"Frank Pallone, Jr.; Jonathan L. Jackson; Julie Johnson; Shri Thanedar"
+GOOG,Alphabet Inc. - Class C Capital Stock,2020-04-29,6.2,6,4,4,"Daniel Meuser; Donald S. Beyer, Jr.; Josh Gottheimer; Ron Wyden"
+NVDA,Nvidia,2023-05-25,22.4,6,4,3,Dan Newhouse; Daniel Meuser; John R. Curtis; Josh Gottheimer
+MSFT,Microsoft Corporation,2020-08-03,4.7,6,4,4,"Donald S. Beyer, Jr.; Kevin Hern; Ron Wyden; Suzan K. DelBene"
+PNC,"PNC Financial Services Group, Inc.",2023-03-13,-5.0,6,4,4,Jared Moskowitz; Lois Frankel; Scott Franklin; William R. Keating
+VIG,Vanguard Div Appreciation ETF,2025-04-04,-1.6,6,4,3,David McCormick; Janelle S. Bynum; Josh Gottheimer; Kathy Castor
+AAPL,Apple Inc.,2024-06-11,7.1,6,4,5,Ed Case; Greg Landsman; Marjorie Taylor Greene; Michael T. McCaul
+V,Visa Inc.,2020-04-06,4.0,5,4,4,"Daniel Meuser; Gilbert Ray Cisneros, Jr.; John R. Curtis; Zoe Lofgren"
+VEA,Vanguard FTSE Developed Markets ETF,2022-02-24,-2.4,5,4,1,Lizzie Fletcher; Markwayne Mullin; Scott H. Peters; Sheldon Whitehouse
+QCOM,QUALCOMM Incorporated,2025-05-01,-10.0,5,4,2,"Jared Moskowitz; Jefferson Shreve; Marjorie Taylor Greene; Robert P. Bresnahan, Jr."
+WAB,Westinghouse Air Brake Technologies Corporation,2025-02-12,-8.8,5,4,2,"Gilbert Ray Cisneros, Jr.; Lucy McBath; Markwayne Mullin; Robert P. Bresnahan, Jr."
+GOOGL,Alphabet Inc. - Class A,2020-10-30,4.8,5,4,1,Dwight Evans; John R. Curtis; Katherine M. Clark; Michael T. McCaul
+IJH,iShares Core S&P Mid-Cap ETF,2020-03-18,-4.8,5,4,4,"Bradley Scott Schneider; Frank Pallone, Jr.; Lisa Blunt Rochester; Peter Welch"
+IVV,iShares Core S&P 500 ETF,2025-04-10,0.7,5,4,2,John Kennedy; Josh Gottheimer; Lizzie Fletcher; Susie Lee
+XLV,SPDR Select Sector Fund - Health Care,2025-01-27,2.9,5,4,3,Jack Reed; Lizzie Fletcher; Michael R. Turner; Mike Haridopolos
+AMZN,"Amazon.com, Inc.",2020-05-01,-5.9,5,4,2,"Donald S. Beyer, Jr.; Gilbert Ray Cisneros, Jr.; Michael T. McCaul; Ron Wyden"
+VTEB,Vanguard Tax-Exempt Bond ETF,2025-04-08,-1.3,5,4,0,Julie Johnson; Kathy Castor; Margaret Wood Hassan; Marilyn Strickland
+JPM,JP Morgan Chase & Co.,2020-04-09,7.0,5,4,4,John R. Curtis; Josh Gottheimer; Thomas R. Suozzi; Zoe Lofgren
+GOOG,Alphabet Inc. - Class C Capital Stock,2023-10-25,-7.5,5,4,3,Byron Donalds; Greg Stanton; Josh Gottheimer; Robert J. Wittman
+GOOG,Alphabet Inc. - Class C Capital Stock,2025-02-05,-7.5,5,4,4,"Emily Randall; Josh Gottheimer; Marjorie Taylor Greene; Robert P. Bresnahan, Jr."
+RTX,RTX Corporation,2025-04-22,-11.3,5,4,4,Bruce Westerman; Dan Newhouse; George Whitesides; Julie Johnson
+MSFT,Microsoft Corporation,2023-04-26,7.8,5,4,3,Daniel S. Goldman; Deborah K. Ross; Josh Gottheimer; Tommy Tuberville
+UNH,UnitedHealth Group Incorporated,2023-07-14,7.3,5,4,2,Daniel S. Goldman; John R. Curtis; Kevin Hern; Michael T. McCaul
+IWF,iShares Russell 1000 Growth ETF,2025-04-04,1.7,5,4,4,Josh Gottheimer; Mike Haridopolos; Scott H. Peters; Tim Kaine
+PEP,"Pepsico, Inc.",2023-10-05,-5.2,5,4,2,Greg Stanton; Lois Frankel; Markwayne Mullin; Scott Franklin
+NEE,"NextEra Energy, Inc.",2020-02-27,-4.3,5,4,2,"Donald S. Beyer, Jr.; Joe Courtney; Mikie Sherrill; Ro Khanna"
+NEE,"NextEra Energy, Inc.",2023-09-27,-8.1,5,4,3,Greg Stanton; Jonathan L. Jackson; Kevin Hern; Scott Franklin
+CVS,CVS Health Corporation,2019-02-20,-8.3,4,4,1,Bill Cassidy; Jack Reed; Ro Khanna; Robert J. Wittman
+CVS,CVS Health Corporation,2025-02-12,15.2,4,4,2,"Gilbert Ray Cisneros, Jr.; J. French Hill; Julie Johnson; Michael T. McCaul"
+SBUX,Starbucks Corporation,2020-03-11,-4.5,4,4,1,David Kustoff; Mikie Sherrill; Rick W. Allen; Ro Khanna
+SBUX,Starbucks Corporation,2020-03-19,8.8,4,4,2,David Kustoff; Josh Gottheimer; Mikie Sherrill; Rick W. Allen
+STT,State Street Corporation,2018-07-20,-7.2,4,4,0,Gary J. Palmer; Lois Frankel; Peter Welch; Ro Khanna
+DIA,SPDR Dow Jones Industrial Average ETF,2025-01-27,1.7,4,4,2,Darrell Issa; Joni Ernst; Mike Haridopolos; Ralph Norman
+CVX,Chevron Corporation,2020-04-02,8.1,4,4,2,Carol D. Miller; John R. Curtis; Roger Marshall; Steve Cohen
+ABBV,AbbVie Inc.,2018-03-22,-9.9,4,4,1,Adam B. Schiff; Debbie Dingell; John Boozman; Ro Khanna
+IEFA,iShares Core MSCI EAFE ETF,2020-03-20,2.9,4,4,2,"Gilbert Ray Cisneros, Jr.; Josh Harder; Josh Hawley; Mikie Sherrill"
+ADBE,Adobe Inc.,2025-03-13,-12.3,4,4,1,"Bruce Westerman; Jefferson Shreve; Marjorie Taylor Greene; Robert P. Bresnahan, Jr."
+TXN,Texas Instruments Incorporated,2019-10-23,-7.9,4,4,1,Jerry Moran; Josh Gottheimer; Kevin Hern; Mikie Sherrill
+IJH,iShares Core S&P Mid-Cap ETF,2020-03-16,-3.0,4,4,3,"Bradley Scott Schneider; Frank Pallone, Jr.; Lisa Blunt Rochester; Peter Welch"
+CI,Cigna Corporation,2025-01-30,-6.8,4,4,2,"Gilbert Ray Cisneros, Jr.; Julie Johnson; Lucy McBath; Robert P. Bresnahan, Jr."
+AMZN,"Amazon.com, Inc.",2026-02-06,-8.1,4,4,0,"David J. Taylor; Gilbert Ray Cisneros, Jr.; Jonathan L. Jackson; Nancy Pelosi"
+MDT,Medtronic plc. Ordinary Shares,2020-03-19,6.1,4,4,1,"Bill Cassidy; Gilbert Ray Cisneros, Jr.; Mikie Sherrill; Peter Welch"
+IJR,iShares Core S&P Small-Cap ETF,2023-06-02,2.7,4,4,2,Katie Boyd Britt; Robert J. Wittman; Susie Lee; Zoe Lofgren
+IJR,iShares Core S&P Small-Cap ETF,2023-06-06,2.7,4,4,2,Katie Boyd Britt; Robert J. Wittman; Susie Lee; Zoe Lofgren
+IJR,iShares Core S&P Small-Cap ETF,2023-06-07,2.9,4,4,2,Katie Boyd Britt; Robert J. Wittman; Susie Lee; Zoe Lofgren
+IEMG,iShares Core MSCI Emerging Markets ETF,2024-09-24,3.0,4,4,2,Jared Moskowitz; Lisa Blunt Rochester; Michael R. Turner; Neal P. Dunn
+IEMG,iShares Core MSCI Emerging Markets ETF,2024-09-26,3.1,4,4,2,Jared Moskowitz; Lisa Blunt Rochester; Michael R. Turner; Neal P. Dunn
+DAL,"Delta Air Lines, Inc.",2020-03-24,10.9,4,4,3,"Gilbert Ray Cisneros, Jr.; Michael T. McCaul; Ro Khanna; Thomas R. Suozzi"
+DAL,"Delta Air Lines, Inc.",2020-03-25,13.9,4,4,3,"Gilbert Ray Cisneros, Jr.; Michael T. McCaul; Ro Khanna; Thomas R. Suozzi"
+ORCL,Oracle Corporation,2020-03-20,6.2,4,4,1,"Gilbert Ray Cisneros, Jr.; Michael T. McCaul; Mikie Sherrill; Ro Khanna"
+JNJ,Johnson & Johnson,2023-04-05,4.6,4,4,4,Daniel S. Goldman; Kevin Hern; Lloyd Doggett; Richard McCormick
+META,"Meta Platforms, Inc. - Class A",2026-07-01,9.2,4,4,2,Dan Crenshaw; Jared Moskowitz; John J. McGuire III; Matt Van Epps
+REGN,"Regeneron Pharmaceuticals, Inc.",2025-04-29,-7.1,4,4,4,"Byron Donalds; Jefferson Shreve; Julie Johnson; Robert P. Bresnahan, Jr."
+WMT,Walmart Inc.,2020-03-09,5.0,4,4,2,Mikie Sherrill; Rick W. Allen; Ro Khanna; Thomas R. Suozzi
+WMT,Walmart Inc.,2020-03-13,4.2,4,4,1,Bill Cassidy; Mikie Sherrill; Rick W. Allen; Thomas R. Suozzi
+WMT,Walmart Inc.,2020-03-17,8.0,4,4,1,Bill Cassidy; Mikie Sherrill; Rick W. Allen; Thomas R. Suozzi
+WMT,Walmart Inc.,2020-03-18,6.5,4,4,1,Bill Cassidy; Mikie Sherrill; Rick W. Allen; Thomas R. Suozzi
+JPM,JP Morgan Chase & Co.,2020-04-14,-6.7,4,4,1,John R. Curtis; Josh Gottheimer; Thomas R. Suozzi; Zoe Lofgren
+ABT,Abbott Laboratories,2020-03-19,-6.2,4,4,2,"Gilbert Ray Cisneros, Jr.; Josh Gottheimer; Mikie Sherrill; Shelley Moore Capito"
+ABT,Abbott Laboratories,2020-03-20,-5.1,4,4,2,"Gilbert Ray Cisneros, Jr.; Josh Gottheimer; Mikie Sherrill; Shelley Moore Capito"
+NVDA,Nvidia,2024-02-22,12.1,4,4,2,Daniel Meuser; John James; Josh Gottheimer; Michael Guest
+NVDA,Nvidia,2026-08-27,7.5,4,4,1,"Cory A. Booker; Gilbert Ray Cisneros, Jr.; John J. McGuire III; Sheldon Whitehouse"
+MSFT,Microsoft Corporation,2026-07-30,14.4,4,4,2,"David J. Taylor; Gilbert Ray Cisneros, Jr.; Harriet M. Hageman; Shelley Moore Capito"
+VZ,Verizon Communications Inc.,2022-01-26,-3.5,4,4,2,Josh Gottheimer; Pat Fallon; Shelley Moore Capito; Tommy Tuberville
+FCX,"Freeport-McMoRan, Inc.",2025-03-05,8.1,4,4,2,"Bruce Westerman; Julie Johnson; Lucy McBath; Robert P. Bresnahan, Jr."
+INTC,Intel Corporation,2024-01-26,-11.8,4,4,3,Jonathan L. Jackson; Michael T. McCaul; Richard Blumenthal; Tommy Tuberville
+AAPL,Apple Inc.,2021-11-30,5.9,4,4,1,Kim Schrier; Mike Bost; Thomas R. Suozzi; Tommy Tuberville
+AAPL,Apple Inc.,2024-03-21,-4.4,4,4,3,Jonathan L. Jackson; Josh Gottheimer; Pete Sessions; Tommy Tuberville
+AAPL,Apple Inc.,2026-06-25,-6.3,4,4,3,"Dan Crenshaw; Gilbert Ray Cisneros, Jr.; Matt Van Epps; Sheldon Whitehouse"
+PEP,"Pepsico, Inc.",2020-03-20,-7.4,4,4,2,"Gilbert Ray Cisneros, Jr.; Joe Courtney; Mikie Sherrill; Ro Khanna"
+NEE,"NextEra Energy, Inc.",2020-03-02,5.1,4,4,2,"Donald S. Beyer, Jr.; Joe Courtney; Mikie Sherrill; Ro Khanna"
+NEE,"NextEra Energy, Inc.",2020-03-04,5.0,4,4,2,"Donald S. Beyer, Jr.; Joe Courtney; Mikie Sherrill; Ro Khanna"
+NEE,"NextEra Energy, Inc.",2020-03-10,-4.6,4,4,2,"Donald S. Beyer, Jr.; Joe Courtney; Mikie Sherrill; Ro Khanna"
+NEE,"NextEra Energy, Inc.",2023-10-02,-8.8,4,4,2,Greg Stanton; Jonathan L. Jackson; Kevin Hern; Scott Franklin
+XOM,Exxon Mobil,2020-03-13,-6.7,4,4,1,Austin Scott; Dwight Evans; Jerry Moran; Mikie Sherrill
+XOM,Exxon Mobil,2020-03-18,-4.8,4,4,1,Austin Scott; Dwight Evans; Jerry Moran; Mikie Sherrill
+XOM,Exxon Mobil,2020-04-02,5.5,4,4,2,Austin Scott; Daniel Meuser; Jerry Moran; Steve Cohen
+SPGI,S&P Global Inc.,2026-07-01,7.9,7,3,5,"Jared Moskowitz; Michael T. McCaul; Thomas H. Kean, Jr."
+IVW,iShares S&P 500 Growth ETF,2025-04-09,-2.1,7,3,6,Joe Courtney; John Boozman; Joni Ernst
+IVW,iShares S&P 500 Growth ETF,2025-04-04,1.5,6,3,1,Joe Courtney; John Boozman; Joni Ernst
+PFE,"Pfizer, Inc.",2020-03-19,-6.1,6,3,2,Dwight Evans; Mikie Sherrill; Ro Khanna
+AMZN,"Amazon.com, Inc.",2020-07-20,7.3,6,3,4,"Donald S. Beyer, Jr.; Ron Wyden; William R. Timmons IV"
+IDXX,"IDEXX Laboratories, Inc.",2025-05-01,8.4,6,3,5,"April McClain Delaney; Jefferson Shreve; Robert P. Bresnahan, Jr."
+MRK,"Merck & Company, Inc.",2017-10-27,-6.6,6,3,1,Ro Khanna; Shelley Moore Capito; Virginia Foxx
+INTU,Intuit Inc.,2020-03-24,10.2,6,3,4,"Gilbert Ray Cisneros, Jr.; Michael T. McCaul; Rick W. Allen"
+CVX,Chevron Corporation,2014-01-31,-3.6,5,3,4,"Robert C. ""Bobby"" Scott; Roger Williams; Susan M. Collins"
+CVX,Chevron Corporation,2026-04-08,-5.5,5,3,5,Alan Armstrong; David J. Taylor; Michael T. McCaul
+ADBE,Adobe Inc.,2024-03-15,-12.6,5,3,5,Josh Gottheimer; Michael T. McCaul; Tommy Tuberville
+T,AT&T Inc.,2018-04-26,-6.7,5,3,3,Ro Khanna; Shelley Moore Capito; Thomas R. Suozzi
+GM,general Motors Company,2018-10-31,8.2,5,3,2,Gary J. Palmer; Ro Khanna; Thomas R. Suozzi
+MRK,"Merck & Company, Inc.",2017-10-30,-5.8,5,3,1,Ro Khanna; Shelley Moore Capito; Virginia Foxx
+DIS,Walt Disney Company,2020-03-19,6.7,5,3,4,"Donald S. Beyer, Jr.; Gilbert Ray Cisneros, Jr.; Roger Marshall"
+VGT,Vanguard Information Tech ETF,2016-02-05,-1.7,5,3,0,"Frank Pallone, Jr.; Michael R. Turner; Mike Rounds"
+NVDA,Nvidia,2019-01-28,-12.3,5,3,0,Mikie Sherrill; Ro Khanna; Thomas R. Suozzi
+MSFT,Microsoft Corporation,2022-10-26,-6.8,5,3,3,Josh Gottheimer; Shelley Moore Capito; Tommy Tuberville
+UNH,UnitedHealth Group Incorporated,2024-04-16,5.3,5,3,3,Kevin Hern; Michael T. McCaul; Mike Kelly
+VZ,Verizon Communications Inc.,2017-07-27,7.8,5,3,5,John H. Rutherford; Pete Sessions; Ro Khanna
+NFLX,"Netflix, Inc.",2024-04-19,-8.2,5,3,4,Dan Newhouse; Michael T. McCaul; Tommy Tuberville
+OKE,"ONEOK, Inc.",2020-03-10,-9.0,5,3,3,Kevin Hern; Ro Khanna; Susie Lee
+DIA,SPDR Dow Jones Industrial Average ETF,2023-02-02,-1.3,4,3,0,Kathy Castor; Mark Alford; Ralph Norman
+DHR,Danaher Corporation,2025-09-30,6.4,4,3,3,"Lisa C. McClain; Michael T. McCaul; Thomas H. Kean, Jr."
+DHR,Danaher Corporation,2025-10-01,7.2,4,3,3,"Lisa C. McClain; Michael T. McCaul; Thomas H. Kean, Jr."
+CMCSA,Comcast Corporation - Class A,2020-03-24,-7.1,4,3,1,"Gilbert Ray Cisneros, Jr.; Michael T. McCaul; Zoe Lofgren"
+CVX,Chevron Corporation,2022-03-15,-6.2,4,3,2,John H. Rutherford; Marjorie Taylor Greene; Michael T. McCaul
+ABBV,AbbVie Inc.,2025-04-04,-6.9,4,3,1,Dwight Evans; Josh Gottheimer; Marjorie Taylor Greene
+IEFA,iShares Core MSCI EAFE ETF,2025-04-04,-2.9,4,3,1,Andrea Salinas; Lisa C. McClain; Sheldon Whitehouse
+GOOGL,Alphabet Inc. - Class A,2023-10-25,-7.5,4,3,1,Greg Landsman; Greg Stanton; Markwayne Mullin
+TXN,Texas Instruments Incorporated,2023-07-26,-5.4,4,3,2,Jared Moskowitz; Josh Gottheimer; Tommy Tuberville
+T,AT&T Inc.,2018-06-13,-5.9,4,3,2,Gary J. Palmer; John Hoeven; Ro Khanna
+IVV,iShares Core S&P 500 ETF,2025-04-03,0.1,4,3,2,John Kennedy; Josh Gottheimer; Susie Lee
+IVV,iShares Core S&P 500 ETF,2025-04-04,-0.2,4,3,2,John Kennedy; Josh Gottheimer; Susie Lee
+IVV,iShares Core S&P 500 ETF,2025-04-09,-1.0,4,3,2,John Kennedy; Josh Gottheimer; Susie Lee
+MPC,Marathon Petroleum Corporation,2018-10-19,-6.3,4,3,2,Gary J. Palmer; Pete Sessions; Ro Khanna
+LOW,"Lowe's Companies, Inc.",2018-05-23,10.1,4,3,1,Bill Cassidy; Gary J. Palmer; Shelley Moore Capito
+VTEB,Vanguard Tax-Exempt Bond ETF,2025-04-07,-2.0,4,3,0,Kathy Castor; Margaret Wood Hassan; Marilyn Strickland
+TMO,Thermo Fisher Scientific Inc,2025-07-23,8.6,4,3,3,"Angus S. King, Jr.; Lisa C. McClain; Lucy McBath"
+DAL,"Delta Air Lines, Inc.",2020-03-12,-11.1,4,3,0,Michael T. McCaul; Ro Khanna; Thomas R. Suozzi
+DAL,"Delta Air Lines, Inc.",2020-03-16,7.9,4,3,4,Michael T. McCaul; Ro Khanna; Thomas R. Suozzi
+DAL,"Delta Air Lines, Inc.",2020-03-17,-17.7,4,3,0,Michael T. McCaul; Ro Khanna; Thomas R. Suozzi
+DAL,"Delta Air Lines, Inc.",2020-03-18,-20.6,4,3,0,Michael T. McCaul; Ro Khanna; Thomas R. Suozzi
+JNJ,Johnson & Johnson,2025-07-16,6.2,4,3,1,Lisa C. McClain; Lucy McBath; Scott Franklin
+META,"Meta Platforms, Inc. - Class A",2025-10-30,-9.8,4,3,3,"Gilbert Ray Cisneros, Jr.; Lisa C. McClain; Michael T. McCaul"
+DIS,Walt Disney Company,2020-03-17,-7.1,4,3,0,"Donald S. Beyer, Jr.; Gilbert Ray Cisneros, Jr.; Roger Marshall"
+TJX,"TJX Companies, Inc.",2020-05-21,7.6,4,3,1,"Donald S. Beyer, Jr.; Gilbert Ray Cisneros, Jr.; Susie Lee"
+ABT,Abbott Laboratories,2023-10-11,-5.3,4,3,0,Greg Stanton; John R. Curtis; Markwayne Mullin
+NXPI,NXP Semiconductors N.V.,2026-01-06,8.9,4,3,1,Dan Newhouse; Julie Johnson; Lucy McBath
+HON,Honeywell International Inc.,2020-03-02,-3.4,4,3,2,Lois Frankel; Mikie Sherrill; Ro Khanna
+NVDA,Nvidia,2021-11-04,11.2,4,3,3,Dan Newhouse; John W. Hickenlooper; Josh Gottheimer
+MSFT,Microsoft Corporation,2016-04-22,-7.2,4,3,0,Bill Cassidy; Shelley Moore Capito; Suzan K. DelBene
+MSFT,Microsoft Corporation,2026-01-29,-9.8,4,3,1,"David J. Taylor; John J. McGuire III; Thomas H. Kean, Jr."
+BA,Boeing Company,2018-10-29,-6.0,4,3,2,Gary J. Palmer; Ro Khanna; Thomas R. Suozzi
+KO,Coca-Cola Company,2023-10-05,-4.8,4,3,0,Greg Stanton; Lloyd Doggett; Markwayne Mullin
+IVE,iShares S&P 500 Value ETF,2025-01-27,1.8,4,3,2,Joni Ernst; Lizzie Fletcher; Michael Lawler
+BRK-B,Berkshire Hathaway Inc. New,2024-11-06,4.1,4,3,4,Josh Gottheimer; Marjorie Taylor Greene; Val T. Hoyle
+QQQ,"Invesco QQQ Trust, Series 1",2020-03-25,-2.3,4,3,0,Josh Gottheimer; Peter Welch; Sheldon Whitehouse
+VWO,Vanguard FTSE Emerging Markets ETF,2020-03-18,-3.5,4,3,2,Jerry Moran; Josh Harder; Josh Hawley
+VWO,Vanguard FTSE Emerging Markets ETF,2020-03-20,4.5,4,3,2,Jerry Moran; Josh Harder; Josh Hawley
+AAPL,Apple Inc.,2018-08-01,6.1,4,3,4,Gary J. Palmer; Josh Gottheimer; Ro Khanna
+AAPL,Apple Inc.,2022-10-28,4.5,4,3,2,Dan Crenshaw; Josh Gottheimer; Shelley Moore Capito
+APP,Applovin Corporation - Class A,2025-03-27,-19.9,4,3,3,"Jefferson Shreve; Josh Gottheimer; Robert P. Bresnahan, Jr."
+GS,"Goldman Sachs Group, Inc.",2020-05-26,7.4,4,3,1,"Donald S. Beyer, Jr.; Gilbert Ray Cisneros, Jr.; Josh Gottheimer"
+NFLX,"Netflix, Inc.",2025-03-06,-6.6,4,3,0,Bruce Westerman; Lucy McBath; Val T. Hoyle
+XOM,Exxon Mobil,2018-04-27,-3.8,4,3,0,Bill Cassidy; Ro Khanna; Shelley Moore Capito
+OKE,"ONEOK, Inc.",2020-02-27,-4.3,4,3,2,Kevin Hern; Ro Khanna; Susie Lee
+OKE,"ONEOK, Inc.",2020-03-06,-9.4,4,3,2,Kevin Hern; Ro Khanna; Susie Lee
+OKE,"ONEOK, Inc.",2020-03-09,-30.3,4,3,2,Kevin Hern; Ro Khanna; Susie Lee
+ANET,"Arista Networks, Inc.",2025-08-06,16.1,4,3,4,"Angus S. King, Jr.; Lucy McBath; Val T. Hoyle"
+V,Visa Inc.,2020-03-24,4.0,3,3,2,"Gilbert Ray Cisneros, Jr.; Thomas R. Suozzi; Zoe Lofgren"
+V,Visa Inc.,2026-04-29,8.4,3,3,1,David J. Taylor; Jonathan L. Jackson; Michael T. McCaul
+PYPL,"PayPal Holdings, Inc.",2020-11-09,-10.6,3,3,1,"Dwight Evans; Gilbert Ray Cisneros, Jr.; Michael T. McCaul"
+BSX,Boston Scientific Corporation,2026-04-22,8.8,3,3,2,Alan Armstrong; Harriet M. Hageman; Michael T. McCaul
+VEA,Vanguard FTSE Developed Markets ETF,2022-11-04,2.8,3,3,2,Lisa Blunt Rochester; Mike Rounds; Scott H. Peters
+ECL,Ecolab Inc.,2020-03-03,4.0,3,3,2,"Donald S. Beyer, Jr.; Josh Gottheimer; Ro Khanna"
+DD,"DuPont de Nemours, Inc.",2020-01-30,-8.8,3,3,0,Mikie Sherrill; Ro Khanna; Thomas R. Suozzi
+SBUX,Starbucks Corporation,2020-03-13,4.5,3,3,2,David Kustoff; Mikie Sherrill; Rick W. Allen
+SBUX,Starbucks Corporation,2020-03-16,-5.1,3,3,1,David Kustoff; Mikie Sherrill; Rick W. Allen
+SBUX,Starbucks Corporation,2020-03-17,-5.3,3,3,1,David Kustoff; Mikie Sherrill; Rick W. Allen
+SBUX,Starbucks Corporation,2023-05-03,-8.7,3,3,2,John R. Curtis; Josh Gottheimer; Scott Franklin
+SBUX,Starbucks Corporation,2023-11-02,7.8,3,3,2,Greg Stanton; Josh Gottheimer; Markwayne Mullin
+DXCM,"DexCom, Inc.",2025-05-02,15.2,3,3,1,"Jefferson Shreve; Michael T. McCaul; Robert P. Bresnahan, Jr."
+XLF,SPDR Select Sector Fund - Financial,2024-04-19,2.1,3,3,3,John H. Rutherford; Rick W. Allen; Robert J. Wittman
+SCHW,Charles Schwab Corporation,2023-03-09,-11.2,3,3,2,Dan Sullivan; Daniel S. Goldman; Josh Gottheimer
+SCHW,Charles Schwab Corporation,2023-03-10,-10.4,3,3,2,Dan Sullivan; Daniel S. Goldman; Josh Gottheimer
+QCOM,QUALCOMM Incorporated,2019-05-22,-10.7,3,3,0,"Bradley Scott Schneider; Gilbert Ray Cisneros, Jr.; Ro Khanna"
+VTR,"Ventas, Inc.",2020-03-19,17.8,3,3,1,"Gilbert Ray Cisneros, Jr.; Mikie Sherrill; Ro Khanna"
+VTR,"Ventas, Inc.",2020-03-20,15.0,3,3,1,"Gilbert Ray Cisneros, Jr.; Mikie Sherrill; Ro Khanna"
+CMCSA,Comcast Corporation - Class A,2025-01-30,-11.1,3,3,3,Lucy McBath; Michael T. McCaul; Rick Larsen
+CVX,Chevron Corporation,2020-03-18,-16.5,3,3,2,Carol D. Miller; Mikie Sherrill; Roger Marshall
+CVX,Chevron Corporation,2020-03-20,8.8,3,3,1,Carol D. Miller; Mikie Sherrill; Roger Marshall
+TSLA,"Tesla, Inc.",2024-10-24,21.7,3,3,1,Josh Gottheimer; Marjorie Taylor Greene; Sheldon Whitehouse
+ABBV,AbbVie Inc.,2022-04-13,-4.8,3,3,1,John H. Rutherford; Josh Gottheimer; Tommy Tuberville
+NWL,Newell Brands Inc.,2017-11-02,-26.7,3,3,1,Debbie Dingell; Josh Gottheimer; Ro Khanna
+IEFA,iShares Core MSCI EAFE ETF,2025-03-03,2.5,3,3,1,Chellie Pingree; John R. Curtis; Lizzie Fletcher
+CB,Chubb Limited,2020-04-22,-7.8,3,3,2,Daniel Meuser; Michael T. McCaul; Zoe Lofgren
+LVS,Las Vegas Sands Corp.,2020-03-19,6.9,3,3,2,"Gilbert Ray Cisneros, Jr.; John H. Rutherford; Mikie Sherrill"
+LVS,Las Vegas Sands Corp.,2020-03-20,12.9,3,3,2,"Gilbert Ray Cisneros, Jr.; John H. Rutherford; Mikie Sherrill"
+T,AT&T Inc.,2018-07-25,-5.0,3,3,0,Gary J. Palmer; John Hoeven; Ro Khanna
+IJH,iShares Core S&P Mid-Cap ETF,2020-03-11,-1.7,3,3,2,"Frank Pallone, Jr.; Lisa Blunt Rochester; Peter Welch"
+IVV,iShares Core S&P 500 ETF,2024-03-15,-0.1,3,3,3,Jake Auchincloss; Jared Moskowitz; Lizzie Fletcher
+IVV,iShares Core S&P 500 ETF,2024-03-18,0.1,3,3,0,Jake Auchincloss; Jared Moskowitz; Lizzie Fletcher
+GILD,"Gilead Sciences, Inc.",2015-02-04,-7.8,3,3,0,David P. Joyce; Raúl M. Grijalva; Sheldon Whitehouse
+XLV,SPDR Select Sector Fund - Health Care,2025-05-01,-3.0,3,3,1,Christopher R. Deluzio; Joe Courtney; Lizzie Fletcher
+AMZN,"Amazon.com, Inc.",2023-10-27,7.6,3,3,1,Greg Stanton; Markwayne Mullin; Robert J. Wittman
+ESGD,iShares ESG Aware MSCI EAFE ETF,2022-02-24,-2.8,3,3,2,Jake Auchincloss; Kim Schrier; Peter Welch
+MDT,Medtronic plc. Ordinary Shares,2020-03-16,-4.6,3,3,2,Bill Cassidy; Mikie Sherrill; Peter Welch
+MDT,Medtronic plc. Ordinary Shares,2020-03-25,6.7,3,3,1,"Bill Cassidy; Gilbert Ray Cisneros, Jr.; Peter Welch"
+PLTR,Palantir Technologies Inc. - Class A,2025-02-04,21.9,3,3,3,"Gilbert Ray Cisneros, Jr.; James Comer; Julie Johnson"
+NOW,"ServiceNow, Inc.",2026-04-23,-17.1,3,3,3,"Alan Armstrong; Gilbert Ray Cisneros, Jr.; Harriet M. Hageman"
+NKE,"Nike, Inc.",2023-09-29,7.1,3,3,3,Greg Stanton; Jared Moskowitz; Markwayne Mullin
+RHHBY,Roche Holdings AG Basel American Depositary Shares,2020-04-29,-5.4,3,3,2,"Donald S. Beyer, Jr.; John H. Rutherford; Josh Gottheimer"
+C,"Citigroup, Inc.",2020-03-09,-4.5,3,3,0,"Donald S. Beyer, Jr.; Joe Courtney; Ro Khanna"
+C,"Citigroup, Inc.",2020-04-14,-7.3,3,3,2,"Donald S. Beyer, Jr.; Gilbert Ray Cisneros, Jr.; Michael T. McCaul"
+C,"Citigroup, Inc.",2020-04-16,-6.1,3,3,2,"Donald S. Beyer, Jr.; Gilbert Ray Cisneros, Jr.; Michael T. McCaul"
+C,"Citigroup, Inc.",2020-04-17,8.1,3,3,1,"Donald S. Beyer, Jr.; Gilbert Ray Cisneros, Jr.; Michael T. McCaul"
+STZ,"Constellation Brands, Inc.",2019-01-10,5.8,3,3,2,John B. Larson; Ro Khanna; Susan M. Collins
+MRK,"Merck & Company, Inc.",2025-04-04,-6.0,3,3,3,"Gilbert Ray Cisneros, Jr.; Kelly Morrison; Sheri Biggs"
+TMO,Thermo Fisher Scientific Inc,2023-07-21,4.5,3,3,1,Daniel S. Goldman; Lois Frankel; Michael T. McCaul
+PG,Procter & Gamble Company,2020-03-11,-4.2,3,3,2,Bill Cassidy; Lloyd Doggett; Mikie Sherrill
+PG,Procter & Gamble Company,2020-03-13,5.3,3,3,1,Bill Cassidy; Lloyd Doggett; Mikie Sherrill
+PG,Procter & Gamble Company,2020-03-16,4.5,3,3,1,Bill Cassidy; Lloyd Doggett; Mikie Sherrill
+PG,Procter & Gamble Company,2020-03-17,4.6,3,3,1,Bill Cassidy; Lloyd Doggett; Mikie Sherrill
+PG,Procter & Gamble Company,2020-03-19,-5.9,3,3,2,Bill Cassidy; Lloyd Doggett; Mikie Sherrill
+PG,Procter & Gamble Company,2023-12-05,-3.5,3,3,1,John James; John R. Curtis; Lloyd Doggett
+PG,Procter & Gamble Company,2025-04-04,-5.6,3,3,3,Bruce Westerman; George Whitesides; Greg Landsman
+GLDM,SPDR Gold Minishares Trust,2025-10-21,-6.4,3,3,1,David Kustoff; Greg Landsman; Rick Scott
+MRVL,"Marvell Technology, Inc.",2025-03-06,-14.8,3,3,1,Jefferson Shreve; Lucy McBath; Val T. Hoyle
+IEMG,iShares Core MSCI Emerging Markets ETF,2020-03-18,-3.9,3,3,2,"Frank Pallone, Jr.; Josh Harder; Sheldon Whitehouse"
+IEMG,iShares Core MSCI Emerging Markets ETF,2020-03-20,5.1,3,3,1,"Frank Pallone, Jr.; Josh Harder; Sheldon Whitehouse"
+IEMG,iShares Core MSCI Emerging Markets ETF,2022-10-24,-4.3,3,3,2,Julia Brownley; Lisa Blunt Rochester; Michael R. Turner
+IEMG,iShares Core MSCI Emerging Markets ETF,2024-10-08,-3.0,3,3,2,Lisa Blunt Rochester; Michael R. Turner; Neal P. Dunn
+IEMG,iShares Core MSCI Emerging Markets ETF,2024-11-06,-3.2,3,3,2,Bruce Westerman; Joe Courtney; Lisa Blunt Rochester
+DAL,"Delta Air Lines, Inc.",2025-04-09,9.8,3,3,1,"Jefferson Shreve; Julie Johnson; Robert P. Bresnahan, Jr."
+ORCL,Oracle Corporation,2020-03-13,11.9,3,3,0,Michael T. McCaul; Mikie Sherrill; Ro Khanna
+ORCL,Oracle Corporation,2020-03-18,6.9,3,3,0,Michael T. McCaul; Mikie Sherrill; Ro Khanna
+JNJ,Johnson & Johnson,2019-10-18,-6.0,3,3,1,Jerry Moran; Rick W. Allen; Thomas R. Suozzi
+JNJ,Johnson & Johnson,2020-03-11,-4.0,3,3,1,Bill Cassidy; Mikie Sherrill; Shelley Moore Capito
+JNJ,Johnson & Johnson,2020-03-19,-6.0,3,3,1,Bill Cassidy; Mikie Sherrill; Shelley Moore Capito
+JNJ,Johnson & Johnson,2020-03-30,5.7,3,3,2,Bill Cassidy; Shelley Moore Capito; Zoe Lofgren
+META,"Meta Platforms, Inc. - Class A",2026-01-29,10.8,3,3,2,Cleo Fields; Michael A. Rulli; Rick Larsen
+DIS,Walt Disney Company,2020-08-05,8.2,3,3,1,"Donald S. Beyer, Jr.; Roger Marshall; Ron Wyden"
+DIS,Walt Disney Company,2025-11-13,-6.1,3,3,2,Ami Bera; Julia Letlow; Tony Wied
+BRO,"Brown & Brown, Inc.",2025-10-16,-6.7,3,3,1,April McClain Delaney; Byron Donalds; Val T. Hoyle
+UPS,"United Parcel Service, Inc.",2025-01-30,-14.4,3,3,0,Harriet M. Hageman; Lucy McBath; Marjorie Taylor Greene
+UPS,"United Parcel Service, Inc.",2025-07-29,-10.3,3,3,2,Lisa C. McClain; Lucy McBath; Scott Franklin
+WMT,Walmart Inc.,2018-02-20,-9.9,3,3,1,Debbie Dingell; Pete Sessions; Rick W. Allen
+WMT,Walmart Inc.,2020-03-02,5.1,3,3,2,Mikie Sherrill; Rick W. Allen; Ro Khanna
+WMT,Walmart Inc.,2020-03-24,-5.9,3,3,3,Bill Cassidy; Thomas R. Suozzi; Zoe Lofgren
+WMT,Walmart Inc.,2020-03-25,-5.9,3,3,3,Bill Cassidy; Thomas R. Suozzi; Zoe Lofgren
+JPM,JP Morgan Chase & Co.,2014-10-15,-3.5,3,3,0,Katherine M. Clark; Mike Kelly; Raúl M. Grijalva
+JPM,JP Morgan Chase & Co.,2020-04-17,5.5,3,3,2,John R. Curtis; Thomas R. Suozzi; Zoe Lofgren
+JPM,JP Morgan Chase & Co.,2023-04-14,7.7,3,3,2,"Daniel S. Goldman; Lois Frankel; Thomas H. Kean, Jr."
+JPM,JP Morgan Chase & Co.,2024-05-20,-4.7,3,3,1,Jonathan L. Jackson; Kevin Hern; Shelley Moore Capito
+SHW,Sherwin-Williams Company,2025-08-01,5.1,3,3,0,Lucy McBath; Ritchie Torres; Val T. Hoyle
+ABT,Abbott Laboratories,2020-03-18,4.2,3,3,1,Josh Gottheimer; Mikie Sherrill; Shelley Moore Capito
+ABT,Abbott Laboratories,2020-03-23,-5.4,3,3,1,"Gilbert Ray Cisneros, Jr.; Josh Gottheimer; Shelley Moore Capito"
+ABT,Abbott Laboratories,2026-07-16,10.9,3,3,1,"Gilbert Ray Cisneros, Jr.; Rick Larsen; Rick W. Allen"
+DE,Deere & Company,2025-08-14,-6.9,3,3,3,Adam Smith; Lisa C. McClain; Lucy McBath
+BAC,Bank of America Corporation,2020-03-13,6.8,3,3,1,James Comer; Kathy Castor; Mikie Sherrill
+BAC,Bank of America Corporation,2025-03-04,-5.4,3,3,1,Bruce Westerman; John Boozman; Tim Walberg
+XLU,SPDR Select Sector Fund - Utilities,2023-10-02,-4.5,3,3,1,Raul Ruiz; Rick Scott; Robert J. Wittman
+MET,"MetLife, Inc.",2020-03-19,-5.1,3,3,2,"Gilbert Ray Cisneros, Jr.; Mikie Sherrill; Thomas R. Suozzi"
+EMR,Emerson Electric Company,2025-08-06,-5.7,3,3,1,Lucy McBath; Ritchie Torres; Val T. Hoyle
+KHC,The Kraft Heinz Company,2019-02-22,-27.8,3,3,1,Carol D. Miller; Katherine M. Clark; Ro Khanna
+SAP,SaP SE aDS,2025-04-23,6.0,3,3,0,Bruce Westerman; Josh Gottheimer; Lucy McBath
+NVDA,Nvidia,2020-02-28,7.6,3,3,1,David Rouzer; Mikie Sherrill; Thomas R. Suozzi
+NVDA,Nvidia,2020-11-09,-8.5,3,3,1,"Debbie Dingell; Donald S. Beyer, Jr.; Ron Wyden"
+NVDA,Nvidia,2023-02-23,12.8,3,3,2,Greg Landsman; Josh Gottheimer; Michael T. McCaul
+NVDA,Nvidia,2024-05-23,10.9,3,3,1,Pete Sessions; Stephen F. Lynch; Tommy Tuberville
+MSFT,Microsoft Corporation,2016-07-20,4.7,3,3,1,Ann Wagner; Harold Rogers; Suzan K. DelBene
+MSFT,Microsoft Corporation,2022-04-27,4.4,3,3,1,August Pfluger; Michael T. McCaul; Pete Sessions
+ITW,Illinois Tool Works Inc.,2023-04-04,-3.6,3,3,2,Lois Frankel; Richard McCormick; Tommy Tuberville
+CRM,"Salesforce, Inc.",2023-03-02,10.4,3,3,1,Daniel S. Goldman; Dwight Evans; Kevin Hern
+CRM,"Salesforce, Inc.",2026-04-23,-8.2,3,3,1,Alan Armstrong; Harriet M. Hageman; Maria Elvira Salazar
+ACN,Accenture plc Class A Ordinary Shares,2023-09-28,-5.1,3,3,1,Greg Stanton; Lois Frankel; Shelley Moore Capito
+KO,Coca-Cola Company,2025-04-04,-5.0,3,3,1,George Whitesides; Harriet M. Hageman; Lloyd Doggett
+BX,Blackstone Inc.,2024-10-17,6.2,3,3,3,Josh Gottheimer; Marjorie Taylor Greene; Ritchie Torres
+URI,"United Rentals, Inc.",2025-04-24,7.2,3,3,1,"Greg Landsman; Lucy McBath; Robert P. Bresnahan, Jr."
+PM,Philip Morris International Inc,2025-04-04,-7.5,3,3,2,Greg Landsman; Lucy McBath; Sheri Biggs
+TSCO,Tractor Supply Company,2026-04-21,-11.3,3,3,2,April McClain Delaney; Jared Moskowitz; Josh Gottheimer
+PNC,"PNC Financial Services Group, Inc.",2020-03-19,5.3,3,3,1,"Gilbert Ray Cisneros, Jr.; Mikie Sherrill; Zoe Lofgren"
+IGV,iShares Expanded Tech-Software Sector ETF,2024-12-04,3.1,3,3,3,John H. Rutherford; Nicole Malliotakis; Robert J. Wittman
+BRK-B,Berkshire Hathaway Inc. New,2020-03-13,3.8,3,3,1,Dwight Evans; Jerry Moran; Kathy Castor
+BRK-B,Berkshire Hathaway Inc. New,2020-03-18,-3.2,3,3,2,Dwight Evans; Jerry Moran; Kathy Castor
+XLE,Energy Select Sector SPDR Fund,2020-04-02,6.4,3,3,1,Bill Foster; Jodey C. Arrington; Peter Welch
+TPR,"Tapestry, Inc.",2025-08-14,-16.1,3,3,3,Julia Letlow; Lucy McBath; Michael T. McCaul
+VWO,Vanguard FTSE Emerging Markets ETF,2025-04-07,-3.9,3,3,1,Harriet M. Hageman; Josh Gottheimer; Julie Johnson
+GE,General Electric Company,2015-04-09,2.5,3,3,2,Austin Scott; Harold Rogers; John B. Larson
+GE,General Electric Company,2018-01-17,-5.3,3,3,2,Josh Gottheimer; Ro Khanna; Shelley Moore Capito
+VZ,Verizon Communications Inc.,2024-01-23,6.6,3,3,1,"Angus S. King, Jr.; Mike Bost; Tommy Tuberville"
+COF,Capital One Financial Corporation,2026-01-12,-6.7,3,3,1,"Gilbert Ray Cisneros, Jr.; Julie Johnson; Markwayne Mullin"
+HD,"Home Depot, Inc.",2024-06-25,-4.0,3,3,0,Kevin Hern; Lloyd Doggett; Sheldon Whitehouse
+TFC,Truist Financial Corporation,2020-04-17,9.0,3,3,0,"Gilbert Ray Cisneros, Jr.; Ralph Norman; Rick W. Allen"
+INTC,Intel Corporation,2019-10-25,7.6,3,3,2,Dwight Evans; Jerry Moran; Kevin Hern
+AAPL,Apple Inc.,2016-01-27,-5.3,3,3,0,Bill Cassidy; Nancy Pelosi; Raúl M. Grijalva
+AAPL,Apple Inc.,2018-05-02,5.2,3,3,1,Josh Gottheimer; Ro Khanna; Sheldon Whitehouse
+PEP,"Pepsico, Inc.",2020-03-12,-5.0,3,3,2,"Donald S. Beyer, Jr.; Mikie Sherrill; Ro Khanna"
+PEP,"Pepsico, Inc.",2020-03-13,4.0,3,3,1,"Donald S. Beyer, Jr.; Mikie Sherrill; Ro Khanna"
+PEP,"Pepsico, Inc.",2025-07-17,7.4,3,3,2,Lisa C. McClain; Marjorie Taylor Greene; Ritchie Torres
+PH,Parker-Hannifin Corporation,2023-02-03,4.8,3,3,2,Greg Landsman; Jonathan L. Jackson; Kevin Hern
+SYY,Sysco Corporation,2020-03-19,18.8,3,3,0,"Gilbert Ray Cisneros, Jr.; Joe Courtney; Zoe Lofgren"
+SYY,Sysco Corporation,2020-03-25,15.6,3,3,0,"Gilbert Ray Cisneros, Jr.; Joe Courtney; Zoe Lofgren"
+SYY,Sysco Corporation,2020-03-26,10.6,3,3,0,"Gilbert Ray Cisneros, Jr.; Joe Courtney; Zoe Lofgren"
+ASML,ASML Holding N.V. - New York Registry Shares,2024-10-15,-14.3,3,3,1,Josh Gottheimer; Marjorie Taylor Greene; Ritchie Torres
+MA,Mastercard Incorporated,2020-11-09,8.3,3,3,2,"Gilbert Ray Cisneros, Jr.; Josh Gottheimer; Katherine M. Clark"
+MA,Mastercard Incorporated,2025-01-27,3.5,3,3,1,"John Boozman; Josh Gottheimer; Robert P. Bresnahan, Jr."
+NEE,"NextEra Energy, Inc.",2020-03-12,-9.4,3,3,1,"Donald S. Beyer, Jr.; Mikie Sherrill; Ro Khanna"
+NEE,"NextEra Energy, Inc.",2025-04-04,-7.1,3,3,3,Dwight Evans; George Whitesides; Julie Johnson
+FIS,"Fidelity National Information Services, Inc.",2025-04-17,8.6,3,3,1,Jefferson Shreve; Josh Gottheimer; Sheri Biggs
+IBM,International Business Machines Corporation,2017-05-05,-2.9,3,3,0,John Hoeven; Ro Khanna; Sheldon Whitehouse
+IBM,International Business Machines Corporation,2020-03-13,-4.2,3,3,2,Lloyd Doggett; Michael T. McCaul; Mikie Sherrill
+IBM,International Business Machines Corporation,2026-02-23,-12.3,3,3,2,"Gilbert Ray Cisneros, Jr.; Jonathan L. Jackson; Julia Letlow"
+IBM,International Business Machines Corporation,2026-05-21,12.4,3,3,0,"Gilbert Ray Cisneros, Jr.; Harriet M. Hageman; Josh Gottheimer"
+IBM,International Business Machines Corporation,2026-05-29,12.5,3,3,1,"Gilbert Ray Cisneros, Jr.; Harriet M. Hageman; Maria Elvira Salazar"
+USB,U.S. Bancorp,2023-03-21,8.0,3,3,1,"Angus S. King, Jr.; Daniel S. Goldman; Michael K. Simpson"
+SHM,SPDR Nuveen Bloomberg Short Term Municipal Bond ETF,2024-11-06,-0.6,3,3,0,Bill Foster; Joe Courtney; Lisa Murkowski
+GS,"Goldman Sachs Group, Inc.",2020-03-19,6.5,3,3,1,"Donald S. Beyer, Jr.; Gilbert Ray Cisneros, Jr.; Josh Gottheimer"
+GS,"Goldman Sachs Group, Inc.",2020-04-07,4.8,3,3,1,"Donald S. Beyer, Jr.; Gilbert Ray Cisneros, Jr.; Josh Gottheimer"
+CSCO,"Cisco Systems, Inc.",2017-11-16,4.2,3,3,1,"Angus S. King, Jr.; Debbie Dingell; Ro Khanna"
+CSCO,"Cisco Systems, Inc.",2020-03-09,5.2,3,3,0,Mikie Sherrill; Ro Khanna; Thomas R. Suozzi
+CSCO,"Cisco Systems, Inc.",2025-01-27,-4.1,3,3,3,John Boozman; Lucy McBath; Marco Rubio
+XOM,Exxon Mobil,2020-04-17,7.9,3,3,1,Daniel Meuser; Ron Wyden; Steve Cohen
+ANET,"Arista Networks, Inc.",2023-05-02,-14.4,3,3,1,Daniel S. Goldman; Michael T. McCaul; Tommy Tuberville
+IQV,"IQVIA Holdings, Inc.",2019-02-14,7.2,3,3,0,"Gilbert Ray Cisneros, Jr.; Jack Reed; Susie Lee"
+VYM,Vanguard High Dividend Yield ETF,2020-03-19,-1.9,10,2,2,"Bradley Scott Schneider; Robert C. ""Bobby"" Scott"
+VYM,Vanguard High Dividend Yield ETF,2020-03-23,-1.7,10,2,2,"Bradley Scott Schneider; Robert C. ""Bobby"" Scott"
+FLEX,Flex Ltd. - Ordinary Shares,2026-05-06,36.7,7,2,2,"Gilbert Ray Cisneros, Jr.; Harriet M. Hageman"
+QYLD,Global X NASDAQ 100 Covered Call ETF,2024-07-31,1.3,7,2,7,Kat Cammack; Kathy Castor
+QYLD,Global X NASDAQ 100 Covered Call ETF,2024-04-19,-1.3,6,2,0,Kat Cammack; Kathy Castor
+BABA,Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share,2025-02-24,-10.2,6,2,0,"Josh Gottheimer; Robert P. Bresnahan, Jr."
+HMN,Horace Mann Educators Corporation,2020-03-13,5.5,5,2,5,"Gilbert Ray Cisneros, Jr.; Josh Gottheimer"
+VV,Vanguard Large-Cap ETF,2025-04-03,0.4,5,2,1,Ann Wagner; Kathy Castor
+NTRS,Northern Trust Corporation,2018-10-17,-5.2,5,2,2,Gary J. Palmer; Ro Khanna
+IP,International Paper Company,2018-10-25,8.5,5,2,3,Ro Khanna; Thomas R. Suozzi
+NVDA,Nvidia,2018-11-16,-19.2,5,2,3,Ro Khanna; Sheldon Whitehouse
+ACN,Accenture plc Class A Ordinary Shares,2025-03-20,-7.0,5,2,5,Julie Johnson; Shelley Moore Capito
+INTC,Intel Corporation,2025-03-13,17.8,5,2,5,"Marjorie Taylor Greene; Robert P. Bresnahan, Jr."
+NEE,"NextEra Energy, Inc.",2024-11-06,-6.5,5,2,1,Greg Landsman; Julia Letlow
+HMN,Horace Mann Educators Corporation,2020-02-28,-4.5,4,2,0,"Gilbert Ray Cisneros, Jr.; Josh Gottheimer"
+HMN,Horace Mann Educators Corporation,2020-03-09,6.2,4,2,4,"Gilbert Ray Cisneros, Jr.; Josh Gottheimer"
+HMN,Horace Mann Educators Corporation,2020-03-17,8.1,4,2,4,"Gilbert Ray Cisneros, Jr.; Josh Gottheimer"
+HMN,Horace Mann Educators Corporation,2020-03-18,-6.3,4,2,0,"Gilbert Ray Cisneros, Jr.; Josh Gottheimer"
+F,Ford Motor Company,2018-10-25,8.5,4,2,2,Gary J. Palmer; Ro Khanna
+STT,State Street Corporation,2018-10-19,-8.3,4,2,1,Gary J. Palmer; Ro Khanna
+AAL,"American Airlines group, Inc.",2025-07-10,12.3,4,2,1,Lisa C. McClain; Tim Moore
+ICFI,"ICF International, Inc.",2025-02-28,-21.3,4,2,4,"Gilbert Ray Cisneros, Jr.; Josh Gottheimer"
+AMZN,"Amazon.com, Inc.",2022-02-03,-5.0,4,2,3,Michael T. McCaul; Susan M. Collins
+AMZN,"Amazon.com, Inc.",2022-02-04,13.1,4,2,1,Michael T. McCaul; Susan M. Collins
+M,Macy's Inc,2015-07-15,7.9,4,2,3,Scott H. Peters; Sheldon Whitehouse
+C,"Citigroup, Inc.",2020-05-26,7.3,4,2,0,"Donald S. Beyer, Jr.; Gilbert Ray Cisneros, Jr."
+ORCL,Oracle Corporation,2018-03-20,-9.6,4,2,1,Peter Welch; Ro Khanna
+META,"Meta Platforms, Inc. - Class A",2024-04-25,-10.1,4,2,1,Michael T. McCaul; Mike Kelly
+BRO,"Brown & Brown, Inc.",2025-07-29,-10.3,4,2,0,April McClain Delaney; Lucy McBath
+IP,International Paper Company,2018-10-09,-5.4,4,2,1,Ro Khanna; Thomas R. Suozzi
+GOOG,Alphabet Inc. - Class C Capital Stock,2015-07-17,16.0,4,2,4,Pete Sessions; Scott H. Peters
+MSFT,Microsoft Corporation,2018-03-26,3.9,4,2,3,Ro Khanna; Suzan K. DelBene
+UNH,UnitedHealth Group Incorporated,2019-02-27,-4.9,4,2,4,Lizzie Fletcher; Lloyd Smucker
+AMD,"Advanced Micro Devices, Inc.",2026-05-06,15.0,4,2,4,"Gilbert Ray Cisneros, Jr.; Josh Gottheimer"
+ACN,Accenture plc Class A Ordinary Shares,2026-02-26,9.0,4,2,1,"Gilbert Ray Cisneros, Jr.; Harriet M. Hageman"
+PAYX,"Paychex, Inc.",2025-03-11,-4.9,4,2,1,April McClain Delaney; Josh Gottheimer
+CACI,"CACI International, Inc. Class A",2025-03-04,7.9,4,2,1,April McClain Delaney; Julie Johnson
+CACI,"CACI International, Inc. Class A",2025-03-07,7.6,4,2,1,April McClain Delaney; Julie Johnson
+GIS,"General Mills, Inc.",2018-03-21,-8.7,4,2,4,Josh Gottheimer; Ro Khanna
+NFLX,"Netflix, Inc.",2026-02-27,14.2,4,2,3,"Angus S. King, Jr.; Michael T. McCaul"
+ENTG,"Entegris, Inc.",2020-07-23,12.6,4,2,0,"Gilbert Ray Cisneros, Jr.; Josh Gottheimer"
+WY,Weyerhaeuser Company,2018-10-26,-7.3,3,2,0,Ro Khanna; Thomas R. Suozzi
+PANW,"Palo Alto Networks, Inc.",2026-12-03,13.8,3,2,2,Jonathan L. Jackson; William R. Keating
+JEPI,JPMorgan Equity Premium Income ETF,2024-07-11,1.2,3,2,3,Christopher R. Deluzio; Kathy Castor
+JEPI,JPMorgan Equity Premium Income ETF,2025-04-04,-2.4,3,2,1,Kathy Castor; Sheldon Whitehouse
+IUSV,iShares Core S&P U.S. Value ETF,2025-04-04,-2.1,3,2,0,Julie Johnson; Mike Carey
+KKR,KKR & Co. Inc.,2025-03-04,-7.2,3,2,2,Jonathan L. Jackson; Josh Gottheimer
+IUSG,iShares Core S&P U.S. Growth ETF,2025-04-09,-2.1,3,2,1,Julie Johnson; Mike Carey
+IUSG,iShares Core S&P U.S. Growth ETF,2025-04-10,1.6,3,2,2,Julie Johnson; Mike Carey
+SBUX,Starbucks Corporation,2017-07-28,-9.1,3,2,2,Katherine M. Clark; Ro Khanna
+SBUX,Starbucks Corporation,2018-11-02,10.1,3,2,2,Debbie Dingell; Ro Khanna
+VCSH,Vanguard Short-Term Corporate Bond ETF,2022-06-13,-0.8,3,2,1,David P. Joyce; Peter Welch
+VCSH,Vanguard Short-Term Corporate Bond ETF,2022-06-15,0.7,3,2,2,David P. Joyce; Peter Welch
+DXC,DXC Technology Co,2019-09-12,-11.2,3,2,3,"Gilbert Ray Cisneros, Jr.; Michael T. McCaul"
+MGV,Vanguard Mega Cap Value ETF,2025-04-04,-2.6,3,2,0,Kathy Castor; Pete Sessions
+NSC,Norfolk Southern Corporation,2018-10-24,5.5,3,2,1,Josh Gottheimer; Ro Khanna
+SCHW,Charles Schwab Corporation,2019-01-16,5.3,3,2,3,Peter Welch; Ro Khanna
+SCHW,Charles Schwab Corporation,2026-04-16,-7.8,3,2,1,"Alan Armstrong; Gilbert Ray Cisneros, Jr."
+QCOM,QUALCOMM Incorporated,2021-11-04,12.2,3,2,0,Josh Gottheimer; Tommy Tuberville
+QCOM,QUALCOMM Incorporated,2026-05-22,10.9,3,2,1,Maria Elvira Salazar; Sara Jacobs
+GSK,GSK plc American Depositary Shares,2017-10-26,-4.2,3,2,0,Pete Sessions; Virginia Foxx
+DEO,Diageo plc,2023-01-26,-6.3,3,2,0,Daniel S. Goldman; Lois Frankel
+AVGO,Broadcom Inc.,2018-09-07,8.0,3,2,2,Josh Gottheimer; Ro Khanna
+VTR,"Ventas, Inc.",2020-02-27,-6.5,3,2,1,Mikie Sherrill; Ro Khanna
+VTR,"Ventas, Inc.",2020-03-09,-6.3,3,2,1,Mikie Sherrill; Ro Khanna
+VTR,"Ventas, Inc.",2020-03-11,-11.2,3,2,1,Mikie Sherrill; Ro Khanna
+VTR,"Ventas, Inc.",2020-03-12,-21.7,3,2,1,Mikie Sherrill; Ro Khanna
+MCD,McDonald's Corporation,2026-09-23,-4.8,3,2,0,Harriet M. Hageman; Scott Franklin
+HSIC,"Henry Schein, Inc.",2018-04-23,7.0,3,2,1,Ro Khanna; Thomas R. Suozzi
+AMAT,"Applied Materials, Inc.",2018-05-18,-7.8,3,2,2,Bradley Scott Schneider; Ro Khanna
+AMAT,"Applied Materials, Inc.",2025-08-15,-13.6,3,2,1,"Angus S. King, Jr.; Lisa C. McClain"
+VT,Vanguard Total World Stock Index ETF,2025-04-10,1.1,3,2,3,Lizzie Fletcher; Shri Thanedar
+RPD,"Rapid7, Inc.",2020-03-13,-9.2,3,2,0,"Gilbert Ray Cisneros, Jr.; Josh Gottheimer"
+CMCSA,Comcast Corporation - Class A,2020-03-13,5.4,3,2,2,Michael T. McCaul; Mikie Sherrill
+CMCSA,Comcast Corporation - Class A,2020-03-23,4.8,3,2,3,"Gilbert Ray Cisneros, Jr.; Michael T. McCaul"
+CMCSA,Comcast Corporation - Class A,2023-10-26,-7.4,3,2,1,Greg Stanton; Markwayne Mullin
+CVX,Chevron Corporation,2019-11-04,4.3,3,2,1,Kevin Hern; Thomas R. Suozzi
+CVX,Chevron Corporation,2020-11-09,10.1,3,2,3,Josh Gottheimer; Michael T. McCaul
+WM,"Waste Management, Inc.",2024-07-25,-8.0,3,2,2,Jared Moskowitz; Rick Larsen
+CSW,"CSW Industrials, Inc.",2025-12-03,8.8,3,2,3,"Gilbert Ray Cisneros, Jr.; Josh Gottheimer"
+WH,"Wyndham Hotels & Resorts, Inc.",2020-03-20,23.9,3,2,0,Mikie Sherrill; Susie Lee
+ISRG,"Intuitive Surgical, Inc.",2024-07-19,10.3,3,2,2,Greg Landsman; Josh Gottheimer
+NTRS,Northern Trust Corporation,2020-02-27,4.7,3,2,1,Mikie Sherrill; Ro Khanna
+NTRS,Northern Trust Corporation,2020-03-02,-4.9,3,2,2,Mikie Sherrill; Ro Khanna
+PRU,"Prudential Financial, Inc.",2017-08-03,-4.2,3,2,0,John H. Rutherford; Ro Khanna
+COST,Costco Wholesale Corporation,2020-11-09,-6.2,3,2,1,"Donald S. Beyer, Jr.; Katherine M. Clark"
+CB,Chubb Limited,2020-02-05,6.4,3,2,3,Lois Frankel; Michael T. McCaul
+T,AT&T Inc.,2017-07-26,5.1,3,2,3,John H. Rutherford; Ro Khanna
+T,AT&T Inc.,2017-07-27,3.8,3,2,3,John H. Rutherford; Ro Khanna
+T,AT&T Inc.,2018-10-24,-6.2,3,2,3,Gary J. Palmer; Ro Khanna
+T,AT&T Inc.,2019-01-30,-5.4,3,2,0,Ro Khanna; Sheldon Whitehouse
+SNPS,"Synopsys, Inc.",2025-09-18,12.3,3,2,0,Lisa C. McClain; Michael T. McCaul
+IVV,iShares Core S&P 500 ETF,2026-06-04,0.1,3,2,2,Don Bacon; John Boozman
+MPC,Marathon Petroleum Corporation,2018-07-26,7.4,3,2,1,Gary J. Palmer; Ro Khanna
+CI,Cigna Corporation,2024-11-11,7.2,3,2,3,Julia Letlow; Val T. Hoyle
+BMY,Bristol-Myers Squibb Company,2019-01-03,-11.5,3,2,1,Ro Khanna; Sheldon Whitehouse
+BMY,Bristol-Myers Squibb Company,2023-10-26,-6.0,3,2,1,Greg Stanton; Tommy Tuberville
+BMY,Bristol-Myers Squibb Company,2024-11-11,10.4,3,2,3,Julia Letlow; Val T. Hoyle
+XLV,SPDR Select Sector Fund - Health Care,2024-07-24,2.1,3,2,2,Christopher R. Deluzio; Peter Welch
+LOW,"Lowe's Companies, Inc.",2024-07-11,5.1,3,2,0,Jared Moskowitz; Josh Gottheimer
+LOW,"Lowe's Companies, Inc.",2024-11-06,-5.1,3,2,0,Julia Letlow; Val T. Hoyle
+BIL,SPDR Bloomberg 1-3 Month T-Bill ETF,2023-01-12,0.1,3,2,0,Neal P. Dunn; Ralph Norman
+MCO,Moody's Corporation,2018-10-26,-6.7,3,2,1,Lois Frankel; Ro Khanna
+ODFL,"Old Dominion Freight Line, Inc.",2025-04-25,-8.3,3,2,0,"Marjorie Taylor Greene; Robert P. Bresnahan, Jr."
+NKE,"Nike, Inc.",2020-03-13,-7.0,3,2,0,"Donald S. Beyer, Jr.; Gilbert Ray Cisneros, Jr."
+BABA,Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share,2020-07-08,8.3,3,2,2,Michael T. McCaul; Roger Marshall
+MELI,"MercadoLibre, Inc.",2023-08-03,14.0,3,2,0,Daniel S. Goldman; Josh Gottheimer
+MELI,"MercadoLibre, Inc.",2026-02-25,-8.7,3,2,0,"Gilbert Ray Cisneros, Jr.; Michael T. McCaul"
+KLAC,KLA Corporation,2025-08-15,-8.0,3,2,0,Lucy McBath; Val T. Hoyle
+VTEB,Vanguard Tax-Exempt Bond ETF,2024-11-06,-1.4,3,2,2,"Angus S. King, Jr.; Julia Letlow"
+C,"Citigroup, Inc.",2022-05-17,6.1,3,2,0,Lois Frankel; Michael T. McCaul
+MRK,"Merck & Company, Inc.",2018-01-16,6.0,3,2,2,Ro Khanna; Shelley Moore Capito
+VMBS,Vanguard Mortgage-Backed Securities ETF,2022-01-18,-0.6,3,2,0,Julia Letlow; Mike Rounds
+VMBS,Vanguard Mortgage-Backed Securities ETF,2022-01-26,-0.6,3,2,0,Julia Letlow; Mike Rounds
+VMBS,Vanguard Mortgage-Backed Securities ETF,2022-02-10,-0.7,3,2,1,Julia Letlow; Mike Rounds
+TMO,Thermo Fisher Scientific Inc,2020-03-03,5.0,3,2,0,Dwight Evans; Michael T. McCaul
+EOG,"EOG Resources, Inc.",2014-10-15,6.3,3,2,3,John B. Larson; Lois Frankel
+LUV,Southwest Airlines Company,2020-03-27,-8.6,3,2,0,Dan Crenshaw; Michael T. McCaul
+ORCL,Oracle Corporation,2025-01-27,-11.8,3,2,2,Josh Gottheimer; Michael A. Rulli
+VB,Vanguard Small-Cap ETF,2020-03-16,-1.9,3,2,0,Bill Cassidy; Mark R. Warner
+VB,Vanguard Small-Cap ETF,2020-03-18,-3.4,3,2,0,Bill Cassidy; Mark R. Warner
+VB,Vanguard Small-Cap ETF,2020-03-19,2.9,3,2,3,Bill Cassidy; Mark R. Warner
+LNC,Lincoln National Corporation,2020-04-07,9.0,3,2,1,"Gilbert Ray Cisneros, Jr.; Michael T. McCaul"

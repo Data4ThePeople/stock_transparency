@@ -3,8 +3,9 @@
 Trades disclosed by members of Congress, pulled from House and Senate
 financial disclosure filings, with each member's committee seats and a flag
 for trades in companies and industries their committees oversee. A company
-view shows one company's stock price with every member trade in it, its 8-K
-filings, outside events and unusual moves in the stock. Covers every senator and
+view shows the price of any stock or ETF members traded, with every member
+trade in it and unusual moves in the price (and, for Nvidia, Exxon Mobil and
+the energy fund XLE, outside events). Covers every senator and
 representative from the 50 states who served in the 119th Congress, with a
 closer look at Ohio's delegation and Rep. Joyce Beatty (OH-03).
 
@@ -36,15 +37,21 @@ Run in this order:
 - `../fetch_sectors.py output/national/trades.csv.gz data/sectors/stock_sic_national.csv`:
   SEC industry codes for every traded company.
 - `flags.py`: committee overlap flags (`output/national/overlaps.csv`).
-- `../company/fetch_prices.py`, `../company/fetch_8k.py` and
-  `../company/build_company.py`: the company view. For each company in
-  `data/company/companies.csv` (Nvidia, Exxon Mobil and the energy fund XLE
-  so far): daily prices, 8-K filings (Nvidia), outside events
-  (`data/company/events/`), unusual moves in the price and the member trades
-  before them (`dist/congress/company/<TICKER>.json`,
-  `output/company/moves.csv`). `../company/universe.py` lists every stock and
-  ETF members traded (`data/company/universe.csv`) for the wider view still
-  being built.
+- `../company/universe.py`, `../company/fetch_prices.py`,
+  `../company/fetch_8k.py` and `../company/build_company.py`: the company
+  view. `universe.py` lists every stock and ETF members traded
+  (`data/company/universe.csv`); the page shows the 3,199 with prices, each
+  with its daily price, member trades, unusual moves in the price and the
+  member trades before them (`dist/congress/company/<TICKER>.json`,
+  `output/company/moves.csv`). Nvidia, Exxon Mobil and the energy fund XLE
+  (`data/company/companies.csv`) also have outside events
+  (`data/company/events/`), and Nvidia its 8-K filings. Only the price files
+  for those three and SPY are kept in the repo; `fetch_prices.py` downloads
+  the rest.
+- `../company/before_moves.py`: for every ticker, member trading in the 30
+  days before unusual moves compared with what chance would give
+  (`output/company/before_moves_by_ticker.csv`, `before_moves_top.csv`). Not
+  on the page.
 - `build_viz.py` and `build_still.py`: `dist/congress/index.html` and its still
   picture `dist/congress/congress-trades.png`.
 
@@ -113,8 +120,10 @@ Run in this order:
 ```bash
 for s in roster house_fetch senate_fetch committees build; do python3 scripts/national/$s.py; done
 python3 scripts/fetch_sectors.py output/national/trades.csv.gz data/sectors/stock_sic_national.csv
-python3 scripts/company/fetch_prices.py && python3 scripts/company/fetch_8k.py
+python3 scripts/company/universe.py && python3 scripts/company/fetch_prices.py
+python3 scripts/company/fetch_8k.py
 python3 scripts/national/flags.py && python3 scripts/company/build_company.py
+python3 scripts/company/before_moves.py
 python3 scripts/national/build_viz.py && python3 scripts/national/build_still.py
 python3 scripts/build_delegation.py              # Ohio House delegation
 python3 scripts/fetch_committees.py              # committee seats

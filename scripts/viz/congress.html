@@ -368,14 +368,16 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     links open the Senate's site, which asks readers to accept its terms of use
     first.</p>
     <p>On the detail chart, arrow keys move from trade to trade when it has focus.</p>
-    <p><strong>The company view</strong> shows a company's daily closing stock
-    price, adjusted for stock splits, on a log scale, where equal steps up mean
+    <p><strong>The company view</strong> shows the daily closing price of a
+    stock or ETF, adjusted for stock splits, on a log scale, where equal steps up mean
     equal percentage gains. Every trade members reported in the company is
-    marked on the day of the trade. Trades are matched by the company's name or
-    its SEC company number; funds are not included. Options are marked by the
+    marked on the day of the trade. A stock trade is matched by its SEC company
+    number, and an ETF or option trade by the ticker in its name. Mutual funds,
+    bonds and trades with no ticker are not included, and stocks and ETFs with
+    no prices on Yahoo Finance are left out. Options are marked by the
     filing's option code or the words put, call or option. A trade is circled
     when a committee or subcommittee the member sat on that day oversees the
-    company, by the same rules as the member view.</p>
+    company, by the same rules as the member view; ETF trades are not circled.</p>
     <p><strong>An unusual move</strong> is a day the stock moved much more
     than the stock market would explain. For each day, we estimate how the
     stock usually moves with the S&amp;P 500 (the SPY fund) over the previous
@@ -388,7 +390,9 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     time. Trades are reported in dollar ranges, a trade can be made by a
     spouse or an adviser, and most trades became public weeks later, when they
     were filed.</p>
-    <p><strong>Company filings</strong> are 8-K reports to the SEC, which
+    <p>Filings and outside events are shown for Nvidia, Exxon Mobil and the
+    energy fund XLE only (8-K filings for Nvidia only).
+    <strong>Company filings</strong> are 8-K reports to the SEC, which
     companies file for events they judge important to investors. The label
     comes from the filing's item numbers; the summary is the first sentences of
     the filing. <strong>Outside events</strong>, such as export rules, were

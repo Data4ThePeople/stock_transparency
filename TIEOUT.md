@@ -202,3 +202,25 @@ side's account. Each was researched, the source text saved and the quotes
 checked word for word; Eric accepted all 30 edits. One event was added
 (March 2, 2026: Iran declares the Strait of Hormuz closed), for 30 in all. Four more that moved oil (May 18, June 11, July 25 and August 1, 2026) were then checked the same way by a fresh agent, with source text saved, for 34. July 25 and August 1 are dated to the Saturday each became public; markets first traded on them the next Monday.
 
+
+## Company view, every traded stock and ETF (December 30, 2026)
+
+`tieout.py` was rewritten for the full company view, with its own code for
+giving each trade a ticker. It checks that the page's company list matches
+every ticker in `data/company/universe.csv` that has a built file (3,199),
+and that the total trades in the company view match: recomputed 64,273,
+shown 64,273. Then, for Nvidia, Exxon, XLE and 12 tickers drawn at random
+(seed 2026: CGCB, HENOY, OCDDY, OSK, SPYD, BX, ESS, SCHM, SLAB, QARP, LDSCY,
+RGP), it recomputes each one's member trades, its unusual-move days (its
+own market-model fit) and the trades, purchases and sales in the 30 days
+before each move. All pass; 0 failures.
+
+The viz checker ran at 360, 600, 780 and 1100 pixels for UnitedHealth 2025,
+SPY 2020, PC Connection 2019 and Apple's default year, with the price files
+served next to the page. It reports the same kinds of warnings as for
+Nvidia: text inside the scrolling panel below the frame's bottom edge, and
+overlaps it reports between that panel and the footer. The screenshots show
+each chart drawn in full.
+
+Known limit: funds that track the S&P 500 other than SPY (IVV, VOO) follow
+SPY so closely that their "unusual moves" include gaps of less than 1%.
