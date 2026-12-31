@@ -8,6 +8,7 @@
 set -u
 ROOT="${0:A:h:h}"
 PY=/usr/bin/python3
+export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"   # launchd has no ~/.local/bin, where gh lives
 LOG="$ROOT/logs/daily.log"
 mkdir -p "$ROOT/logs"
 exec >>"$LOG" 2>&1
