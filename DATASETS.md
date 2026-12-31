@@ -426,8 +426,13 @@ subcommittee names in each row cover the names used since 2013.
   from January 2012 (or the first day Yahoo has, if later).
 - **Where:** Yahoo Finance's public chart service, read by
   `scripts/company/fetch_prices.py` into `data/company/prices/<TICKER>.csv`.
-  First pulled December 29, 2026, and downloaded again each day; tickers
-  Yahoo had no prices for are retried on Sundays. The current day is dropped, since its price is
+  First pulled December 29, 2026. Each day, the last five weeks are
+  downloaded for every ticker and the new days are added. If the overlapping
+  days do not match the saved file (a new dividend or split rewrites
+  adjusted prices all the way back, or Yahoo corrected a price), the whole
+  history is downloaded again. Two downloads of the same history can differ
+  by about one part in a million, so days match when they agree within
+  0.001%. Tickers Yahoo had no prices for are retried on Sundays. The current day is dropped, since its price is
   not final until the market closes. Only the price files for Nvidia, Exxon,
   XLE and SPY are kept in the repo; the rest (about 280 MB) are rebuilt by
   running the script again. Yahoo's dividend-adjusted prices change after

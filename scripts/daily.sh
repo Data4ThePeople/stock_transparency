@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Unattended daily update, run by launchd every morning at 5:30 (org.data4thepeople.stock-transparency-daily).
+# Unattended daily update, run by launchd every morning at 7:30 (org.data4thepeople.stock-transparency-daily).
 #   1. New House and Senate filings (electronic and scanned), committee seats and SEC matches.
 #   2. New prices for every stock and ETF in the company view.
 #   3. Rebuild the page, then run the tie-out. Push only if the tie-out has no failures.
