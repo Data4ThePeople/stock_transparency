@@ -246,3 +246,18 @@ company list. About 1,200 filings that list only exhibits are kept in the
 files but not shown. `tieout.py` passes after the rebuild, and the viz
 checker shows only its known warnings for Nvidia, Wells Fargo, Apple, Exxon
 Mobil and IVV at 360 and 1100 pixels.
+
+
+## Outside events, quote check (December 31, 2026)
+
+The research behind the event fixes had read pages through a tool that
+summarizes them, so its quotes were not exact copies. Each cited page was
+then downloaded and every quoted line in the research notes was checked
+against the page's text: 289 of 328 match word for word. Eleven pages
+refused the download; any claim that rested only on one of them was
+rewritten from a page that loaded or cut. The rest of the misses were
+search snippets the notes already marked as unchecked, and small wording
+differences. One finding moved a row: Nvidia's H20 blog post went up late
+on July 14, 2025, not July 15. DeepSeek's row moved to the model's release
+on January 20, 2025. 41 edits went into the three event files, the same
+for Exxon Mobil and XLE.

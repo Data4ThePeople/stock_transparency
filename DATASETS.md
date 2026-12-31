@@ -488,8 +488,8 @@ subcommittee names in each row cover the names used since 2013.
 - **Fields:** date the event became public, label, one-sentence description,
   source link and type, and confidence. Medium confidence means the date or
   the fact rests on one report or on unnamed sources.
-- **Nvidia:** 21 events, December 2021 to December 2026; 16 high
-  confidence, 5 medium. None from 2013 to 2020 was found that was about
+- **Nvidia:** 21 events, December 2021 to December 2026; 18 high
+  confidence, 3 medium. None from 2013 to 2020 was found that was about
   Nvidia alone and large enough to include.
 - **Exxon Mobil and the energy fund XLE:** the same 34 events about Iran and
   the Iran war, February 2025 to December 2026. Each says whether it came
