@@ -512,11 +512,14 @@ subcommittee names in each row cover the names used since 2013.
    classed Stock (by code, Senate asset type or name) whose name is an ETF or
    fund family is a Fund, and an option ("SMCI PUT," "WYNN CALL") is Other.
 3. **Counts.** A member's counts cover trades in office from January 1, 2013
-   through the latest filing date in the pull (December 15, 2026). Fourteen
-   trades are dated after that, most with impossible years (2104, 3031) that
-   look like typos; they are in the trade file but not in the counts. Another
-   116 counted trades are dated after the filing that reports them; they are
-   counted and carry a note.
+   through the latest filing date in the pull, which moves forward with each
+   daily update. A few trades are dated after that, most with impossible
+   years (2104, 3031) that the filer typed; they are in the trade file as
+   filed but not in the counts. About 120 counted trades are dated after the
+   filing that reports them; they are counted and carry a note. About 500
+   annual-report lines give "Monthly," "Quarterly" or "Bi-weekly" instead of
+   a date; they are in the trade file but not in the counts, since they
+   cannot be placed on a date.
    "Reported more than 45 days after the trade" compares the trade date with
    the PTR's filing date. The law's deadline is 30 days from when the member
    learns of the trade and no more than 45 days from the trade (5 U.S.C.
