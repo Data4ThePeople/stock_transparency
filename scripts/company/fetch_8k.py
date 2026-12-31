@@ -1,7 +1,8 @@
 """List each company's 8-K filings with the SEC (reports of events the company judges material) and
 pull a short summary of each.
 
-For each company in data/company/companies.csv, reads its SEC filing index (data.sec.gov
+For the 100 largest companies (data/committees/company_list.csv) and any company marked "8k" in
+data/company/companies.csv, reads its SEC filing index (data.sec.gov
 submissions, cached in data/sectors/submissions/), keeps 8-K and 8-K/A filings from 2012 on, and
 reads each filing's main document (cached in data/company/8k_cache/) for the first sentence of its
 first reported item. Item 9.01 (exhibits) is not an event and is skipped.
@@ -11,7 +12,9 @@ Writes data/company/8k/<TICKER>.csv: date, form, items, label, snippet, url.
 The SEC asks for a contact address in the User-Agent header; it comes from D4TP_CONTACT_EMAIL in
 the central .env.
 
-Usage: python3 scripts/company/fetch_8k.py [TICKER ...]
+Usage: python3 scripts/company/fetch_8k.py [--refresh] [TICKER ...]
+  --refresh  download each company's SEC filing index again (the daily run uses this), so new
+             filings are found; filings already read stay cached.
 """
 import csv, html, json, os, re, sys, time, urllib.request
 
@@ -110,13 +113,30 @@ def snippet(text, item):
     return out if len(out) <= 260 else out[:257].rsplit(" ", 1)[0] + "..."
 
 
+def companies():
+    """The 100 largest companies, then any hand-listed company marked "8k", one row per ticker."""
+    cos = {}
+    for c in csv.DictReader(open(f"{ROOT}/data/committees/company_list.csv")):
+        cos.setdefault(c["ticker"], {"ticker": c["ticker"], "cik": c["ciks"]})
+    for c in csv.DictReader(open(f"{ROOT}/data/company/companies.csv")):
+        if "8k" in c.get("extras", "") and c["ticker"] not in cos:
+            cos[c["ticker"]] = {"ticker": c["ticker"], "cik": c["cik"]}
+    return list(cos.values())
+
+
 def main():
     load_env()
     ua = f"Data4ThePeople research {get_key('D4TP_CONTACT_EMAIL')}"
     os.makedirs(OUT, exist_ok=True)
-    cos = [c for c in csv.DictReader(open(f"{ROOT}/data/company/companies.csv")) if not sys.argv[1:] or c["ticker"] in sys.argv[1:]]
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    refresh = "--refresh" in sys.argv
+    cos = [c for c in companies() if not args or c["ticker"] in args]
     for co in cos:
-        # A fund (kind "etf") files no 8-Ks; a company can file under more than one SEC number
+        if refresh:
+            for cik in [c.zfill(10) for c in co["cik"].split("|") if c]:
+                if os.path.exists(f"{SUB}/CIK{cik}.json"):
+                    os.remove(f"{SUB}/CIK{cik}.json")
+        # A company can file under more than one SEC number
         os.makedirs(f"{CACHE}/{co['ticker']}", exist_ok=True)
         rows, seen = [], set()
         for cik in [c.zfill(10) for c in co["cik"].split("|") if c]:
@@ -129,8 +149,14 @@ def main():
                 url = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{acc}/{f['primaryDocument']}"
                 cp = f"{CACHE}/{co['ticker']}/{acc}.htm"
                 if not os.path.exists(cp):
-                    open(cp, "wb").write(get(url, ua)); time.sleep(0.15)
-                text = text_of(open(cp, "rb").read())
+                    try:
+                        raw = get(url, ua)
+                    except Exception as e:   # an SEC outage on one filing: list it without a summary, retry next run
+                        print("  could not read", url, e, flush=True); raw = b""
+                    else:
+                        open(cp, "wb").write(raw)
+                    time.sleep(0.15)
+                text = text_of(open(cp, "rb").read()) if os.path.exists(cp) else ""
                 first = next((i for i in items if i not in ("2.02", "5.07")), items[0] if items else "")
                 rows.append({"date": f["filingDate"], "form": f["form"], "items": "|".join(items),
                              "label": "; ".join(ITEMS.get(i, "Item " + i) for i in items) or "Exhibits only",

@@ -59,7 +59,7 @@ if fs.get("https://www.sec.gov/files/company_tickers.json", p + ".new", ua) and 
 elif not os.path.exists(p):
     sys.exit(1)
 EOF2
-rm -f data/sectors/submissions/CIK0001045810.json data/national/senate_html/search_*.json
+rm -f data/national/senate_html/search_*.json
 
 step "member roster" $PY scripts/national/roster.py
 step "House filings" $PY scripts/national/house_fetch.py
@@ -71,7 +71,7 @@ step "SEC industries" $PY scripts/fetch_sectors.py output/national/trades.csv.gz
 step "committee flags" $PY scripts/national/flags.py
 step "company list" $PY scripts/company/universe.py
 step "prices" $PY scripts/company/fetch_prices.py --daily
-step "Nvidia 8-K filings" $PY scripts/company/fetch_8k.py
+step "8-K filings" $PY scripts/company/fetch_8k.py --refresh
 step "company view" $PY scripts/company/build_company.py
 step "page" $PY scripts/national/build_viz.py
 step "still picture" $PY scripts/national/build_still.py

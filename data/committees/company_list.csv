@@ -63,7 +63,7 @@ rank,ticker,company,ciks,annual_report
 62,C,Citigroup Inc.,0000831001,https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/c-20251231.htm
 63,ADI,"Analog Devices, Inc.",0000006281,https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm
 64,NEE,"NextEra Energy, Inc.",0000753308,https://www.sec.gov/Archives/edgar/data/753308/000075330826000015/nee-20251231.htm
-65,BLK,"BlackRock, Inc.",0002012383,https://www.sec.gov/Archives/edgar/data/2012383/000119312526071966/blk-20251231.htm
+65,BLK,"BlackRock, Inc.",0002012383|0001364742,https://www.sec.gov/Archives/edgar/data/2012383/000119312526071966/blk-20251231.htm
 66,TMUS,"T-Mobile US, Inc.",0001283699,https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/tmus-20251231.htm
 67,UNP,Union Pacific Corporation,0000100885,https://www.sec.gov/Archives/edgar/data/100885/000010088526000037/unp-20251231.htm
 68,DE,Deere & Company,0000315189,https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm

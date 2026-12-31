@@ -457,16 +457,22 @@ subcommittee names in each row cover the names used since 2013.
 
 ## Company filings (SEC 8-K)
 
-- **What:** Nvidia's 8-K reports (no other company's yet), which companies file within four
+- **What:** 8-K reports from the 100 largest companies (the list in
+  "Committees for the 100 largest companies"), which companies file within four
   business days of events they judge important to investors: results,
   executive changes, major agreements, shareholder votes and other events.
 - **Where:** the company's SEC filing index (data.sec.gov submissions) and
   each filing's main document, read by `scripts/company/fetch_8k.py` into
   `data/company/8k/<TICKER>.csv`. Requests carry a contact address, as the
-  SEC asks.
+  SEC asks. The daily update downloads each company's index again, so new
+  filings are added; a filing the SEC could not serve that day is listed
+  without a summary and read on a later run.
 - **Fields:** the label comes from the filing's item numbers in plain words
-  ("2.02" is "Quarterly or yearly results"); item 9.01 (exhibits) is not
-  counted as an event. The summary is the first sentences of the first item,
+  ("2.02" is "Quarterly or yearly results"); a filing with item 2.02 is an
+  earnings release, which the page draws as its own layer; item 9.01 (exhibits) is not
+  counted as an event, and a filing with no other item (about 1,200 since
+  2013, mostly banks filing papers for bond sales) is kept in the file but
+  not shown on the page. The summary is the first sentences of the first item,
   cut at about 240 characters. A filing that only points to an exhibit has no
   summary.
 
@@ -546,7 +552,7 @@ subcommittee names in each row cover the names used since 2013.
 6. **Company view.** The page shows every stock and ETF members traded that
    has prices: 3,199 of them (2,209 stocks and 990 ETFs). Nvidia, Exxon Mobil
    and the Energy Select Sector SPDR Fund (XLE) are matched by hand, and only
-   they have 8-K filings or outside events. Every other trade gets a ticker
+   they have outside events; the 100 largest companies have 8-K filings. Every other trade gets a ticker
    from `scripts/company/universe.py`: a stock from its SEC match (as in step
    4), and an ETF or a stock option from a ticker in parentheses at the end of
    its name. Five-letter tickers ending in X are mutual funds and are left

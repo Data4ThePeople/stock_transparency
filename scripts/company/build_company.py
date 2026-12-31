@@ -10,8 +10,8 @@ For each ticker:
     market over the previous 250 trading days (a market model: return = a + b x market return).
     The gap is the abnormal return. A day is an unusual move when the gap is at least 4 times the
     usual size of the gaps over those 250 days (their standard deviation).
-  - For the hand-made list's companies marked with extras in data/company/companies.csv: 8-K
-    filings (data/company/8k/) and outside events written by hand with a source for each
+  - 8-K filings (data/company/8k/) for the 100 largest companies; for the hand-made list's
+    companies marked with extras in data/company/companies.csv, outside events written by hand with a source for each
     (data/company/events/).
 
 Member trades in each ticker (in office, dated 2013 through the latest filing) are counted before
@@ -165,8 +165,11 @@ def main():
                 "ab": [[pos[o["date"]], round(o["abn"] * 100, 2), round(o["ret"] * 100, 2), round(o["mkt"] * 100, 2), round(o["z"], 1)]
                        for o in moves if is_move(o) and o["date"] in pos]}
         ex = extras.get(tk, "")
-        if "8k" in ex:
-            data["k8"] = [[r["date"], r["label"], r["snippet"], r["url"]] for r in csv.DictReader(open(f"{ROOT}/data/company/8k/{tk}.csv")) if r["date"] >= "2013-01-01"]
+        k8 = f"{ROOT}/data/company/8k/{tk}.csv"   # the 100 largest companies and any marked "8k" (scripts/company/fetch_8k.py)
+        if os.path.exists(k8):
+            # The fifth field marks an earnings release (item 2.02), which the page draws as its own layer
+            data["k8"] = [[r["date"], r["label"], r["snippet"], r["url"], int("2.02" in r["items"].split("|"))]
+                          for r in csv.DictReader(open(k8)) if r["date"] >= "2013-01-01" and r["items"]]   # exhibits only: no event
         if "events" in ex:
             data["ev"] = [[r["date"], r["label"], r["description"], r["source_url"], r["confidence"]] for r in csv.DictReader(open(f"{ROOT}/data/company/events/{tk}.csv"))]
         open(f"{DIST}/{tk}.json", "w").write(json.dumps(data, separators=(",", ":"), ensure_ascii=False))

@@ -232,3 +232,17 @@ beyond the market. `tieout.py` applies the same floor in its own fit. Rerun:
 26 moves, Exxon 20 and XLE 15, unchanged. Moves fell from 63,744 to 58,591;
 IVV now has none. The trading-before-moves results were rerun with the new
 moves.
+
+
+## 8-K filings for the 100 largest companies (December 31, 2026)
+
+8-K filings now come in for the 100 largest companies, 19,434 since 2013,
+with earnings releases (item 2.02) drawn as their own layer. The filing
+lists for five companies picked at random (AbbVie, Microsoft, Boeing, Wells
+Fargo and Lowe's) match the SEC's own company filing search for each
+company exactly: none missing and none extra. BlackRock's filings before its
+2024 reorganization sit under its old SEC number, which is now in the
+company list. About 1,200 filings that list only exhibits are kept in the
+files but not shown. `tieout.py` passes after the rebuild, and the viz
+checker shows only its known warnings for Nvidia, Wells Fargo, Apple, Exxon
+Mobil and IVV at 360 and 1100 pixels.

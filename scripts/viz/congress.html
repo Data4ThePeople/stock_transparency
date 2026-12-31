@@ -141,6 +141,7 @@ html.embed #mode-company { flex: 1 1 auto; min-height: 0; overflow: auto; }
 .legend .opt { color: var(--d4-text); }
 .legend .mv { color: var(--d4-text-muted); }
 .legend .ev { color: var(--d4-s5-text); }
+.legend .er { color: var(--d4-s4-text); }
 svg.cochart { display: block; width: 100%; overflow: visible; }
 svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset: 2px; }
 .cochart .ptitle { fill: var(--d4-text); font-size: 14px; font-weight: 600; }
@@ -190,7 +191,8 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
         <label><input type="radio" name="ctr" value="flag">Flagged</label>
       </div>
       <label class="d4-check"><input type="checkbox" id="lay-mv" checked>Unusual moves</label>
-      <label class="d4-check" id="lab-k8"><input type="checkbox" id="lay-k8" checked>8-K filings</label>
+      <label class="d4-check" id="lab-er"><input type="checkbox" id="lay-er" checked>Earnings releases</label>
+      <label class="d4-check" id="lab-k8"><input type="checkbox" id="lay-k8" checked>Other 8-K filings</label>
       <label class="d4-check" id="lab-ev"><input type="checkbox" id="lay-ev" checked>Outside events</label>
     </div>
     <p class="co-sum" id="co-sum">Loading…</p>
@@ -201,6 +203,8 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
       <li class="flag" id="leg-flag">◯ Circled: their committee oversees the company</li>
       <li class="mv" id="leg-other">● Gray dot: an exchange or other trade type</li>
       <li class="mv">Gray band: unusual move</li>
+      <li class="er" id="leg-er">| Tall blue tick: earnings release</li>
+      <li class="mv" id="leg-k8">| Gray tick: other 8-K filing</li>
       <li class="ev" id="leg-ev">◆ Outside event</li>
     </ul>
     <div class="chartbox" id="co-box">
@@ -390,8 +394,10 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     time. Trades are reported in dollar ranges, a trade can be made by a
     spouse or an adviser, and most trades became public weeks later, when they
     were filed.</p>
-    <p>Filings and outside events are shown for Nvidia, Exxon Mobil and the
-    energy fund XLE only (8-K filings for Nvidia only).
+    <p>8-K filings are shown for the 100 largest companies by market value,
+    and outside events for Nvidia, Exxon Mobil and the energy fund XLE only.
+    <strong>Earnings releases</strong> are 8-Ks that report quarterly or
+    yearly results (item 2.02).
     <strong>Company filings</strong> are 8-K reports to the SEC, which
     companies file for events they judge important to investors. The label
     comes from the filing's item numbers; the summary is the first sentences of
@@ -904,10 +910,10 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
       set('q', ui.q); set('state', ui.state); set('ch', ui.ch); set('view', ui.view, 'all'); set('sort', ui.sort, 'trades');
       set('open', [...rows.values()].filter(s => s.open).map(s => s.m.id).join(','));
       set('mode', mode, 'member');
-      for (const k of ['co', 'period', 'ctr', 'mv', 'k8', 'ev']) u.searchParams.delete(k);
+      for (const k of ['co', 'period', 'ctr', 'mv', 'er', 'k8', 'ev']) u.searchParams.delete(k);
       if (mode === 'company') {
         set('co', CO.t, DATA.cos.length ? DATA.cos[0][0] : ''); set('period', CO.period); set('ctr', CO.ctr, 'all');
-        for (const k of ['mv', 'k8', 'ev']) if (!CO[k]) u.searchParams.set(k, '0');
+        for (const k of ['mv', 'er', 'k8', 'ev']) if (!CO[k]) u.searchParams.set(k, '0');
       }
       history.replaceState(null, '', u);
     } catch (e) {}
@@ -918,7 +924,7 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
   // One year at a time: every year at once is too crowded to read. Opens on the latest year.
   const LASTY = DATA.asof.slice(0, 4);
   // period '' means: pick the last year with a member trade once the company's file is in
-  const CO = { files: {}, t: DATA.cos.length ? DATA.cos[0][0] : '', period: '', y0: 2013, ctr: 'all', mv: true, k8: true, ev: true, focus: -1, pts: [] };
+  const CO = { files: {}, t: DATA.cos.length ? DATA.cos[0][0] : '', period: '', y0: 2013, ctr: 'all', mv: true, er: true, k8: true, ev: true, focus: -1, pts: [] };
   const coSel = document.getElementById('co'), perSel = document.getElementById('period');
   const coList = document.getElementById('co-list');
   const coLabel = t => { const c = DATA.cos[coIdx(t)]; return c ? `${c[1]} (${c[0]})` : ''; };
@@ -1019,15 +1025,17 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     if (!CO.period || +CO.period < CO.y0 || CO.period > LASTY) CO.period = all.length ? all[all.length - 1].t.d.slice(0, 4) : LASTY;
     if (+CO.period < CO.y0) CO.period = String(CO.y0);
     perSel.value = CO.period; yearButtons();
-    // 8-K filings and outside events exist only for companies researched by hand
-    const hasK8 = D.k8.length > 0, hasEv = D.ev.length > 0;
-    document.getElementById('lab-k8').hidden = !hasK8; document.getElementById('lab-ev').hidden = !hasEv;
+    // 8-K filings exist for the 100 largest companies; outside events only for companies researched by hand.
+    // An 8-K row's fifth field is 1 for an earnings release (item 2.02).
+    const hasEr = D.k8.some(k => k[4]), hasK8 = D.k8.some(k => !k[4]), hasEv = D.ev.length > 0;
+    document.getElementById('lab-er').hidden = !hasEr; document.getElementById('lab-k8').hidden = !hasK8; document.getElementById('lab-ev').hidden = !hasEv;
     document.getElementById('leg-ev').hidden = !hasEv;
+    document.getElementById('leg-er').hidden = !hasEr; document.getElementById('leg-k8').hidden = !hasK8;
     document.getElementById('leg-other').hidden = !all.some(x => !isBuy(x.t) && !isSell(x.t));
     // Funds are never flagged
     document.getElementById('seg-ctr').hidden = document.getElementById('leg-flag').hidden = etf;
     if (etf && CO.ctr === 'flag') { CO.ctr = 'all'; document.querySelector('input[name=ctr][value="all"]').checked = true; }
-    document.getElementById('co-events-h').hidden = document.getElementById('co-events').hidden = !(hasK8 || hasEv);
+    document.getElementById('co-events-h').hidden = document.getElementById('co-events').hidden = !(hasEr || hasK8 || hasEv);
     // Summary line
     const sum = document.getElementById('co-sum'); sum.textContent = '';
     const nMem = new Set(all.map(x => x.m.id)).size, fl = all.filter(x => x.t.f.length), nOpt = all.filter(x => x.t.opt).length;
@@ -1055,7 +1063,7 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     const pTop = 46, pH = narrow ? 200 : 270, pBot = pTop + pH;
     const y = v => pTop + (Math.log(hi) - Math.log(v)) / (Math.log(hi) - Math.log(lo)) * pH;
     const tTop = pBot + 44, tH = 96, tMid = tTop + tH / 2;
-    const lane = (hasK8 && CO.k8) || (hasEv && CO.ev);   // the filings and events lane, when there is something to show
+    const lane = (hasEr && CO.er) || (hasK8 && CO.k8) || (hasEv && CO.ev);   // the filings and events lane, when there is something to show
     const eTop = tTop + tH + (lane ? 40 : 8), eH = lane ? 34 : 0, H = eTop + eH + 26;
     coSvg.setAttribute('viewBox', `0 0 ${W} ${H}`); coSvg.setAttribute('width', W); coSvg.setAttribute('height', H);
     while (coSvg.firstChild) coSvg.removeChild(coSvg.firstChild);
@@ -1130,11 +1138,11 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     }
 
     // Filings and events lane
-    if (lane) title(eTop - 12, CO.k8 && CO.ev && hasK8 && hasEv ? '8-K filings (gray ticks) and outside events (green)' : CO.k8 && hasK8 ? '8-K filings' : 'Outside events');
-    const k8s = CO.k8 ? D.k8.filter(k => { const ms = parse(k[0]); return ms >= a0 && ms <= a1; }) : [];
+    const k8s = D.k8.filter(k => { const ms = parse(k[0]); return (k[4] ? CO.er : CO.k8) && ms >= a0 && ms <= a1; });
     const evs = CO.ev ? D.ev.filter(k => { const ms = parse(k[0]); return ms >= a0 && ms <= a1; }) : [];
+    if (lane) title(eTop - 12, (CO.er && hasEr) || (CO.k8 && hasK8) ? (CO.ev && hasEv ? 'Company filings and outside events' : 'Company filings') : 'Outside events');
     if (lane) el('line', { x1: mL, x2: W - mR, y1: eTop + eH, y2: eTop + eH, stroke: C('--d4-grid'), 'stroke-width': 1 }, g);
-    for (const k of k8s) { const xx = x(parse(k[0])); el('line', { x1: xx, x2: xx, y1: eTop + eH - 12, y2: eTop + eH, stroke: C('--d4-context'), 'stroke-width': 1.5 }, g); }
+    for (const k of k8s) { const xx = x(parse(k[0])); el('line', { x1: xx, x2: xx, y1: eTop + eH - (k[4] ? 22 : 12), y2: eTop + eH, stroke: C(k[4] ? '--d4-s4' : '--d4-context'), 'stroke-width': k[4] ? 2 : 1.5 }, g); }
     for (const k of evs) { const xx = x(parse(k[0])), yy = eTop + 8; el('polygon', { points: `${xx},${yy - 6} ${xx + 6},${yy} ${xx},${yy + 6} ${xx - 6},${yy}`, fill: C('--d4-s5') }, g); }
 
     // Time axis
@@ -1162,7 +1170,7 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     CO.pts = [...poi].filter(i => i >= i0 && i <= i1).sort((p, q) => p - q);
     if (CO.focus >= 0 && (CO.focus < i0 || CO.focus > i1)) hideCoTip();
     const first = D.px[i0], last = D.px[i1];
-    document.getElementById('co-desc').textContent = `Line chart of ${name}'s daily closing stock price from ${fmtDate(iso(dayMs(first[0])))}, ${usd(first[1])}, to ${fmtDate(iso(dayMs(last[0])))}, ${usd(last[1])}, with ${N(inView.length)} member trades marked, ${N(mvs.length)} unusual moves, ${N(k8s.length)} 8-K filings and ${N(evs.length)} outside events. Arrow keys move between days with a trade, filing, event or unusual move.`;
+    document.getElementById('co-desc').textContent = `Line chart of ${name}'s daily closing stock price from ${fmtDate(iso(dayMs(first[0])))}, ${usd(first[1])}, to ${fmtDate(iso(dayMs(last[0])))}, ${usd(last[1])}, with ${N(inView.length)} member trades marked, ${N(mvs.length)} unusual moves, ${N(k8s.length)} 8-K filings (${N(k8s.filter(k => k[4]).length)} earnings releases) and ${N(evs.length)} outside events. Arrow keys move between days with a trade, filing, event or unusual move.`;
     if (withTables) renderCoTables(D, ci, tr);
   }
 
@@ -1172,7 +1180,7 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     const inDay = ms => ms > loMs && ms <= hiMs;
     return {
       tr: coShown(coIdx(CO.t)).filter(x2 => inDay(parse(x2.t.d))),
-      k8: CO.k8 ? D.k8.filter(k => inDay(parse(k[0]))) : [],
+      k8: D.k8.filter(k => (k[4] ? CO.er : CO.k8) && inDay(parse(k[0]))),
       ev: CO.ev ? D.ev.filter(k => inDay(parse(k[0]))) : [],
     };
   }
@@ -1197,7 +1205,7 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
       if (t.f.length) tip.appendChild(h('div', { class: 'row why' }, `Flagged: ${t.f.map(f => f[0] + (f[1] ? ': ' + f[1] : '')).slice(0, 2).join('; ')}`));
     }
     if (it.tr.length > 6) tip.appendChild(h('div', { class: 'd4-note' }, `and ${it.tr.length - 6} more trades`));
-    for (const k of it.k8) tip.appendChild(h('div', { class: 'row k8' }, `8-K filing: ${k[1]}`));
+    for (const k of it.k8) tip.appendChild(h('div', { class: 'row k8' }, k[4] ? 'Earnings release (8-K)' : `8-K filing: ${k[1]}`));
     for (const k of it.ev) {
       const hosts = k[3].split(' | ').map(u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; } });
       tip.appendChild(h('div', { class: 'row ev' }, k[1]));
@@ -1291,7 +1299,7 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     // Filings and events, newest first
     const evRows = [];
     if (CO.ev) for (const k of D.ev) evRows.push([k[0], 'Outside event', k[1], k[2], k[3]]);
-    if (CO.k8) for (const k of D.k8) evRows.push([k[0], '8-K filing', k[1], k[2], k[3]]);
+    for (const k of D.k8) if (k[4] ? CO.er : CO.k8) evRows.push([k[0], k[4] ? 'Earnings release' : '8-K filing', k[1], k[2], k[3]]);
     table(document.getElementById('co-events'), ['Date', 'Kind', 'What', 'Source'],
       evRows.filter(r => !yr || r[0].startsWith(String(yr))).sort((p, q) => p[0] < q[0] ? 1 : -1).map(r => {
         const w = h('span'); w.appendChild(h('b', null, r[2])); if (r[3]) w.appendChild(h('div', { class: 'muted' }, r[3]));
@@ -1343,7 +1351,7 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
   document.getElementById('yr-prev').addEventListener('click', () => { if (+CO.period > CO.y0) setYear(+CO.period - 1); });
   document.getElementById('yr-next').addEventListener('click', () => { if (CO.period < LASTY) setYear(+CO.period + 1); });
   for (const r of document.querySelectorAll('input[name=ctr]')) r.addEventListener('change', () => { CO.ctr = r.value; hideCoTip(); renderCo(true); writeURL(); });
-  for (const k of ['mv', 'k8', 'ev']) document.getElementById('lay-' + k).addEventListener('change', e => { CO[k] = e.target.checked; hideCoTip(); renderCo(true); writeURL(); });
+  for (const k of ['mv', 'er', 'k8', 'ev']) document.getElementById('lay-' + k).addEventListener('change', e => { CO[k] = e.target.checked; hideCoTip(); renderCo(true); writeURL(); });
   document.addEventListener('pointerdown', e => { if (!coSvg.contains(e.target)) hideCoTip(); });
 
   // ---- Start
@@ -1360,11 +1368,11 @@ svg.cochart:focus-visible { outline: 2px solid var(--d4-accent); outline-offset:
     if (coIdx(q.get('co')) >= 0) CO.t = q.get('co');
     if (/^\d{4}$/.test(q.get('period') || '') && +q.get('period') >= 2013 && +q.get('period') <= +DATA.asof.slice(0, 4)) CO.period = q.get('period');
     if (q.get('ctr') === 'flag') CO.ctr = 'flag';
-    for (const k of ['mv', 'k8', 'ev']) if (q.get(k) === '0') CO[k] = false;
+    for (const k of ['mv', 'er', 'k8', 'ev']) if (q.get(k) === '0') CO[k] = false;
   } catch (e) {}
   coSel.value = coLabel(CO.t);
   document.querySelector(`input[name=ctr][value="${CO.ctr}"]`).checked = true;
-  for (const k of ['mv', 'k8', 'ev']) document.getElementById('lay-' + k).checked = CO[k];
+  for (const k of ['mv', 'er', 'k8', 'ev']) document.getElementById('lay-' + k).checked = CO[k];
   for (const id of toOpen) { const m = DATA.members.find(m => m.id === id); if (m) row(m).open = true; }
   sync();
   for (const id of toOpen) { const s = rows.get(id); if (s) { s.open = false; toggle(s, true); } }

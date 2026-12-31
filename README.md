@@ -45,7 +45,8 @@ Run in this order:
   member trades before them (`dist/congress/company/<TICKER>.json`,
   `output/company/moves.csv`). Nvidia, Exxon Mobil and the energy fund XLE
   (`data/company/companies.csv`) also have outside events
-  (`data/company/events/`), and Nvidia its 8-K filings. Only the price files
+  (`data/company/events/`), and the 100 largest companies their 8-K
+  filings, with earnings releases as their own layer. Only the price files
   for those three and SPY are kept in the repo; `fetch_prices.py` downloads
   the rest.
 - `../company/before_moves.py`: for every ticker, member trading in the 30
