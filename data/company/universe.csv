@@ -835,7 +835,7 @@ CIBR,CIBR,First Trust NASDAQ Cybersecurity ETF,etf,,19,0
 CASY,CASY,"Caseys General Stores, Inc.",stock,0000726958,19,0
 STOR,STOR,STORE Capital Corporation,stock,,19,0
 HRL,HRL,Hormel Foods Corporation,stock,0000048465,19,0
-MKTX,MKTX,"MarketAxess Holdings, Inc.",stock,0001278021,19,0
+MKTX,MKTX,"MarketAxess Holdings, Inc.",stock,,19,0
 UAA,UAA,"Under Armour, Inc. Class A",stock,0001336917,19,0
 MOAT,MOAT,VanEck Morningstar Wide Moat ETF,etf,,19,0
 KBR,KBR,"KBR, Inc.",stock,0001357615,19,0
@@ -854,7 +854,6 @@ SIEGY,SIEGY,Siemens AG American Depositary Shares,stock,,18,0
 IYF,IYF,iShares U.S. Financial ETF,etf,,18,0
 FXO,FXO,First Trust Financials AlphaDEX,etf,,18,0
 ALNY,ALNY,"Alnylam Pharmaceuticals, Inc.",stock,0001178670,18,0
-FANUF,FANUF,Fanuc Limited Ordinary Shares,stock,0001446596,18,0
 DGS,DGS,WisdomTree Emerging Markets SmallCap,etf,,18,0
 SBAC,SBAC,SBA Communications Corporation - Class A,stock,0001034054,18,0
 ODFL,ODFL,"Old Dominion Freight Line, Inc.",stock,0000878927,18,0
@@ -896,7 +895,7 @@ DTE,DTE,Dte Energy Company,stock,0000936340,17,0
 GIGB,GIGB,Goldman Sachs Access Investment Grade Corporate Bo,etf,,17,0
 FTGC,FTGC,First Trust Global Tactical Commodity Strategy Fund,etf,,17,0
 XLG,XLG,Invesco S&P 500 Top 50 ETF,etf,,17,0
-DAIUF,DAIUF,Daifuku Co Ltd ordinary Shares,stock,0001762831,17,0
+DAIUF,DAIUF,Daifuku Co Ltd ordinary Shares,stock,,17,0
 IYG,IYG,iShares U.S. Financial Services ETF,etf,,17,0
 TCEHY,TCEHY,Tencent Holdings Limited Unsponsored ADR Representing B Shares,stock,,17,0
 TWLO,TWLO,Twilio Inc. Class A,stock,0001447669,17,0
@@ -932,6 +931,7 @@ FANUY,FANUY,Fanuc Corporation Unsponsored ADR,stock,,16,0
 DASTY,DASTY,"dassault Systemes, S.a. american depositary Shares",stock,,16,0
 FLJP,FLJP,Franklin FTSE Japan ETF,etf,,16,0
 EDIT,EDIT,"Editas Medicine, Inc.",stock,0001650664,16,0
+FANUF,FANUF,Fanuc Limited Ordinary Shares,stock,,16,0
 SLYG,SLYG,State Street SPDR S&P 600 Small Cap Growth ETF,etf,,16,0
 APPF,APPF,"AppFolio, Inc. - Class A",stock,0001433195,16,0
 PFGC,PFGC,Performance Food Group Company,stock,0001618673,16,0
@@ -1414,7 +1414,7 @@ FIV,FIV,First Trust Senior Floating Rate 2022 Target Term Fund Common Shares of 
 ONEQ,ONEQ,Fidelity Nasdaq Composite Index ETF,etf,,9,0
 EEMV,EEMV,iShares MSCI Emerging Markets Min Vol Factor ETF,etf,,9,0
 DCP,DCP,"dCP Midstream, lP Common units",stock,,9,0
-CPXWF,CPXWF,Capital Power Corp. Ordinary Shares,stock,0002071911,9,0
+CPXWF,CPXWF,Capital Power Corp. Ordinary Shares,stock,,9,0
 ALLE,ALLE,Allegion plc Ordinary Shares,stock,0001579241,9,0
 SBRA,SBRA,"Sabra Health Care REIT, Inc.",stock,0001492298,9,0
 NSP,NSP,"Insperity, Inc.",stock,0001000753,9,0
@@ -1630,7 +1630,7 @@ USPH,USPH,"U.S. Physical Therapy, Inc.",stock,0000885978,7,0
 TNDM,TNDM,"Tandem Diabetes Care, Inc.",stock,0001438133,7,0
 CDRE,CDRE,"Cadre Holdings, Inc.",stock,0001860543,7,0
 GTLS,GTLS,"Chart Industries, Inc.",stock,,7,0
-BABAF,BABAF,Alibaba Group Holding Ltd,stock,0001577552,7,0
+BABAF,BABAF,ALIBABA GROUP HOLDING LTD,stock,,7,0
 CSW,CSW,"CSW Industrials, Inc.",stock,0001624794,7,0
 ERIE,ERIE,Erie Indemnity Company - Class A,stock,0000922621,7,0
 MTDR,MTDR,Matador Resources Company,stock,0001520006,7,0
@@ -1786,8 +1786,8 @@ COCO,COCO,"The Vita Coco Company, Inc.",stock,0001482981,6,0
 RNMBF,RNMBF,Rheinmetall Ag Ordinary Shares,stock,,6,0
 FLYW,FLYW,Flywire Corporation - Voting,stock,0001580560,6,0
 NEO,NEO,"NeoGenomics, Inc.",stock,0001077183,6,0
-XIACF,XIACF,Xiaomi Corporation/Adr,stock,0001748830,6,0
-HESAF,HESAF,Hermes Intl S A Ordinary Shares,stock,0001436949,6,0
+XIACF,XIACF,XIAOMI CORP,stock,,6,0
+HESAF,HESAF,Hermes Intl S A Ordinary Shares,stock,,6,0
 THR,THR,"Thermon Group Holdings, Inc.",stock,,6,0
 MHVYF,MHVYF,Mitsubishi Heavy Industries Ltd Ordinary Shares,stock,,6,0
 BWIN,BWIN,"The Baldwin Insurance Group, Inc. - Class A",stock,0001781755,6,0
@@ -2506,11 +2506,11 @@ HTLD,HTLD,"Heartland Express, Inc.",stock,0000799233,3,0
 FTDR,FTDR,"frontdoor, inc.",stock,0001727263,3,0
 CSTL,CSTL,"Castle biosciences, Inc. - Common stock",stock,0001447362,3,0
 HLMN,HLMN,Hillman Solutions Corp.,stock,0001822492,3,0
-BCLYF,BCLYF,Barclays Plc Ord Ordinary Shares,stock,0000312069,3,0
+BCLYF,BCLYF,Barclays Plc Ord Ordinary Shares,stock,,3,0
 INFL,INFL,Horizon Kinetics Inflation Beneficiaries ETF,etf,,3,0
 ARIS,ARIS,"Aris Water Solutions, Inc. Class A",stock,0001964504,3,0
 SEI,SEI,"Solaris Energy Infrastructure, Inc. Class A",stock,0001697500,3,0
-SMEGF,SMEGF,Siemens Energy Ag/Adr,stock,0001830056,3,0
+SMEGF,SMEGF,SIEMENS ENERGY AG,stock,,3,0
 GPOR,GPOR,Gulfport Energy Corporation Common Shares,stock,0000874499,3,0
 STRC,STRC,Strategy Inc - Variable Rate Series A Perpetual Stretch Preferred Stock,stock,0001050446,3,0
 UNCFF,UNCFF,UNICREDITO SPA ORD NEW,stock,,3,0
@@ -2520,7 +2520,7 @@ FBK,FBK,FB Financial Corporation,stock,0001649749,3,0
 PWP,PWP,Perella Weinberg Partners - Class A,stock,0001777835,3,0
 DBRG,DBRG,"DigitalBridge Group, Inc.",stock,,3,0
 BNPQF,BNPQF,BNP Paribas Ordinary Shares,stock,,3,0
-SFTBF,SFTBF,Softbank Corp Ordinary Shares,stock,0001065521,3,0
+SFTBF,SFTBF,Softbank Corp Ordinary Shares,stock,,3,0
 CECO,CECO,CECO Environmental Corp.,stock,0000003197,3,0
 MOG-A,MOG-A,Moog Inc. Class A,stock,0000067887,3,0
 SKHY,SKHY,SK hynix Inc. - American Depositary Shares,stock,0002120882,3,0
@@ -2566,7 +2566,7 @@ DFAI,DFAI,Dimensional International Core Equity Market ETF,etf,,3,0
 BUFR,BUFR,FT Vest Laddered Buffer ETF,etf,,3,0
 BSCP,BSCP,Invesco BulletShares 2025 Corporate Bond ETF,etf,,3,0
 CLOA,CLOA,iShares AAA CLO Active ETF,etf,,3,0
-BPAQF,BPAQF,BP PLC Ordinary Shares,stock,0000313807,3,0
+BPAQF,BPAQF,BP PLC Ordinary Shares,stock,,3,0
 GVA,GVA,Granite Construction Incorporated,stock,0000861459,3,0
 SHPG,SHPG,"Shire plc - american Depositary Shares, each representing three Ordinary Shares",stock,,3,0
 TMSNY,TMSNY,Temenos Group aG SPoNSoREd adR,stock,,3,0
@@ -2897,20 +2897,20 @@ SNHY,SNHY,Sun Hydraulics Corporation,stock,,2,0
 ACAD,ACAD,aCadIa Pharmaceuticals Inc.,stock,0001070494,2,0
 JEC,JEC,Jacobs Engineering Group Inc.,stock,,2,0
 AMRX,AMRX,"amneal Pharmaceuticals, Inc. Class a",stock,0001723128,2,0
-RYAOF,RYAOF,Ryanair Holdings plc ordinary Shares,stock,0001038683,2,0
+RYAOF,RYAOF,Ryanair Holdings plc ordinary Shares,stock,,2,0
 PKI,PKI,"PerkinElmer, Inc.",stock,,2,0
 PFPT,PFPT,"Proofpoint, Inc.",stock,,2,0
 AIR,AIR,aaR Corp.,stock,0000001750,2,0
 HE,HE,"Hawaiian Electric Industries, Inc.",stock,0000354707,2,0
 ENGQF,ENGQF,ENGIE SA ORD,stock,,2,0
-RSNHF,RSNHF,Resona Holdings Inc Osaka Ordinary Shares,stock,0001447391,2,0
+RSNHF,RSNHF,Resona Holdings Inc Osaka Ordinary Shares,stock,,2,0
 RAL,RAL,Ralliant Corporation,stock,0002041385,2,0
 IBDSF,IBDSF,Iberdrola SA Bilbao Ordinary Shares,stock,,2,0
 DBSDF,DBSDF,Dbs Group Holdings Ltd Ord Ordinary Shares,stock,,2,0
 SW,SW,Smurfit WestRock plc Ordinary Shares,stock,0002005951,2,0
 FINMF,FINMF,LEONARDO SPA ORD,stock,,2,0
 FOX,FOX,Fox Corporation - Class B,stock,0001754301,2,0
-SNEJF,SNEJF,Sony Group Corp,stock,0000313838,2,0
+SNEJF,SNEJF,SONY GROUP CORP,stock,,2,0
 GEHCV,GEHCV,GE HealthCare Technologies Inc.,stock,,2,0
 INDB,INDB,Independent Bank Corp.,stock,0000776901,2,0
 SAIL,SAIL,"SailPoint, Inc.",stock,0002030781,2,0
@@ -2918,7 +2918,7 @@ ALKS,ALKS,Alkermes plc - Ordinary Shares,stock,0001520262,2,0
 PRAX,PRAX,"Praxis Precision Medicines, Inc.",stock,0001689548,2,0
 WUXIF,WUXIF,WUXI APPTEC CO REG SHS H,stock,,2,0
 BHE,BHE,"Benchmark Electronics, Inc.",stock,0000863436,2,0
-MRAAF,MRAAF,Murata Manufacturing Ordinary Shares,stock,0001450468,2,0
+MRAAF,MRAAF,Murata Manufacturing Ordinary Shares,stock,,2,0
 DEFA,DEFA,iShares Adaptive Currency Hedged MSCI EAFE ETF,etf,,2,0
 HFXI,HFXI,NYLI FTSE International Equity Currency Neutral ETF,etf,,2,0
 XYLG,XYLG,Global X S&P 500 Covered Call & Growth ETF,etf,,2,0
@@ -3250,7 +3250,7 @@ CHLKF,CHLKF,China Mobile Hong Kong Ltd Ordinary Shares,stock,,2,0
 FOJCF,FOJCF,Fortum Corporation,stock,,2,0
 FOEAF,FOEAF,Fred Olsen Energy asa Ord Ordinary Shares,etf,,2,0
 NZTCF,NZTCF,Telecom Corp New Zealand Ord Ordinary Shares,stock,,2,0
-ITOCF,ITOCF,Itochu Corp Ordinary Shares,stock,0000355363,2,0
+ITOCF,ITOCF,Itochu Corp Ordinary Shares,stock,,2,0
 CEMCF,CEMCF,Cia Energetica De Minas Gerais Cemig Pref Shares,stock,,2,0
 SNGNF,SNGNF,Singapore Telecommunications Ltd Ordinary Shares Board Lot 1000,etf,,2,0
 TELNF,TELNF,Telenor aSa Ordinary Shares,etf,,2,0
@@ -3379,7 +3379,7 @@ VWDRY,VWDRY,Vestas Wind Systems A/S ADR,stock,,1,0
 UNVGY,UNVGY,Universal Music Group ADR,stock,0001890126,1,0
 THLLY,THLLY,Thales Unsponsored ADR,stock,,1,0
 TLSNY,TLSNY,Telia Co AB ADR,stock,,1,0
-TELFY,TELFY,Telefonica SA Sponsored ADR,stock,0000814052,1,0
+TELFY,TELFY,Telefonica SA Sponsored ADR,stock,,1,0
 TIIAY,TIIAY,Telecom Italia SPA Sponsored,stock,,1,0
 SWGAY,SWGAY,Swatch Group AG ADR,stock,,1,0
 SMMYY,SMMYY,Sumitomo Metal Mining Co Ltd Unsponsored ADR,stock,,1,0
@@ -3398,7 +3398,7 @@ RNLSY,RNLSY,Renault SA Unsponsored ADR,stock,,1,0
 PNDRY,PNDRY,Pandora A/S ADR,stock,0001505880,1,0
 PCRHY,PCRHY,Panasonic Corporation ADR,stock,,1,0
 IX,IX,ORIX Corporation American Depositary Shares,stock,0001070304,1,0
-ORANY,ORANY,Orange Sponsored ADR,stock,0001038143,1,0
+ORANY,ORANY,Orange Sponsored ADR,stock,,1,0
 OBICY,OBICY,Obic Co Ltd ADR,stock,0002077146,1,0
 NHYDY,NHYDY,Norsk Hydro A.S. New Norway Sponsored ADR,stock,,1,0
 NPNYY,NPNYY,Nippon Yusen Kabushiki Sponsored ADR,stock,,1,0
@@ -3578,9 +3578,9 @@ RCI,RCI,"Rogers Communication, Inc.",stock,0000733099,1,0
 ANCTF,ANCTF,ALIMENTATION COUCHE-TARD,stock,,1,0
 TME,TME,"Tencent Music Entertainment Group American Depositary Shares, each representing two Class A Ordinary Shares",stock,0001744676,1,0
 BDRFF,BDRFF,Beiersdorf A G Ordinary Shares,stock,,1,0
-SMFNF,SMFNF,Sumitomo Mitsui Financial Group Inc Ordinary Shares,stock,0001022837,1,0
+SMFNF,SMFNF,Sumitomo Mitsui Financial Group Inc Ordinary Shares,stock,,1,0
 DSKYF,DSKYF,Daiichi Sankyo Co Ltd Ordinary Shares,stock,,1,0
-BYDDF,BYDDF,BYD Company Ltd H Shares,stock,0001445162,1,0
+BYDDF,BYDDF,BYD Company Ltd H Shares,stock,,1,0
 PAAS,PAAS,Pan American Silver Corp.,stock,0000771992,1,0
 MIAX,MIAX,"Miami International Holdings, Inc.",stock,0001438472,1,0
 THLEF,THLEF,Thales Ordinary Shares,stock,,1,0
@@ -4137,13 +4137,13 @@ JMP,JMP,JMP group LLC Common Shares,stock,,1,0
 MP,MP,MP Materials Corp.,stock,0001801368,1,0
 WY-Z,WY-Z,Weyerhaeuser Company Common Stock When Distibuted,stock,,1,0
 GIC,GIC,Global Industrial Company,stock,0000945114,1,0
-INPAP,INPAP,International Paper Co /New/,stock,0000051434,1,0
+INPAP,INPAP,INTL PAPER CO 4 C PR,stock,,1,0
 ENTL,ENTL,"Entellus Medical, Inc.",stock,,1,0
 IIN,IIN,IntriCon Corporation,stock,,1,0
 HTHT,HTHT,"Huazhu Group Limited - American Depositary Shares, each representing one Ordinary Share",stock,0001483994,1,0
 NTDMF,NTDMF,Ntt DoCoMo Inc Ordinary Shares,stock,,1,0
 UNCHF,UNCHF,Unicharm Corp Ordinary Shares,stock,,1,0
-LLDTF,LLDTF,lloyds Banking group PlC Ordinary Shares,stock,0001160106,1,0
+LLDTF,LLDTF,lloyds Banking group PlC Ordinary Shares,stock,,1,0
 NJ,NJ,Nidec Corporation,stock,,1,0
 OOCP,OOCP,Other OTC Corporation,stock,,1,0
 RYDBF,RYDBF,Royal Dutch Shell PlC Ordinary Shares B,stock,,1,0
