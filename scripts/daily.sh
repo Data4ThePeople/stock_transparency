@@ -41,7 +41,11 @@ for y in $((Y - 1)) $Y; do
   if curl -sfL --retry 3 -A "Mozilla/5.0" -o "data/raw/${y}FD.zip.new" "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/${y}FD.zip"; then
     mv "data/raw/${y}FD.zip.new" "data/raw/${y}FD.zip"
   else
-    rm -f "data/raw/${y}FD.zip.new"; [[ -f "data/raw/${y}FD.zip" ]] || fail "House filing index for $y"
+    rm -f "data/raw/${y}FD.zip.new"
+    if [[ ! -f "data/raw/${y}FD.zip" ]]; then
+      # Early in January the House has not posted the new year's index yet; carry on without it
+      [[ $y == $Y ]] && echo "House filing index for $y not posted yet" || fail "House filing index for $y"
+    fi
   fi
 done
 for f in legislators-current legislators-historical; do

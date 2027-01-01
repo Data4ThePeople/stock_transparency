@@ -94,6 +94,8 @@ def roster():
 def house_index():
     for y in range(2012, date.today().year + 1):
         z = f"{ROOT}/data/raw/{y}FD.zip"
+        if y == date.today().year and not os.path.exists(z):
+            continue   # the House posts the new year's index a few days into January
         with zipfile.ZipFile(z) as zf:
             root = ET.parse(io.BytesIO(zf.read(f"{y}FD.xml"))).getroot()
         for m in root:
